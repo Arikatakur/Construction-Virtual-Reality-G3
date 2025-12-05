@@ -15,34 +15,38 @@ public class RelayManager : MonoBehaviour
 
     private async void Start()
     {
-        Debug.Log("[RelayTest] Starting...");
+        Debug.Log("[Relay] Initializing...");
         transport = GetComponent<UnityTransport>();
 
-        await InitServices();
-        await TestRelayHost();
+        await InitUnityServices();
+        await StartRelayHost();
     }
 
-    private async Task InitServices()
+    private async Task InitUnityServices()
     {
-        if (UnityServices.State != ServicesInitializationState.Initialized)
-            await UnityServices.InitializeAsync();
+        Debug.Log("[Relay] Initializing Unity Services...");
+        await UnityServices.InitializeAsync();
 
         if (!AuthenticationService.Instance.IsSignedIn)
+        {
+            Debug.Log("[Relay] Signing in anonymously...");
             await AuthenticationService.Instance.SignInAnonymouslyAsync();
+        }
 
-        Debug.Log("[RelayTest] Services ready.");
+        Debug.Log("[Relay] Unity Services ready + Authenticated.");
     }
 
-    private async Task TestRelayHost()
+    private async Task StartRelayHost()
     {
         try
         {
-            Debug.Log("[RelayTest] Creating Relay allocation...");
+            Debug.Log("[Relay] Creating allocation...");
             Allocation allocation = await RelayService.Instance.CreateAllocationAsync(maxConnections);
 
             string joinCode = await RelayService.Instance.GetJoinCodeAsync(allocation.AllocationId);
-            Debug.Log($"[RelayTest] Relay Allocation success. Join code = {joinCode}");
+            Debug.Log($"[Relay] Allocation success! Join code: {joinCode}");
 
+            // Correct relay transport setup for your Unity Transport version
             transport.SetRelayServerData(
                 allocation.RelayServer.IpV4,
                 (ushort)allocation.RelayServer.Port,
@@ -53,14 +57,15 @@ public class RelayManager : MonoBehaviour
                 true
             );
 
-            Debug.Log("[RelayTest] Configured transport. Starting host...");
+            Debug.Log("[Relay] Starting NGO Host...");
+            await Task.Delay(100); // small wait to let transport initialize
             NetworkManager.Singleton.StartHost();
 
-            Debug.Log("[RelayTest] Host started.");
+            Debug.Log("[Relay] Host started successfully.");
         }
         catch (System.Exception e)
         {
-            Debug.LogError("[RelayTest] ERROR: " + e.Message);
+            Debug.LogError("[Relay] ERROR: " + e.Message);
         }
     }
 }
