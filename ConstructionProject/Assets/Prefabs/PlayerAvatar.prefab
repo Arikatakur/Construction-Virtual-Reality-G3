@@ -1167,7 +1167,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7269892352109527897}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!114 &3965827705035281706
 MonoBehaviour:
   m_ObjectHideFlags: 0
