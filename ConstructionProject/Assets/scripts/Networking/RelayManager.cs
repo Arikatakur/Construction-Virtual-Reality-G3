@@ -10,62 +10,61 @@ using Unity.Services.Relay.Models;
 public class RelayManager : MonoBehaviour
 {
     [SerializeField] private int maxConnections = 5;
-
     private UnityTransport transport;
 
-    private async void Start()
+    private async void Awake()
     {
-        Debug.Log("[Relay] Initializing...");
         transport = GetComponent<UnityTransport>();
-
         await InitUnityServices();
-        await StartRelayHost();
     }
 
     private async Task InitUnityServices()
     {
-        Debug.Log("[Relay] Initializing Unity Services...");
-        await UnityServices.InitializeAsync();
+        if (UnityServices.State == ServicesInitializationState.Uninitialized)
+            await UnityServices.InitializeAsync();
 
         if (!AuthenticationService.Instance.IsSignedIn)
-        {
-            Debug.Log("[Relay] Signing in anonymously...");
             await AuthenticationService.Instance.SignInAnonymouslyAsync();
-        }
-
-        Debug.Log("[Relay] Unity Services ready + Authenticated.");
     }
 
-    private async Task StartRelayHost()
+    public async Task<string> CreateRelayHost()
     {
-        try
-        {
-            Debug.Log("[Relay] Creating allocation...");
-            Allocation allocation = await RelayService.Instance.CreateAllocationAsync(maxConnections);
+        Allocation allocation = await RelayService.Instance.CreateAllocationAsync(maxConnections);
 
-            string joinCode = await RelayService.Instance.GetJoinCodeAsync(allocation.AllocationId);
-            Debug.Log($"[Relay] Allocation success! Join code: {joinCode}");
+        transport.SetRelayServerData(
+            allocation.RelayServer.IpV4,
+            (ushort)allocation.RelayServer.Port,
+            allocation.AllocationIdBytes,
+            allocation.Key,
+            allocation.ConnectionData,
+            allocation.ConnectionData,
+            true
+        );
 
-            // Correct relay transport setup for your Unity Transport version
-            transport.SetRelayServerData(
-                allocation.RelayServer.IpV4,
-                (ushort)allocation.RelayServer.Port,
-                allocation.AllocationIdBytes,
-                allocation.Key,
-                allocation.ConnectionData,
-                allocation.ConnectionData,
-                true
-            );
+        // IMPORTANT FIX
+        await Task.Yield();
 
-            Debug.Log("[Relay] Starting NGO Host...");
-            await Task.Delay(100); // small wait to let transport initialize
-            NetworkManager.Singleton.StartHost();
+        NetworkManager.Singleton.StartHost();
+        return await RelayService.Instance.GetJoinCodeAsync(allocation.AllocationId);
+    }
 
-            Debug.Log("[Relay] Host started successfully.");
-        }
-        catch (System.Exception e)
-        {
-            Debug.LogError("[Relay] ERROR: " + e.Message);
-        }
+    public async Task JoinRelayAsClient(string joinCode)
+    {
+        JoinAllocation joinAllocation = await RelayService.Instance.JoinAllocationAsync(joinCode);
+
+        transport.SetRelayServerData(
+            joinAllocation.RelayServer.IpV4,
+            (ushort)joinAllocation.RelayServer.Port,
+            joinAllocation.AllocationIdBytes,
+            joinAllocation.Key,
+            joinAllocation.ConnectionData,
+            joinAllocation.HostConnectionData,
+            true
+        );
+
+        // IMPORTANT FIX
+        await Task.Yield();
+
+        NetworkManager.Singleton.StartClient();
     }
 }
