@@ -12,12 +12,7 @@ public class DesktopDebugController : NetworkBehaviour
 
     public override void OnNetworkSpawn()
     {
-        Debug.Log("DesktopDebugController Spawned: " +
-                  "IsOwner=" + IsOwner +
-                  ", IsLocalPlayer=" + IsLocalPlayer +
-                  ", IsServer=" + IsServer +
-                  ", OwnerClientId=" + OwnerClientId +
-                  ", LocalClientId=" + NetworkManager.Singleton.LocalClientId);
+        Debug.Log($"DesktopDebugController Spawned | IsOwner={IsOwner}, IsLocalPlayer={IsLocalPlayer}");
 
         if (!IsOwner)
         {
@@ -29,23 +24,21 @@ public class DesktopDebugController : NetworkBehaviour
         Cursor.visible = true;
     }
 
-    void Update()
+    private void Update()
     {
         if (!IsOwner) return;
 
-        // WASD movement
         float horiz = 0f;
-        float vert = 0f;
+        float vert  = 0f;
 
-        if (Keyboard.current.wKey.IsPressed()) vert += 1;
-        if (Keyboard.current.sKey.IsPressed()) vert -= 1;
+        if (Keyboard.current.wKey.IsPressed()) vert  += 1;
+        if (Keyboard.current.sKey.IsPressed()) vert  -= 1;
         if (Keyboard.current.aKey.IsPressed()) horiz -= 1;
         if (Keyboard.current.dKey.IsPressed()) horiz += 1;
 
         Vector3 move = new Vector3(horiz, 0, vert).normalized * speed * Time.deltaTime;
         transform.Translate(move, Space.Self);
 
-        // Mouse look (hold right mouse button)
         if (Mouse.current.rightButton.IsPressed())
         {
             Vector2 delta = Mouse.current.delta.ReadValue();
@@ -53,7 +46,7 @@ public class DesktopDebugController : NetworkBehaviour
             rotationY -= delta.y * lookSpeed * Time.deltaTime;
             rotationY = Mathf.Clamp(rotationY, -80f, 80f);
 
-            transform.localRotation = Quaternion.Euler(0, rotationX, 0);
+            transform.localRotation = Quaternion.Euler(0f, rotationX, 0f);
         }
     }
 }

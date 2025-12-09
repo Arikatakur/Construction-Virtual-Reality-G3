@@ -41,10 +41,9 @@ public class RelayManager : MonoBehaviour
             true
         );
 
-        // IMPORTANT FIX
         await Task.Yield();
-
         NetworkManager.Singleton.StartHost();
+
         return await RelayService.Instance.GetJoinCodeAsync(allocation.AllocationId);
     }
 
@@ -62,9 +61,7 @@ public class RelayManager : MonoBehaviour
             true
         );
 
-        // IMPORTANT FIX
         await Task.Yield();
-
         NetworkManager.Singleton.StartClient();
     }
 }

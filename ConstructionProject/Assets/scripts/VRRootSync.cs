@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class VRRootSync : NetworkBehaviour
 {
-    [Tooltip("Root of the XR Rig / XR Origin that moves in VR.")]
+    [Tooltip("Root of the XR rig (parent above XR Origin).")]
     public Transform xrRigRoot;
 
-    [Tooltip("Reference to PlayerNetwork to read isVrPlayer.")]
+    [Tooltip("Reference to PlayerNetwork to check if this is a VR player.")]
     public PlayerNetwork playerNetwork;
 
     public override void OnNetworkSpawn()
@@ -18,13 +18,13 @@ public class VRRootSync : NetworkBehaviour
         }
     }
 
-    void LateUpdate()
+    private void LateUpdate()
     {
         if (!IsOwner) return;
         if (playerNetwork == null || !playerNetwork.isVrPlayer) return;
         if (xrRigRoot == null) return;
 
-        // Copy local XR root position/rotation into the networked root.
+        // Networked root follows the local XR rig so others see the correct pose.
         transform.position = xrRigRoot.position;
         transform.rotation = xrRigRoot.rotation;
     }

@@ -5,42 +5,46 @@ public class PlayerNetwork : NetworkBehaviour
 {
     [Header("Mode")]
     [Tooltip("Set true for VR builds/players, false for desktop.")]
-    public bool isVrPlayer = false;
+    public bool isVrPlayer = true;
 
-    [Header("Root & Avatar")]
-    [Tooltip("Visual avatar that remote players see (head/body/hands mesh).")]
-    public GameObject remoteAvatar; // enable only for non-owners
+    [Header("Avatar visible to others")]
+    [Tooltip("Visual avatar (body / hands mesh) that remote players see.")]
+    public GameObject remoteAvatar;
 
-    [Header("Desktop")]
+    [Header("Desktop setup")]
     public Camera desktopCamera;
     public AudioListener desktopListener;
     public DesktopDebugController desktopController;
 
-    [Header("VR")]
-    [Tooltip("Root of the XR Rig (XR Origin / XR Rig parent). NOT networked.")]
-    public GameObject xrRigRoot;
+    [Header("VR setup")]
+    [Tooltip("Root of the XR rig (parent above XR Origin). NOT networked.")]
+    public Transform xrRigRoot;
+
+    [Tooltip("Main VR camera under XR Origin/Camera Offset.")]
     public Camera vrCamera;
+
+    [Tooltip("Audio listener on the VR camera.")]
     public AudioListener vrListener;
 
-    private static readonly Vector3 HostSpawn  = new Vector3(-48.28f, 2.2f, -195.51f);
-    private static readonly Vector3 ClientSpawn = new Vector3(-48.28f, 2.2f, -197f);
+    [Header("Spawns (world coordinates)")]
+    [SerializeField]
+    private Vector3 hostSpawn  = new Vector3(-48.28f, 2.2f, -195.51f);
+
+    [SerializeField]
+    private Vector3 clientSpawn = new Vector3(-48.28f, 2.2f, -197f);
 
     public override void OnNetworkSpawn()
     {
-        Debug.Log("PlayerNetwork Spawned: " +
-                  "IsOwner=" + IsOwner +
-                  ", IsLocalPlayer=" + IsLocalPlayer +
-                  ", IsServer=" + IsServer +
-                  ", OwnerClientId=" + OwnerClientId +
-                  ", LocalClientId=" + NetworkManager.Singleton.LocalClientId);
+        Debug.Log($"PlayerNetwork Spawned | IsOwner={IsOwner}, " +
+                  $"IsLocalPlayer={IsLocalPlayer}, IsServer={IsServer}, " +
+                  $"OwnerClientId={OwnerClientId}, LocalClientId={NetworkManager.Singleton.LocalClientId}");
 
-        // Server assigns spawn positions ONCE. Movement after that is owner-authoritative.
+        // Server sets initial spawn of the NetworkObject root.
         if (IsServer)
         {
-            transform.position =
-                (OwnerClientId == NetworkManager.Singleton.LocalClientId)
-                ? HostSpawn
-                : ClientSpawn;
+            transform.position = (OwnerClientId == NetworkManager.Singleton.LocalClientId)
+                ? hostSpawn
+                : clientSpawn;
         }
 
         if (IsOwner)
@@ -55,37 +59,32 @@ public class PlayerNetwork : NetworkBehaviour
 
     private void SetupLocalPlayer()
     {
-        // Owner should NOT see their own remote avatar.
+        // Local player should not see their own remote avatar.
         if (remoteAvatar != null)
             remoteAvatar.SetActive(false);
 
-        // Desktop vs VR
         if (isVrPlayer)
-        {
             ActivateVR();
-        }
         else
-        {
             ActivateDesktop();
-        }
     }
 
     private void SetupRemotePlayer()
     {
-        // Remote players never use our cameras or controllers.
-        if (desktopCamera != null) desktopCamera.enabled = false;
+        // Remote players never use our cameras / controllers / XR rig.
+        if (desktopCamera != null)   desktopCamera.enabled   = false;
         if (desktopListener != null) desktopListener.enabled = false;
 
-        if (vrCamera != null) vrCamera.enabled = false;
-        if (vrListener != null) vrListener.enabled = false;
+        if (vrCamera != null)        vrCamera.enabled        = false;
+        if (vrListener != null)      vrListener.enabled      = false;
 
         if (desktopController != null)
             desktopController.enabled = false;
 
         if (xrRigRoot != null)
-            xrRigRoot.SetActive(false);
+            xrRigRoot.gameObject.SetActive(false);
 
-        // They just see the avatar.
+        // They only see the avatar.
         if (remoteAvatar != null)
             remoteAvatar.SetActive(true);
     }
@@ -93,12 +92,12 @@ public class PlayerNetwork : NetworkBehaviour
     private void ActivateDesktop()
     {
         if (xrRigRoot != null)
-            xrRigRoot.SetActive(false);
+            xrRigRoot.gameObject.SetActive(false);
 
-        if (vrCamera != null) vrCamera.enabled = false;
+        if (vrCamera != null)   vrCamera.enabled   = false;
         if (vrListener != null) vrListener.enabled = false;
 
-        if (desktopCamera != null) desktopCamera.enabled = true;
+        if (desktopCamera != null)   desktopCamera.enabled   = true;
         if (desktopListener != null) desktopListener.enabled = true;
 
         if (desktopController != null)
@@ -107,15 +106,18 @@ public class PlayerNetwork : NetworkBehaviour
 
     private void ActivateVR()
     {
+        // XR rig ON and reset its local offset so it matches the network root.
         if (xrRigRoot != null)
-            xrRigRoot.SetActive(true);
+        {
+            xrRigRoot.gameObject.SetActive(true);
+            xrRigRoot.localPosition = Vector3.zero;
+            xrRigRoot.localRotation = Quaternion.identity;
+        }
 
-        // VR camera + audio ON
-        if (vrCamera != null) vrCamera.enabled = true;
+        if (vrCamera != null)   vrCamera.enabled   = true;
         if (vrListener != null) vrListener.enabled = true;
 
-        // Desktop camera OFF
-        if (desktopCamera != null) desktopCamera.enabled = false;
+        if (desktopCamera != null)   desktopCamera.enabled   = false;
         if (desktopListener != null) desktopListener.enabled = false;
 
         if (desktopController != null)
