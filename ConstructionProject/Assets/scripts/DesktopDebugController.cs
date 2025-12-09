@@ -33,20 +33,20 @@ public class DesktopDebugController : NetworkBehaviour
     {
         if (!IsOwner) return;
 
-        // MOVEMENT (WASD)
+        // WASD movement
         float horiz = 0f;
         float vert = 0f;
 
-        if (Keyboard.current.wKey.isPressed) vert += 1;
-        if (Keyboard.current.sKey.isPressed) vert -= 1;
-        if (Keyboard.current.aKey.isPressed) horiz -= 1;
-        if (Keyboard.current.dKey.isPressed) horiz += 1;
+        if (Keyboard.current.wKey.IsPressed()) vert += 1;
+        if (Keyboard.current.sKey.IsPressed()) vert -= 1;
+        if (Keyboard.current.aKey.IsPressed()) horiz -= 1;
+        if (Keyboard.current.dKey.IsPressed()) horiz += 1;
 
         Vector3 move = new Vector3(horiz, 0, vert).normalized * speed * Time.deltaTime;
         transform.Translate(move, Space.Self);
 
-        // MOUSE LOOK (Right Mouse)
-        if (Mouse.current.rightButton.isPressed)
+        // Mouse look (hold right mouse button)
+        if (Mouse.current.rightButton.IsPressed())
         {
             Vector2 delta = Mouse.current.delta.ReadValue();
             rotationX += delta.x * lookSpeed * Time.deltaTime;

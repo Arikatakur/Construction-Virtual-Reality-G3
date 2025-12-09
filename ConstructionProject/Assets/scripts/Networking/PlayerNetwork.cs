@@ -3,16 +3,26 @@ using UnityEngine;
 
 public class PlayerNetwork : NetworkBehaviour
 {
-    [Header("VR Rig")]
-    public GameObject cameraOffset;
+    [Header("Mode")]
+    [Tooltip("Set true for VR builds/players, false for desktop.")]
+    public bool isVrPlayer = false;
 
-    [Header("Cameras")]
-    public Camera vrCamera;
+    [Header("Root & Avatar")]
+    [Tooltip("Visual avatar that remote players see (head/body/hands mesh).")]
+    public GameObject remoteAvatar; // enable only for non-owners
+
+    [Header("Desktop")]
     public Camera desktopCamera;
-    public AudioListener vrListener;
     public AudioListener desktopListener;
+    public DesktopDebugController desktopController;
 
-    private static readonly Vector3 HostSpawn = new Vector3(-48.28f, 2.2f, -195.51f);
+    [Header("VR")]
+    [Tooltip("Root of the XR Rig (XR Origin / XR Rig parent). NOT networked.")]
+    public GameObject xrRigRoot;
+    public Camera vrCamera;
+    public AudioListener vrListener;
+
+    private static readonly Vector3 HostSpawn  = new Vector3(-48.28f, 2.2f, -195.51f);
     private static readonly Vector3 ClientSpawn = new Vector3(-48.28f, 2.2f, -197f);
 
     public override void OnNetworkSpawn()
@@ -24,7 +34,7 @@ public class PlayerNetwork : NetworkBehaviour
                   ", OwnerClientId=" + OwnerClientId +
                   ", LocalClientId=" + NetworkManager.Singleton.LocalClientId);
 
-        // SERVER chooses spawn position ONCE → does not control movement after
+        // Server assigns spawn positions ONCE. Movement after that is owner-authoritative.
         if (IsServer)
         {
             transform.position =
@@ -35,41 +45,80 @@ public class PlayerNetwork : NetworkBehaviour
 
         if (IsOwner)
         {
-            EnableLocalView();
-            Invoke(nameof(ConfirmLocalCamera), 0.1f);
+            SetupLocalPlayer();
         }
         else
         {
-            DisableAllCameras();
+            SetupRemotePlayer();
         }
     }
 
-    private void EnableLocalView()
+    private void SetupLocalPlayer()
     {
-        cameraOffset.SetActive(false);
+        // Owner should NOT see their own remote avatar.
+        if (remoteAvatar != null)
+            remoteAvatar.SetActive(false);
 
-        vrCamera.enabled = false;
-        vrListener.enabled = false;
-
-        desktopCamera.enabled = true;
-        desktopListener.enabled = true;
+        // Desktop vs VR
+        if (isVrPlayer)
+        {
+            ActivateVR();
+        }
+        else
+        {
+            ActivateDesktop();
+        }
     }
 
-    private void DisableAllCameras()
+    private void SetupRemotePlayer()
     {
-        cameraOffset.SetActive(false);
+        // Remote players never use our cameras or controllers.
+        if (desktopCamera != null) desktopCamera.enabled = false;
+        if (desktopListener != null) desktopListener.enabled = false;
 
-        vrCamera.enabled = false;
-        vrListener.enabled = false;
+        if (vrCamera != null) vrCamera.enabled = false;
+        if (vrListener != null) vrListener.enabled = false;
 
-        desktopCamera.enabled = false;
-        desktopListener.enabled = false;
+        if (desktopController != null)
+            desktopController.enabled = false;
+
+        if (xrRigRoot != null)
+            xrRigRoot.SetActive(false);
+
+        // They just see the avatar.
+        if (remoteAvatar != null)
+            remoteAvatar.SetActive(true);
     }
 
-    private void ConfirmLocalCamera()
+    private void ActivateDesktop()
     {
-        // Ensures camera is active after network sync
-        desktopCamera.enabled = true;
-        desktopListener.enabled = true;
+        if (xrRigRoot != null)
+            xrRigRoot.SetActive(false);
+
+        if (vrCamera != null) vrCamera.enabled = false;
+        if (vrListener != null) vrListener.enabled = false;
+
+        if (desktopCamera != null) desktopCamera.enabled = true;
+        if (desktopListener != null) desktopListener.enabled = true;
+
+        if (desktopController != null)
+            desktopController.enabled = true;
+    }
+
+    private void ActivateVR()
+    {
+        if (xrRigRoot != null)
+            xrRigRoot.SetActive(true);
+
+        // VR camera + audio ON
+        if (vrCamera != null) vrCamera.enabled = true;
+        if (vrListener != null) vrListener.enabled = true;
+
+        // Desktop camera OFF
+        if (desktopCamera != null) desktopCamera.enabled = false;
+        if (desktopListener != null) desktopListener.enabled = false;
+
+        if (desktopController != null)
+            desktopController.enabled = false;
     }
 }
