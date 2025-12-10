@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/BasicScene.unity
     guid: bc761d9a86b33554f85fd11bb1f87ba3
+  - enabled: 1
+    path: Assets/Meeting Room/meetingroomsample.unity
+    guid: 3761370dac73840798b53183ae077850
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 663119c0889be4b288a36e3dbe94406d,
       type: 2}

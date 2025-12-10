@@ -1,0 +1,5 @@
+/Users/ronaisa/Documents/G3/ConstructionVR/.utmp/RelWithDebInfo/22m6u627/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/ronaisa/Documents/G3/ConstructionVR/.utmp/RelWithDebInfo/22m6u627/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/ronaisa/Documents/G3/ConstructionVR/.utmp/RelWithDebInfo/22m6u627/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/ronaisa/Documents/G3/ConstructionVR/.utmp/RelWithDebInfo/22m6u627/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/ronaisa/Documents/G3/ConstructionVR/.utmp/RelWithDebInfo/22m6u627/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
