@@ -44,8 +44,17 @@ namespace XRMultiplayer
         void Start()
         {
             XRINetworkGameManager.Connected.Subscribe(ConnectedToNetwork);
-            messageList = new NetworkList<FixedString512Bytes>(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
         }
+
+        void Awake()
+        {
+            messageList = new NetworkList<FixedString512Bytes>(
+                default,
+                NetworkVariableReadPermission.Everyone,
+                NetworkVariableWritePermission.Owner
+            );
+        }
+
 
         /// <summary>
         /// Called when the network connection status changes.
@@ -68,19 +77,16 @@ namespace XRMultiplayer
             GlobalNonNativeKeyboard.instance.keyboard.closeOnSubmit = !toggle;
         }
 
-        /// <inheritdoc/>
-        public override void OnNetworkSpawn()
+        public void AnnouncePlayerJoined(string playerName)
         {
-            base.OnNetworkSpawn();
-            if (IsOwner)
-            {
-                messageList.Clear();
-            }
-            foreach (FixedString512Bytes message in messageList)
-            {
-                CreateText(message.ToString());
-            }
+            string systemMessage = $"<i><b>System</b></i>:<br><br>{playerName} joined";
+            FixedString512Bytes text = new FixedString512Bytes(systemMessage);
+            SubmitMessageOwnerRpc(text);
         }
+
+
+        /// <inheritdoc/>
+
 
         /// <summary>
         /// Submits a text message locally.
@@ -153,7 +159,7 @@ namespace XRMultiplayer
             GUILayout.Space(10);
             GUILayout.Label("Debug Area", EditorStyles.boldLabel);
             GUI.enabled = XRINetworkGameManager.Connected.Value;
-            if(!XRINetworkGameManager.Connected.Value)
+            if (!XRINetworkGameManager.Connected.Value)
             {
                 GUILayout.Label("Connect to a network to submit messages.", EditorStyles.helpBox);
             }

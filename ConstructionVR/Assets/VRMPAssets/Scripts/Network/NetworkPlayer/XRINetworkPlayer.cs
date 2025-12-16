@@ -250,31 +250,34 @@ namespace XRMultiplayer
         public override void OnNetworkSpawn()
         {
             base.OnNetworkSpawn();
+
             if (IsLocalPlayer)
             {
-                // Set Local Player.
                 LocalPlayer = this;
                 XRINetworkGameManager.Instance.OnLocalClientStarted(NetworkObject.OwnerClientId);
 
-                // Setup Platform Type
-                m_PlatformType.Value = (int)XRPlatformUnderstanding.CurrentPlatform;
-                Debug.Log($"XRINetworkPlayer: Platform type set to {m_PlatformType.Value}");
+                SetupLocalPlayer();
+                // ADD HERE ⬇⬇⬇
+                var board = FindFirstObjectByType<NetworkMessageBoard>();
+                if (board != null)
+                {
+                    board.AnnouncePlayerJoined(playerName);
+                }
+                // ADD HERE ⬆⬆⬆
 
-                // Get Origin and set head.
+                m_PlatformType.Value = (int)XRPlatformUnderstanding.CurrentPlatform;
+
                 m_XROrigin = FindFirstObjectByType<XROrigin>();
                 if (m_XROrigin != null)
                 {
                     m_HeadOrigin = m_XROrigin.Camera.transform;
                 }
-                else
-                {
-                    Utils.Log("No XR Rig Available", 1);
-                }
 
-                SetupLocalPlayer();
             }
+
             CompleteSetup();
         }
+
 
         public override void OnNetworkDespawn()
         {
