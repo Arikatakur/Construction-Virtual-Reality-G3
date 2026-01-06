@@ -11,7 +11,6 @@
           {
             "name": "Animation",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -20,7 +19,6 @@
           {
             "name": "AnimationClip",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -29,7 +27,6 @@
           {
             "name": "Animator",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -38,7 +35,6 @@
           {
             "name": "AnimatorController",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -47,7 +43,6 @@
           {
             "name": "AnimatorOverrideController",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -73,7 +68,6 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -82,7 +76,6 @@
           {
             "name": "AudioClip",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -91,7 +84,6 @@
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -106,7 +98,6 @@
           {
             "name": "AudioMixer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -115,7 +106,6 @@
           {
             "name": "AudioMixerGroup",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -124,7 +114,6 @@
           {
             "name": "AudioMixerSnapshot",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -133,7 +122,6 @@
           {
             "name": "AudioResource",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -142,7 +130,6 @@
           {
             "name": "AudioSource",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -180,7 +167,6 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -201,7 +187,6 @@
           {
             "name": "Cubemap",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -222,7 +207,6 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -237,7 +221,6 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -264,7 +247,6 @@
           {
             "name": "LODGroup",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -273,7 +255,6 @@
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -282,7 +263,6 @@
           {
             "name": "Light",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -291,7 +271,6 @@
           {
             "name": "LightProbeGroup",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -306,7 +285,6 @@
           {
             "name": "LightProbes",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -315,7 +293,6 @@
           {
             "name": "LightingSettings",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -324,7 +301,6 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -333,7 +309,6 @@
           {
             "name": "LineRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -348,7 +323,6 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -357,7 +331,6 @@
           {
             "name": "Mesh",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -366,7 +339,6 @@
           {
             "name": "MeshFilter",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -375,7 +347,6 @@
           {
             "name": "MeshRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -384,7 +355,6 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -399,7 +369,6 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -408,7 +377,6 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -447,7 +415,6 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -456,7 +423,6 @@
           {
             "name": "ReflectionProbe",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -465,7 +431,6 @@
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -474,7 +439,6 @@
           {
             "name": "RenderTexture",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -501,7 +465,6 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -516,7 +479,6 @@
           {
             "name": "SkinnedMeshRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -531,7 +493,6 @@
           {
             "name": "SortingGroup",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -540,7 +501,6 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -603,7 +563,6 @@
           {
             "name": "TrailRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1039,7 +998,6 @@
           {
             "name": "ParticleSystem",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1048,7 +1006,6 @@
           {
             "name": "ParticleSystemRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1062,7 +1019,6 @@
           {
             "name": "BoxCollider",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1071,7 +1027,6 @@
           {
             "name": "CapsuleCollider",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1080,7 +1035,6 @@
           {
             "name": "CharacterController",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1107,7 +1061,6 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1122,7 +1075,6 @@
           {
             "name": "PhysicsMaterial",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1131,7 +1083,6 @@
           {
             "name": "Rigidbody",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1140,7 +1091,6 @@
           {
             "name": "SphereCollider",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1553,7 +1503,6 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1597,7 +1546,6 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1606,7 +1554,6 @@
           {
             "name": "CanvasGroup",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1615,7 +1562,6 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1652,7 +1598,6 @@
           {
             "name": "OcclusionCullingData",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -1661,7 +1606,6 @@
           {
             "name": "OcclusionCullingSettings",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 1,
@@ -1829,7 +1773,6 @@
           {
             "name": "VideoClip",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,
@@ -1838,7 +1781,6 @@
           {
             "name": "VideoPlayer",
             "scenes": [
-              "Assets/Meeting Room/meetingroomsample.unity",
               "Assets/Scenes/SampleScene.unity"
             ],
             "dependencyType": 0,

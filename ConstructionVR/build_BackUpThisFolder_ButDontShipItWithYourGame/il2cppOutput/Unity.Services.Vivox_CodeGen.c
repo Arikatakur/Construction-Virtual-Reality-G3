@@ -26253,7 +26253,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[159] =
 };
 static const int32_t s_InvokerIndices[13207] = 
 {
-	34807,
+	34808,
 	20882,
 	32796,
 	28316,

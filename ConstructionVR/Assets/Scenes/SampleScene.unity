@@ -8049,7 +8049,7 @@ PrefabInstance:
     - target: {fileID: 6598815579406187037, guid: 18ddb545287c546e19cc77dc9fbb2189,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15943,6 +15943,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalPosition.z
       value: 0.000002861023
+      objectReference: {fileID: 0}
+    - target: {fileID: 7373295102195378188, guid: 03490eaf7fd83564291a84ec3e4015ad,
+        type: 3}
+      propertyPath: gameName
+      value: Meeting Room
       objectReference: {fileID: 0}
     - target: {fileID: 7463948265051604995, guid: 03490eaf7fd83564291a84ec3e4015ad,
         type: 3}

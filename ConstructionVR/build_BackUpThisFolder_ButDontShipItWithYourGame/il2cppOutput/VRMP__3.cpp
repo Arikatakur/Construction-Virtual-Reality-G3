@@ -3599,7 +3599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FastBufferWriter_Grow_mAD43637D60A44A3D7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119034
+// Method Definition Index: 119036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m27FCF68E2B4BF5B0D5B3CD2374E7A2B8845C895C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3616,7 +3616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m27FCF68E2B4BF5B0D5B3CD23
 		return;
 	}
 }
-// Method Definition Index: 119035
+// Method Definition Index: 119037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m5E70713A1BF77060AC6D531C4F86FA220318C931 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3624,7 +3624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m5E70713A1BF77060AC6D531C4
 		return;
 	}
 }
-// Method Definition Index: 119036
+// Method Definition Index: 119038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_0_m58F80A712DE26AB569E73D8F5178B8CDE4EE1D41 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3634,6 +3634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_0_m58F80
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:777>
 		ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* L_0;
 		L_0 = KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_inline((&___0_x), KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_RuntimeMethod_var);
 		NullCheck(L_0);
@@ -3642,7 +3643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_0_m58F80
 		return L_1;
 	}
 }
-// Method Definition Index: 119037
+// Method Definition Index: 119039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* U3CU3Ec_U3CSortPlayersU3Eb__81_1_m0728AE237D3096B2B260949A8B11DA64783D7D81 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3652,12 +3653,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:777>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_0;
 		L_0 = KeyValuePair_2_get_Key_mF1951C20897AFDFABE4A9BD496CED12DCD385C54_inline((&___0_x), KeyValuePair_2_get_Key_mF1951C20897AFDFABE4A9BD496CED12DCD385C54_RuntimeMethod_var);
 		return L_0;
 	}
 }
-// Method Definition Index: 119038
+// Method Definition Index: 119040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* U3CU3Ec_U3CSortPlayersU3Eb__81_2_m051F3B7CE881FE3046DBF8E7EB06F4C295B7B0D2 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3667,12 +3669,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScoreboardSlot_t895596576D546782D7C990C44F1F9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:777>
 		ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* L_0;
 		L_0 = KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_inline((&___0_x), KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_RuntimeMethod_var);
 		return L_0;
 	}
 }
-// Method Definition Index: 119039
+// Method Definition Index: 119041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_3_mD6C6CE5AABDE81FBB64194D752A22DD1BB3CEBB1 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3682,6 +3685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_3_mD6C6C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:781>
 		ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* L_0;
 		L_0 = KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_inline((&___0_x), KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_RuntimeMethod_var);
 		NullCheck(L_0);
@@ -3690,7 +3694,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float U3CU3Ec_U3CSortPlayersU3Eb__81_3_mD6C6C
 		return L_1;
 	}
 }
-// Method Definition Index: 119040
+// Method Definition Index: 119042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* U3CU3Ec_U3CSortPlayersU3Eb__81_4_mAE30735AA3F07C01E54545F121DD06D04E9B36D5 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3700,12 +3704,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:781>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_0;
 		L_0 = KeyValuePair_2_get_Key_mF1951C20897AFDFABE4A9BD496CED12DCD385C54_inline((&___0_x), KeyValuePair_2_get_Key_mF1951C20897AFDFABE4A9BD496CED12DCD385C54_RuntimeMethod_var);
 		return L_0;
 	}
 }
-// Method Definition Index: 119041
+// Method Definition Index: 119043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* U3CU3Ec_U3CSortPlayersU3Eb__81_5_m23354A4BD272300406AC6704C2509D3D9DE2A18F (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, KeyValuePair_2_t279474FA83C62639F63E0D77D08A3D22A920B05B ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3715,16 +3720,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScoreboardSlot_t895596576D546782D7C990C44F1F9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:781>
 		ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* L_0;
 		L_0 = KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_inline((&___0_x), KeyValuePair_2_get_Value_m0475ACCF3571169CB0240C15F042279CB47C4610_RuntimeMethod_var);
 		return L_0;
 	}
 }
-// Method Definition Index: 119042
+// Method Definition Index: 119044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3COrganizePlayerListU3Eb__82_0_m3399704C5DB190B55A5531BF23D0CAF8098985B6 (U3CU3Ec_t2763548F9A4BE6F2AC5F1435F3AD48A6B4B6394A* __this, ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* ___0_a, ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:795>
 		ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* L_0 = ___0_a;
 		NullCheck(L_0);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
@@ -3753,7 +3760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3COrganizePlayerListU3Eb__82
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119043
+// Method Definition Index: 119045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckBarrierRendererDistanceU3Ed__84__ctor_mFC9DC504F413493A9C1DA669BB32AA3A3B7641E6 (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -3763,14 +3770,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckBarrierRendererDistanceU3Ed__84_
 		return;
 	}
 }
-// Method Definition Index: 119044
+// Method Definition Index: 119046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckBarrierRendererDistanceU3Ed__84_System_IDisposable_Dispose_mB8F28CFD70C3171A50DDDFDDD7B7FFC2DF6C0DD9 (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119045
+// Method Definition Index: 119047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckBarrierRendererDistanceU3Ed__84_MoveNext_m84DC2DA3E6F60B230F5E54CA5B2E430DBD8023FD (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3810,6 +3817,7 @@ IL_0017:
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:814>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_4 = V_1;
 		NullCheck(L_4);
 		float L_5 = L_4->___m_DistanceCheckTime;
@@ -3824,6 +3832,7 @@ IL_001e:
 IL_0038:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:815>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_7 = V_1;
 		NullCheck(L_7);
 		bool L_8 = L_7->___m_UseBarrier;
@@ -3833,6 +3842,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:817>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_9 = V_1;
 		NullCheck(L_9);
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_10 = L_9->___m_BarrierRend;
@@ -3860,10 +3870,11 @@ IL_0038:
 		float L_20 = L_19->___m_BarrierRenderDistance;
 		NullCheck(L_10);
 		Renderer_set_enabled_m015E6D7B825528A31182F267234CC6A925F71DA8(L_10, (bool)((((float)L_18) < ((float)L_20))? 1 : 0), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:812>
 		goto IL_001e;
 	}
 }
-// Method Definition Index: 119046
+// Method Definition Index: 119048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckBarrierRendererDistanceU3Ed__84_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mF07BF200A1EDE18EA51789741E13C56FBFCC9E11 (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3871,7 +3882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckBarrierRendererDistanc
 		return L_0;
 	}
 }
-// Method Definition Index: 119047
+// Method Definition Index: 119049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckBarrierRendererDistanceU3Ed__84_System_Collections_IEnumerator_Reset_m568AE3EC9180B21FE8084E9AAC5807EFBA80497F (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3880,7 +3891,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckBarrierRendererDistanceU3Ed__84_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CCheckBarrierRendererDistanceU3Ed__84_System_Collections_IEnumerator_Reset_m568AE3EC9180B21FE8084E9AAC5807EFBA80497F_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119048
+// Method Definition Index: 119050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckBarrierRendererDistanceU3Ed__84_System_Collections_IEnumerator_get_Current_m6B14D9972A188960CB935A4AB9D2A50DB9E28757 (U3CCheckBarrierRendererDistanceU3Ed__84_t752050257D33B6A53471FB2D10DFB24D1F51AD6D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3896,7 +3907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckBarrierRendererDistanc
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119049
+// Method Definition Index: 119051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPostGameRoutineU3Ed__61__ctor_mB7B1825A5D40436685C1C333F56D70F3200646F5 (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -3906,14 +3917,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPostGameRoutineU3Ed__61__ctor_mB7B182
 		return;
 	}
 }
-// Method Definition Index: 119050
+// Method Definition Index: 119052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPostGameRoutineU3Ed__61_System_IDisposable_Dispose_mA60E84EB25BD6978A7EB885D329E21A749907E0A (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119051
+// Method Definition Index: 119053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CPostGameRoutineU3Ed__61_MoveNext_mD57EB8BEDB1A9DCDC0CAAD9203B36ACBAB3F33D8 (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3958,6 +3969,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CPostGameRoutineU3Ed__61_MoveNext_mD57
 IL_0022:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:370>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_3 = V_1;
 		NullCheck(L_3);
 		int32_t L_4 = L_3->___m_PostGameWaitTimeInSeconds;
@@ -3972,11 +3984,13 @@ IL_0022:
 IL_0044:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:371>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_6 = V_1;
 		NullCheck(L_6);
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_7 = L_6->___m_GameStateText;
 		NullCheck(L_7);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_7, _stringLiteral092CDF85822AB66897D45E848E6D54591526B3A9);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:372>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_8 = V_1;
 		NullCheck(L_8);
 		int32_t L_9 = L_8->___m_PostGameCountdownTimeInSeconds;
@@ -3986,6 +4000,7 @@ IL_0044:
 
 IL_0069:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:374>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_10 = V_1;
 		NullCheck(L_10);
 		TextButton_tF7D6D1099128A00C582CF3E2BB5115FE40C76ADE* L_11 = L_10->___m_DynamicButton;
@@ -3999,6 +4014,7 @@ IL_0069:
 		L_17 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral23114468D04FA2B7A2DA455B545DB914D0A3ED94, L_16, NULL);
 		NullCheck(L_11);
 		TextButton_UpdateButton_mA3D82D1A04AC2A97B810509B78E3900E0775BEFB(L_11, L_13, L_17, (bool)1, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:375>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_18 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_18, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_18;
@@ -4010,6 +4026,7 @@ IL_0069:
 IL_00b0:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:372>
 		int32_t L_19 = __this->___U3CiU3E5__2;
 		V_2 = L_19;
 		int32_t L_20 = V_2;
@@ -4018,6 +4035,7 @@ IL_00b0:
 
 IL_00c7:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:372>
 		int32_t L_21 = __this->___U3CiU3E5__2;
 		if ((((int32_t)L_21) > ((int32_t)0)))
 		{
@@ -4025,6 +4043,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:378>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_22 = V_1;
 		NullCheck(L_22);
 		bool L_23;
@@ -4035,6 +4054,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:380>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_24 = V_1;
 		NullCheck(L_24);
 		NetworkVariable_1_t6F701D7F5C2F7D62CCC8A1BA3C6425F7F599D00B* L_25 = L_24->___networkedGameState;
@@ -4044,10 +4064,11 @@ IL_00c7:
 
 IL_00e4:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:382>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119052
+// Method Definition Index: 119054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPostGameRoutineU3Ed__61_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mE52F4ACFDEEACCEF9441998354D12D505FCA1B62 (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4055,7 +4076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPostGameRoutineU3Ed__61_Sys
 		return L_0;
 	}
 }
-// Method Definition Index: 119053
+// Method Definition Index: 119055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPostGameRoutineU3Ed__61_System_Collections_IEnumerator_Reset_mD76FCD114366138A1D7327772BF059277F9CEB66 (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4064,7 +4085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPostGameRoutineU3Ed__61_System_Collec
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CPostGameRoutineU3Ed__61_System_Collections_IEnumerator_Reset_mD76FCD114366138A1D7327772BF059277F9CEB66_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119054
+// Method Definition Index: 119056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPostGameRoutineU3Ed__61_System_Collections_IEnumerator_get_Current_mEC3D9E27C9606C5FA877458A3FD72AF75B8A7A8B (U3CPostGameRoutineU3Ed__61_t816EF1CF614F65DCEED491A1D12AA4050308C404* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4080,7 +4101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPostGameRoutineU3Ed__61_Sys
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119055
+// Method Definition Index: 119057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetReadyZonesU3Ed__89__ctor_m19CB569312C5FAD281B76EE136C95ED4952044B6 (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -4090,14 +4111,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetReadyZonesU3Ed__89__ctor_m19CB56
 		return;
 	}
 }
-// Method Definition Index: 119056
+// Method Definition Index: 119058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetReadyZonesU3Ed__89_System_IDisposable_Dispose_mB86FE7EB5013D5A86C0EBF8C5DEA7CFC1C4BF0FC (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119057
+// Method Definition Index: 119059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetReadyZonesU3Ed__89_MoveNext_m87005446E55EB03CFB75FCB9CE14CC0DA67513AE (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4135,6 +4156,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetReadyZonesU3Ed__89_MoveNext_m870
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:874>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_4;
@@ -4146,6 +4168,7 @@ IL_0017:
 IL_0037:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:875>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_5 = V_1;
 		NullCheck(L_5);
 		SubTriggerU5BU5D_tBD048DED8AC697F8956FD33FD8E297167713A681* L_6 = L_5->___m_StartZoneTrigger;
@@ -4156,11 +4179,13 @@ IL_0037:
 
 IL_0049:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:875>
 		SubTriggerU5BU5D_tBD048DED8AC697F8956FD33FD8E297167713A681* L_7 = V_2;
 		int32_t L_8 = V_3;
 		NullCheck(L_7);
 		int32_t L_9 = L_8;
 		SubTrigger_t81F5F696108D5E3BC46F9905EB5B4CA9C083554F* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:877>
 		NullCheck(L_10);
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_11 = L_10->___subTriggerCollider;
 		NullCheck(L_11);
@@ -4171,6 +4196,7 @@ IL_0049:
 
 IL_005b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:875>
 		int32_t L_13 = V_3;
 		SubTriggerU5BU5D_tBD048DED8AC697F8956FD33FD8E297167713A681* L_14 = V_2;
 		NullCheck(L_14);
@@ -4180,10 +4206,11 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:879>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119058
+// Method Definition Index: 119060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetReadyZonesU3Ed__89_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m46648F4B5371C8CF77B5012B17B0A8C0C56E5E7E (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4191,7 +4218,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetReadyZonesU3Ed__89_Sys
 		return L_0;
 	}
 }
-// Method Definition Index: 119059
+// Method Definition Index: 119061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetReadyZonesU3Ed__89_System_Collections_IEnumerator_Reset_mF694040A9EAD2B927BD975F97CEFF5498D131D24 (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4200,7 +4227,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetReadyZonesU3Ed__89_System_Collec
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetReadyZonesU3Ed__89_System_Collections_IEnumerator_Reset_mF694040A9EAD2B927BD975F97CEFF5498D131D24_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119060
+// Method Definition Index: 119062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetReadyZonesU3Ed__89_System_Collections_IEnumerator_get_Current_m950D4A14F0C1B6CB58D0E48F856F93E995E14B17 (U3CResetReadyZonesU3Ed__89_tE5A7C9E51BFDAB6095F191452003A6BDB532E1DD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4216,7 +4243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetReadyZonesU3Ed__89_Sys
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119061
+// Method Definition Index: 119063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartGameAfterTimeU3Ed__65__ctor_mBB990837F3E1CDB04CA844F772E01A7B5CD85EBB (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -4226,14 +4253,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartGameAfterTimeU3Ed__65__ctor_mBB9
 		return;
 	}
 }
-// Method Definition Index: 119062
+// Method Definition Index: 119064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartGameAfterTimeU3Ed__65_System_IDisposable_Dispose_m1CC0C3822D535EA21E8FA9BD98535373BBD0DD76 (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119063
+// Method Definition Index: 119065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartGameAfterTimeU3Ed__65_MoveNext_m8F8205A76D1AF7F3C07B28B3C926C6AB390AAF74 (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4273,6 +4300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartGameAfterTimeU3Ed__65_MoveNext_m
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:465>
 		int32_t L_4 = __this->___countdownTime;
 		__this->___U3CiU3E5__2 = L_4;
 		goto IL_009e;
@@ -4280,6 +4308,7 @@ IL_0017:
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:467>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_5 = V_1;
 		NullCheck(L_5);
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_6 = L_5->___m_GameStateText;
@@ -4290,6 +4319,7 @@ IL_002c:
 		L_10 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralDCD712B4F3C16D78A3F47212F290419FECEE9355, L_9, NULL);
 		NullCheck(L_6);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_6, L_10);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:469>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_11 = V_1;
 		NullCheck(L_11);
 		bool L_12;
@@ -4300,6 +4330,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:471>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_13 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_14 = V_1;
 		NullCheck(L_14);
@@ -4313,6 +4344,7 @@ IL_002c:
 
 IL_006e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:473>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_17 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_17, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_17;
@@ -4324,6 +4356,7 @@ IL_006e:
 IL_0087:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:465>
 		int32_t L_18 = __this->___U3CiU3E5__2;
 		V_2 = L_18;
 		int32_t L_19 = V_2;
@@ -4332,6 +4365,7 @@ IL_0087:
 
 IL_009e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:465>
 		int32_t L_20 = __this->___U3CiU3E5__2;
 		if ((((int32_t)L_20) > ((int32_t)0)))
 		{
@@ -4339,11 +4373,13 @@ IL_009e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:476>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_21 = V_1;
 		NullCheck(L_21);
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_22 = L_21->___m_GameStateText;
 		NullCheck(L_22);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_22, _stringLiteral9ABB797F82B15E005ECE7F515B27E331B2E60B30);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:478>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_23 = V_1;
 		NullCheck(L_23);
 		bool L_24;
@@ -4354,6 +4390,7 @@ IL_009e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:480>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_25 = V_1;
 		NullCheck(L_25);
 		TextButton_tF7D6D1099128A00C582CF3E2BB5115FE40C76ADE* L_26 = L_25->___m_DynamicButton;
@@ -4361,6 +4398,7 @@ IL_009e:
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_27 = L_26->___button;
 		NullCheck(L_27);
 		Selectable_set_interactable_m8DD581C1AD99B2EFA8B3EE9AF69EDDF26688B492(L_27, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:481>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_28 = V_1;
 		NullCheck(L_28);
 		MiniGameManager_StartGameOwnerRpc_m72A7E6929FBC8872A810476B68269139F8802F62(L_28, NULL);
@@ -4368,10 +4406,11 @@ IL_009e:
 
 IL_00d6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:483>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119064
+// Method Definition Index: 119066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartGameAfterTimeU3Ed__65_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m100861E65894A11815B5F1CFDA8455C760A0A076 (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4379,7 +4418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartGameAfterTimeU3Ed__65_
 		return L_0;
 	}
 }
-// Method Definition Index: 119065
+// Method Definition Index: 119067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartGameAfterTimeU3Ed__65_System_Collections_IEnumerator_Reset_m48CC7838A2613BDA826005A0338A53ECEC6BD66E (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4388,7 +4427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartGameAfterTimeU3Ed__65_System_Col
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartGameAfterTimeU3Ed__65_System_Collections_IEnumerator_Reset_m48CC7838A2613BDA826005A0338A53ECEC6BD66E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119066
+// Method Definition Index: 119068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartGameAfterTimeU3Ed__65_System_Collections_IEnumerator_get_Current_mFB935290843EE108610DD33E9D91E8951F92721D (U3CStartGameAfterTimeU3Ed__65_tA452C25A6A76F54AD3F6D293129A79721B992212* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4404,7 +4443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartGameAfterTimeU3Ed__65_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119067
+// Method Definition Index: 119069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTeleportAfterFinishU3Ed__71__ctor_m02213C13716F00C4FDAFBC42A3B17729A65871BF (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -4414,14 +4453,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTeleportAfterFinishU3Ed__71__ctor_m02
 		return;
 	}
 }
-// Method Definition Index: 119068
+// Method Definition Index: 119070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTeleportAfterFinishU3Ed__71_System_IDisposable_Dispose_m6B52A99C59C0DC0A48268E64BE75287A2EA0DAA5 (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119069
+// Method Definition Index: 119071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTeleportAfterFinishU3Ed__71_MoveNext_m78A32A598265B74A978ECD1F22234EA4578DA94E (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4457,6 +4496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTeleportAfterFinishU3Ed__71_MoveNext_
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:583>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (1.5f), NULL);
 		__this->___U3CU3E2__current = L_4;
@@ -4468,6 +4508,7 @@ IL_0017:
 IL_0037:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:584>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_5 = V_1;
 		NullCheck(L_5);
 		NetworkVariable_1_t6F701D7F5C2F7D62CCC8A1BA3C6425F7F599D00B* L_6 = L_5->___networkedGameState;
@@ -4480,6 +4521,7 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:586>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_8 = V_1;
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_9 = V_1;
 		NullCheck(L_9);
@@ -4490,10 +4532,11 @@ IL_0037:
 
 IL_0058:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:588>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119070
+// Method Definition Index: 119072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTeleportAfterFinishU3Ed__71_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m40794FC20F2537B5D5CA0457E7CA98D1390D7949 (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4501,7 +4544,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTeleportAfterFinishU3Ed__71
 		return L_0;
 	}
 }
-// Method Definition Index: 119071
+// Method Definition Index: 119073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTeleportAfterFinishU3Ed__71_System_Collections_IEnumerator_Reset_m6FF0C11C160B9C04AAE18818680E4FBB5FFA6EF9 (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4510,7 +4553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTeleportAfterFinishU3Ed__71_System_Co
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CTeleportAfterFinishU3Ed__71_System_Collections_IEnumerator_Reset_m6FF0C11C160B9C04AAE18818680E4FBB5FFA6EF9_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119072
+// Method Definition Index: 119074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTeleportAfterFinishU3Ed__71_System_Collections_IEnumerator_get_Current_m0532B8ACCA093019D272CAB27D9B9D811C5603B4 (U3CTeleportAfterFinishU3Ed__71_t23C835E260AD92191AF0ECA31B50A392B60737E1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4526,58 +4569,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTeleportAfterFinishU3Ed__71
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119073
+// Method Definition Index: 119075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ScoreboardSlot_get_currentScore_mA862478F959879D58E52488694F1C6D319D07E8B (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:18>
 		float L_0 = __this->___m_Score;
 		return L_0;
 	}
 }
-// Method Definition Index: 119074
+// Method Definition Index: 119076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_set_currentScore_mE51307EEF36952D76564C27F5D77D0088ED03E1C (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:19>
 		float L_0 = ___0_value;
 		__this->___m_Score = L_0;
 		return;
 	}
 }
-// Method Definition Index: 119075
+// Method Definition Index: 119077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScoreboardSlot_get_isFinished_m5FB06343BAA72802C9CD9B1C2955D2E314A64041 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:31>
 		bool L_0 = __this->___m_IsFinished;
 		return L_0;
 	}
 }
-// Method Definition Index: 119076
+// Method Definition Index: 119078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_set_isFinished_m85DEAC5AD4C4807859B18813536CDAA0E2AB93B7 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:32>
 		bool L_0 = ___0_value;
 		__this->___m_IsFinished = L_0;
 		return;
 	}
 }
-// Method Definition Index: 119077
+// Method Definition Index: 119079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScoreboardSlot_get_isReady_m2B9CED4DAE84F966F1CC1BA389A1A778F78A5209 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:45>
 		bool L_0 = __this->___m_IsReady;
 		return L_0;
 	}
 }
-// Method Definition Index: 119078
+// Method Definition Index: 119080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_set_isReady_m1738A37011299B88A62A4B0747DC115F3220595C (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:46>
 		bool L_0 = ___0_value;
 		__this->___m_IsReady = L_0;
 		return;
 	}
 }
-// Method Definition Index: 119079
+// Method Definition Index: 119081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_SetupPlayerSlot_m273C1AD69C4B07760D8F3CED5ED2AC714A6C7889 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, int32_t ___0_place, String_t* ___1_playerName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4587,48 +4636,63 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_SetupPlayerSlot_m273C1AD6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:96>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_OpenObject;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:97>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_ClosedObject;
 		NullCheck(L_1);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:98>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___m_PlayerIcon;
 		NullCheck(L_2);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:99>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_3 = __this->___m_PlaceText;
 		NullCheck(L_3);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_3, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:100>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_4 = __this->___m_PlayerNameText;
 		String_t* L_5 = ___1_playerName;
 		NullCheck(L_4);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_4, L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:101>
 		int32_t L_6 = ___0_place;
 		ScoreboardSlot_UpdatePlace_m08B15C458BDF24BDFFF1A07CBE54EFA125CC41A4(__this, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:102>
 		ScoreboardSlot_ToggleReady_m4B4F979E9826855E5CFDA623DE08F60F65C7ABDD(__this, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:103>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_7 = __this->___m_PlayerScoreText;
 		NullCheck(L_7);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_7, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:104>
 		__this->___m_IsFinished = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:105>
 		__this->___m_IsReady = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 119080
+// Method Definition Index: 119082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_SetSlotOpen_m14BBBD58DE6765ECBF392494F7B5F27025A22AF2 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:113>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_OpenObject;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:114>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_ClosedObject;
 		NullCheck(L_1);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:115>
 		__this->___m_IsFinished = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 119081
+// Method Definition Index: 119083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdateScore_m81AA748FA1BE14425F804B085E28C786277710DC (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, float ___0_score, int32_t ___1_gameType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4642,20 +4706,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdateScore_m81AA748FA1BE
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:125>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_PlayerIcon;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:126>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1 = __this->___m_PlaceText;
 		NullCheck(L_1);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_1, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:127>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_2 = __this->___m_PlayerScoreText;
 		NullCheck(L_2);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_2, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:128>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3 = __this->___m_ReadyIcon;
 		NullCheck(L_3);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_3, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:129>
 		float L_4 = ___0_score;
 		ScoreboardSlot_set_currentScore_mE51307EEF36952D76564C27F5D77D0088ED03E1C_inline(__this, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:131>
 		int32_t L_5 = ___1_gameType;
 		if (L_5)
 		{
@@ -4663,11 +4733,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdateScore_m81AA748FA1BE
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:133>
 		float L_6 = ___0_score;
 		il2cpp_codegen_runtime_class_init_inline(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_7;
 		L_7 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F(((double)L_6), NULL);
 		V_0 = L_7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:134>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_8 = __this->___m_PlayerScoreText;
 		String_t* L_9;
 		L_9 = TimeSpan_ToString_m5B50613FCD29547F04EAE305B2226CB9F490C432((&V_0), _stringLiteral88B3600712D8F762131B3FE13B12305C2B95E0BD, NULL);
@@ -4678,15 +4750,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdateScore_m81AA748FA1BE
 
 IL_005a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:138>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_10 = __this->___m_PlayerScoreText;
 		String_t* L_11;
 		L_11 = Single_ToString_m3F2C4433B6ADFA5ED8E3F14ED19CD23014E5179D((&___0_score), _stringLiteralA16A5A766620C92E70C8F0C13BC707B1DD24BB40, NULL);
 		NullCheck(L_10);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_10, L_11);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:140>
 		return;
 	}
 }
-// Method Definition Index: 119082
+// Method Definition Index: 119084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdatePlace_m08B15C458BDF24BDFFF1A07CBE54EFA125CC41A4 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, int32_t ___0_place, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4696,6 +4770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdatePlace_m08B15C458BDF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:148>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_0 = __this->___m_PlaceText;
 		int32_t L_1 = ___0_place;
 		int32_t L_2 = L_1;
@@ -4707,10 +4782,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_UpdatePlace_m08B15C458BDF
 		L_6 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral082F09C864E3E908F1738A9721E279AEC223DD5A, L_3, L_5, NULL);
 		NullCheck(L_0);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_0, L_6);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 119083
+// Method Definition Index: 119085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_ToggleReady_m4B4F979E9826855E5CFDA623DE08F60F65C7ABDD (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, bool ___0_toggle, const RuntimeMethod* method) 
 {
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B2_0 = NULL;
@@ -4719,14 +4795,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot_ToggleReady_m4B4F979E9826
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:157>
 		bool L_0 = ___0_toggle;
 		__this->___m_IsReady = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:158>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1 = __this->___m_PlayerScoreText;
 		NullCheck(L_1);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_1, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:159>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->___m_ReadyIcon;
 		NullCheck(L_2);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_2, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:160>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3 = __this->___m_ReadyIcon;
 		bool L_4 = ___0_toggle;
 		if (L_4)
@@ -4756,10 +4836,11 @@ IL_0034:
 	{
 		NullCheck(G_B3_1);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, G_B3_1, G_B3_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 119084
+// Method Definition Index: 119086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot__ctor_m3991CA9C2A8F69A111CEDF0DB92CCA30AE68B480 (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4775,7 +4856,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScoreboardSlot__ctor_m3991CA9C2A8F69A111
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119085
+// Method Definition Index: 119087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_Start_m94A750934FDC143BB7C645F9F20A0AA0EF7F304B (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4785,71 +4866,91 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_Start_m94A750934FDC14
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:30>
 		MiniGameBase_Start_m7AEE26F549ED54833B2C22D6F8E959D47DE1B9B3(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:31>
 		TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252** L_0 = (TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252**)(&__this->___m_TargetManager);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisTargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252_mB833A9E347EC6415950E9E1D98C83A94BE712C75(__this, L_0, Component_TryGetComponent_TisTargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252_mB833A9E347EC6415950E9E1D98C83A94BE712C75_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:32>
 		float L_2 = __this->___m_PreGameHeight;
 		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_2, NULL);
-		return;
-	}
-}
-// Method Definition Index: 119086
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_SetupGame_mC44B5A50E25763ED55AF1690139812C9E293D23D (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
-{
-	{
-		MiniGameBase_SetupGame_mFED130620A9D307AD6D6CFDA249A82F2728C8AE6(__this, NULL);
-		float L_0 = __this->___m_PreGameHeight;
-		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_0, NULL);
-		return;
-	}
-}
-// Method Definition Index: 119087
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_StartGame_m164933B9E89AC2C57201C58B6933A800B1B8E8FB (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
-{
-	{
-		MiniGameBase_StartGame_m0319E2E4405D97A37BDF056CC1428A0C7FC1C130(__this, NULL);
-		__this->___m_CurrentPlayerScore = 0;
-		TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252* L_0 = __this->___m_TargetManager;
-		NullCheck(L_0);
-		TargetManager_ActivateTargets_m54412F17F4267B898A725AF3939399E722797017(L_0, NULL);
-		float L_1 = __this->___m_StartGameHeight;
-		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:33>
 		return;
 	}
 }
 // Method Definition Index: 119088
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_FinishGame_m76D723952B3A98F85003869A7B7B491FC4B946A1 (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, bool ___0_submitScore, const RuntimeMethod* method) 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_SetupGame_mC44B5A50E25763ED55AF1690139812C9E293D23D (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
 {
 	{
-		bool L_0 = ___0_submitScore;
-		MiniGameBase_FinishGame_m02B752B5860C7A562B8D159CD0750D0DF1B2B522(__this, L_0, NULL);
-		TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252* L_1 = __this->___m_TargetManager;
-		NullCheck(L_1);
-		TargetManager_DeactivateTargets_m028D01CB1091E8BC113932AAAE5DA12D7D84CC75(L_1, NULL);
-		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_2 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_MiniGameManager;
-		NullCheck(L_2);
-		MiniGameManager_FinishGame_mD2480C29C9F4D57428E8A8DA7D1484D557A18FB8(L_2, NULL);
-		float L_3 = __this->___m_PreGameHeight;
-		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:38>
+		MiniGameBase_SetupGame_mFED130620A9D307AD6D6CFDA249A82F2728C8AE6(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:39>
+		float L_0 = __this->___m_PreGameHeight;
+		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:40>
 		return;
 	}
 }
 // Method Definition Index: 119089
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_UpdateGame_m07941CECD53513575D46EA890B9AA42F2D49E145 (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_StartGame_m164933B9E89AC2C57201C58B6933A800B1B8E8FB (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
 {
 	{
-		float L_0 = ___0_deltaTime;
-		MiniGameBase_UpdateGame_m868A1E3371910E97463BC330E8D2F6688065173C(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:45>
+		MiniGameBase_StartGame_m0319E2E4405D97A37BDF056CC1428A0C7FC1C130(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:46>
+		__this->___m_CurrentPlayerScore = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:47>
+		TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252* L_0 = __this->___m_TargetManager;
+		NullCheck(L_0);
+		TargetManager_ActivateTargets_m54412F17F4267B898A725AF3939399E722797017(L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:48>
+		float L_1 = __this->___m_StartGameHeight;
+		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:49>
 		return;
 	}
 }
 // Method Definition Index: 119090
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_FinishGame_m76D723952B3A98F85003869A7B7B491FC4B946A1 (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, bool ___0_submitScore, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:54>
+		bool L_0 = ___0_submitScore;
+		MiniGameBase_FinishGame_m02B752B5860C7A562B8D159CD0750D0DF1B2B522(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:55>
+		TargetManager_tD3300FD5E026B7C9D62DF05D1A94FECD0314F252* L_1 = __this->___m_TargetManager;
+		NullCheck(L_1);
+		TargetManager_DeactivateTargets_m028D01CB1091E8BC113932AAAE5DA12D7D84CC75(L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:56>
+		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_2 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_MiniGameManager;
+		NullCheck(L_2);
+		MiniGameManager_FinishGame_mD2480C29C9F4D57428E8A8DA7D1484D557A18FB8(L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:58>
+		float L_3 = __this->___m_PreGameHeight;
+		MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC(__this, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 119091
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_UpdateGame_m07941CECD53513575D46EA890B9AA42F2D49E145 (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:64>
+		float L_0 = ___0_deltaTime;
+		MiniGameBase_UpdateGame_m868A1E3371910E97463BC330E8D2F6688065173C(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:65>
+		return;
+	}
+}
+// Method Definition Index: 119092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_SetSlingshotHeights_m77E1D0D565346208354BA267315FEBBFB090BDCC (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, float ___0_height, const RuntimeMethod* method) 
 {
 	SlingshotVisualUpdaterU5BU5D_tF3ED91EA48C9242725F4F28686E92370E9DDBD7B* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:69>
 		SlingshotVisualUpdaterU5BU5D_tF3ED91EA48C9242725F4F28686E92370E9DDBD7B* L_0 = __this->___m_Slingshots;
 		V_0 = L_0;
 		V_1 = 0;
@@ -4858,11 +4959,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_SetSlingshotHeights_m
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:69>
 		SlingshotVisualUpdaterU5BU5D_tF3ED91EA48C9242725F4F28686E92370E9DDBD7B* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:71>
 		float L_5 = ___0_height;
 		NullCheck(L_4);
 		SlingshotVisualUpdater_ResetSlingshot_mEC59FB7BFDE0BD81208D8BBEE32A3D7899800A8D(L_4, L_5, NULL);
@@ -4872,6 +4975,7 @@ IL_000b:
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:69>
 		int32_t L_7 = V_1;
 		SlingshotVisualUpdaterU5BU5D_tF3ED91EA48C9242725F4F28686E92370E9DDBD7B* L_8 = V_0;
 		NullCheck(L_8);
@@ -4881,10 +4985,11 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 119091
+// Method Definition Index: 119093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_LocalPlayerHitTarget_mCF38029E74AAD2E9E7A2AFE9C64E933F3C312DCC (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, int32_t ___0_targetValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4894,6 +4999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_LocalPlayerHitTarget_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:81>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_0 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_MiniGameManager;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -4904,9 +5010,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_LocalPlayerHitTarget_
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:83>
 		int32_t L_2 = __this->___m_CurrentPlayerScore;
 		int32_t L_3 = ___0_targetValue;
 		__this->___m_CurrentPlayerScore = ((int32_t)il2cpp_codegen_add(L_2, L_3));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:84>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_4 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_MiniGameManager;
 		int32_t L_5 = __this->___m_CurrentPlayerScore;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_6 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
@@ -4919,13 +5027,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot_LocalPlayerHitTarget_
 
 IL_0039:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 119092
+// Method Definition Index: 119094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot__ctor_m827041628FB6F510273260577CA8B99667222DF9 (MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/MiniGame_Slingshot.cs:13>
 		__this->___m_PreGameHeight = (0.649999976f);
 		MiniGameBase__ctor_mD7B9764EE113611165483F114DD5971E42571F3E(__this, NULL);
 		return;
@@ -4939,7 +5049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Slingshot__ctor_m827041628FB6F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119093
+// Method Definition Index: 119095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_Start_mAE383542A45674995305EC553180B388BCEC9525 (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4950,20 +5060,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_Start_mAE383542A45674995305EC5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:53>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3** L_0 = (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3**)(&__this->___m_SlingshotVisualUpdater);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisSlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3_m3C5F1BA548BA70C7EE5BB119FCCBBE9B64712408(__this, L_0, Component_TryGetComponent_TisSlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3_m3C5F1BA548BA70C7EE5BB119FCCBBE9B64712408_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:54>
 		MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* L_2;
 		L_2 = Component_GetComponentInParent_TisMiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542_mBB8F9C34973B4B0871C60548C197DF6BA8E6EDB6(__this, Component_GetComponentInParent_TisMiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542_mBB8F9C34973B4B0871C60548C197DF6BA8E6EDB6_RuntimeMethod_var);
 		__this->___m_MiniGame = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MiniGame), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 119094
+// Method Definition Index: 119096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_OnBucketHeldChanged_mAB0FCAB39333E0437835A99E2D4DAD0C412E5573 (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, bool ___0_current, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:64>
 		bool L_0 = ___0_current;
 		if (L_0)
 		{
@@ -4971,12 +5085,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_OnBucketHeldChanged_mAB0FCAB39
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:66>
 		Slingshot_ShootProjectile_mA4B10B6F9F12D90CB4E4980CFF5B7B0631CA8C8D(__this, NULL);
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:70>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_1 = __this->___m_BucketInteractable;
 		NullCheck(L_1);
 		bool L_2;
@@ -4987,6 +5103,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:72>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_3 = __this->___m_SlingshotVisualUpdater;
 		NullCheck(L_3);
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_4 = L_3->___trajectoryLineRenderer;
@@ -4996,10 +5113,11 @@ IL_000a:
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:75>
 		return;
 	}
 }
-// Method Definition Index: 119095
+// Method Definition Index: 119097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D90CB4E4980CFF5B7B0631CA8C8D (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5021,9 +5139,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D
 	int32_t V_3 = 0;
 	Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* V_4 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:82>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_ProjectileProxyObject;
 		NullCheck(L_0);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:83>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_ProjectilePrefab;
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_2 = __this->___m_BucketInteractable;
 		NullCheck(L_2);
@@ -5041,6 +5161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_7;
 		L_7 = GameObject_GetComponent_TisSlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11_mC12AECCBA242FEB8087E3BC32B388BBC6BB7185F(L_6, GameObject_GetComponent_TisSlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11_mC12AECCBA242FEB8087E3BC32B388BBC6BB7185F_RuntimeMethod_var);
 		V_0 = L_7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:84>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_8;
 		L_8 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -5051,6 +5172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D
 		NullCheck(L_8);
 		bool L_11;
 		L_11 = VirtualFuncInvoker2< bool, uint64_t, XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** >::Invoke(8, L_8, L_10, (&V_1));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:85>
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_12 = V_0;
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_13 = __this->___m_SlingshotVisualUpdater;
 		NullCheck(L_13);
@@ -5066,6 +5188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D
 		L_18 = XRINetworkPlayer_get_playerColor_m9A1C707FEC64F775012863D461E390EFF69194C4(L_17, NULL);
 		NullCheck(L_12);
 		SlingshotProjectile_LaunchProjectile_mE40D45A503653A91CB0E6A75238EE7E21EC779A1(L_12, L_14, L_16, L_18, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:87>
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_19 = __this->___m_CollidersToIgnore;
 		V_2 = L_19;
 		V_3 = 0;
@@ -5074,12 +5197,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ShootProjectile_mA4B10B6F9F12D
 
 IL_0072:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:87>
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_20 = V_2;
 		int32_t L_21 = V_3;
 		NullCheck(L_20);
 		int32_t L_22 = L_21;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
 		V_4 = L_23;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:89>
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_24 = V_0;
 		NullCheck(L_24);
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_25;
@@ -5093,6 +5218,7 @@ IL_0072:
 
 IL_0088:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:87>
 		int32_t L_28 = V_3;
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_29 = V_2;
 		NullCheck(L_29);
@@ -5102,6 +5228,7 @@ IL_0088:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:92>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_30 = __this->___m_BucketInteractable;
 		NullCheck(L_30);
 		bool L_31;
@@ -5112,6 +5239,7 @@ IL_0088:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:94>
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_32 = V_0;
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_33 = L_32;
 		NullCheck(L_33);
@@ -5123,10 +5251,13 @@ IL_0088:
 		NullCheck(L_33);
 		L_33->___localPlayerHitTarget = ((Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F*)Castclass((RuntimeObject*)L_36, Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_33->___localPlayerHitTarget), (void*)((Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F*)Castclass((RuntimeObject*)L_36, Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:95>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_37 = __this->___m_SlingshotVisualUpdater;
 		NullCheck(L_37);
 		SlingshotVisualUpdater_ResetBucketPosition_mFBD7D57AE8941821D9E93CC5DA042E97013A9776(L_37, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:96>
 		Slingshot_ResetProxyObjectRpc_mF4081B18AC66A524BF8F4CA7EAB0FC3A815B1392(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:97>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_38 = __this->___m_SlingshotVisualUpdater;
 		NullCheck(L_38);
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_39 = L_38->___trajectoryLineRenderer;
@@ -5136,21 +5267,24 @@ IL_0088:
 
 IL_00df:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 119096
+// Method Definition Index: 119098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_ResetProxyObjectRpc_mF4081B18AC66A524BF8F4CA7EAB0FC3A815B1392 (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:107>
 		RuntimeObject* L_0;
 		L_0 = Slingshot_ResetProxyAfterTime_m4F1AEE783251292DFB4F023851C828E0DEB51CCB(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
 		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:108>
 		return;
 	}
 }
-// Method Definition Index: 119097
+// Method Definition Index: 119099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Slingshot_ResetProxyAfterTime_m4F1AEE783251292DFB4F023851C828E0DEB51CCB (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5169,7 +5303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Slingshot_ResetProxyAfterTime_
 		return L_1;
 	}
 }
-// Method Definition Index: 119098
+// Method Definition Index: 119100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_OnLocalPlayerHitTarget_m889E916AE92697132FACB162BA222A7F533A1277 (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* ___0_projectile, int32_t ___1_targetValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5180,6 +5314,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_OnLocalPlayerHitTarget_m889E91
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:127>
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_0 = ___0_projectile;
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_1 = L_0;
 		NullCheck(L_1);
@@ -5191,17 +5326,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot_OnLocalPlayerHitTarget_m889E91
 		NullCheck(L_1);
 		L_1->___localPlayerHitTarget = ((Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F*)Castclass((RuntimeObject*)L_4, Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___localPlayerHitTarget), (void*)((Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F*)Castclass((RuntimeObject*)L_4, Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:128>
 		MiniGame_Slingshot_tB6762FFCA162FAEBBC757258FAAB05FBC453B542* L_5 = __this->___m_MiniGame;
 		int32_t L_6 = ___1_targetValue;
 		NullCheck(L_5);
 		MiniGame_Slingshot_LocalPlayerHitTarget_mCF38029E74AAD2E9E7A2AFE9C64E933F3C312DCC(L_5, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:129>
 		return;
 	}
 }
-// Method Definition Index: 119099
+// Method Definition Index: 119101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot__ctor_m6D1F1C5BC82676634EC180B06F08683C98D98BA0 (Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:31>
 		__this->___m_ResetTime = (1.0f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -5215,7 +5353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Slingshot__ctor_m6D1F1C5BC82676634EC180B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119100
+// Method Definition Index: 119102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetProxyAfterTimeU3Ed__11__ctor_m2B7EE9763CBADA1B0EF1558B47370FC1A14B5026 (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -5225,14 +5363,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetProxyAfterTimeU3Ed__11__ctor_m2B
 		return;
 	}
 }
-// Method Definition Index: 119101
+// Method Definition Index: 119103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetProxyAfterTimeU3Ed__11_System_IDisposable_Dispose_mD1D201710594AC1CF1C5F1B39AD278A437297F7B (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119102
+// Method Definition Index: 119104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetProxyAfterTimeU3Ed__11_MoveNext_m50CEB83F27127855CC37DEC363469FCB6DF3C1A1 (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5268,6 +5406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetProxyAfterTimeU3Ed__11_MoveNext_
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:116>
 		Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* L_4 = V_1;
 		NullCheck(L_4);
 		float L_5 = L_4->___m_ResetTime;
@@ -5282,15 +5421,17 @@ IL_0017:
 IL_0038:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:117>
 		Slingshot_tF3D8198B9DA01504FDCE4DB7788E7CF6726D8EBB* L_7 = V_1;
 		NullCheck(L_7);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = L_7->___m_ProjectileProxyObject;
 		NullCheck(L_8);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/Slingshot.cs:118>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119103
+// Method Definition Index: 119105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetProxyAfterTimeU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m804719ACEE11C2C90EA639C9B4CB60AF6997C801 (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5298,7 +5439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetProxyAfterTimeU3Ed__11
 		return L_0;
 	}
 }
-// Method Definition Index: 119104
+// Method Definition Index: 119106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetProxyAfterTimeU3Ed__11_System_Collections_IEnumerator_Reset_mD03DFCED7C64D9D5A471C641D1BC8030FD6AAB81 (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5307,7 +5448,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetProxyAfterTimeU3Ed__11_System_Co
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetProxyAfterTimeU3Ed__11_System_Collections_IEnumerator_Reset_mD03DFCED7C64D9D5A471C641D1BC8030FD6AAB81_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119105
+// Method Definition Index: 119107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetProxyAfterTimeU3Ed__11_System_Collections_IEnumerator_get_Current_mBF0C6642E789132A2F4F004FBED7B6EC52292F49 (U3CResetProxyAfterTimeU3Ed__11_t0311A8F7BD1D31B9E07F37EAC5846F2561B42C42* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5323,7 +5464,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetProxyAfterTimeU3Ed__11
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119106
+// Method Definition Index: 119108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile_Start_mEA6FF548DF9C8E7732B0B368321B696C8BFAE214 (SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5333,36 +5474,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile_Start_mEA6FF548DF9C8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:37>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		float L_1 = __this->___m_LifeTime;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_m064F2A066491D2DC4FFCFBDBE5FCFFB807A04436(L_0, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 119107
+// Method Definition Index: 119109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile_LaunchProjectile_mE40D45A503653A91CB0E6A75238EE7E21EC779A1 (SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_launchForce, bool ___1_isLocalPlayer, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_playerColor, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:48>
 		bool L_0 = ___1_isLocalPlayer;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___2_playerColor;
 		Projectile_Setup_m2FCF8E4821134664ADBA0535E5E92E93AB2193CD(__this, L_0, L_1, (Action_1_t075731DCA01880E090BFDF6CA353EE1457E41352*)NULL, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:49>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_2 = __this->___m_Collider;
 		NullCheck(L_2);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_2, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:50>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_3 = __this->___m_Rigidbody;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_launchForce;
 		NullCheck(L_3);
 		Rigidbody_set_linearVelocity_m29AE03D5FC079EAD4202FCF72E2AEBDC19363985(L_3, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:51>
 		RuntimeObject* L_5;
 		L_5 = SlingshotProjectile_LaunchRoutine_m0822F4F64888EE33D3BE677786FE73FDDF1D7BFE(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6;
 		L_6 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_5, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 119108
+// Method Definition Index: 119110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotProjectile_LaunchRoutine_m0822F4F64888EE33D3BE677786FE73FDDF1D7BFE (SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5381,14 +5529,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotProjectile_LaunchRout
 		return L_1;
 	}
 }
-// Method Definition Index: 119109
+// Method Definition Index: 119111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile_HitTarget_mB5FDDA320AB6048B60DEA65A99D0A527CC36D34D (SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* __this, Target_tC126FDFE5C31C2BAE49E8208B1842EA6CDDB8439* ___0_target, const RuntimeMethod* method) 
 {
 	Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F* G_B2_0 = NULL;
 	Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:69>
 		Target_tC126FDFE5C31C2BAE49E8208B1842EA6CDDB8439* L_0 = ___0_target;
 		Projectile_HitTarget_mBEBA98B87DF27E2A4E2FA69CEB00A6B9F9E20619(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:70>
 		Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F* L_1 = __this->___localPlayerHitTarget;
 		Action_2_t1DBD4BC0A2D943B61E27D833CBDBCA5AD9079E7F* L_2 = L_1;
 		if (L_2)
@@ -5409,13 +5559,15 @@ IL_0012:
 		int32_t L_4 = L_3->___targetValue;
 		NullCheck(G_B2_0);
 		Action_2_Invoke_mD77409861609F32E1C04D11CCD4C088020F8BAE4_inline(G_B2_0, __this, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 119110
+// Method Definition Index: 119112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile__ctor_mFD810C67F053421AC60D37D8C4FA1E07F2342970 (SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:20>
 		__this->___m_LifeTime = (10.0f);
 		Projectile__ctor_m3C90AD1F7A8B2FF28A8A32C10733D9A82D9624AE(__this, NULL);
 		return;
@@ -5429,7 +5581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotProjectile__ctor_mFD810C67F0534
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119111
+// Method Definition Index: 119113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLaunchRoutineU3Ed__6__ctor_mA5678D2F735CCCADD18198483AA112B99151A0AB (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -5439,14 +5591,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLaunchRoutineU3Ed__6__ctor_mA5678D2F7
 		return;
 	}
 }
-// Method Definition Index: 119112
+// Method Definition Index: 119114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLaunchRoutineU3Ed__6_System_IDisposable_Dispose_m5AED9166E4D9ACC257199FA760EAB2D16CB5CC1E (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119113
+// Method Definition Index: 119115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CLaunchRoutineU3Ed__6_MoveNext_m3FA7468FDDC40D17C97103659675A774B56E2B50 (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5482,6 +5634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CLaunchRoutineU3Ed__6_MoveNext_m3FA746
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:59>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (0.150000006f), NULL);
 		__this->___U3CU3E2__current = L_4;
@@ -5493,15 +5646,17 @@ IL_0017:
 IL_0037:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:60>
 		SlingshotProjectile_tDA93C1EDFE40E27908AF213A550D23FBFE1D3A11* L_5 = V_1;
 		NullCheck(L_5);
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_6 = L_5->___m_Collider;
 		NullCheck(L_6);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_6, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotProjectile.cs:61>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119114
+// Method Definition Index: 119116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CLaunchRoutineU3Ed__6_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m07C6C84C06B15DDEB6356B8212FD276FDE1EDBA6 (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5509,7 +5664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CLaunchRoutineU3Ed__6_System
 		return L_0;
 	}
 }
-// Method Definition Index: 119115
+// Method Definition Index: 119117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLaunchRoutineU3Ed__6_System_Collections_IEnumerator_Reset_m7624398A9AB14D13E9768CC47906C7F1D6FA250D (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5518,7 +5673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLaunchRoutineU3Ed__6_System_Collectio
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CLaunchRoutineU3Ed__6_System_Collections_IEnumerator_Reset_m7624398A9AB14D13E9768CC47906C7F1D6FA250D_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119116
+// Method Definition Index: 119118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CLaunchRoutineU3Ed__6_System_Collections_IEnumerator_get_Current_mFD641B7D496E6096687419488BA99822BEE1BEA6 (U3CLaunchRoutineU3Ed__6_t4F063E17BD0F411BBC8746A48E862431F392DD69* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5534,13 +5689,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CLaunchRoutineU3Ed__6_System
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119117
+// Method Definition Index: 119119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_Awake_mE8FEF0B10502E8D415C2AA04D9D0FAB16EE6BE59 (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:101>
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_0 = __this->___trajectoryLineRenderer;
 		NullCheck(L_0);
 		Renderer_set_enabled_m015E6D7B825528A31182F267234CC6A925F71DA8(L_0, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:102>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_1 = __this->___m_BucketRigibody;
 		NullCheck(L_1);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
@@ -5559,10 +5716,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_Awake_mE8FEF0B105
 		memset((&L_7), 0, sizeof(L_7));
 		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&L_7), L_3, L_6, NULL);
 		__this->___m_ResetPose = L_7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 119118
+// Method Definition Index: 119120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_LateUpdate_m7CE1E55E908D654CCC4369EA0EE369C5C582DFC8 (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5579,12 +5737,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_LateUpdate_m7CE1E
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
 	memset((&V_8), 0, sizeof(V_8));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:109>
 		V_4 = 0;
 		goto IL_00d3;
 	}
 
 IL_0008:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:111>
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_0 = __this->___m_LineRenderers;
 		int32_t L_1 = V_4;
 		NullCheck(L_0);
@@ -5603,6 +5763,7 @@ IL_0008:
 		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
 		NullCheck(L_3);
 		LineRenderer_SetPosition_m84C4AD9ADC6AC62B33DB4D7E4C9F066DFF8440C1(L_3, 0, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:112>
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_10 = __this->___m_LineRenderers;
 		int32_t L_11 = V_4;
 		NullCheck(L_10);
@@ -5618,6 +5779,7 @@ IL_0008:
 		L_18 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_17, NULL);
 		NullCheck(L_13);
 		LineRenderer_SetPosition_m84C4AD9ADC6AC62B33DB4D7E4C9F066DFF8440C1(L_13, 1, L_18, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:114>
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_19 = __this->___m_LineRenderers;
 		int32_t L_20 = V_4;
 		NullCheck(L_19);
@@ -5640,6 +5802,7 @@ IL_0008:
 		float L_30;
 		L_30 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_24, L_29, NULL);
 		V_5 = L_30;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:115>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_31 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxDistance);
 		float L_32 = L_31->___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_33 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxDistance);
@@ -5648,6 +5811,7 @@ IL_0008:
 		float L_36;
 		L_36 = Utils_GetPercentOfValueBetweenTwoValues_mB1FFA3C04718F74C71B6ED5F2E2C56910D86BD2B(L_32, L_34, L_35, NULL);
 		V_6 = L_36;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:116>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_37 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxLineSize);
 		float L_38 = L_37->___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_39 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxLineSize);
@@ -5656,6 +5820,7 @@ IL_0008:
 		float L_42;
 		L_42 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_38, L_40, L_41, NULL);
 		V_7 = L_42;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:117>
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_43 = __this->___m_LineRenderers;
 		int32_t L_44 = V_4;
 		NullCheck(L_43);
@@ -5664,6 +5829,7 @@ IL_0008:
 		float L_47 = V_7;
 		NullCheck(L_46);
 		LineRenderer_set_startWidth_m3899722E198D636DB216CB61C980214707069F4A(L_46, L_47, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:118>
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_48 = __this->___m_LineRenderers;
 		int32_t L_49 = V_4;
 		NullCheck(L_48);
@@ -5672,12 +5838,14 @@ IL_0008:
 		float L_52 = V_7;
 		NullCheck(L_51);
 		LineRenderer_set_endWidth_mC7260401655C8BE1CBDFB832009295C89613F81D(L_51, L_52, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:109>
 		int32_t L_53 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_53, 1));
 	}
 
 IL_00d3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:109>
 		int32_t L_54 = V_4;
 		LineRendererU5BU5D_t5AA0E11EC99A18A11BCCCABDF088C854E50D394A* L_55 = __this->___m_LineRenderers;
 		NullCheck(L_55);
@@ -5687,6 +5855,7 @@ IL_00d3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:121>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_56 = __this->___m_ShotCenterTransform;
 		NullCheck(L_56);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
@@ -5698,6 +5867,7 @@ IL_00d3:
 		float L_60;
 		L_60 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_57, L_59, NULL);
 		V_0 = L_60;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:122>
 		float L_61 = V_0;
 		float L_62 = __this->___m_ForceMultiplier;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_63 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxShotForce);
@@ -5707,6 +5877,7 @@ IL_00d3:
 		float L_67;
 		L_67 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_multiply(L_61, L_62)), L_64, L_66, NULL);
 		__this->___m_ShotForce = L_67;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:123>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68 = __this->___m_ShotCenterTransform;
 		NullCheck(L_68);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69;
@@ -5721,6 +5892,7 @@ IL_00d3:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73;
 		L_73 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_8), NULL);
 		__this->___m_AimDirection = L_73;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:125>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_74 = __this->___m_BucketRigibody;
 		NullCheck(L_74);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75;
@@ -5736,6 +5908,7 @@ IL_00d3:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_82;
 		L_82 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_75, L_81, NULL);
 		V_1 = L_82;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:127>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_83;
 		L_83 = Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline(NULL);
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_84;
@@ -5748,6 +5921,7 @@ IL_00d3:
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_89;
 		L_89 = Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline(L_83, L_84, L_88, NULL);
 		V_2 = L_89;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:128>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_90 = V_2;
 		float L_91 = L_90.___r;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_92 = V_2;
@@ -5755,14 +5929,17 @@ IL_00d3:
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_94 = V_2;
 		float L_95 = L_94.___b;
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&V_3), L_91, L_93, L_95, (0.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:130>
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_96 = __this->___trajectoryLineRenderer;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_97 = V_2;
 		NullCheck(L_96);
 		LineRenderer_set_startColor_mF72FAB20C09372FC8F2CBFCBD837FA02A87FBA91(L_96, L_97, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:131>
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_98 = __this->___trajectoryLineRenderer;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_99 = V_3;
 		NullCheck(L_98);
 		LineRenderer_set_endColor_m6AF26E0174434828BC6EF1BAC1FE188084819D9D(L_98, L_99, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:133>
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_100 = __this->___trajectoryLineRenderer;
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_101 = __this->___m_BucketRigibody;
 		NullCheck(L_101);
@@ -5770,10 +5947,12 @@ IL_00d3:
 		L_102 = Rigidbody_get_position_m4ECB79BDBBF8FD1EA572EDB792D3330DDED24691(L_101, NULL);
 		NullCheck(L_100);
 		LineRenderer_SetPosition_m84C4AD9ADC6AC62B33DB4D7E4C9F066DFF8440C1(L_100, 0, L_102, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:134>
 		LineRenderer_tEFEF960672DB69CB14B6D181FAE6292F0CF8B63D* L_103 = __this->___trajectoryLineRenderer;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_104 = V_1;
 		NullCheck(L_103);
 		LineRenderer_SetPosition_m84C4AD9ADC6AC62B33DB4D7E4C9F066DFF8440C1(L_103, 1, L_104, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:135>
 		bool L_105 = __this->___m_LockBucketRotation;
 		if (!L_105)
 		{
@@ -5781,6 +5960,7 @@ IL_00d3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:136>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_106 = __this->___m_BucketRigibody;
 		NullCheck(L_106);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_107;
@@ -5792,13 +5972,15 @@ IL_00d3:
 
 IL_0226:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:137>
 		return;
 	}
 }
-// Method Definition Index: 119119
+// Method Definition Index: 119121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SlingshotVisualUpdater_GetShotForce_mDE466B8BF15275235F4767F86D8D2A797A805546 (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:145>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_AimDirection;
 		float L_1 = __this->___m_ShotForce;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
@@ -5806,20 +5988,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_2;
 	}
 }
-// Method Definition Index: 119120
+// Method Definition Index: 119122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_ResetSlingshot_mEC59FB7BFDE0BD81208D8BBEE32A3D7899800A8D (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, float ___0_height, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:150>
 		float L_0 = ___0_height;
 		RuntimeObject* L_1;
 		L_1 = SlingshotVisualUpdater_ResetSlingshotHeightRoutine_m5A73AA83CAF6FFBCFB0C973606C8D6C754840C1C(__this, L_0, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2;
 		L_2 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:151>
 		SlingshotVisualUpdater_ResetBucketPosition_mFBD7D57AE8941821D9E93CC5DA042E97013A9776(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:152>
 		return;
 	}
 }
-// Method Definition Index: 119121
+// Method Definition Index: 119123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotVisualUpdater_ResetSlingshotHeightRoutine_m5A73AA83CAF6FFBCFB0C973606C8D6C754840C1C (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, float ___0_height, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5842,18 +6027,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotVisualUpdater_ResetSl
 		return L_2;
 	}
 }
-// Method Definition Index: 119122
+// Method Definition Index: 119124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater_ResetBucketPosition_mFBD7D57AE8941821D9E93CC5DA042E97013A9776 (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:169>
 		RuntimeObject* L_0;
 		L_0 = SlingshotVisualUpdater_ResetBucketPositionRoutine_mB1BB0437F7826CBAB263C9DCFAD2DAF5ECDE3FFC(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1;
 		L_1 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:170>
 		return;
 	}
 }
-// Method Definition Index: 119123
+// Method Definition Index: 119125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotVisualUpdater_ResetBucketPositionRoutine_mB1BB0437F7826CBAB263C9DCFAD2DAF5ECDE3FFC (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5872,27 +6059,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SlingshotVisualUpdater_ResetBu
 		return L_1;
 	}
 }
-// Method Definition Index: 119124
+// Method Definition Index: 119126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater__ctor_m4EDE4173E040E12F688B35E5E192F1AA6804169E (SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:42>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_0), (0.0f), (1.0f), NULL);
 		__this->___m_MinMaxDistance = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:47>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_1), (0.0500000007f), (0.00999999978f), NULL);
 		__this->___m_MinMaxLineSize = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:52>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), (5.0f), (20.0f), NULL);
 		__this->___m_MinMaxShotForce = L_2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:57>
 		__this->___m_ForceMultiplier = (2.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:62>
 		__this->___m_MaxDebugShowDistance = (2.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:67>
 		__this->___m_BucketResetTime = (0.349999994f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:72>
 		__this->___m_ColorDivisor = (5.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:77>
 		__this->___m_LineDisplayDistance = (2.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:79>
 		__this->___m_LockBucketRotation = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -5906,7 +6102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SlingshotVisualUpdater__ctor_m4EDE4173E0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119125
+// Method Definition Index: 119127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetBucketPositionRoutineU3Ed__24__ctor_m23BA5302DD05E892592FDC94F2579CD83A34BBF4 (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -5916,14 +6112,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetBucketPositionRoutineU3Ed__24__c
 		return;
 	}
 }
-// Method Definition Index: 119126
+// Method Definition Index: 119128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetBucketPositionRoutineU3Ed__24_System_IDisposable_Dispose_mAC7C3F7D7179D0F7D74146C7902E617C28768B1E (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119127
+// Method Definition Index: 119129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetBucketPositionRoutineU3Ed__24_MoveNext_m21AA264EED155A12247032B5C5C189A74E726699 (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -5953,6 +6149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetBucketPositionRoutineU3Ed__24_Mo
 IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:178>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_4 = V_1;
 		NullCheck(L_4);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_5 = L_4->___m_BucketRigibody;
@@ -5960,17 +6157,20 @@ IL_001a:
 		bool L_6;
 		L_6 = Rigidbody_get_isKinematic_mC20906CA5A89983DE06EAC6E3AFC5BC012F90CA1(L_5, NULL);
 		__this->___U3CwasKinematicU3E5__2 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:179>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_7 = V_1;
 		NullCheck(L_7);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_8 = L_7->___m_BucketRigibody;
 		NullCheck(L_8);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_8, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:180>
 		__this->___U3CiU3E5__3 = (0.0f);
 		goto IL_00b1;
 	}
 
 IL_004b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:182>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_9 = V_1;
 		NullCheck(L_9);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_10 = L_9->___m_BucketRigibody;
@@ -5998,6 +6198,7 @@ IL_004b:
 		L_22 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_15, L_18, ((float)(L_19/L_21)), NULL);
 		NullCheck(L_11);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_11, L_22, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:183>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -6007,6 +6208,7 @@ IL_004b:
 IL_0098:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:180>
 		float L_23 = __this->___U3CiU3E5__3;
 		float L_24;
 		L_24 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -6015,6 +6217,7 @@ IL_0098:
 
 IL_00b1:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:180>
 		float L_25 = __this->___U3CiU3E5__3;
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_26 = V_1;
 		NullCheck(L_26);
@@ -6025,6 +6228,7 @@ IL_00b1:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:186>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_28 = V_1;
 		NullCheck(L_28);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_29 = L_28->___m_BucketRigibody;
@@ -6041,16 +6245,18 @@ IL_00b1:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_36 = L_35->___rotation;
 		NullCheck(L_30);
 		Transform_SetLocalPositionAndRotation_m0FB0FCF462AB7CD21880042918BCC372A59E734D(L_30, L_33, L_36, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:187>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_37 = V_1;
 		NullCheck(L_37);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_38 = L_37->___m_BucketRigibody;
 		bool L_39 = __this->___U3CwasKinematicU3E5__2;
 		NullCheck(L_38);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_38, L_39, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:188>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119128
+// Method Definition Index: 119130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetBucketPositionRoutineU3Ed__24_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m47F5F0EB2ACE4DFE81F727DED52DE99643BE6E61 (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6058,7 +6264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetBucketPositionRoutineU
 		return L_0;
 	}
 }
-// Method Definition Index: 119129
+// Method Definition Index: 119131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetBucketPositionRoutineU3Ed__24_System_Collections_IEnumerator_Reset_mFDFD743BBC10078D7001DF57F329F1C8D97C6B19 (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6067,7 +6273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetBucketPositionRoutineU3Ed__24_Sy
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetBucketPositionRoutineU3Ed__24_System_Collections_IEnumerator_Reset_mFDFD743BBC10078D7001DF57F329F1C8D97C6B19_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119130
+// Method Definition Index: 119132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetBucketPositionRoutineU3Ed__24_System_Collections_IEnumerator_get_Current_m267A322616762198B605DF234F4C110B866A3226 (U3CResetBucketPositionRoutineU3Ed__24_t8FA3BD601D5E33579B680F82D783ACA38C783684* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6083,7 +6289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetBucketPositionRoutineU
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119131
+// Method Definition Index: 119133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetSlingshotHeightRoutineU3Ed__22__ctor_m85D7524EEEDA3CAB9A1686D52000DD5DFA932E74 (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -6093,14 +6299,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetSlingshotHeightRoutineU3Ed__22__
 		return;
 	}
 }
-// Method Definition Index: 119132
+// Method Definition Index: 119134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetSlingshotHeightRoutineU3Ed__22_System_IDisposable_Dispose_m166D07574EB1ED8F1B72CB9234E83CEAFF4EF840 (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119133
+// Method Definition Index: 119135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetSlingshotHeightRoutineU3Ed__22_MoveNext_mCA067C1719F1A24DE22E46A3460CB656BA5670EA (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6136,6 +6342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetSlingshotHeightRoutineU3Ed__22_M
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:156>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_4 = V_1;
 		NullCheck(L_4);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_5 = L_4->___m_Rigidbody;
@@ -6143,11 +6350,13 @@ IL_0017:
 		bool L_6;
 		L_6 = Rigidbody_get_isKinematic_mC20906CA5A89983DE06EAC6E3AFC5BC012F90CA1(L_5, NULL);
 		__this->___U3CwasKinematicU3E5__2 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:157>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_7 = V_1;
 		NullCheck(L_7);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_8 = L_7->___m_Rigidbody;
 		NullCheck(L_8);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_8, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:158>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_9 = V_1;
 		NullCheck(L_9);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
@@ -6174,6 +6383,7 @@ IL_0017:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_20), L_14, L_15, L_19, NULL);
 		NullCheck(L_10);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_10, L_20, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:160>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_21 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_21, (0.150000006f), NULL);
 		__this->___U3CU3E2__current = L_21;
@@ -6185,16 +6395,18 @@ IL_0017:
 IL_008a:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:161>
 		SlingshotVisualUpdater_t1433BAF8435B25BA4BC19085B975173BAB952CE3* L_22 = V_1;
 		NullCheck(L_22);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_23 = L_22->___m_Rigidbody;
 		bool L_24 = __this->___U3CwasKinematicU3E5__2;
 		NullCheck(L_23);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_23, L_24, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/Slingshot/SlingshotVisualUpdater.cs:162>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119134
+// Method Definition Index: 119136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetSlingshotHeightRoutineU3Ed__22_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m1C3DB99A8AD3AB4C990B8FF7730237B52380EC9E (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6202,7 +6414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetSlingshotHeightRoutine
 		return L_0;
 	}
 }
-// Method Definition Index: 119135
+// Method Definition Index: 119137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetSlingshotHeightRoutineU3Ed__22_System_Collections_IEnumerator_Reset_mBA2C2EB5244163711D6F0C255AA232E90E7E72E8 (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6211,7 +6423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetSlingshotHeightRoutineU3Ed__22_S
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetSlingshotHeightRoutineU3Ed__22_System_Collections_IEnumerator_Reset_mBA2C2EB5244163711D6F0C255AA232E90E7E72E8_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119136
+// Method Definition Index: 119138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetSlingshotHeightRoutineU3Ed__22_System_Collections_IEnumerator_get_Current_m0DF229CBC36C626CC463238BCA4EDEDDFF2E8692 (U3CResetSlingshotHeightRoutineU3Ed__22_tEB5B81A3090537BD7A5B430BD6AD6BD335DBD80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6227,7 +6439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetSlingshotHeightRoutine
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119137
+// Method Definition Index: 119139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_Start_m863A26F7241E5D5DB005AB13DB1A3FD8A9DC4CD3 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6245,10 +6457,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_Start_m863A26F7241E5D5DB0
 	int32_t V_1 = 0;
 	XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:37>
 		MiniGameBase_Start_m7AEE26F549ED54833B2C22D6F8E959D47DE1B9B3(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:39>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445** L_0 = (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445**)(&__this->___m_NetworkedGameplay);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisNetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445_mAFA5BB42FB5A10FB8BB828D177B56C8D0D87466E(__this, L_0, Component_TryGetComponent_TisNetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445_mAFA5BB42FB5A10FB8BB828D177B56C8D0D87466E_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:41>
 		XRBaseInteractableU5BU5D_t6040A72F05BAF4285B7C4B70646708F9C2579ECD* L_2 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_GameInteractables;
 		V_0 = L_2;
 		V_1 = 0;
@@ -6257,12 +6472,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_Start_m863A26F7241E5D5DB0
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:41>
 		XRBaseInteractableU5BU5D_t6040A72F05BAF4285B7C4B70646708F9C2579ECD* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_2 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:43>
 		Dictionary_2_tADAADCB79520BF442347305F783A052191923466* L_7 = __this->___m_InteractablePoses;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_8 = V_2;
 		NullCheck(L_7);
@@ -6274,6 +6491,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:45>
 		Dictionary_2_tADAADCB79520BF442347305F783A052191923466* L_10 = __this->___m_InteractablePoses;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_11 = V_2;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_12 = V_2;
@@ -6295,6 +6513,7 @@ IL_001e:
 		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&L_18), L_14, L_17, NULL);
 		NullCheck(L_10);
 		Dictionary_2_Add_m8D3CEFCC9EDF08F6B19679A56510B3BA29DD3275(L_10, L_11, L_18, Dictionary_2_Add_m8D3CEFCC9EDF08F6B19679A56510B3BA29DD3275_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:46>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_19 = V_2;
 		NullCheck(L_19);
 		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_20;
@@ -6313,6 +6532,7 @@ IL_006e:
 
 IL_0072:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:41>
 		int32_t L_23 = V_1;
 		XRBaseInteractableU5BU5D_t6040A72F05BAF4285B7C4B70646708F9C2579ECD* L_24 = V_0;
 		NullCheck(L_24);
@@ -6322,10 +6542,11 @@ IL_0072:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 119138
+// Method Definition Index: 119140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_OnDestroy_m38001A6DCEDAD0B4E01A4B99D2C6AEB29096FDCA (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6346,6 +6567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_OnDestroy_m38001A6DCEDAD0
 	KeyValuePair_2_t527348A425EE8CE22B613B1FC3712BE679B1CE87 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:54>
 		Dictionary_2_tADAADCB79520BF442347305F783A052191923466* L_0 = __this->___m_InteractablePoses;
 		NullCheck(L_0);
 		Enumerator_t76FBF2F3AA8A56C1DE4F8391C83941BF35CD9714 L_1;
@@ -6370,9 +6592,11 @@ FINALLY_003e:
 
 IL_000e_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:54>
 				KeyValuePair_2_t527348A425EE8CE22B613B1FC3712BE679B1CE87 L_2;
 				L_2 = Enumerator_get_Current_mD13C92BB3323C98F5A697A043E71F7113598AFA5_inline((&V_0), Enumerator_get_Current_mD13C92BB3323C98F5A697A043E71F7113598AFA5_RuntimeMethod_var);
 				V_1 = L_2;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:56>
 				XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_3;
 				L_3 = KeyValuePair_2_get_Key_m2DF95A82FA7D8B9D8C6CAE6B32F9859670E05877_inline((&V_1), KeyValuePair_2_get_Key_m2DF95A82FA7D8B9D8C6CAE6B32F9859670E05877_RuntimeMethod_var);
 				NullCheck(L_3);
@@ -6386,6 +6610,7 @@ IL_000e_1:
 
 IL_0033_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:54>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_m690BC6F3BBB5D06D693DEE290FDCE300BDAAC235((&V_0), Enumerator_MoveNext_m690BC6F3BBB5D06D693DEE290FDCE300BDAAC235_RuntimeMethod_var);
 				if (L_6)
@@ -6405,26 +6630,33 @@ IL_0033_1:
 
 IL_004c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 119139
+// Method Definition Index: 119141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_SetupGame_m996E7B8DBD9A61B11B0D6671412D30DC96333700 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:65>
 		MiniGameBase_SetupGame_mFED130620A9D307AD6D6CFDA249A82F2728C8AE6(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:66>
 		__this->___m_CurrentScore = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:67>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_0 = __this->___m_NetworkedGameplay;
 		NullCheck(L_0);
 		NetworkedWhackAPig_ResetGame_m6ABA1354A6ED7547DD8BCE5FEFF699C6C5E3EAAC(L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 119140
+// Method Definition Index: 119142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_StartGame_m2ED9AA7D6B22B8B08E2342461C8F655A4F054748 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:75>
 		MiniGameBase_StartGame_m0319E2E4405D97A37BDF056CC1428A0C7FC1C130(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:76>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_0 = __this->___m_NetworkedGameplay;
 		NullCheck(L_0);
 		bool L_1;
@@ -6435,6 +6667,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_StartGame_m2ED9AA7D6B22B8
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:78>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_2 = __this->___m_NetworkedGameplay;
 		NullCheck(L_2);
 		NetworkedWhackAPig_SpawnProcessServer_m78C667A3F51E78CFF20CF7A122DB7632358DDCB5(L_2, NULL);
@@ -6442,22 +6675,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_StartGame_m2ED9AA7D6B22B8
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 119141
+// Method Definition Index: 119143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_FinishGame_m8D4AF3CC892D027290A106ECEEBE34F64931F456 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, bool ___0_submitScore, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:88>
 		bool L_0 = ___0_submitScore;
 		MiniGameBase_FinishGame_m02B752B5860C7A562B8D159CD0750D0DF1B2B522(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:89>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_1 = __this->___m_NetworkedGameplay;
 		NullCheck(L_1);
 		NetworkedWhackAPig_EndGame_m021E92407D95F83654500B823E33820C45FB2CF8(L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 119142
+// Method Definition Index: 119144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_HammerDropped_m808E990BE3E9610B5BFEB86BF697E48B9EB0A793 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6469,11 +6706,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_HammerDropped_m808E990BE3
 	}
 	XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:99>
 		BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* L_0 = ___0_args;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = BaseInteractionEventArgs_get_interactableObject_m824ECF57638D5193602EDFD92FA1DF0EF5AA14B9_inline(L_0, NULL);
 		V_0 = ((XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4*)CastclassClass((RuntimeObject*)L_1, XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4_il2cpp_TypeInfo_var));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:100>
 		Dictionary_2_tADAADCB79520BF442347305F783A052191923466* L_2 = __this->___m_InteractablePoses;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_3 = V_0;
 		NullCheck(L_2);
@@ -6485,6 +6724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_HammerDropped_m808E990BE3
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:102>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_5 = V_0;
 		RuntimeObject* L_6;
 		L_6 = MiniGame_Whack_DropHammerAfterTimeRoutine_mE911E53D9910C2435BDD68304D2926470CA96F7F(__this, L_5, NULL);
@@ -6494,10 +6734,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_HammerDropped_m808E990BE3
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 119143
+// Method Definition Index: 119145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MiniGame_Whack_DropHammerAfterTimeRoutine_mE911E53D9910C2435BDD68304D2926470CA96F7F (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* ___0_interactable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6521,7 +6762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MiniGame_Whack_DropHammerAfter
 		return L_2;
 	}
 }
-// Method Definition Index: 119144
+// Method Definition Index: 119146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_LocalPlayerScored_mCB126D3E534B30B173091947BB69222279C63133 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, int32_t ___0_pointValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6531,9 +6772,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_LocalPlayerScored_mCB126D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:134>
 		int32_t L_0 = __this->___m_CurrentScore;
 		int32_t L_1 = ___0_pointValue;
 		__this->___m_CurrentScore = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:135>
 		int32_t L_2 = __this->___m_CurrentScore;
 		if ((((int32_t)L_2) >= ((int32_t)0)))
 		{
@@ -6541,11 +6784,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack_LocalPlayerScored_mCB126D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:135>
 		__this->___m_CurrentScore = 0;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:136>
 		MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* L_3 = ((MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743*)__this)->___m_MiniGameManager;
 		int32_t L_4 = __this->___m_CurrentScore;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_5 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
@@ -6554,10 +6799,11 @@ IL_001e:
 		L_6 = NetworkBehaviour_get_OwnerClientId_m59ED21DE97867ED0CAE0C553A2BBE369543360BF_inline(L_5, NULL);
 		NullCheck(L_3);
 		MiniGameManager_SubmitScoreRpc_mC0269D963F7AFECF45C03FF095A475891C65B8A8(L_3, ((float)L_4), L_6, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:137>
 		return;
 	}
 }
-// Method Definition Index: 119145
+// Method Definition Index: 119147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack__ctor_m97BABCCCF01525E298221AE6D83B0D87288E9BC7 (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6568,7 +6814,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack__ctor_m97BABCCCF01525E298
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:17>
 		__this->___m_HammerResetTime = (0.25f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:22>
 		Dictionary_2_tADAADCB79520BF442347305F783A052191923466* L_0 = (Dictionary_2_tADAADCB79520BF442347305F783A052191923466*)il2cpp_codegen_object_new(Dictionary_2_tADAADCB79520BF442347305F783A052191923466_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mA6C4E3A616DD870970C9914C7453CA3D6687E177(L_0, Dictionary_2__ctor_mA6C4E3A616DD870970C9914C7453CA3D6687E177_RuntimeMethod_var);
 		__this->___m_InteractablePoses = L_0;
@@ -6585,7 +6833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MiniGame_Whack__ctor_m97BABCCCF01525E298
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119146
+// Method Definition Index: 119148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDropHammerAfterTimeRoutineU3Ed__10__ctor_mD4C3C641DAFD0D174BDF5259CE7ABB8D142DEB02 (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -6595,14 +6843,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDropHammerAfterTimeRoutineU3Ed__10__c
 		return;
 	}
 }
-// Method Definition Index: 119147
+// Method Definition Index: 119149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDropHammerAfterTimeRoutineU3Ed__10_System_IDisposable_Dispose_mE48F36CE791464B889208E490EBFEF41A1DCB41B (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119148
+// Method Definition Index: 119150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDropHammerAfterTimeRoutineU3Ed__10_MoveNext_m5A32C01A2C3F726F4369B9955ED1031E2711DAC6 (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6651,6 +6899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDropHammerAfterTimeRoutineU3Ed__10_Mo
 IL_0022:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:112>
 		MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* L_3 = V_1;
 		NullCheck(L_3);
 		float L_4 = L_3->___m_HammerResetTime;
@@ -6665,6 +6914,7 @@ IL_0022:
 IL_0043:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:113>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_6 = __this->___interactable;
 		NullCheck(L_6);
 		bool L_7;
@@ -6675,20 +6925,24 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:115>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_8 = __this->___interactable;
 		NullCheck(L_8);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_9;
 		L_9 = Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8(L_8, Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
 		__this->___U3CbodyU3E5__2 = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CbodyU3E5__2), (void*)L_9);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:116>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_10 = __this->___U3CbodyU3E5__2;
 		NullCheck(L_10);
 		bool L_11;
 		L_11 = Rigidbody_get_isKinematic_mC20906CA5A89983DE06EAC6E3AFC5BC012F90CA1(L_10, NULL);
 		__this->___U3CwasKinematicU3E5__3 = L_11;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:117>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_12 = __this->___U3CbodyU3E5__2;
 		NullCheck(L_12);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_12, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:118>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_13 = __this->___interactable;
 		NullCheck(L_13);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
@@ -6711,6 +6965,7 @@ IL_0043:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24 = L_23.___rotation;
 		NullCheck(L_14);
 		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_14, L_19, L_24, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:119>
 		WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7* L_25 = (WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7*)il2cpp_codegen_object_new(WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7_il2cpp_TypeInfo_var);
 		WaitForFixedUpdate__ctor_m28D22FD61960FCD538753493FAC080DA5EC7A9E7(L_25, NULL);
 		__this->___U3CU3E2__current = L_25;
@@ -6722,10 +6977,12 @@ IL_0043:
 IL_00d8:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:120>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_26 = __this->___U3CbodyU3E5__2;
 		bool L_27 = __this->___U3CwasKinematicU3E5__3;
 		NullCheck(L_26);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_26, L_27, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:121>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_28 = __this->___interactable;
 		NullCheck(L_28);
 		List_1_t58F89DEDCD7DABB0CFB009AAD9C0CFE061592252* L_29;
@@ -6753,14 +7010,17 @@ FINALLY_011b:
 
 IL_0103_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:121>
 				Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_31;
 				L_31 = Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_inline((&V_2), Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:123>
 				NullCheck(L_31);
 				Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_31, (bool)1, NULL);
 			}
 
 IL_0110_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:121>
 				bool L_32;
 				L_32 = Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1((&V_2), Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1_RuntimeMethod_var);
 				if (L_32)
@@ -6780,16 +7040,18 @@ IL_0110_1:
 
 IL_0129:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:125>
 		__this->___U3CbodyU3E5__2 = (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CbodyU3E5__2), (void*)(Rigidbody_t268697F5A994213ED97393309870968BC1C7393C*)NULL);
 	}
 
 IL_0130:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/MiniGame_Whack.cs:126>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119149
+// Method Definition Index: 119151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDropHammerAfterTimeRoutineU3Ed__10_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m17B5824EB882FBE966073A13FAB18A0E7F0F4AC9 (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6797,7 +7059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDropHammerAfterTimeRoutineU
 		return L_0;
 	}
 }
-// Method Definition Index: 119150
+// Method Definition Index: 119152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDropHammerAfterTimeRoutineU3Ed__10_System_Collections_IEnumerator_Reset_mBB7C66040CE68D7D582342915BA9797942AC5BF2 (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6806,7 +7068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDropHammerAfterTimeRoutineU3Ed__10_Sy
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDropHammerAfterTimeRoutineU3Ed__10_System_Collections_IEnumerator_Reset_mBB7C66040CE68D7D582342915BA9797942AC5BF2_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119151
+// Method Definition Index: 119153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDropHammerAfterTimeRoutineU3Ed__10_System_Collections_IEnumerator_get_Current_mC1FC201DBA6B2BC28E3E7FAE946074AAC1127B85 (U3CDropHammerAfterTimeRoutineU3Ed__10_t35E28523445783C0EA864AB96E4551A63AD06887* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6822,7 +7084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDropHammerAfterTimeRoutineU
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119152
+// Method Definition Index: 119154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_Start_m6328848D362CF187E7A9DEC20C8D0BBBF7279ADF (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6845,9 +7107,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_Start_m6328848D362CF1
 	Enumerator_t3411ABDBCC75D9A3CF54484CC49FA3DBF6B2342A V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:104>
 		MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E** L_0 = (MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E**)(&__this->___m_MiniGame);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisMiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E_mDEE0A8FF1F5D8A04BC8FA43229951140CF6528FB(__this, L_0, Component_TryGetComponent_TisMiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E_mDEE0A8FF1F5D8A04BC8FA43229951140CF6528FB_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:105>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_2 = __this->___m_ProxyPigs;
 		V_0 = L_2;
 		V_1 = 0;
@@ -6856,11 +7120,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_Start_m6328848D362CF1
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:105>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:107>
 		NullCheck(L_6);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)0, NULL);
 		int32_t L_7 = V_1;
@@ -6869,6 +7135,7 @@ IL_0018:
 
 IL_0025:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:105>
 		int32_t L_8 = V_1;
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = V_0;
 		NullCheck(L_9);
@@ -6878,6 +7145,7 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:110>
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_10 = __this->___m_HammerIgnoreColliders;
 		V_2 = L_10;
 		V_1 = 0;
@@ -6886,12 +7154,14 @@ IL_0025:
 
 IL_0036:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:110>
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_11 = V_2;
 		int32_t L_12 = V_1;
 		NullCheck(L_11);
 		int32_t L_13 = L_12;
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
 		V_3 = L_14;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:112>
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_15 = __this->___m_Hammers;
 		V_4 = L_15;
 		V_5 = 0;
@@ -6900,11 +7170,13 @@ IL_0036:
 
 IL_0047:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:112>
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_16 = V_4;
 		int32_t L_17 = V_5;
 		NullCheck(L_16);
 		int32_t L_18 = L_17;
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:114>
 		NullCheck(L_19);
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_20;
 		L_20 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(L_19, NULL);
@@ -6934,8 +7206,10 @@ FINALLY_0077:
 
 IL_005f_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:114>
 				Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_23;
 				L_23 = Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_inline((&V_6), Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:116>
 				Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_24 = V_3;
 				il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
 				Physics_IgnoreCollision_mFBAAD9B91D488802086C1A1C96447CE4C869211D(L_23, L_24, NULL);
@@ -6943,6 +7217,7 @@ IL_005f_1:
 
 IL_006c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:114>
 				bool L_25;
 				L_25 = Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1((&V_6), Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1_RuntimeMethod_var);
 				if (L_25)
@@ -6968,6 +7243,7 @@ IL_0085:
 
 IL_008b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:112>
 		int32_t L_27 = V_5;
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_28 = V_4;
 		NullCheck(L_28);
@@ -6983,6 +7259,7 @@ IL_008b:
 
 IL_0097:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:110>
 		int32_t L_30 = V_1;
 		ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* L_31 = V_2;
 		NullCheck(L_31);
@@ -6992,13 +7269,15 @@ IL_0097:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:120>
 		return;
 	}
 }
-// Method Definition Index: 119153
+// Method Definition Index: 119155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ShowTrickRoutine_m85B556DAA5B24BDC5BBAAEACCF602BF572758176 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:128>
 		RuntimeObject* L_0 = __this->___m_CurrentRoutine;
 		if (!L_0)
 		{
@@ -7006,25 +7285,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ShowTrickRoutine_m85B
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:128>
 		NetworkedWhackAPig_StopTrickRoutine_m22F866BF5A2751419BC76694AAC7EA55E3183678(__this, NULL);
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:129>
 		RuntimeObject* L_1;
 		L_1 = NetworkedWhackAPig_TrickRoutine_m14435E02E9C62122004E98563E8888EA6EBF7C92(__this, NULL);
 		__this->___m_CurrentRoutine = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentRoutine), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:130>
 		RuntimeObject* L_2 = __this->___m_CurrentRoutine;
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3;
 		L_3 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:131>
 		return;
 	}
 }
-// Method Definition Index: 119154
+// Method Definition Index: 119156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_StopTrickRoutine_m22F866BF5A2751419BC76694AAC7EA55E3183678 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:139>
 		RuntimeObject* L_0 = __this->___m_CurrentRoutine;
 		if (!L_0)
 		{
@@ -7032,12 +7316,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_StopTrickRoutine_m22F
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:139>
 		RuntimeObject* L_1 = __this->___m_CurrentRoutine;
 		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_1, NULL);
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:140>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_2 = __this->___m_ProxyPigs;
 		int32_t L_3 = __this->___m_CurrentProxyId;
 		NullCheck(L_2);
@@ -7045,6 +7331,7 @@ IL_0014:
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		NullCheck(L_5);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:141>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_6 = __this->___m_ProxyPigs;
 		int32_t L_7 = __this->___m_CurrentProxyId;
 		NullCheck(L_6);
@@ -7083,10 +7370,11 @@ IL_0014:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_26), L_17, L_18, L_25, NULL);
 		NullCheck(L_10);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_10, L_26, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 119155
+// Method Definition Index: 119157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_TrickRoutine_m14435E02E9C62122004E98563E8888EA6EBF7C92 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7105,10 +7393,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_TrickRoutin
 		return L_1;
 	}
 }
-// Method Definition Index: 119156
+// Method Definition Index: 119158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnProcessServer_m78C667A3F51E78CFF20CF7A122DB7632358DDCB5 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:194>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -7117,6 +7406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnProcessServer_m7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:195>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_TrickTimeMinMax);
 		float L_2 = L_1->___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_TrickTimeMinMax);
@@ -7128,10 +7418,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnProcessServer_m7
 
 IL_0029:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:196>
 		return;
 	}
 }
-// Method Definition Index: 119157
+// Method Definition Index: 119159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnProcessClientRpc_mABC03E50C29EA9DCB9D1ED7E669B9287A6741097 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, float ___0_waitTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7219,16 +7510,19 @@ IL_00aa:
 IL_00be:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:205>
 		__this->___m_Spawning = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:206>
 		float L_12 = ___0_waitTime;
 		RuntimeObject* L_13;
 		L_13 = NetworkedWhackAPig_SpawnAfterTime_m1DE0E3293BE905CC07475839C22A268FFE312085(__this, L_12, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_14;
 		L_14 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_13, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:207>
 		return;
 	}
 }
-// Method Definition Index: 119158
+// Method Definition Index: 119160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_SpawnAfterTime_m1DE0E3293BE905CC07475839C22A268FFE312085 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, float ___0_time, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7251,7 +7545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_SpawnAfterT
 		return L_2;
 	}
 }
-// Method Definition Index: 119159
+// Method Definition Index: 119161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ResetGame_m6ABA1354A6ED7547DD8BCE5FEFF699C6C5E3EAAC (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7261,8 +7555,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ResetGame_m6ABA1354A6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:227>
 		NetworkedWhackAPig_StopTrickRoutine_m22F866BF5A2751419BC76694AAC7EA55E3183678(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:228>
 		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:229>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_0 = __this->___m_CurrentBreakablePig;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -7273,6 +7570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ResetGame_m6ABA1354A6
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:230>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_2 = __this->___m_CurrentBreakablePig;
 		NullCheck(L_2);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
@@ -7283,10 +7581,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_ResetGame_m6ABA1354A6
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:231>
 		return;
 	}
 }
-// Method Definition Index: 119160
+// Method Definition Index: 119162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_EndGame_m021E92407D95F83654500B823E33820C45FB2CF8 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7296,8 +7595,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_EndGame_m021E92407D95
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:238>
 		NetworkedWhackAPig_StopTrickRoutine_m22F866BF5A2751419BC76694AAC7EA55E3183678(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:239>
 		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:240>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_0 = __this->___m_CurrentBreakablePig;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -7308,6 +7610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_EndGame_m021E92407D95
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:241>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_2 = __this->___m_CurrentBreakablePig;
 		NullCheck(L_2);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
@@ -7318,13 +7621,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_EndGame_m021E92407D95
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:242>
 		return;
 	}
 }
-// Method Definition Index: 119161
+// Method Definition Index: 119163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnNewPig_mB699502854FA2E9B9729FF2CC3C9D6439184B62E (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:249>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (L_0)
@@ -7333,11 +7638,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnNewPig_mB6995028
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:249>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:250>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = __this->___m_ProxyPigs;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -7351,10 +7658,11 @@ IL_0009:
 		float L_8;
 		L_8 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_5, L_7, NULL);
 		NetworkedWhackAPig_SpawnPigClientRpc_mD75AA45352FE90068ABD3A6A5E228D26BA40FFD2(__this, L_2, L_3, L_8, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:251>
 		return;
 	}
 }
-// Method Definition Index: 119162
+// Method Definition Index: 119164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_SpawnPigClientRpc_mD75AA45352FE90068ABD3A6A5E228D26BA40FFD2 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, int32_t ___0_spawnIdx, float ___1_randomValue, float ___2_timeToStaySpawned, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7450,8 +7758,11 @@ IL_00d2:
 IL_00e6:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:261>
 		NetworkedWhackAPig_StopTrickRoutine_m22F866BF5A2751419BC76694AAC7EA55E3183678(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:262>
 		__this->___m_Spawning = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:263>
 		int32_t L_15 = ___0_spawnIdx;
 		float L_16 = ___1_randomValue;
 		float L_17 = ___2_timeToStaySpawned;
@@ -7459,13 +7770,15 @@ IL_00e6:
 		L_18 = NetworkedWhackAPig_SpawnRoutine_m1C9550E0E2A842B4F183C0D3BDCC5E5F8E3D95B3(__this, L_15, L_16, L_17, NULL);
 		__this->___m_CurrentRoutine = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentRoutine), (void*)L_18);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:264>
 		RuntimeObject* L_19 = __this->___m_CurrentRoutine;
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_20;
 		L_20 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_19, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:265>
 		return;
 	}
 }
-// Method Definition Index: 119163
+// Method Definition Index: 119165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_SpawnRoutine_m1C9550E0E2A842B4F183C0D3BDCC5E5F8E3D95B3 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, int32_t ___0_spawnIdx, float ___1_randomValue, float ___2_timeToStaySpawned, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7496,7 +7809,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkedWhackAPig_SpawnRoutin
 		return L_6;
 	}
 }
-// Method Definition Index: 119164
+// Method Definition Index: 119166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_LocalPigDestroyed_m440E33DA80378ADEF7B59C12DD606DA049280B94 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_collider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7508,11 +7821,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_LocalPigDestroyed_m44
 	}
 	NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:333>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_collider;
 		NullCheck(L_0);
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_1;
 		L_1 = Component_GetComponentInParent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_m68E102AD1F9EE57A87AAC9C75CD17E14379DDC25(L_0, Component_GetComponentInParent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_m68E102AD1F9EE57A87AAC9C75CD17E14379DDC25_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:335>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_2 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -7523,6 +7838,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_LocalPigDestroyed_m44
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:337>
 		bool L_4;
 		L_4 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		bool L_5 = __this->___m_Spawning;
@@ -7532,12 +7848,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_LocalPigDestroyed_m44
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:338>
 		NetworkedWhackAPig_SpawnProcessServer_m78C667A3F51E78CFF20CF7A122DB7632358DDCB5(__this, NULL);
 		return;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:340>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_6 = V_0;
 		NullCheck(L_6);
 		bool L_7;
@@ -7548,27 +7866,31 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:342>
 		MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* L_8 = __this->___m_MiniGame;
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_9 = __this->___m_CurrentBreakablePig;
 		NullCheck(L_9);
 		int32_t L_10 = L_9->___pointValue;
 		NullCheck(L_8);
 		MiniGame_Whack_LocalPlayerScored_mCB126D3E534B30B173091947BB69222279C63133(L_8, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:343>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_11 = V_0;
 		NullCheck(L_11);
 		uint64_t L_12;
 		L_12 = NetworkBehaviour_get_OwnerClientId_m59ED21DE97867ED0CAE0C553A2BBE369543360BF_inline(L_11, NULL);
 		NetworkedWhackAPig_DestroyPigOwnerRpc_m90D4270B56D09109AE65E8B3573D334C95C6061A(__this, L_12, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:344>
 		RuntimeObject* L_13 = __this->___m_CurrentRoutine;
 		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_13, NULL);
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:346>
 		return;
 	}
 }
-// Method Definition Index: 119165
+// Method Definition Index: 119167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig_DestroyPigOwnerRpc_m90D4270B56D09109AE65E8B3573D334C95C6061A (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, uint64_t ___0_clientId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7655,6 +7977,7 @@ IL_009c:
 IL_00b0:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:355>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_13 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
 		NullCheck(L_13);
 		uint64_t L_14;
@@ -7676,8 +7999,10 @@ IL_00b0:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:357>
 		RuntimeObject* L_18 = __this->___m_CurrentRoutine;
 		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_18, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:358>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_19 = __this->___m_CurrentBreakablePig;
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_20 = L_19;
 		NullCheck(L_20);
@@ -7689,6 +8014,7 @@ IL_00b0:
 		NullCheck(L_20);
 		L_20->___onBreak = ((UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D*)Castclass((RuntimeObject*)L_23, UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_20->___onBreak), (void*)((UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D*)Castclass((RuntimeObject*)L_23, UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:359>
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_24 = __this->___m_CurrentBreakablePig;
 		NullCheck(L_24);
 		Breakable_Break_mF4EA3ABA16EF1E79C188ECF2F465B97BCE88B727(L_24, (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76*)NULL, NULL);
@@ -7696,6 +8022,7 @@ IL_00b0:
 
 IL_0116:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:362>
 		bool L_25;
 		L_25 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		bool L_26 = __this->___m_Spawning;
@@ -7705,15 +8032,17 @@ IL_0116:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:363>
 		NetworkedWhackAPig_SpawnProcessServer_m78C667A3F51E78CFF20CF7A122DB7632358DDCB5(__this, NULL);
 	}
 
 IL_012e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:364>
 		return;
 	}
 }
-// Method Definition Index: 119166
+// Method Definition Index: 119168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig__ctor_mF9354B8EEE3D0779D5480FF725BAFC41C9A4C5FA (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7723,29 +8052,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig__ctor_mF9354B8EEE3D07
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:38>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_0), (0.5f), (1.0f), NULL);
 		__this->___m_TimeToStaySpawnedMinMax = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:43>
 		__this->___m_TimeToSpawn = (0.5f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:48>
 		__this->___m_ProxyShowTime = (0.349999994f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:53>
 		__this->___m_HiddenHeight = (-0.25f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:57>
 		__this->___m_SpawnShowHeight = (0.100000001f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:62>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_1), (-0.25f), (-0.0500000007f), NULL);
 		__this->___m_TrickHeightMinMax = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:67>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), (1.0f), (3.0f), NULL);
 		__this->___m_TrickTimeMinMax = L_2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:72>
 		__this->___m_BadPigSpawn = (0.699999988f);
 		il2cpp_codegen_runtime_class_init_inline(NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE_il2cpp_TypeInfo_var);
 		NetworkBehaviour__ctor_m0BFD04A5D02376F13DD2E85274836CD4A3AD38E6(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 119167
+// Method Definition Index: 119169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___initializeVariables_m838F411259F0B3F013C7C5D9465BD04E218F90DA (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -7754,7 +8091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___initializeVariables
 		return;
 	}
 }
-// Method Definition Index: 119168
+// Method Definition Index: 119170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___initializeRpcs_m630B7BAA635E2E6AB18BA0FB50AAD0C8A0A7AE48 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7783,7 +8120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___initializeRpcs_m630
 		return;
 	}
 }
-// Method Definition Index: 119169
+// Method Definition Index: 119171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___rpc_handler_3772674684_mF87BD19D0C4AE02237A1BF41D3E0471A54C6E8FC (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7843,7 +8180,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 119170
+// Method Definition Index: 119172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___rpc_handler_2957735687_m51A0071B8FFC5268B19B0B7ADDDE765017B699F5 (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7914,7 +8251,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 119171
+// Method Definition Index: 119173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedWhackAPig___rpc_handler_2196336621_m11C6BFB23918C22C5469BD8E555D9DE337967728 (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7970,7 +8307,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 119172
+// Method Definition Index: 119174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedWhackAPig___getTypeName_mB2B75A04D8A6888212F44C16165C8A5532C89C24 (NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7991,7 +8328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedWhackAPig___getTypeName_mB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119173
+// Method Definition Index: 119175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnAfterTimeU3Ed__26__ctor_m25E22B4B98770CE17016EC5C595EA98AE2685EB6 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -8001,14 +8338,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnAfterTimeU3Ed__26__ctor_m25E22B4
 		return;
 	}
 }
-// Method Definition Index: 119174
+// Method Definition Index: 119176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnAfterTimeU3Ed__26_System_IDisposable_Dispose_m76166F6DF7CA7594E704FCCA51630D1D8B2D9368 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119175
+// Method Definition Index: 119177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSpawnAfterTimeU3Ed__26_MoveNext_m581379CC84405843FF24B6945786F59FAD1C7A59 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8048,6 +8385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSpawnAfterTimeU3Ed__26_MoveNext_m5813
 IL_0022:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:216>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_3 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_3, (0.25f), NULL);
 		__this->___U3CU3E2__current = L_3;
@@ -8059,9 +8397,11 @@ IL_0022:
 IL_0042:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:217>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_4 = V_1;
 		NullCheck(L_4);
 		NetworkedWhackAPig_ShowTrickRoutine_m85B556DAA5B24BDC5BBAAEACCF602BF572758176(L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:218>
 		float L_5 = __this->___time;
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_6 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_6, L_5, NULL);
@@ -8074,13 +8414,15 @@ IL_0042:
 IL_0069:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:219>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_7 = V_1;
 		NullCheck(L_7);
 		NetworkedWhackAPig_SpawnNewPig_mB699502854FA2E9B9729FF2CC3C9D6439184B62E(L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:220>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119176
+// Method Definition Index: 119178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnAfterTimeU3Ed__26_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m412928BD4D7F29E07941688BCEAD5B92F37A8DE9 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8088,7 +8430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnAfterTimeU3Ed__26_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 119177
+// Method Definition Index: 119179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnAfterTimeU3Ed__26_System_Collections_IEnumerator_Reset_mBA819AB3D528EC002FC623E52BC9321B62EAF981 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8097,7 +8439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnAfterTimeU3Ed__26_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSpawnAfterTimeU3Ed__26_System_Collections_IEnumerator_Reset_mBA819AB3D528EC002FC623E52BC9321B62EAF981_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119178
+// Method Definition Index: 119180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnAfterTimeU3Ed__26_System_Collections_IEnumerator_get_Current_mA722CAE39A4AD92D7CBE376EDD850E6296BCE677 (U3CSpawnAfterTimeU3Ed__26_t2CE4D6E574ECFD54D639550D70EDF01D795B653D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8113,7 +8455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnAfterTimeU3Ed__26_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119179
+// Method Definition Index: 119181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnRoutineU3Ed__31__ctor_m6D11F3AF0091630875A47E7A9911F704356302AD (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -8123,14 +8465,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnRoutineU3Ed__31__ctor_m6D11F3AF0
 		return;
 	}
 }
-// Method Definition Index: 119180
+// Method Definition Index: 119182
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnRoutineU3Ed__31_System_IDisposable_Dispose_mA923DC587E45DE12B410300412E61756850B30BB (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119181
+// Method Definition Index: 119183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSpawnRoutineU3Ed__31_MoveNext_m530C86B0ABA25E7D35D93A1E1F8BB311152A5277 (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8199,6 +8541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSpawnRoutineU3Ed__31_MoveNext_m530C86
 IL_0026:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:275>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_3 = V_1;
 		NullCheck(L_3);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_4 = L_3->___m_ProxyPigs;
@@ -8222,6 +8565,7 @@ IL_0026:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
 		L_14 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_9, L_13, NULL);
 		V_2 = L_14;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:278>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_15 = V_1;
 		float L_16 = __this->___randomValue;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_17 = V_1;
@@ -8277,6 +8621,7 @@ IL_0077:
 		NullCheck(G_B5_1);
 		G_B5_1->___m_CurrentBreakablePig = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B5_1->___m_CurrentBreakablePig), (void*)L_32);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:280>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_33 = V_1;
 		NullCheck(L_33);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_34 = L_33->___m_CurrentBreakablePig;
@@ -8285,6 +8630,7 @@ IL_0077:
 		L_35 = Breakable_get_collider_mF536BF7F63D0AA8E052197C58786E020F5C12A0D_inline(L_34, NULL);
 		NullCheck(L_35);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_35, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:282>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_36 = V_1;
 		NullCheck(L_36);
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_37 = L_36->___m_Hammers;
@@ -8295,12 +8641,14 @@ IL_0077:
 
 IL_00bb:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:282>
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_38 = V_3;
 		int32_t L_39 = V_4;
 		NullCheck(L_38);
 		int32_t L_40 = L_39;
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_41 = (L_38)->GetAt(static_cast<il2cpp_array_size_t>(L_40));
 		V_5 = L_41;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:284>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_42 = V_5;
 		NullCheck(L_42);
 		bool L_43;
@@ -8323,6 +8671,7 @@ IL_00bb:
 
 IL_00d3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:286>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_46 = V_5;
 		NullCheck(L_46);
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_47;
@@ -8353,8 +8702,10 @@ FINALLY_010a:
 
 IL_00e8_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:286>
 				Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_50;
 				L_50 = Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_inline((&V_6), Enumerator_get_Current_m9822B326FC4E04A23C53BBB2A7E1F1D89C2E9245_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:288>
 				NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_51 = V_1;
 				NullCheck(L_51);
 				Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_52 = L_51->___m_CurrentBreakablePig;
@@ -8367,6 +8718,7 @@ IL_00e8_1:
 
 IL_00ff_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:286>
 				bool L_54;
 				L_54 = Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1((&V_6), Enumerator_MoveNext_m6561DC83C402739651BBB6140E6FCC142CA315E1_RuntimeMethod_var);
 				if (L_54)
@@ -8392,6 +8744,7 @@ IL_0118:
 
 IL_011e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:282>
 		int32_t L_56 = V_4;
 		NetworkPhysicsInteractableU5BU5D_t01562B5FF56E4C8D6CF149E2439C9C85A407E1AC* L_57 = V_3;
 		NullCheck(L_57);
@@ -8401,6 +8754,7 @@ IL_011e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:293>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_58 = V_1;
 		NullCheck(L_58);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_59 = L_58->___m_CurrentBreakablePig;
@@ -8415,6 +8769,7 @@ IL_011e:
 		NullCheck(L_60);
 		L_60->___onBreak = ((UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D*)Castclass((RuntimeObject*)L_64, UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_60->___onBreak), (void*)((UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D*)Castclass((RuntimeObject*)L_64, UnityAction_1_t7A7B83CEC25AB27A83B91C029988A862AF0AE66D_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:295>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_65 = V_1;
 		NullCheck(L_65);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_66 = L_65->___m_CurrentBreakablePig;
@@ -8425,17 +8780,20 @@ IL_011e:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68;
 		L_68 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_67, NULL);
 		__this->___U3CstartPositionU3E5__2 = L_68;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:297>
 		__this->___U3CiU3E5__3 = (0.0f);
 		goto IL_01e3;
 	}
 
 IL_016f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:299>
 		float L_69 = __this->___U3CiU3E5__3;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_70 = V_1;
 		NullCheck(L_70);
 		float L_71 = L_70->___m_TimeToSpawn;
 		V_7 = ((float)(L_69/L_71));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:301>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_72 = V_1;
 		NullCheck(L_72);
 		float L_73 = L_72->___m_SpawnStartHeight;
@@ -8446,6 +8804,7 @@ IL_016f:
 		float L_77;
 		L_77 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_73, L_75, L_76, NULL);
 		V_8 = L_77;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:302>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_78 = V_1;
 		NullCheck(L_78);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_79 = L_78->___m_CurrentBreakablePig;
@@ -8462,6 +8821,7 @@ IL_016f:
 		L_85 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_81, L_84, NULL);
 		NullCheck(L_80);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_80, L_85, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:303>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -8471,6 +8831,7 @@ IL_016f:
 IL_01ca:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:297>
 		float L_86 = __this->___U3CiU3E5__3;
 		float L_87;
 		L_87 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -8479,6 +8840,7 @@ IL_01ca:
 
 IL_01e3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:297>
 		float L_88 = __this->___U3CiU3E5__3;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_89 = V_1;
 		NullCheck(L_89);
@@ -8489,6 +8851,7 @@ IL_01e3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:305>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_91 = V_1;
 		NullCheck(L_91);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_92 = L_91->___m_CurrentBreakablePig;
@@ -8507,6 +8870,7 @@ IL_01e3:
 		L_99 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_94, L_98, NULL);
 		NullCheck(L_93);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_93, L_99, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:307>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_100 = V_1;
 		NullCheck(L_100);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_101 = L_100->___m_CurrentBreakablePig;
@@ -8515,6 +8879,7 @@ IL_01e3:
 		L_102 = Breakable_get_collider_mF536BF7F63D0AA8E052197C58786E020F5C12A0D_inline(L_101, NULL);
 		NullCheck(L_102);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_102, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:308>
 		float L_103 = __this->___timeToStaySpawned;
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_104 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_104, L_103, NULL);
@@ -8527,6 +8892,7 @@ IL_01e3:
 IL_024a:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:309>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_105 = V_1;
 		NullCheck(L_105);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_106 = L_105->___m_CurrentBreakablePig;
@@ -8535,17 +8901,20 @@ IL_024a:
 		L_107 = Breakable_get_collider_mF536BF7F63D0AA8E052197C58786E020F5C12A0D_inline(L_106, NULL);
 		NullCheck(L_107);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_107, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:311>
 		__this->___U3CiU3E5__3 = (0.0f);
 		goto IL_02e3;
 	}
 
 IL_026f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:313>
 		float L_108 = __this->___U3CiU3E5__3;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_109 = V_1;
 		NullCheck(L_109);
 		float L_110 = L_109->___m_TimeToSpawn;
 		V_9 = ((float)(L_108/L_110));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:315>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_111 = V_1;
 		NullCheck(L_111);
 		float L_112 = L_111->___m_SpawnShowHeight;
@@ -8556,6 +8925,7 @@ IL_026f:
 		float L_116;
 		L_116 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_112, L_114, L_115, NULL);
 		V_10 = L_116;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:316>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_117 = V_1;
 		NullCheck(L_117);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_118 = L_117->___m_CurrentBreakablePig;
@@ -8572,6 +8942,7 @@ IL_026f:
 		L_124 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_120, L_123, NULL);
 		NullCheck(L_119);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_119, L_124, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:317>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 3;
@@ -8581,6 +8952,7 @@ IL_026f:
 IL_02ca:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:311>
 		float L_125 = __this->___U3CiU3E5__3;
 		float L_126;
 		L_126 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -8589,6 +8961,7 @@ IL_02ca:
 
 IL_02e3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:311>
 		float L_127 = __this->___U3CiU3E5__3;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_128 = V_1;
 		NullCheck(L_128);
@@ -8599,6 +8972,7 @@ IL_02e3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:319>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_130 = V_1;
 		NullCheck(L_130);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_131 = L_130->___m_CurrentBreakablePig;
@@ -8617,6 +8991,7 @@ IL_02e3:
 		L_138 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_133, L_137, NULL);
 		NullCheck(L_132);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_132, L_138, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:322>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_139 = V_1;
 		NullCheck(L_139);
 		Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* L_140 = L_139->___m_CurrentBreakablePig;
@@ -8625,6 +9000,7 @@ IL_02e3:
 		L_141 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_140, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_141, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:323>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_142 = V_1;
 		NullCheck(L_142);
 		bool L_143;
@@ -8635,6 +9011,7 @@ IL_02e3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:324>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_144 = V_1;
 		NullCheck(L_144);
 		NetworkedWhackAPig_SpawnProcessServer_m78C667A3F51E78CFF20CF7A122DB7632358DDCB5(L_144, NULL);
@@ -8642,10 +9019,11 @@ IL_02e3:
 
 IL_033d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:325>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119182
+// Method Definition Index: 119184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnRoutineU3Ed__31_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mE44991B3188B862E8FF9E1C41C76E70C86364021 (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8653,7 +9031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnRoutineU3Ed__31_System
 		return L_0;
 	}
 }
-// Method Definition Index: 119183
+// Method Definition Index: 119185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnRoutineU3Ed__31_System_Collections_IEnumerator_Reset_m037CB58CC10BEE55C9DF108B22A959AC51C22542 (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8662,7 +9040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSpawnRoutineU3Ed__31_System_Collectio
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSpawnRoutineU3Ed__31_System_Collections_IEnumerator_Reset_m037CB58CC10BEE55C9DF108B22A959AC51C22542_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119184
+// Method Definition Index: 119186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnRoutineU3Ed__31_System_Collections_IEnumerator_get_Current_m64E5089C7453F780F3CABB1FD45ED9AADD694A5C (U3CSpawnRoutineU3Ed__31_t2B2AB49C5E42A62B00C899B6AC4516CFE1D83E38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8678,7 +9056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSpawnRoutineU3Ed__31_System
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119185
+// Method Definition Index: 119187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTrickRoutineU3Ed__23__ctor_m4912FB7EDAE70D2467296623A595BF0A9E5CE789 (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -8688,14 +9066,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTrickRoutineU3Ed__23__ctor_m4912FB7ED
 		return;
 	}
 }
-// Method Definition Index: 119186
+// Method Definition Index: 119188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTrickRoutineU3Ed__23_System_IDisposable_Dispose_m4877F5E1A3274A5B51249B0616480A8ED18FAEE8 (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 119187
+// Method Definition Index: 119189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTrickRoutineU3Ed__23_MoveNext_mDE051D0C419B962B2773D10B37C59C351659D637 (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -8738,6 +9116,7 @@ IL_0022:
 
 IL_002e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:153>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_3 = V_1;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_4 = V_1;
 		NullCheck(L_4);
@@ -8747,10 +9126,12 @@ IL_002e:
 		L_6 = Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68(0, ((int32_t)(((RuntimeArray*)L_5)->max_length)), NULL);
 		NullCheck(L_3);
 		L_3->___m_CurrentProxyId = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:154>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_7 = V_1;
 		NullCheck(L_7);
 		float L_8 = L_7->___m_ProxyShowTime;
 		__this->___U3CriseTimeU3E5__2 = ((float)(L_8/(2.0f)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:155>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_9 = V_1;
 		NullCheck(L_9);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_10 = L_9->___m_ProxyPigs;
@@ -8787,6 +9168,7 @@ IL_002e:
 		memset((&L_27), 0, sizeof(L_27));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_27), L_17, (0.0f), L_26, NULL);
 		__this->___U3CstartPositionU3E5__3 = L_27;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:156>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_28 = V_1;
 		NullCheck(L_28);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_29 = L_28->___m_ProxyPigs;
@@ -8811,6 +9193,7 @@ IL_002e:
 		L_40 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_35, L_39, NULL);
 		NullCheck(L_34);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_34, L_40, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:157>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_41 = V_1;
 		NullCheck(L_41);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_42 = L_41->___m_ProxyPigs;
@@ -8822,6 +9205,7 @@ IL_002e:
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_46 = (L_42)->GetAt(static_cast<il2cpp_array_size_t>(L_45));
 		NullCheck(L_46);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_46, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:159>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_47 = V_1;
 		NullCheck(L_47);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_48 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_47->___m_TrickHeightMinMax);
@@ -8833,15 +9217,18 @@ IL_002e:
 		float L_53;
 		L_53 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_49, L_52, NULL);
 		__this->___U3CtrickHeightU3E5__4 = L_53;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:163>
 		__this->___U3CiU3E5__5 = (0.0f);
 		goto IL_0186;
 	}
 
 IL_010f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:165>
 		float L_54 = __this->___U3CiU3E5__5;
 		float L_55 = __this->___U3CriseTimeU3E5__2;
 		V_2 = ((float)(L_54/L_55));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:167>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_56 = V_1;
 		NullCheck(L_56);
 		float L_57 = L_56->___m_HiddenHeight;
@@ -8850,6 +9237,7 @@ IL_010f:
 		float L_60;
 		L_60 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_57, L_58, L_59, NULL);
 		V_3 = L_60;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:168>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_61 = V_1;
 		NullCheck(L_61);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_62 = L_61->___m_ProxyPigs;
@@ -8872,6 +9260,7 @@ IL_010f:
 		L_72 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_68, L_71, NULL);
 		NullCheck(L_67);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_67, L_72, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:169>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -8881,6 +9270,7 @@ IL_010f:
 IL_016d:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:163>
 		float L_73 = __this->___U3CiU3E5__5;
 		float L_74;
 		L_74 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -8889,6 +9279,7 @@ IL_016d:
 
 IL_0186:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:163>
 		float L_75 = __this->___U3CiU3E5__5;
 		float L_76 = __this->___U3CriseTimeU3E5__2;
 		if ((((float)L_75) < ((float)L_76)))
@@ -8897,6 +9288,7 @@ IL_0186:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:171>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_77 = V_1;
 		NullCheck(L_77);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_78 = L_77->___m_ProxyPigs;
@@ -8919,15 +9311,18 @@ IL_0186:
 		L_88 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_84, L_87, NULL);
 		NullCheck(L_83);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_83, L_88, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:174>
 		__this->___U3CiU3E5__5 = (0.0f);
 		goto IL_0251;
 	}
 
 IL_01d6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:176>
 		float L_89 = __this->___U3CiU3E5__5;
 		float L_90 = __this->___U3CriseTimeU3E5__2;
 		V_4 = ((float)(L_89/L_90));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:178>
 		float L_91 = __this->___U3CtrickHeightU3E5__4;
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_92 = V_1;
 		NullCheck(L_92);
@@ -8936,6 +9331,7 @@ IL_01d6:
 		float L_95;
 		L_95 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_91, L_93, L_94, NULL);
 		V_5 = L_95;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:179>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_96 = V_1;
 		NullCheck(L_96);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_97 = L_96->___m_ProxyPigs;
@@ -8958,6 +9354,7 @@ IL_01d6:
 		L_107 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_103, L_106, NULL);
 		NullCheck(L_102);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_102, L_107, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:180>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 2;
@@ -8967,6 +9364,7 @@ IL_01d6:
 IL_0238:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:174>
 		float L_108 = __this->___U3CiU3E5__5;
 		float L_109;
 		L_109 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -8975,6 +9373,7 @@ IL_0238:
 
 IL_0251:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:174>
 		float L_110 = __this->___U3CiU3E5__5;
 		float L_111 = __this->___U3CriseTimeU3E5__2;
 		if ((((float)L_110) < ((float)L_111)))
@@ -8983,6 +9382,7 @@ IL_0251:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:182>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_112 = V_1;
 		NullCheck(L_112);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_113 = L_112->___m_ProxyPigs;
@@ -9007,6 +9407,7 @@ IL_0251:
 		L_124 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_119, L_123, NULL);
 		NullCheck(L_118);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_118, L_124, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:185>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_125 = V_1;
 		NullCheck(L_125);
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_126 = L_125->___m_ProxyPigs;
@@ -9018,12 +9419,14 @@ IL_0251:
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_130 = (L_126)->GetAt(static_cast<il2cpp_array_size_t>(L_129));
 		NullCheck(L_130);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_130, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:186>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_131 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CstartPositionU3E5__3);
 		il2cpp_codegen_initobj(L_131, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 	}
 
 IL_02b3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:150>
 		NetworkedWhackAPig_t3A256F884EA61F8CAFB1F645E4FEE664AFEDC445* L_132 = V_1;
 		NullCheck(L_132);
 		MiniGame_Whack_t7E97D21412F0201471AA230190831E6571AC866E* L_133 = L_132->___m_MiniGame;
@@ -9036,10 +9439,11 @@ IL_02b3:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/NetworkedWhackAPig.cs:187>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 119188
+// Method Definition Index: 119190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTrickRoutineU3Ed__23_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mDDC1B3B466FAE2E6CD09E8804020B62AD15E64CF (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9047,7 +9451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTrickRoutineU3Ed__23_System
 		return L_0;
 	}
 }
-// Method Definition Index: 119189
+// Method Definition Index: 119191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTrickRoutineU3Ed__23_System_Collections_IEnumerator_Reset_m175CFF0DA1699F5102A4ACC3921981D37B164D09 (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9056,7 +9460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTrickRoutineU3Ed__23_System_Collectio
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CTrickRoutineU3Ed__23_System_Collections_IEnumerator_Reset_m175CFF0DA1699F5102A4ACC3921981D37B164D09_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 119190
+// Method Definition Index: 119192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTrickRoutineU3Ed__23_System_Collections_IEnumerator_get_Current_mB93AF4958497A66C480BA2F7CBF73A52FCA37E58 (U3CTrickRoutineU3Ed__23_t0576288007B934A0ACF0E68D0DAF36D37ABF2452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9104,7 +9508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTrickRoutineU3Ed__23_System
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 119191
+// Method Definition Index: 119193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkVariableSerializationHelper_InitializeSerialization_m4BCF63DC765F0B8BA9EDB8D0257B1133A621E042 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9155,10 +9559,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkVariableSerializationHelper_Initi
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 119073
+// Method Definition Index: 119075
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ScoreboardSlot_get_currentScore_mA862478F959879D58E52488694F1C6D319D07E8B_inline (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:18>
 		float L_0 = __this->___m_Score;
 		return L_0;
 	}
@@ -9211,7 +9616,7 @@ IL_0040:
 		return L_19;
 	}
 }
-// Method Definition Index: 97792
+// Method Definition Index: 97793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9220,18 +9625,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsOwner
 		return L_0;
 	}
 }
-// Method Definition Index: 118976
+// Method Definition Index: 118978
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MiniGameManager_get_LocalPlayerInGame_m4C3EB57CBB5A1F994467E4B70E0FD4AA9DD04231_inline (MiniGameManager_t44FD6BB14298DACBD473F8A7EAF83CD89922CE2C* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameManager.cs:48>
 		bool L_0 = __this->___m_LocalPlayerInGame;
 		return L_0;
 	}
 }
-// Method Definition Index: 119074
+// Method Definition Index: 119076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScoreboardSlot_set_currentScore_mE51307EEF36952D76564C27F5D77D0088ED03E1C_inline (ScoreboardSlot_t895596576D546782D7C990C44F1F93919D3D42F8* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/ScoreboardSlot.cs:19>
 		float L_0 = ___0_value;
 		__this->___m_Score = L_0;
 		return;
@@ -9257,7 +9664,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 97819
+// Method Definition Index: 97820
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t NetworkBehaviour_get_OwnerClientId_m59ED21DE97867ED0CAE0C553A2BBE369543360BF_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9289,7 +9696,7 @@ IL_0009:
 		return L_1;
 	}
 }
-// Method Definition Index: 118444
+// Method Definition Index: 118446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9299,12 +9706,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:52>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance;
 		return L_0;
 	}
 }
-// Method Definition Index: 97790
+// Method Definition Index: 97791
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsLocalPlayer_m7F03351D42B4BA857F9770EE2241A10804025301_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9722,10 +10130,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t58F89DEDCD7DABB0CFB009AAD
 		return L_0;
 	}
 }
-// Method Definition Index: 118226
+// Method Definition Index: 118228
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline (NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:171>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_0 = __this->___m_BaseInteractable;
 		return L_0;
 	}
@@ -9753,18 +10162,20 @@ IL_0009:
 		return L_1;
 	}
 }
-// Method Definition Index: 117885
+// Method Definition Index: 117886
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* Breakable_get_collider_mF536BF7F63D0AA8E052197C58786E020F5C12A0D_inline (Breakable_t6B364DB61FF2A6EC917DFBB300DAC9FE91E2C8F3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/WhackAPig/Breakable.cs:14>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = __this->___m_Collider;
 		return L_0;
 	}
 }
-// Method Definition Index: 118952
+// Method Definition Index: 118954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MiniGameBase_get_finished_m9E4809848E18BD89E4C9AABB89E2A8386923C05E_inline (MiniGameBase_t7B6CA778B491B431AD2F03F35BE6D7CDA9027743* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/MiniGames/MiniGameScripts/MiniGameBase.cs:19>
 		bool L_0 = __this->___m_Finished;
 		return L_0;
 	}
@@ -9815,7 +10226,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 99915
+// Method Definition Index: 99916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteValueSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mDFA9B9ED9720515B9FCBBC0F6D35A1F9572CDCEC_gshared_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, float* ___0_value, ForPrimitives_t4120884959A3BC3EAC3D4980A4DA8010E09DA292 ___1_unused, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -9831,7 +10242,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteValueS
 		return;
 	}
 }
-// Method Definition Index: 99792
+// Method Definition Index: 99793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadValueSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m75B00CC543B79B01824FFDFB32684BDEDDAC729D_gshared_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, float* ___0_value, ForPrimitives_t4120884959A3BC3EAC3D4980A4DA8010E09DA292 ___1_unused, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -9885,7 +10296,7 @@ IL_0026:
 		return L_8;
 	}
 }
-// Method Definition Index: 99893
+// Method Definition Index: 99894
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteUnmanagedSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mD5F9D23D48A171B29C651DCB82BAD7CCAF800748_gshared_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, float* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9914,7 +10325,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteUnmana
 		return;
 	}
 }
-// Method Definition Index: 99772
+// Method Definition Index: 99773
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadUnmanagedSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m456DA814AF45C8ACDF18D0F14659B3B497339349_gshared_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, float* ___0_value, const RuntimeMethod* method) 
 {
 	float* V_0 = NULL;
@@ -10023,7 +10434,7 @@ IL_0009:
 		return L_1;
 	}
 }
-// Method Definition Index: 99879
+// Method Definition Index: 99880
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteBytesSafe_mD6983BBB2B1A249EA173F6CF20B1B2D93B1079F6_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, uint8_t* ___0_value, int32_t ___1_size, int32_t ___2_offset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10088,7 +10499,7 @@ IL_003b:
 		return;
 	}
 }
-// Method Definition Index: 99768
+// Method Definition Index: 99769
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadBytesSafe_m109629AE2B684CFCCFF9111790DE4E1E26445649_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, uint8_t* ___0_value, int32_t ___1_size, int32_t ___2_offset, const RuntimeMethod* method) 
 {
 	{
@@ -10133,7 +10544,7 @@ IL_0014:
 		return;
 	}
 }
-// Method Definition Index: 99862
+// Method Definition Index: 99863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FastBufferWriter_TryBeginWriteInternal_m9DD6CDBDC49E5AF7A760EA05882BE4F52BEA1883_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, int32_t ___0_bytes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10209,7 +10620,7 @@ IL_0059:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 99749
+// Method Definition Index: 99750
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FastBufferReader_TryBeginReadInternal_m5C597FDF5DF8DA7AE28A0A441AF6542DD05B05B1_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, int32_t ___0_bytes, const RuntimeMethod* method) 
 {
 	{

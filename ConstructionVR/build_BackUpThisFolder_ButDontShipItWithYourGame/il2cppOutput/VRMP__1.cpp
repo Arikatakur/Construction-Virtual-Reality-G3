@@ -290,6 +290,7 @@ struct List_1_t90832B88D7207769654164CC28440CF594CC397D;
 struct List_1_tA7EEECF976A6B4957450A4D235070C9324ED1A97;
 struct List_1_t8B7AF2436BEFB337AA2685419EFEB9E9098EFE54;
 struct List_1_t7DDD0E2914630BFA9481B4871C63EE6D87CF03CC;
+struct NetworkList_1_t7D4AC6C636EA1EAE3DFC85BD5A2BA408499BA9D7;
 struct NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376;
 struct NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4;
 struct NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4;
@@ -488,6 +489,7 @@ struct NetworkConfig_tBDA76D459879B7025939BE0E2AF6D82B4A925113;
 struct NetworkConnectionManager_tA2D96DEF071554C2E75CC52EEBC28BF0C977B9D1;
 struct NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468;
 struct NetworkManagerVRMultiplayer_t17FF342C4C5EA7E967E272F854C80006AED39C67;
+struct NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B;
 struct NetworkMessageManager_t3AC5DCD467E3287780F83E2B4A37CC5DCB40C468;
 struct NetworkMetricsManager_tD9F432E8A6803DEC0B9BEB12E72EDD552AEB8987;
 struct NetworkObject_t8D6F76C7440A9E6176FC7F9268E5720C346A7366;
@@ -786,7 +788,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral53F8A371019AA3CFD98C0B7FCC968C8D231C6CDE
 IL2CPP_EXTERN_C String_t* _stringLiteral5960E5ED4DCB8BF7DE95C1FF4C9EF552D107B520;
 IL2CPP_EXTERN_C String_t* _stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89;
 IL2CPP_EXTERN_C String_t* _stringLiteral5BCC02B53531816A8AF8E20CA10DA491771D3F7D;
-IL2CPP_EXTERN_C String_t* _stringLiteral5FC78328562619AB2F38B38A1FF470CD3FF1CA08;
 IL2CPP_EXTERN_C String_t* _stringLiteral6207E3441814ED05173BC617E260CC9DDC9B92D4;
 IL2CPP_EXTERN_C String_t* _stringLiteral6737A93C07527EEAD70F87884EACFDA6DBBED6BB;
 IL2CPP_EXTERN_C String_t* _stringLiteral679EC09012D652F782725EA8877E71FB3DAB62F2;
@@ -811,7 +812,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral84541C2F8EF14A679B0E98EE9D5DA24A270A24DE
 IL2CPP_EXTERN_C String_t* _stringLiteral87F04F51F1BF471F0347AAE4E28CBCB827E5D8D4;
 IL2CPP_EXTERN_C String_t* _stringLiteral88643E4D55612BC5CD011BE2FDC75EC352F70CA8;
 IL2CPP_EXTERN_C String_t* _stringLiteral8A3A0E52824539D936D2049EE43E031C8F4E38EC;
-IL2CPP_EXTERN_C String_t* _stringLiteral8D7964FC1545D2C13294C2041510E1B2F26E3A87;
 IL2CPP_EXTERN_C String_t* _stringLiteral906F2782CC41D4EFEE807E7485AD09911C81C029;
 IL2CPP_EXTERN_C String_t* _stringLiteral912442824ED2541E869B8E73F3EDEF87ADCD4A7D;
 IL2CPP_EXTERN_C String_t* _stringLiteral954C46EDD9F49EB8FD43E4ED60AAC61FE7D234E0;
@@ -1040,6 +1040,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* NetworkedSlider___initializeVariables_mAC8A
 IL2CPP_EXTERN_C const RuntimeMethod* NetworkedSlider___rpc_handler_411627720_m6FC75AA34CB5472E549C7DE7A1F8A80410B524F5_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* NetworkedSlider___rpc_handler_453192985_m11D152B247E9A95AD27027FEAD7A158712A04F5D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Object_FindAnyObjectByType_TisXRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0_m46BF490BF91C5719B9F66FAA507B5F74ED5F7CF6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisNetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B_mF6207B723AAD4183AE7E86EEC843556FA958369E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisVoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_m128ACE2EA19E4927B1CB084805877036677AD305_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisWorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956_mFAC059841F049535C1ECF49F2C6F64C12E704D09_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisXRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA_mCC66E7AE5B24B8C3AD1AEE411C5573FBE9B128B8_RuntimeMethod_var;
@@ -5577,6 +5578,14 @@ struct NetworkManagerVRMultiplayer_t17FF342C4C5EA7E967E272F854C80006AED39C67  : 
 	bool ___m_RunInBackground;
 	NetworkConfig_tBDA76D459879B7025939BE0E2AF6D82B4A925113* ___m_NetworkConfig;
 };
+struct NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B  : public NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_MessagePrefab;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_ContentViewport;
+	int32_t ___m_MaxMessageCount;
+	int32_t ___m_MaxCharacterCount;
+	NetworkList_1_t7D4AC6C636EA1EAE3DFC85BD5A2BA408499BA9D7* ___messageList;
+};
 struct NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A  : public NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE
 {
 	XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* ___m_SocketInteractor;
@@ -7997,6 +8006,11 @@ inline void BindableVariableBase_1_Unsubscribe_m63F43C8CB4EF896442C280D8495F72A7
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_get_selfMuted_mE710FD50AD46338805159BCC8C6BCB6AEE2F1861_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsLocalPlayer_m7F03351D42B4BA857F9770EE2241A10804025301_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) ;
+inline NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* Object_FindFirstObjectByType_TisNetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B_mF6207B723AAD4183AE7E86EEC843556FA958369E (const RuntimeMethod* method)
+{
+	return ((  NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* (*) (const RuntimeMethod*))Object_FindFirstObjectByType_TisRuntimeObject_mC5927319EB5B80095EFBA653D414D6F8AA87DC0A_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkMessageBoard_AnnouncePlayerJoined_m828CE019864437AB7F6AF265722EFF8CCBF753AF (NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* __this, String_t* ___0_playerName, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRPlatformUnderstanding_get_CurrentPlatform_m949C2F11FE1EDB1E2AB1CE626A97D3A0C29AD229 (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* XROrigin_get_Camera_m8959027D616F5BD9AEAE3E41ADEE23BBC2CE3629_inline (XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA99705614C03644E50E8296C9A960CDD7 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) ;
@@ -8161,7 +8175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FastBufferWriter_Grow_mAD43637D60A44A3D7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118273
+// Method Definition Index: 118275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForOwnerInteractionU3Ed__88__ctor_mDD5FA054EF031FD291FC59D99AA36766E3D29323 (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -8171,14 +8185,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForOwnerInteractionU3Ed__88__cto
 		return;
 	}
 }
-// Method Definition Index: 118274
+// Method Definition Index: 118276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForOwnerInteractionU3Ed__88_System_IDisposable_Dispose_m63F0975A5D031A666BF4EE986919A725B98CEE01 (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118275
+// Method Definition Index: 118277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckForOwnerInteractionU3Ed__88_MoveNext_m3904DFC5B9EFD27BE4066FFE02978778A4226D9F (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8221,6 +8235,7 @@ IL_0017:
 
 IL_0020:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:633>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_4 = V_1;
 		NullCheck(L_4);
 		bool L_5;
@@ -8231,6 +8246,7 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:635>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_6 = V_1;
 		NullCheck(L_6);
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_7;
@@ -8256,6 +8272,7 @@ IL_0020:
 
 IL_003d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:637>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_11 = V_1;
 		NullCheck(L_11);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12;
@@ -8266,6 +8283,7 @@ IL_003d:
 		String_t* L_14;
 		L_14 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral0CA608E3E6599AF6E0D46016F969D895A85878DC, L_13, _stringLiteral77BB0B6C58704A0C862AE23CF62014FFF59DEC50, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_14, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:638>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_15 = V_1;
 		NullCheck(L_15);
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_16 = L_15->___m_IsInteracting;
@@ -8275,6 +8293,7 @@ IL_003d:
 
 IL_0069:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:641>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_17 = V_1;
 		NullCheck(L_17);
 		float L_18;
@@ -8294,6 +8313,7 @@ IL_0083:
 
 IL_008a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:631>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_20 = V_1;
 		NullCheck(L_20);
 		bool L_21;
@@ -8304,10 +8324,11 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:643>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118276
+// Method Definition Index: 118278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForOwnerInteractionU3Ed__88_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mC5CA2A969024999195A1C057E04B03EA027D96A7 (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8315,7 +8336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForOwnerInteractionU3E
 		return L_0;
 	}
 }
-// Method Definition Index: 118277
+// Method Definition Index: 118279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForOwnerInteractionU3Ed__88_System_Collections_IEnumerator_Reset_m9AF87FD74C3AED239BC4FF412C9275B16A7AE4F3 (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8324,7 +8345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForOwnerInteractionU3Ed__88_Syst
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CCheckForOwnerInteractionU3Ed__88_System_Collections_IEnumerator_Reset_m9AF87FD74C3AED239BC4FF412C9275B16A7AE4F3_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118278
+// Method Definition Index: 118280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForOwnerInteractionU3Ed__88_System_Collections_IEnumerator_get_Current_mEBCBADB1D418700259AA89EB2AF4E20C86B51EB2 (U3CCheckForOwnerInteractionU3Ed__88_t7AC7B42D697955E8D66178C0919D1D80EC3E35F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8340,7 +8361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForOwnerInteractionU3E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118279
+// Method Definition Index: 118281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRelinquishOwnershipToHostU3Ed__92__ctor_m51C77FE6428E5EAC64C2117A588D527126AF381C (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -8350,14 +8371,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRelinquishOwnershipToHostU3Ed__92__ct
 		return;
 	}
 }
-// Method Definition Index: 118280
+// Method Definition Index: 118282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRelinquishOwnershipToHostU3Ed__92_System_IDisposable_Dispose_m4BC68BD5421E20F991D4BB69F8F3F7F668E9AA41 (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118281
+// Method Definition Index: 118283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRelinquishOwnershipToHostU3Ed__92_MoveNext_mF82EE05FCB3A046BD9F4F584480C82DC6928192E (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8393,6 +8414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRelinquishOwnershipToHostU3Ed__92_Mov
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:700>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_4 = V_1;
 		NullCheck(L_4);
 		float L_5;
@@ -8408,6 +8430,7 @@ IL_0017:
 IL_0038:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:701>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_7 = V_1;
 		NullCheck(L_7);
 		bool L_8;
@@ -8431,6 +8454,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:702>
 		NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* L_12 = V_1;
 		NullCheck(L_12);
 		NetworkBaseInteractable_ResetObjectToSessionOwnerRpc_m201EED028F7AFE999EAB55F1507DCBBE5399B539(L_12, NULL);
@@ -8438,10 +8462,11 @@ IL_0038:
 
 IL_005a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:703>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118282
+// Method Definition Index: 118284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRelinquishOwnershipToHostU3Ed__92_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mAAE05BBC68C97DBB0333143936030F2F93DF6CEE (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8449,7 +8474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRelinquishOwnershipToHostU3
 		return L_0;
 	}
 }
-// Method Definition Index: 118283
+// Method Definition Index: 118285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRelinquishOwnershipToHostU3Ed__92_System_Collections_IEnumerator_Reset_m97D3D0F9FCAABD74520A9B8D6B02C51AAEED5E59 (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8458,7 +8483,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRelinquishOwnershipToHostU3Ed__92_Sys
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CRelinquishOwnershipToHostU3Ed__92_System_Collections_IEnumerator_Reset_m97D3D0F9FCAABD74520A9B8D6B02C51AAEED5E59_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118284
+// Method Definition Index: 118286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRelinquishOwnershipToHostU3Ed__92_System_Collections_IEnumerator_get_Current_m0481A58A36E3D8E9FBB470212EEB475B888E114E (U3CRelinquishOwnershipToHostU3Ed__92_t8B6DF0F31EDB7D19F718F199F9142F5FAEE5D12F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8474,10 +8499,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRelinquishOwnershipToHostU3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118285
+// Method Definition Index: 118287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkPhysicsInteractable_get_lockedOnSpawn_mB1C54DD7C6733CD75AC759592D0043E29570A6B1 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:41>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = __this->___m_LockedOnSpawn;
 		NullCheck(L_0);
 		bool L_1;
@@ -8485,7 +8511,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkPhysicsInteractable_get_lockedOnS
 		return L_1;
 	}
 }
-// Method Definition Index: 118286
+// Method Definition Index: 118288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_Awake_mD671FDDB2F4F093F363E54DED24609EF799F6914 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8499,7 +8525,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_Awake_mD671FD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:77>
 		NetworkBaseInteractable_Awake_m349C798DC299DFCDE3C8DFDF61CD33A871A50814(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:80>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C** L_0 = (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C**)(&__this->___m_Rigidbody);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6(__this, L_0, Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6_RuntimeMethod_var);
@@ -8520,33 +8548,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_Awake_mD671FD
 
 IL_0022:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:82>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral954C46EDD9F49EB8FD43E4ED60AAC61FE7D234E0, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:83>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:84>
 		return;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:86>
 		int32_t L_4 = __this->___m_FramesToCalculate;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_5 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)L_4);
 		__this->___m_CurrentCalculatedVelocity = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentCalculatedVelocity), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:87>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_6 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_6);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_6, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:88>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_7;
 		L_7 = Component_GetComponentInChildren_TisCollider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_m7273BACA077B9D6ECC07FBCB199D9748433411B2(__this, Component_GetComponentInChildren_TisCollider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76_m7273BACA077B9D6ECC07FBCB199D9748433411B2_RuntimeMethod_var);
 		__this->___m_Collider = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Collider), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 118287
+// Method Definition Index: 118289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_Update_m356C450F367841C682EFA4CFC5019B0FFD70BB51 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:93>
 		bool L_0 = __this->___m_PauseVelocityCalcuations;
 		if (!L_0)
 		{
@@ -8554,11 +8590,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_Update_m356C4
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:93>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:94>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
 		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_1);
@@ -8572,42 +8610,50 @@ IL_0009:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_4, L_5, NULL);
 		V_0 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:95>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_7 = __this->___m_CurrentCalculatedVelocity;
 		int32_t L_8 = __this->___m_CurrentFrame;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
 		NullCheck(L_7);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_9);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:96>
 		int32_t L_10 = __this->___m_CurrentFrame;
 		int32_t L_11 = __this->___m_FramesToCalculate;
 		__this->___m_CurrentFrame = ((int32_t)(((int32_t)il2cpp_codegen_add(L_10, 1))%L_11));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:97>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
 		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_12);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
 		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
 		__this->___m_PrevPos = L_13;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:99>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
 		L_14 = NetworkPhysicsInteractable_GetWorldVelocity_mBAB49405E36CF03600238D7FBF4D0791429DA66B(__this, NULL);
 		__this->___m_AverageVelocity = L_14;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:100>
 		return;
 	}
 }
-// Method Definition Index: 118288
+// Method Definition Index: 118290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NetworkPhysicsInteractable_GetWorldVelocity_mBAB49405E36CF03600238D7FBF4D0791429DA66B (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:104>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:105>
 		V_1 = 0;
 		goto IL_0021;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:107>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2 = __this->___m_CurrentCalculatedVelocity;
 		int32_t L_3 = V_1;
@@ -8617,12 +8663,14 @@ IL_000a:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_5, NULL);
 		V_0 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:105>
 		int32_t L_7 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:105>
 		int32_t L_8 = V_1;
 		int32_t L_9 = __this->___m_FramesToCalculate;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -8631,6 +8679,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:109>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
 		int32_t L_11 = __this->___m_FramesToCalculate;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
@@ -8638,7 +8687,7 @@ IL_0021:
 		return L_12;
 	}
 }
-// Method Definition Index: 118289
+// Method Definition Index: 118291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkSpawn_m10E6F52C9F9A778E152D7F39180BBC3D1E5700B7 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8654,7 +8703,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkSpaw
 	int32_t G_B5_0 = 0;
 	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:115>
 		NetworkBaseInteractable_OnNetworkSpawn_mB928C9490ADDD6E295AF3E2B0D62CA043216BB68(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:117>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = __this->___m_ResettingObject;
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_1 = L_0;
 		NullCheck(L_1);
@@ -8666,6 +8717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkSpaw
 		NullCheck(L_1);
 		L_1->___OnValueChanged = ((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___OnValueChanged), (void*)((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:118>
 		bool L_5;
 		L_5 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_5)
@@ -8674,6 +8726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkSpaw
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:120>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_6 = __this->___m_LockedOnSpawn;
 		bool L_7 = __this->___spawnLocked;
 		NullCheck(L_6);
@@ -8682,6 +8735,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkSpaw
 
 IL_0046:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:123>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_8 = __this->___m_Rigidbody;
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_9 = __this->___m_LockedOnSpawn;
 		NullCheck(L_9);
@@ -8710,6 +8764,7 @@ IL_005e:
 	{
 		NullCheck(G_B5_1);
 		Rigidbody_set_constraints_mE81BF0DAEB980E320538231E092CA4663885A9A3(G_B5_1, G_B5_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:125>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_11 = __this->___m_LockedOnSpawn;
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_12 = L_11;
 		NullCheck(L_12);
@@ -8721,15 +8776,17 @@ IL_005e:
 		NullCheck(L_12);
 		L_12->___OnValueChanged = ((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_15, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_12->___OnValueChanged), (void*)((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_15, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:126>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_16 = __this->___m_ClientNetworkTransform;
 		bool L_17;
 		L_17 = NetworkBaseInteractable_get_syncSelect_m6B07B0FEF908E984906A7C56091CE48417479A8B_inline(__this, NULL);
 		NullCheck(L_16);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_16, L_17, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:127>
 		return;
 	}
 }
-// Method Definition Index: 118290
+// Method Definition Index: 118292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkDespawn_m6FE692378FF8DDCFC8FFC317871FBD0BFC606619 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8740,7 +8797,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkDesp
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:132>
 		NetworkBaseInteractable_OnNetworkDespawn_mE9BE66E6D6D4C29E57C3704DE18D473DA85766EC(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:133>
 		bool L_0 = ((NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865*)__this)->___m_ResetObjectOnDisconnect;
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_1 = __this->___m_Rigidbody;
 		NullCheck(L_1);
@@ -8752,11 +8811,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnNetworkDesp
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:135>
 		NetworkPhysicsInteractable_ResetObjectPhysics_m0982D1AA92E6C2F32BED05FA59827125AA765A1A(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:138>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_3 = __this->___m_LockedOnSpawn;
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_4 = L_3;
 		NullCheck(L_4);
@@ -8768,16 +8829,19 @@ IL_0023:
 		NullCheck(L_4);
 		L_4->___OnValueChanged = ((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_7, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___OnValueChanged), (void*)((OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2*)Castclass((RuntimeObject*)L_7, OnValueChangedDelegate_t3691247C0F8BFFB756A365D8665008471A1826B2_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:139>
 		return;
 	}
 }
-// Method Definition Index: 118291
+// Method Definition Index: 118293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnIsInteractingChanged_m41ADEA3D17538B948F5BFB8E7D836563EC10BCA0 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, bool ___0_oldValue, bool ___1_newValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:144>
 		bool L_0 = ___0_oldValue;
 		bool L_1 = ___1_newValue;
 		NetworkBaseInteractable_OnIsInteractingChanged_mDD1DCCDB3848BFBE721F7EFCFD37ACF314CF2197(__this, L_0, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:145>
 		bool L_2;
 		L_2 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		bool L_3 = ___1_newValue;
@@ -8797,6 +8861,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnIsInteracti
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:147>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_6 = __this->___m_LockedOnSpawn;
 		NullCheck(L_6);
 		VirtualActionInvoker1< bool >::Invoke(19, L_6, (bool)0);
@@ -8804,6 +8869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnIsInteracti
 
 IL_002b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:150>
 		bool L_7 = ___1_newValue;
 		if (L_7)
 		{
@@ -8811,9 +8877,11 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:152>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_8 = __this->___m_Collider;
 		NullCheck(L_8);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_8, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:153>
 		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_9 = __this->___m_Collider;
 		NullCheck(L_9);
 		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_9, (bool)1, NULL);
@@ -8821,13 +8889,15 @@ IL_002b:
 
 IL_0046:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:155>
 		return;
 	}
 }
-// Method Definition Index: 118292
+// Method Definition Index: 118294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnLockedChanged_mBD1A926A65F89B4DA2ED86277ABF92027B721E7C (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, bool ___0_oldValue, bool ___1_newValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:159>
 		bool L_0 = ___1_newValue;
 		if (!L_0)
 		{
@@ -8835,6 +8905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnLockedChang
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:161>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_1 = __this->___m_Rigidbody;
 		NullCheck(L_1);
 		Rigidbody_set_constraints_mE81BF0DAEB980E320538231E092CA4663885A9A3(L_1, ((int32_t)126), NULL);
@@ -8843,13 +8914,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnLockedChang
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:165>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_2 = __this->___m_Rigidbody;
 		NullCheck(L_2);
 		Rigidbody_set_constraints_mE81BF0DAEB980E320538231E092CA4663885A9A3(L_2, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 118293
+// Method Definition Index: 118295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnObjectPhysicsReset_m2D7515C74F2DA7E6FCD4DE7941847F40E0A6D15D (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, bool ___0_oldValue, bool ___1_currentValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8859,6 +8932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnObjectPhysi
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:174>
 		bool L_0 = ___1_currentValue;
 		if (!L_0)
 		{
@@ -8866,30 +8940,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnObjectPhysi
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:176>
 		int32_t L_1 = __this->___m_FramesToCalculate;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		__this->___m_CurrentCalculatedVelocity = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentCalculatedVelocity), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:177>
 		__this->___m_PauseVelocityCalcuations = (bool)1;
 		return;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:181>
 		__this->___m_PauseVelocityCalcuations = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:183>
 		return;
 	}
 }
-// Method Definition Index: 118294
+// Method Definition Index: 118296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_ResetObject_m1A7C5DC68102CB72DF0AE426A56E611B46309007 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:188>
 		NetworkBaseInteractable_ResetObject_m42E5C9E15357EAD24B907FFBCCEB76C37EFD3E59(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:189>
 		NetworkPhysicsInteractable_ResetObjectPhysics_m0982D1AA92E6C2F32BED05FA59827125AA765A1A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:190>
 		return;
 	}
 }
-// Method Definition Index: 118295
+// Method Definition Index: 118297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_ResetObjectPhysics_m0982D1AA92E6C2F32BED05FA59827125AA765A1A (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8902,20 +8983,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_ResetObjectPh
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:197>
 		int32_t L_0 = __this->___m_FramesToCalculate;
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_1 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)L_0);
 		__this->___m_CurrentCalculatedVelocity = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentCalculatedVelocity), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:200>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_2 = __this->___m_Rigidbody;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = Rigidbody_get_interpolation_mE508FC846FB031C118464637507C004408A32696(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:201>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_4 = __this->___m_Rigidbody;
 		NullCheck(L_4);
 		bool L_5;
 		L_5 = Rigidbody_get_isKinematic_mC20906CA5A89983DE06EAC6E3AFC5BC012F90CA1(L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:202>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_6 = __this->___m_Rigidbody;
 		NullCheck(L_6);
 		bool L_7;
@@ -8926,11 +9011,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_ResetObjectPh
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:204>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_8 = __this->___m_Rigidbody;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
 		L_9 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		NullCheck(L_8);
 		Rigidbody_set_linearVelocity_m29AE03D5FC079EAD4202FCF72E2AEBDC19363985(L_8, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:205>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_10 = __this->___m_Rigidbody;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
 		L_11 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
@@ -8940,12 +9027,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_ResetObjectPh
 
 IL_0056:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:207>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_12 = __this->___m_Rigidbody;
 		NullCheck(L_12);
 		Rigidbody_set_interpolation_mC7D39114A7AC6ED0AB2B40FECA4E2ED3C1D7603C(L_12, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:208>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_13 = __this->___m_Rigidbody;
 		NullCheck(L_13);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_13, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:210>
 		bool L_14;
 		L_14 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_14)
@@ -8971,6 +9061,7 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:211>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_19 = __this->___m_ResettingObject;
 		NullCheck(L_19);
 		VirtualActionInvoker1< bool >::Invoke(19, L_19, (bool)1);
@@ -8978,16 +9069,18 @@ IL_0056:
 
 IL_009d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:214>
 		bool L_20 = V_1;
 		int32_t L_21 = V_0;
 		RuntimeObject* L_22;
 		L_22 = NetworkPhysicsInteractable_ResetPhysicsRoutine_m690188CA7D90E78B945B464B7F635DABA319FC3B(__this, L_20, L_21, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_23;
 		L_23 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_22, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:215>
 		return;
 	}
 }
-// Method Definition Index: 118296
+// Method Definition Index: 118298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkPhysicsInteractable_ResetPhysicsRoutine_m690188CA7D90E78B945B464B7F635DABA319FC3B (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, bool ___0_wasKinematic, int32_t ___1_interpolation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9014,7 +9107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkPhysicsInteractable_Res
 		return L_4;
 	}
 }
-// Method Definition Index: 118297
+// Method Definition Index: 118299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectEnteredLocal_mD79E1AA4DF8781BD03EEBFB874D50065F2A35B35 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9026,8 +9119,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectEnter
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:230>
 		BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* L_0 = ___0_args;
 		NetworkBaseInteractable_OnSelectEnteredLocal_mD5B461E5FE4D731EB09D3DFB7F9D58AF16749C38(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:233>
 		bool L_1 = ((NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865*)__this)->___m_IgnoreSocketSelectedCallback;
 		if (!L_1)
 		{
@@ -9054,11 +9149,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectEnter
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:233>
 		return;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:236>
 		bool L_7;
 		L_7 = VirtualFuncInvoker0< bool >::Invoke(48, __this);
 		bool L_8;
@@ -9069,9 +9166,11 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:238>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_9 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_9);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_9, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:239>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_10 = __this->___m_LockedOnSpawn;
 		NullCheck(L_10);
 		bool L_11;
@@ -9082,6 +9181,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:240>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_12 = __this->___m_Rigidbody;
 		NullCheck(L_12);
 		Rigidbody_set_constraints_mE81BF0DAEB980E320538231E092CA4663885A9A3(L_12, 0, NULL);
@@ -9089,10 +9189,11 @@ IL_0028:
 
 IL_005f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:242>
 		return;
 	}
 }
-// Method Definition Index: 118298
+// Method Definition Index: 118300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectExitedLocal_m56CB6C36A177E4881FA45B772047DA90C50E8554 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9106,8 +9207,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectExite
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:247>
 		BaseInteractionEventArgs_t8B38B6C63C6C9EA4BD179EF5FD40106872B82D7E* L_0 = ___0_args;
 		NetworkBaseInteractable_OnSelectExitedLocal_mDCD752C23FA4FA6ADD0F6999C0DF4511AB2F8ACF(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:249>
 		bool L_1 = ((NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865*)__this)->___m_IgnoreSocketSelectedCallback;
 		if (!L_1)
 		{
@@ -9134,11 +9237,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnSelectExite
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:249>
 		return;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:252>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_7 = ((NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865*)__this)->___m_BaseInteractable;
 		NullCheck(L_7);
 		bool L_8;
@@ -9149,11 +9254,13 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:252>
 		return;
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:254>
 		bool L_9;
 		L_9 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (L_9)
@@ -9162,6 +9269,7 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:257>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_10 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_10);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_10, (bool)1, NULL);
@@ -9169,6 +9277,7 @@ IL_0036:
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:260>
 		bool L_11;
 		L_11 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_11)
@@ -9177,6 +9286,7 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:263>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_12;
 		L_12 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(__this, NULL);
 		NullCheck(L_12);
@@ -9194,6 +9304,7 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:265>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_17;
 		L_17 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(__this, NULL);
 		NullCheck(((XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B*)CastclassClass((RuntimeObject*)L_17, XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_il2cpp_TypeInfo_var)));
@@ -9218,6 +9329,7 @@ IL_004a:
 
 IL_0092:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:267>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_21 = __this->___m_Rigidbody;
 		NullCheck(L_21);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_21, (bool)0, NULL);
@@ -9225,14 +9337,17 @@ IL_0092:
 
 IL_009e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:271>
 		return;
 	}
 }
-// Method Definition Index: 118299
+// Method Definition Index: 118301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnGainedOwnership_mEFC510450E8DDD4773EB18EE4DAD4186F08D408E (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:278>
 		NetworkBaseInteractable_OnGainedOwnership_m3CC43E70D786820964D666C04D146674F972A32A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:279>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -9241,10 +9356,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnGainedOwner
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:281>
 		__this->___m_RequestingOwnership = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:282>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_1 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_1);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_1, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:283>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_2 = ((NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865*)__this)->___m_IsInteracting;
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_3;
 		L_3 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(__this, NULL);
@@ -9253,6 +9371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnGainedOwner
 		L_4 = XRBaseInteractable_get_isSelected_mCD9FBF9693629EBAE7BB0556377A45420C4E4DC1_inline(L_3, NULL);
 		NullCheck(L_2);
 		VirtualActionInvoker1< bool >::Invoke(19, L_2, L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:284>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_5;
 		L_5 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(__this, NULL);
 		NullCheck(L_5);
@@ -9268,6 +9387,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnGainedOwner
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:286>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_9 = __this->___m_Rigidbody;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = __this->___m_AverageVelocity;
 		NullCheck(L_9);
@@ -9276,14 +9396,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnGainedOwner
 
 IL_0067:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:289>
 		return;
 	}
 }
-// Method Definition Index: 118300
+// Method Definition Index: 118302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnLostOwnership_m9EFEEBE0EFCF86655DE2B95B2FAE9B78DE4A2081 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:296>
 		NetworkBaseInteractable_OnLostOwnership_mAF3BA323A12BDFE34FFF184FA35D014DF64FEC04(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:297>
 		RuntimeObject* L_0 = __this->___checkOwnershipRoutine;
 		if (!L_0)
 		{
@@ -9291,20 +9414,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnLostOwnersh
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:297>
 		RuntimeObject* L_1 = __this->___checkOwnershipRoutine;
 		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_1, NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:298>
 		__this->___m_RequestingOwnership = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:299>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_2 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_2);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_2, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:300>
 		return;
 	}
 }
-// Method Definition Index: 118301
+// Method Definition Index: 118303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnCollisionEnter_m4F0009392A3456168BA3D62DCDD197EE1973BF46 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0* ___0_collision, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9316,6 +9443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnCollisionEn
 	}
 	NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:305>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -9333,11 +9461,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_OnCollisionEn
 
 IL_0010:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:305>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:306>
 		Collision_tBCC6AEBD9A63E6DA2E50660DAC03CDCB1FF7A9B0* L_2 = ___0_collision;
 		NullCheck(L_2);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
@@ -9346,6 +9476,7 @@ IL_0011:
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_4;
 		L_4 = Component_GetComponentInParent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_m68E102AD1F9EE57A87AAC9C75CD17E14379DDC25(L_3, Component_GetComponentInParent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_m68E102AD1F9EE57A87AAC9C75CD17E14379DDC25_RuntimeMethod_var);
 		V_0 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:307>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_5 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -9377,6 +9508,7 @@ IL_0011:
 
 IL_003c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:309>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_11 = V_0;
 		NullCheck(L_11);
 		NetworkPhysicsInteractable_RequestOwnership_m4789364B81F3D3796B4AB05AA62BC5882883C5A8(L_11, NULL);
@@ -9384,15 +9516,17 @@ IL_003c:
 
 IL_0042:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:311>
 		return;
 	}
 }
-// Method Definition Index: 118302
+// Method Definition Index: 118304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkPhysicsInteractable_IsMovingFaster_m9A8332E988EAA82A9477FFBD82E7D86C98B1114F (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___0_otherBody, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:321>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_0 = __this->___m_Rigidbody;
 		NullCheck(L_0);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
@@ -9429,10 +9563,11 @@ IL_003f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118303
+// Method Definition Index: 118305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkPhysicsInteractable_OwnershipTransferBlocked_m1AB33C7F8881AD9D94EE1EE9979A151F56DF3CC2 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:330>
 		bool L_0;
 		L_0 = NetworkBaseInteractable_get_isInteracting_m72F631EF988EC8DBB1770B97C075FE66B2A448AA(__this, NULL);
 		if (L_0)
@@ -9507,7 +9642,7 @@ IL_0053:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 118304
+// Method Definition Index: 118306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_RequestOwnership_m4789364B81F3D3796B4AB05AA62BC5882883C5A8 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9518,6 +9653,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_RequestOwners
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:341>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (L_0)
@@ -9536,15 +9672,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable_RequestOwners
 
 IL_0010:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:341>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:343>
 		__this->___m_RequestingOwnership = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:344>
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_2 = __this->___m_ClientNetworkTransform;
 		NullCheck(L_2);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_2, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:345>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_3 = __this->___m_Rigidbody;
 		NullCheck(L_3);
 		bool L_4;
@@ -9555,6 +9695,7 @@ IL_0011:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:347>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_5 = __this->___m_Rigidbody;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = __this->___m_AverageVelocity;
 		NullCheck(L_5);
@@ -9563,6 +9704,7 @@ IL_0011:
 
 IL_0042:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:349>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_7;
 		L_7 = NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline(__this, NULL);
 		NullCheck(((XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B*)CastclassClass((RuntimeObject*)L_7, XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_il2cpp_TypeInfo_var)));
@@ -9574,6 +9716,7 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:351>
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_9 = __this->___m_Rigidbody;
 		NullCheck(L_9);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_9, (bool)0, NULL);
@@ -9581,7 +9724,9 @@ IL_0042:
 
 IL_0061:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:354>
 		NetworkBaseInteractable_RelinquishOwnershipAfterTime_mB9A2B78B2C38816902BFED4A5E21C5B9C4DEFB92(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:355>
 		NetworkObject_t8D6F76C7440A9E6176FC7F9268E5720C346A7366* L_10;
 		L_10 = NetworkBehaviour_get_NetworkObject_m5B4FBD71361ED0640492D6AAB454C393E8394224(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
@@ -9592,6 +9737,7 @@ IL_0061:
 		L_12 = NetworkManager_get_LocalClientId_m1B93454E7949ACBF20043DCDD884F63E119E6577(L_11, NULL);
 		NullCheck(L_10);
 		NetworkObject_ChangeOwnership_m717F81AF1F2E155C6884C7FEAD293C22501B52AB(L_10, L_12, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:356>
 		RuntimeObject* L_13 = __this->___checkOwnershipRoutine;
 		if (!L_13)
 		{
@@ -9599,23 +9745,27 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:356>
 		RuntimeObject* L_14 = __this->___checkOwnershipRoutine;
 		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_14, NULL);
 	}
 
 IL_0090:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:357>
 		RuntimeObject* L_15;
 		L_15 = NetworkPhysicsInteractable_CheckOwnershipRoutine_m89030BEB4101A79EAAD1FC4D356F81D0F6D94B1D(__this, NULL);
 		__this->___checkOwnershipRoutine = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___checkOwnershipRoutine), (void*)L_15);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:358>
 		RuntimeObject* L_16 = __this->___checkOwnershipRoutine;
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_17;
 		L_17 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_16, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:359>
 		return;
 	}
 }
-// Method Definition Index: 118305
+// Method Definition Index: 118307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkPhysicsInteractable_CheckOwnershipRoutine_m89030BEB4101A79EAAD1FC4D356F81D0F6D94B1D (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9634,7 +9784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkPhysicsInteractable_Che
 		return L_1;
 	}
 }
-// Method Definition Index: 118306
+// Method Definition Index: 118308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable__ctor_mA010C76AFFE87D7C69D57F1B2A3B9A48EEDCFA67 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9645,23 +9795,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable__ctor_mA010C7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:21>
 		__this->___m_AllowCollisionOwnershipExchange = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:27>
 		__this->___m_MinExchangeVelocityMagitude = (0.0250000004f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:36>
 		__this->___spawnLocked = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:42>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = (NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4*)il2cpp_codegen_object_new(NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D(L_0, (bool)1, 0, 1, NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D_RuntimeMethod_var);
 		__this->___m_LockedOnSpawn = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LockedOnSpawn), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:60>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_1 = (NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4*)il2cpp_codegen_object_new(NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D(L_1, (bool)0, 0, 1, NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D_RuntimeMethod_var);
 		__this->___m_ResettingObject = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ResettingObject), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:70>
 		__this->___m_FramesToCalculate = 3;
 		NetworkBaseInteractable__ctor_m1F3FE43D4AF8FAD9FE26DA43B94AFA5012C15E08(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 118307
+// Method Definition Index: 118309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable___initializeVariables_m8DD7FD68E211B68FEE9446A2495E9901D67358F8 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9728,7 +9884,7 @@ IL_006a:
 		return;
 	}
 }
-// Method Definition Index: 118308
+// Method Definition Index: 118310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable___initializeRpcs_m151FE5645C703D01852585672852966985EAE578 (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9736,7 +9892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkPhysicsInteractable___initializeR
 		return;
 	}
 }
-// Method Definition Index: 118309
+// Method Definition Index: 118311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkPhysicsInteractable___getTypeName_mCC375D52CE9CD29E2504B6DD3DBC4FA324C2EC1A (NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9757,7 +9913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkPhysicsInteractable___getTyp
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118310
+// Method Definition Index: 118312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckOwnershipRoutineU3Ed__37__ctor_mC9BFD3D07104D2352218BB5AAE4CE7EF12CDF09C (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -9767,14 +9923,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckOwnershipRoutineU3Ed__37__ctor_m
 		return;
 	}
 }
-// Method Definition Index: 118311
+// Method Definition Index: 118313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckOwnershipRoutineU3Ed__37_System_IDisposable_Dispose_mEAF527F0EFC0541EAED526B77A47F8F7ECC11938 (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118312
+// Method Definition Index: 118314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckOwnershipRoutineU3Ed__37_MoveNext_mAF0A70AD7CEF9B259246929B3BC30E969980798B (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9813,6 +9969,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckOwnershipRoutineU3Ed__37_MoveNex
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:368>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_4;
 		L_4 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -9824,6 +9981,7 @@ IL_0017:
 		uint64_t L_7;
 		L_7 = VirtualFuncInvoker1< uint64_t, uint64_t >::Invoke(12, L_6, ((int64_t)0));
 		V_2 = ((float)((double)(uint64_t)((int64_t)il2cpp_codegen_multiply((int64_t)L_7, ((int64_t)2)))));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:370>
 		float L_8 = V_2;
 		if ((((float)L_8) < ((float)(0.0250000004f))))
 		{
@@ -9840,11 +9998,13 @@ IL_0017:
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:372>
 		V_2 = (1.0f);
 	}
 
 IL_0050:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:375>
 		float L_10 = V_2;
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_11 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_11, L_10, NULL);
@@ -9857,6 +10017,7 @@ IL_0050:
 IL_0065:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:376>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_12 = V_1;
 		NullCheck(L_12);
 		bool L_13;
@@ -9867,6 +10028,7 @@ IL_0065:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:378>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_14 = V_1;
 		NullCheck(L_14);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15;
@@ -9881,18 +10043,21 @@ IL_0065:
 
 IL_008f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:380>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_18 = V_1;
 		NullCheck(L_18);
 		L_18->___m_RequestingOwnership = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:381>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_19 = V_1;
 		NullCheck(L_19);
 		ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* L_20 = L_19->___m_ClientNetworkTransform;
 		NullCheck(L_20);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_20, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:382>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118313
+// Method Definition Index: 118315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckOwnershipRoutineU3Ed__37_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mB574F4592EF92AEB03F1D393BB4D297176903185 (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9900,7 +10065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckOwnershipRoutineU3Ed__
 		return L_0;
 	}
 }
-// Method Definition Index: 118314
+// Method Definition Index: 118316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckOwnershipRoutineU3Ed__37_System_Collections_IEnumerator_Reset_m8A9E4633E3F0BF9FC1F02B36F6E197841D072C96 (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9909,7 +10074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckOwnershipRoutineU3Ed__37_System_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CCheckOwnershipRoutineU3Ed__37_System_Collections_IEnumerator_Reset_m8A9E4633E3F0BF9FC1F02B36F6E197841D072C96_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118315
+// Method Definition Index: 118317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckOwnershipRoutineU3Ed__37_System_Collections_IEnumerator_get_Current_mD8FE33D038AFAB5BFBE0441D19BC293217320F15 (U3CCheckOwnershipRoutineU3Ed__37_t3C2BC1AD94120027C6A31C7E33E37C2A780E92C5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9925,7 +10090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckOwnershipRoutineU3Ed__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118316
+// Method Definition Index: 118318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetPhysicsRoutineU3Ed__28__ctor_mB8BFEB132F98ABD2A7B5A632354D06D8F43A20FE (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -9935,14 +10100,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetPhysicsRoutineU3Ed__28__ctor_mB8
 		return;
 	}
 }
-// Method Definition Index: 118317
+// Method Definition Index: 118319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetPhysicsRoutineU3Ed__28_System_IDisposable_Dispose_m22194DBE2D10D8B7C78FF88CB23ED42282F4947C (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118318
+// Method Definition Index: 118320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetPhysicsRoutineU3Ed__28_MoveNext_m25D77C968415F80AB99F60B9320893820A80D839 (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9979,6 +10144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetPhysicsRoutineU3Ed__28_MoveNext_
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:220>
 		WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7* L_4 = (WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7*)il2cpp_codegen_object_new(WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7_il2cpp_TypeInfo_var);
 		WaitForFixedUpdate__ctor_m28D22FD61960FCD538753493FAC080DA5EC7A9E7(L_4, NULL);
 		__this->___U3CU3E2__current = L_4;
@@ -9990,18 +10156,21 @@ IL_0017:
 IL_0032:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:221>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_5 = V_1;
 		NullCheck(L_5);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_6 = L_5->___m_Rigidbody;
 		int32_t L_7 = __this->___interpolation;
 		NullCheck(L_6);
 		Rigidbody_set_interpolation_mC7D39114A7AC6ED0AB2B40FECA4E2ED3C1D7603C(L_6, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:222>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_8 = V_1;
 		NullCheck(L_8);
 		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_9 = L_8->___m_Rigidbody;
 		bool L_10 = __this->___wasKinematic;
 		NullCheck(L_9);
 		Rigidbody_set_isKinematic_m6C3FD3EA358DADA3B191F2449CF1C4F8B22695ED(L_9, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:223>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_11 = V_1;
 		NullCheck(L_11);
 		bool L_12;
@@ -10031,6 +10200,7 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:224>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_18 = V_1;
 		NullCheck(L_18);
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_19 = L_18->___m_ResettingObject;
@@ -10040,10 +10210,11 @@ IL_0032:
 
 IL_008a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkPhysicsInteractable.cs:225>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118319
+// Method Definition Index: 118321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetPhysicsRoutineU3Ed__28_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m30685432A4ECC77D34D39A6D3C28D9B5816C0D19 (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10051,7 +10222,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetPhysicsRoutineU3Ed__28
 		return L_0;
 	}
 }
-// Method Definition Index: 118320
+// Method Definition Index: 118322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetPhysicsRoutineU3Ed__28_System_Collections_IEnumerator_Reset_m466AEB7CCC118E9C2470F328C1FEC9FA41AB7B89 (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10060,7 +10231,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetPhysicsRoutineU3Ed__28_System_Co
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetPhysicsRoutineU3Ed__28_System_Collections_IEnumerator_Reset_m466AEB7CCC118E9C2470F328C1FEC9FA41AB7B89_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118321
+// Method Definition Index: 118323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetPhysicsRoutineU3Ed__28_System_Collections_IEnumerator_get_Current_mD4F4DD334DA4F39436D2D7E505E66533868D17F9 (U3CResetPhysicsRoutineU3Ed__28_t9318C5D861FE181848C432A348AE5EF16C0DC898* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10076,7 +10247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetPhysicsRoutineU3Ed__28
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118322
+// Method Definition Index: 118324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_Awake_m68D22BD67B9480A38EAC36C602D8CF79AB7D5FE5 (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10087,6 +10258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_Awake_m68D22BD67
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:29>
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE** L_0 = (XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE**)(&__this->___m_SocketInteractor);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisXRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE_mB315C0E31F2CF7EE71569B2DA1ABD4A4ACCAC07D(__this, L_0, Component_TryGetComponent_TisXRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE_mB315C0E31F2CF7EE71569B2DA1ABD4A4ACCAC07D_RuntimeMethod_var);
@@ -10096,21 +10268,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_Awake_m68D22BD67
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:31>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralC9AAEA51C19734837A6912877A3F0E861777227F, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:32>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:33>
 		return;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 118323
+// Method Definition Index: 118325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_OnNetworkSpawn_mDA13810B1EA8EAE95EFC574D8F42C881F8BBB4FC (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:39>
 		NetworkBehaviour_OnNetworkSpawn_mBFEBC954734CA528CDDEF67B75F3680BBBDED176(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:40>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___m_DisableRoutine;
 		if (!L_0)
 		{
@@ -10118,22 +10296,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_OnNetworkSpawn_m
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:40>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___m_DisableRoutine;
 		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:41>
 		RuntimeObject* L_2;
 		L_2 = NetworkSocketInteractor_DisableForTime_mB20BBBD1C6FC0FE5BE9DAA30215144B98DC7CB4D(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3;
 		L_3 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_2, NULL);
 		__this->___m_DisableRoutine = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisableRoutine), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 118324
+// Method Definition Index: 118326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_OnNetworkDespawn_mD9CD4252750F93B4CD18B87C1E1365426099D22D (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10147,7 +10328,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_OnNetworkDespawn
 	XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* V_0 = NULL;
 	NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* V_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:46>
 		NetworkBehaviour_OnNetworkDespawn_m22326FF84F9398C456A1B972286203A8BBCC4C2D(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:48>
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* L_0 = __this->___m_SocketInteractor;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10158,18 +10341,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor_OnNetworkDespawn
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:49>
 		return;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:51>
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* L_2 = __this->___m_SocketInteractor;
 		RuntimeObject* L_3;
 		L_3 = XRSelectInteractorExtensions_GetOldestInteractableSelected_m9A14CF2119C66FC648E485D8DF87E5CD54DD5010(L_2, NULL);
 		V_0 = ((XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B*)IsInstClass((RuntimeObject*)L_3, XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B_il2cpp_TypeInfo_var));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:52>
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* L_4 = __this->___m_SocketInteractor;
 		NullCheck(L_4);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_4, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:54>
 		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_5 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -10180,16 +10367,19 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:55>
 		return;
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:57>
 		XRGrabInteractable_tAE7E2F24377399C9B5159179E4B43EA6AA55531B* L_7 = V_0;
 		NullCheck(L_7);
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_8;
 		L_8 = Component_GetComponent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_mD38AA0475672049687F2C29A6EE0FB66037E39CF(L_7, Component_GetComponent_TisNetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E_mD38AA0475672049687F2C29A6EE0FB66037E39CF_RuntimeMethod_var);
 		V_1 = L_8;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:58>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_9 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_10;
@@ -10200,21 +10390,25 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:59>
 		return;
 	}
 
 IL_004d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:61>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_11 = V_1;
 		NullCheck(L_11);
 		VirtualActionInvoker0::Invoke(32, L_11);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:62>
 		NetworkPhysicsInteractable_t86B53D08F0B907C983741BE2FA1D53691AD43D4E* L_12 = V_1;
 		NullCheck(L_12);
 		NetworkPhysicsInteractable_ResetObjectPhysics_m0982D1AA92E6C2F32BED05FA59827125AA765A1A(L_12, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 118325
+// Method Definition Index: 118327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkSocketInteractor_DisableForTime_mB20BBBD1C6FC0FE5BE9DAA30215144B98DC7CB4D (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10233,7 +10427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkSocketInteractor_Disabl
 		return L_1;
 	}
 }
-// Method Definition Index: 118326
+// Method Definition Index: 118328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor__ctor_m3B7E68DDB241C9562466312FE8BCDC2AD82F4CEA (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10248,7 +10442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor__ctor_m3B7E68DDB
 		return;
 	}
 }
-// Method Definition Index: 118327
+// Method Definition Index: 118329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor___initializeVariables_mA28A57B832F118759BE3BD4EA779497F754C71E1 (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -10257,7 +10451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor___initializeVari
 		return;
 	}
 }
-// Method Definition Index: 118328
+// Method Definition Index: 118330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor___initializeRpcs_m7112333938642F0FAC4D452CE88D290F56C48416 (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10265,7 +10459,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSocketInteractor___initializeRpcs
 		return;
 	}
 }
-// Method Definition Index: 118329
+// Method Definition Index: 118331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkSocketInteractor___getTypeName_mE0BDD528C29CA984C5F20C6782AFE6492BEC333C (NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10286,7 +10480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkSocketInteractor___getTypeNa
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118330
+// Method Definition Index: 118332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisableForTimeU3Ed__5__ctor_mD34D30776D134E4A9AE18D82F8AF571EEA44A311 (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -10296,14 +10490,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisableForTimeU3Ed__5__ctor_mD34D3077
 		return;
 	}
 }
-// Method Definition Index: 118331
+// Method Definition Index: 118333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisableForTimeU3Ed__5_System_IDisposable_Dispose_m460B115092832F76B34CD6E6E5264DC356A3C7F9 (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118332
+// Method Definition Index: 118334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDisableForTimeU3Ed__5_MoveNext_mB7CC112351E676C00A22CC6CAF4DC48A7DCD53A8 (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10339,11 +10533,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDisableForTimeU3Ed__5_MoveNext_mB7CC1
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:71>
 		NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* L_4 = V_1;
 		NullCheck(L_4);
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* L_5 = L_4->___m_SocketInteractor;
 		NullCheck(L_5);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_5, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:72>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_6 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_6, (0.5f), NULL);
 		__this->___U3CU3E2__current = L_6;
@@ -10355,15 +10551,17 @@ IL_0017:
 IL_0043:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:73>
 		NetworkSocketInteractor_t5694D8748EB167E9DB85A2E0599EAF6F34DE430A* L_7 = V_1;
 		NullCheck(L_7);
 		XRSocketInteractor_tD9A9BBE8C2E7A2FF635641E857D93383388BCEDE* L_8 = L_7->___m_SocketInteractor;
 		NullCheck(L_8);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_8, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkSocketInteractor.cs:74>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118333
+// Method Definition Index: 118335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDisableForTimeU3Ed__5_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mDAD99A3B33DC2D9484675F74B68D59AB3BC16284 (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10371,7 +10569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDisableForTimeU3Ed__5_Syste
 		return L_0;
 	}
 }
-// Method Definition Index: 118334
+// Method Definition Index: 118336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisableForTimeU3Ed__5_System_Collections_IEnumerator_Reset_m1E25701BDB7F1B6328E94DB417722202E62A019D (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10380,7 +10578,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisableForTimeU3Ed__5_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDisableForTimeU3Ed__5_System_Collections_IEnumerator_Reset_m1E25701BDB7F1B6328E94DB417722202E62A019D_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118335
+// Method Definition Index: 118337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDisableForTimeU3Ed__5_System_Collections_IEnumerator_get_Current_m64B57559329AEDB356D306A2B875393D4CE0D3E7 (U3CDisableForTimeU3Ed__5_tFED4153BE9E53D5F023297118840067684A89430* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10396,7 +10594,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDisableForTimeU3Ed__5_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118336
+// Method Definition Index: 118338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0* AuthenticationManager_get_inputModule_mB4ECE1D48B2637F67F8362147D072E1B8A0835D9 (AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10407,6 +10605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRUIInputModule_tA641266A2621C1465F3C5433D747
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:50>
 		XRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0* L_0 = __this->___m_InputModule;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10417,6 +10616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRUIInputModule_tA641266A2621C1465F3C5433D747
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:52>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0* L_2;
 		L_2 = Object_FindAnyObjectByType_TisXRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0_m46BF490BF91C5719B9F66FAA507B5F74ED5F7CF6(Object_FindAnyObjectByType_TisXRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0_m46BF490BF91C5719B9F66FAA507B5F74ED5F7CF6_RuntimeMethod_var);
@@ -10426,11 +10626,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRUIInputModule_tA641266A2621C1465F3C5433D747
 
 IL_0019:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:54>
 		XRUIInputModule_tA641266A2621C1465F3C5433D747428A4CDA72F0* L_3 = __this->___m_InputModule;
 		return L_3;
 	}
 }
-// Method Definition Index: 118337
+// Method Definition Index: 118339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* AuthenticationManager_Authenticate_m6056D01D3F511FC7ADF6AE3522E2FA40FD7BC827 (AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10467,7 +10668,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6
 		return L_3;
 	}
 }
-// Method Definition Index: 118338
+// Method Definition Index: 118340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AuthenticationManager_IsAuthenticated_m9B391A68E0107A5953597FCB600335FBF9AFB0BC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10481,6 +10682,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AuthenticationManager_IsAuthenticated_m9
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:124>
 		RuntimeObject* L_0;
 		L_0 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 		NullCheck(L_0);
@@ -10502,11 +10704,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AuthenticationManager_IsAuthenticated_m9
 CATCH_000d:
 	{
 		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:126>
 		V_1 = L_2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:128>
 		Exception_t* L_3 = V_1;
 		String_t* L_4;
 		L_4 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBA5E9145BB79358BD3BEB5AC9C0C077134E4D16A)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3DB0048FA14DBB069632A7E95FB0FE86D9AAF9CB)), L_3, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_4, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:129>
 		V_0 = (bool)0;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0028;
@@ -10514,11 +10719,12 @@ CATCH_000d:
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:131>
 		bool L_5 = V_0;
 		return L_5;
 	}
 }
-// Method Definition Index: 118339
+// Method Definition Index: 118341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_GetPlayerIDArg_mED549F385186729323655B0B9422ADF1E9F724C5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10534,9 +10740,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_GetPlayerIDAr
 	String_t* V_3 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_4 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:135>
 		V_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:136>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0;
 		L_0 = Environment_GetCommandLineArgs_mD29CFA1CD3C84F9BD91152E70302E908114A831D(NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:137>
 		V_1 = L_0;
 		V_2 = 0;
 		goto IL_004a;
@@ -10544,12 +10753,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_GetPlayerIDAr
 
 IL_0010:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:137>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = V_1;
 		int32_t L_2 = V_2;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		String_t* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_3 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:139>
 		String_t* L_5 = V_3;
 		NullCheck(L_5);
 		String_t* L_6;
@@ -10566,11 +10777,13 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:141>
 		String_t* L_9 = V_3;
 		NullCheck(L_9);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10;
 		L_10 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_9, ((int32_t)58), 0, NULL);
 		V_4 = L_10;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:142>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = V_4;
 		NullCheck(L_11);
 		if (!(((RuntimeArray*)L_11)->max_length))
@@ -10579,6 +10792,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:144>
 		String_t* L_12 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = V_4;
 		NullCheck(L_13);
@@ -10597,6 +10811,7 @@ IL_0046:
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:137>
 		int32_t L_18 = V_2;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = V_1;
 		NullCheck(L_19);
@@ -10606,11 +10821,12 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:148>
 		String_t* L_20 = V_0;
 		return L_20;
 	}
 }
-// Method Definition Index: 118340
+// Method Definition Index: 118342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_SanitizeString_m17A5D6186A43A7ACEEEB88BC5B6A6FA77FD7B671 (String_t* ___0_playerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10623,6 +10839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_SanitizeStrin
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:153>
 		String_t* L_0 = ___0_playerId;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -10632,13 +10849,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthenticationManager_SanitizeStrin
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:155>
 		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		return L_2;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:162>
 		V_0 = _stringLiteral19EF8D0BCFEAA679AEBB12770C18D3AE18E9A27A;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:163>
 		String_t* L_3 = ___0_playerId;
 		String_t* L_4 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
@@ -10647,10 +10867,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 118341
+// Method Definition Index: 118343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthenticationManager__ctor_mA32C9F0DDF163480D697AEB00DBBC28E38BCC012 (AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:34>
 		__this->___m_UseCommandLineArgs = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -10664,7 +10885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthenticationManager__ctor_mA32C9F0DDF1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118342
+// Method Definition Index: 118344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_MoveNext_mEFA50183E96C24726AE10F685571652432072E57 (U3CAuthenticateU3Ed__9_t2D0DA95E26359BAB23A6947EC6FDA175EF62CCED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10722,6 +10943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_MoveNext_mEFA5018
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:70>
 				il2cpp_codegen_runtime_class_init_inline(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var);
 				int32_t L_5;
 				L_5 = UnityServices_get_State_mF530C62B86FBF1BF3B379006DACF9C110FD7BC9D(NULL);
@@ -10731,9 +10953,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_MoveNext_mEFA5018
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:72>
 				InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_6 = (InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A*)il2cpp_codegen_object_new(InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_il2cpp_TypeInfo_var);
 				InitializationOptions__ctor_m2D43EFD29B0A3E387D43FA9395F7D960D667E8F0(L_6, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:73>
 				V_3 = _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:88>
 				il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 				bool L_7;
 				L_7 = Application_get_isEditor_mEAC51E3ACE6DCE438087FB14BD75A3C219D354D0(NULL);
@@ -10756,6 +10981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_MoveNext_mEFA5018
 				G_B7_0 = G_B6_0;
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:90>
 				String_t* L_10 = V_3;
 				String_t* L_11;
 				L_11 = AuthenticationManager_GetPlayerIDArg_mED549F385186729323655B0B9422ADF1E9F724C5(NULL);
@@ -10767,18 +10993,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_MoveNext_mEFA5018
 
 IL_0050_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:93>
 				String_t* L_13 = V_3;
 				String_t* L_14;
 				L_14 = AuthenticationManager_SanitizeString_m17A5D6186A43A7ACEEEB88BC5B6A6FA77FD7B671(L_13, NULL);
 				V_3 = L_14;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:95>
 				String_t* L_15 = V_3;
 				String_t* L_16;
 				L_16 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralAD072BD3A078198E25CF2A142D5864BC4E09FE8B, L_15, NULL);
 				Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_16, 0, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:96>
 				InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_17 = G_B8_0;
 				String_t* L_18 = V_3;
 				InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_19;
 				L_19 = AuthenticationExtensions_SetProfile_mD1C151F3937FEC53EBFD94CC4EE91E13DCE5BACA(L_17, L_18, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:99>
 				il2cpp_codegen_runtime_class_init_inline(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var);
 				Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_20;
 				L_20 = UnityServices_InitializeAsync_m06F67CD34C2A60139443202D98F16E7130CB6A1F(L_17, NULL);
@@ -10824,6 +11054,7 @@ IL_00c6_2:
 
 IL_00cd_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:103>
 				RuntimeObject* L_29;
 				L_29 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 				NullCheck(L_29);
@@ -10835,6 +11066,7 @@ IL_00cd_2:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:106>
 				RuntimeObject* L_31;
 				L_31 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 				NullCheck(L_31);
@@ -10882,6 +11114,7 @@ IL_0135_2:
 
 IL_013c_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:110>
 				RuntimeObject* L_41;
 				L_41 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 				NullCheck(L_41);
@@ -10890,6 +11123,7 @@ IL_013c_2:
 				il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 				((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___AuthenicationId = L_42;
 				Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___AuthenicationId), (void*)L_42);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:111>
 				il2cpp_codegen_runtime_class_init_inline(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var);
 				int32_t L_43;
 				L_43 = UnityServices_get_State_mF530C62B86FBF1BF3B379006DACF9C110FD7BC9D(NULL);
@@ -10910,11 +11144,14 @@ IL_013c_2:
 CATCH_0156_1:
 		{
 			Exception_t* L_44 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:113>
 			V_5 = L_44;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:115>
 			Exception_t* L_45 = V_5;
 			String_t* L_46;
 			L_46 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2D92DB9F6FFC81C70E10897971FB01F1AAA1CB72)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3DB0048FA14DBB069632A7E95FB0FE86D9AAF9CB)), L_45, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_46, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:116>
 			V_2 = (bool)0;
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_018c;
@@ -10945,6 +11182,7 @@ CATCH_0173:
 
 IL_018c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/AuthenticationManager.cs:118>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_50 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
 		bool L_51 = V_2;
@@ -10964,7 +11202,7 @@ IL2CPP_EXTERN_C  void U3CAuthenticateU3Ed__9_MoveNext_mEFA50183E96C24726AE10F685
 	_thisAdjusted = reinterpret_cast<U3CAuthenticateU3Ed__9_t2D0DA95E26359BAB23A6947EC6FDA175EF62CCED*>(__this + _offset);
 	U3CAuthenticateU3Ed__9_MoveNext_mEFA50183E96C24726AE10F685571652432072E57(_thisAdjusted, method);
 }
-// Method Definition Index: 118343
+// Method Definition Index: 118345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAuthenticateU3Ed__9_SetStateMachine_mB029141251718C3D6B514DA3962F0B2003A1E154 (U3CAuthenticateU3Ed__9_t2D0DA95E26359BAB23A6947EC6FDA175EF62CCED* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10997,7 +11235,7 @@ IL2CPP_EXTERN_C  void U3CAuthenticateU3Ed__9_SetStateMachine_mB029141251718C3D6B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118344
+// Method Definition Index: 118346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkManagerVRMultiplayer_Awake_mFCFF21FB4FC51E137E2088BBC2EE0DC66051CC10 (NetworkManagerVRMultiplayer_t17FF342C4C5EA7E967E272F854C80006AED39C67* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11007,19 +11245,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkManagerVRMultiplayer_Awake_mFCFF2
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:27>
 		int32_t L_0 = __this->___m_LogLevel;
 		((NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468*)__this)->___LogLevel = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:28>
 		bool L_1 = __this->___m_RunInBackground;
 		((NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468*)__this)->___RunInBackground = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:29>
 		NetworkConfig_tBDA76D459879B7025939BE0E2AF6D82B4A925113* L_2 = __this->___m_NetworkConfig;
 		((NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468*)__this)->___NetworkConfig = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468*)__this)->___NetworkConfig), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:30>
 		int32_t L_3 = ((NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468*)__this)->___LogLevel;
 		((Utils_tCF2C7D01C51C809FA0C4CA9F09B42215EA21D53F_StaticFields*)il2cpp_codegen_static_fields_for(Utils_tCF2C7D01C51C809FA0C4CA9F09B42215EA21D53F_il2cpp_TypeInfo_var))->___s_LogLevel = L_3;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 118345
+// Method Definition Index: 118347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkManagerVRMultiplayer__ctor_mAB52DB100DA756B1E95D4B89B7629CFAEB2805DE (NetworkManagerVRMultiplayer_t17FF342C4C5EA7E967E272F854C80006AED39C67* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11029,6 +11272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkManagerVRMultiplayer__ctor_mAB52D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/NetworkManagerVRMultiplayer.cs:19>
 		__this->___m_RunInBackground = (bool)1;
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager__ctor_mCCE6AEEE358C10C33424B3D06267A58B7B7E0EE5(__this, NULL);
@@ -11051,23 +11295,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkManagerVRMultiplayer__ctor_mAB52D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118346
+// Method Definition Index: 118348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:37>
 		int32_t L_0 = __this->___m_SessionType;
 		return L_0;
 	}
 }
-// Method Definition Index: 118347
+// Method Definition Index: 118349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_get_currentSession_mC6C6071C666B1A19CC8E9E602FA28F522F239512 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:48>
 		RuntimeObject* L_0 = __this->___m_CurrentSession;
 		return L_0;
 	}
 }
-// Method Definition Index: 118348
+// Method Definition Index: 118350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_get_status_m5BA2F4B5773E6D8ED38C1103FCE719E3324C4E99 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11077,12 +11323,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_get_status_m5BA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:56>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_0 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		return L_0;
 	}
 }
-// Method Definition Index: 118349
+// Method Definition Index: 118351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_Awake_m3BCB7EA8E0C3068F67727F2874AAEDE636CAD1A9 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11093,6 +11340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_Awake_m3BCB7EA8E0C3068F67
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:70>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isEditor_mEAC51E3ACE6DCE438087FB14BD75A3C219D354D0(NULL);
@@ -11102,11 +11350,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_Awake_m3BCB7EA8E0C3068F67
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:72>
 		__this->___hideEditorFromLobby = (bool)0;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:76>
 		int32_t L_1;
 		L_1 = SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB_inline(__this, NULL);
 		if (L_1)
@@ -11124,19 +11374,23 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:78>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral3B044D111F9AACD093F201727BDD4DEA116C307F, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:79>
 		__this->___m_SessionType = 1;
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:81>
 		return;
 	}
 }
-// Method Definition Index: 118350
+// Method Definition Index: 118352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_Start_mA4354845874EBE1FDA793FFBCDA2CD3EA7A7CBA1 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:89>
 		int32_t L_0;
 		L_0 = SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB_inline(__this, NULL);
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
@@ -11145,15 +11399,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_Start_mA4354845874EBE1FDA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:90>
 		SessionManager_SetupLocalTransport_m378386047DC4B8D5B5B211C25B9A863AB62B3523(__this, NULL);
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 118351
+// Method Definition Index: 118353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_SetupLocalTransport_m378386047DC4B8D5B5B211C25B9A863AB62B3523 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11174,6 +11430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_SetupLocalTransport_m3783
 	}
 	VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:101>
 		bool L_0;
 		L_0 = Component_TryGetComponent_TisVoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_m1A4DF34E405DA351630FCA3AD77D88A076E7F362(__this, (&V_0), Component_TryGetComponent_TisVoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_m1A4DF34E405DA351630FCA3AD77D88A076E7F362_RuntimeMethod_var);
 		if (!L_0)
@@ -11182,14 +11439,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_SetupLocalTransport_m3783
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:103>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_1 = V_0;
 		NullCheck(L_1);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_1, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:104>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_2;
 		L_2 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
 		NullCheck(L_2);
 		L_2->___positionalVoiceChat = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:105>
 		int32_t L_3;
 		L_3 = SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB_inline(__this, NULL);
 		int32_t L_4 = L_3;
@@ -11201,6 +11461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_SetupLocalTransport_m3783
 
 IL_003b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:108>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_7;
 		L_7 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -11217,12 +11478,15 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:110>
 		Utils_LogError_mA13C6E05C91B26B5D35C890167B0D9CB05668B67(_stringLiteral83B5455F3E46D9859B3FD225F2DBAAA8D4873885, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:111>
 		return;
 	}
 
 IL_005d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:115>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_11;
 		L_11 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -11234,6 +11498,7 @@ IL_005d:
 		L_13 = GameObject_AddComponent_TisUnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_m043BBA723DB838E9B638D5972043E5BE79054CAC(L_12, GameObject_AddComponent_TisUnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_m043BBA723DB838E9B638D5972043E5BE79054CAC_RuntimeMethod_var);
 		__this->___m_LocalTransport = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalTransport), (void*)L_13);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:116>
 		UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4* L_14 = __this->___m_LocalTransport;
 		UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4* L_15 = __this->___m_DATransport;
 		NullCheck(L_15);
@@ -11244,11 +11509,13 @@ IL_005d:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_14->___ConnectionData))->___ServerListenAddress), (void*)NULL);
 		#endif
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:117>
 		UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4* L_17 = __this->___m_LocalTransport;
 		NullCheck(L_17);
 		ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865* L_18 = (ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865*)(&L_17->___ConnectionData);
 		L_18->___ServerListenAddress = _stringLiteralE71CEA2F4DC92DEB85E44E625E13F0973AA40B52;
 		Il2CppCodeGenWriteBarrier((void**)(&L_18->___ServerListenAddress), (void*)_stringLiteralE71CEA2F4DC92DEB85E44E625E13F0973AA40B52);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:118>
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_19;
 		L_19 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
 		NullCheck(L_19);
@@ -11257,13 +11524,15 @@ IL_005d:
 		NullCheck(L_20);
 		L_20->___NetworkTransport = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&L_20->___NetworkTransport), (void*)L_21);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:120>
 		UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4* L_22 = __this->___m_DATransport;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_22, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:121>
 		return;
 	}
 }
-// Method Definition Index: 118352
+// Method Definition Index: 118354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900C8B* SessionManager_QuickJoinLobby_mBBF67E1402AB51361FC04A32A55A65B17E09B1E8 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11300,7 +11569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900
 		return L_3;
 	}
 }
-// Method Definition Index: 118353
+// Method Definition Index: 118355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900C8B* SessionManager_JoinLobby_m952EEA1F98E54451E9347F6C6C277D514A06A22F (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, RuntimeObject* ___0_sessionInfo, String_t* ___1_roomCode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11343,7 +11612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900
 		return L_5;
 	}
 }
-// Method Definition Index: 118354
+// Method Definition Index: 118356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900C8B* SessionManager_CreateSession_mE839155DE71C40B160E4A1F3ADF8D99728C222BD (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, String_t* ___0_roomName, bool ___1_isPrivate, int32_t ___2_maxPlayers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11387,7 +11656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t8705B9D087226C6298DF7A13F453626BE9900
 		return L_6;
 	}
 }
-// Method Definition Index: 118355
+// Method Definition Index: 118357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* SessionManager_GetSessionOptions_mFA5E8738858A30A6690670C3C2003ADFF5B55BA1 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, String_t* ___0_lobbyName, bool ___1_isPrivate, int32_t ___2_maxPlayers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11415,6 +11684,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SessionOptions_t07924414DE1BC393CB9F963B3D4EC
 	SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* G_B3_1 = NULL;
 	SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* G_B3_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:279>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:280>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:281>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:282>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:283>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:284>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:285>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:286>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:287>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:288>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:289>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:290>
 		SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* L_0 = (SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF*)il2cpp_codegen_object_new(SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF_il2cpp_TypeInfo_var);
 		SessionOptions__ctor_m8AF1936DA0FBD0DE20907E71F64B0F815A6B934B(L_0, NULL);
 		SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* L_1 = L_0;
@@ -11489,10 +11770,11 @@ IL_007f:
 	{
 		NullCheck(G_B3_1);
 		SessionOptions_set_IsPrivate_mFB4683C162E383A22C4BCB840C1754F6D7BDECC4_inline(G_B3_1, (bool)G_B3_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:292>
 		return G_B3_2;
 	}
 }
-// Method Definition Index: 118356
+// Method Definition Index: 118358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_PlayConnectionMessage_m2682C94DEF1A88475255AF585B5EA6D03100D246 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11507,7 +11789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_PlayConnectionM
 		return L_0;
 	}
 }
-// Method Definition Index: 118357
+// Method Definition Index: 118359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_ConnectedToSession_m756BFA78DE134D16DCB710BFEA9E059879D88329 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11520,6 +11802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_ConnectedToSession_m756BF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:318>
 		RuntimeObject* L_0 = __this->___m_CurrentSession;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -11527,6 +11810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_ConnectedToSession_m756BF
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:319>
 		RuntimeObject* L_2 = __this->___m_CurrentSession;
 		if (!L_2)
 		{
@@ -11534,6 +11818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_ConnectedToSession_m756BF
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:321>
 		RuntimeObject* L_3 = __this->___m_CurrentSession;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_4, __this, (intptr_t)((void*)SessionManager_OnSessionPropertiesChanged_m03D101A374FC662913732C16DF72354FC2A74FD3_RuntimeMethod_var), NULL);
@@ -11543,10 +11828,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_ConnectedToSession_m756BF
 
 IL_002f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:323>
 		return;
 	}
 }
-// Method Definition Index: 118358
+// Method Definition Index: 118360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_OnSessionPropertiesChanged_m03D101A374FC662913732C16DF72354FC2A74FD3 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11558,6 +11844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_OnSessionPropertiesChange
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:327>
 		RuntimeObject* L_0 = __this->___m_CurrentSession;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -11565,6 +11852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_OnSessionPropertiesChange
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:328>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_2 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName;
 		RuntimeObject* L_3 = __this->___m_CurrentSession;
 		NullCheck(L_3);
@@ -11572,10 +11860,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_OnSessionPropertiesChange
 		L_4 = InterfaceFuncInvoker0< String_t* >::Invoke(25, ISession_t431014F01D57B93188F25594C4172616EB4DB4E1_il2cpp_TypeInfo_var, L_3);
 		NullCheck(L_2);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_2, L_4, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:329>
 		return;
 	}
 }
-// Method Definition Index: 118359
+// Method Definition Index: 118361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* SessionManager_LeaveSession_m19CF8FA67661854355F3263EEB722C0E9E6DC8F9 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11610,7 +11899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 118360
+// Method Definition Index: 118362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR QuerySessionsOptions_t22DB181BEDC6E9A064B317FA07C3462A6A77BC36* SessionManager_GetQuickJoinFilterOptions_m05CF9892B1E0A9DF5620BC5C6F322301442D4CB7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11620,12 +11909,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR QuerySessionsOptions_t22DB181BEDC6E9A064B317F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:347>
 		QuerySessionsOptions_t22DB181BEDC6E9A064B317FA07C3462A6A77BC36* L_0 = (QuerySessionsOptions_t22DB181BEDC6E9A064B317FA07C3462A6A77BC36*)il2cpp_codegen_object_new(QuerySessionsOptions_t22DB181BEDC6E9A064B317FA07C3462A6A77BC36_il2cpp_TypeInfo_var);
 		QuerySessionsOptions__ctor_m0D3625637B9E4FFC967CEF6FB1FF344106D87B74(L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:348>
 		return L_0;
 	}
 }
-// Method Definition Index: 118361
+// Method Definition Index: 118363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_UpdateLobbyName_m13EB534476B270904453A8208E17E61714EBDBF4 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, String_t* ___0_lobbyName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11661,7 +11952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_UpdateLobbyName_m13EB5344
 		return;
 	}
 }
-// Method Definition Index: 118362
+// Method Definition Index: 118364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_UpdateRoomPrivacy_mDFE542B36AFD8BDE7D68E16F118B3DC76787FE43 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, bool ___0_privateRoom, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11696,21 +11987,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager_UpdateRoomPrivacy_mDFE542
 		return;
 	}
 }
-// Method Definition Index: 118363
+// Method Definition Index: 118365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SessionManager_CheckForSessionFilter_mAC0C7544E9F578E9660DB24A6B58BA27EDA56EB0 (RuntimeObject* ___0_sessionInfo, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:406>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118364
+// Method Definition Index: 118366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SessionManager_CheckForIncompatibilityFilter_mFFD5CFB97671AA50E7FA6D19216E7FCCC0B9293E (RuntimeObject* ___0_sessionInfo, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:411>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118365
+// Method Definition Index: 118367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SessionManager_CanJoinLobby_m09B6A51D5B6AD9A8D01EE0AED1D022AEE6CA071A (RuntimeObject* ___0_session, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11722,6 +12015,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SessionManager_CanJoinLobby_m09B6A51D5B6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:416>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:417>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0;
 		L_0 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -11783,7 +12078,7 @@ IL_0044:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 118366
+// Method Definition Index: 118368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager__ctor_m1F14DEE96FF78C1C040A8E73F70B4315487F0207 (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11791,7 +12086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager__ctor_m1F14DEE96FF78C1C04
 		return;
 	}
 }
-// Method Definition Index: 118367
+// Method Definition Index: 118369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager__cctor_m0495FAA1A27A6D8847AB79EB1681152E99119954 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11804,6 +12099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager__cctor_m0495FAA1A27A6D884
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:58>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_0 = (BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2*)il2cpp_codegen_object_new(BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, (bool)1, (Func_3_t0FFF2796668964ACABE470FF1DBB0508010292AB*)NULL, (bool)0, BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA_RuntimeMethod_var);
 		((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status = L_0;
@@ -11819,7 +12115,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionManager__cctor_m0495FAA1A27A6D884
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118368
+// Method Definition Index: 118370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateSessionU3Ed__24_MoveNext_m5C08A94B92D3C7906AEBCA7743EA00428E99C9CD (U3CCreateSessionU3Ed__24_t75C26590DAA57F8C3152A088C544E3A7EBFBD76B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11877,9 +12173,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateSessionU3Ed__24_MoveNext_m5C08A
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:237>
 			String_t* L_3 = __this->___roomName;
 			__this->___U3CsessionNameU3E5__2 = L_3;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsessionNameU3E5__2), (void*)L_3);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:239>
 			String_t* L_4 = __this->___U3CsessionNameU3E5__2;
 			bool L_5;
 			L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
@@ -11889,6 +12187,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateSessionU3Ed__24_MoveNext_m5C08A
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:240>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_6 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName;
 			NullCheck(L_6);
@@ -11913,6 +12212,7 @@ IL_0044_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:244>
 				il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_10 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 				String_t* L_11 = __this->___U3CsessionNameU3E5__2;
@@ -11935,6 +12235,7 @@ IL_0062_2:
 					}
 				}
 				{
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:247>
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_14 = V_1;
 					String_t* L_15 = __this->___U3CsessionNameU3E5__2;
 					bool L_16 = __this->___isPrivate;
@@ -11946,12 +12247,15 @@ IL_0062_2:
 					SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* L_19;
 					L_19 = SessionOptionsExtensions_WithDistributedAuthorityNetwork_TisSessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF_m19C3B55564425BA1DE0BC93EBB94CCA91CF64706(L_18, (String_t*)NULL, SessionOptionsExtensions_WithDistributedAuthorityNetwork_TisSessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF_m19C3B55564425BA1DE0BC93EBB94CCA91CF64706_RuntimeMethod_var);
 					V_3 = L_19;
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:248>
 					Guid_t L_20;
 					L_20 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 					V_4 = L_20;
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:250>
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_21 = V_1;
 					NullCheck(L_21);
 					MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(L_21, NULL);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:251>
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_22 = V_1;
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_23 = V_1;
 					NullCheck(L_23);
@@ -11960,6 +12264,7 @@ IL_0062_2:
 					NullCheck(L_22);
 					Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_25;
 					L_25 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_22, L_24, NULL);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:252>
 					RuntimeObject* L_26;
 					L_26 = MultiplayerService_get_Instance_m2539E782EDA1C7926A81B0E655568FFEEB60014C_inline(NULL);
 					String_t* L_27;
@@ -12013,9 +12318,11 @@ IL_010b_3:
 					NullCheck(L_39);
 					L_39->___m_CurrentSession = L_40;
 					Il2CppCodeGenWriteBarrier((void**)(&L_39->___m_CurrentSession), (void*)L_40);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:254>
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_41 = V_1;
 					NullCheck(L_41);
 					SessionManager_ConnectedToSession_m756BFA78DE134D16DCB710BFEA9E059879D88329(L_41, NULL);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:255>
 					goto IL_016d_2;
 				}
 			}
@@ -12033,16 +12340,20 @@ CATCH_0124_2:
 			{
 				{
 					Exception_t* L_42 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:256>
 					V_7 = L_42;
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:258>
 					String_t* L_43 = __this->___U3CsessionNameU3E5__2;
 					String_t* L_44;
 					L_44 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAF009EC061322D1C43FF188DE6F8CA8E359E20B9)), L_43, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralADBFA69B36BC229D6005837D120A13BB403BD49C)), NULL);
 					V_8 = L_44;
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:259>
 					String_t* L_45 = V_8;
 					Exception_t* L_46 = V_7;
 					String_t* L_47;
 					L_47 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral26B5EA44AEB55DBE2D3970255850937EB6A50626)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_45, L_46, NULL);
 					Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_47, 1, NULL);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:261>
 					SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_48 = V_1;
 					NullCheck(L_48);
 					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_49 = L_48->___OnSessionFailed;
@@ -12067,6 +12378,7 @@ IL_0162_2:
 
 IL_0169_2:
 				{
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:262>
 					V_2 = (RuntimeObject*)NULL;
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_01cf;
@@ -12075,6 +12387,7 @@ IL_0169_2:
 
 IL_016d_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:265>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_52 = V_1;
 				NullCheck(L_52);
 				RuntimeObject* L_53 = L_52->___m_CurrentSession;
@@ -12096,13 +12409,17 @@ CATCH_0176_1:
 		{
 			{
 				Exception_t* L_54 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:267>
 				V_9 = L_54;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:269>
 				V_10 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC2C0B01F29546D8EBD46216600FC09B502C553FD));
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:270>
 				String_t* L_55 = V_10;
 				Exception_t* L_56 = V_9;
 				String_t* L_57;
 				L_57 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral26B5EA44AEB55DBE2D3970255850937EB6A50626)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_55, L_56, NULL);
 				Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_57, 1, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:272>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_58 = V_1;
 				NullCheck(L_58);
 				Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_59 = L_58->___OnSessionFailed;
@@ -12127,6 +12444,7 @@ IL_01a4_1:
 
 IL_01ab_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:273>
 				V_2 = (RuntimeObject*)NULL;
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_01cf;
@@ -12160,6 +12478,7 @@ CATCH_01af:
 
 IL_01cf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:275>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		__this->___U3CsessionNameU3E5__2 = (String_t*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsessionNameU3E5__2), (void*)(String_t*)NULL);
@@ -12181,7 +12500,7 @@ IL2CPP_EXTERN_C  void U3CCreateSessionU3Ed__24_MoveNext_m5C08A94B92D3C7906AEBCA7
 	_thisAdjusted = reinterpret_cast<U3CCreateSessionU3Ed__24_t75C26590DAA57F8C3152A088C544E3A7EBFBD76B*>(__this + _offset);
 	U3CCreateSessionU3Ed__24_MoveNext_m5C08A94B92D3C7906AEBCA7743EA00428E99C9CD(_thisAdjusted, method);
 }
-// Method Definition Index: 118369
+// Method Definition Index: 118371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateSessionU3Ed__24_SetStateMachine_m1EAEAAEB4139B74B4C2966DA8BD799177824CC54 (U3CCreateSessionU3Ed__24_t75C26590DAA57F8C3152A088C544E3A7EBFBD76B* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12214,7 +12533,7 @@ IL2CPP_EXTERN_C  void U3CCreateSessionU3Ed__24_SetStateMachine_m1EAEAAEB4139B74B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118370
+// Method Definition Index: 118372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B70F5380CC938E20AC48CEAF03E2C8A56 (U3CJoinLobbyU3Ed__23_t42073ACE26C4C1A09901F9AD007871B2DBE02255* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12283,6 +12602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B7
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:185>
 				RuntimeObject* L_4 = __this->___sessionInfo;
 				if (!L_4)
 				{
@@ -12290,6 +12610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B7
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:187>
 				il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_5 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 				RuntimeObject* L_6 = __this->___sessionInfo;
@@ -12300,9 +12621,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B7
 				L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral37C5E8656921D06FA509431833839E7254A3E99A, L_7, NULL);
 				NullCheck(L_5);
 				BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_5, L_8, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:188>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_9 = V_1;
 				NullCheck(L_9);
 				MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(L_9, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:189>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_10 = V_1;
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_11 = V_1;
 				NullCheck(L_11);
@@ -12311,6 +12634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B7
 				NullCheck(L_10);
 				Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_13;
 				L_13 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_10, L_12, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:190>
 				RuntimeObject* L_14;
 				L_14 = MultiplayerService_get_Instance_m2539E782EDA1C7926A81B0E655568FFEEB60014C_inline(NULL);
 				RuntimeObject* L_15 = __this->___sessionInfo;
@@ -12370,6 +12694,7 @@ IL_00c9_2:
 
 IL_00dd_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:192>
 				String_t* L_29 = __this->___roomCode;
 				bool L_30;
 				L_30 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_29, NULL);
@@ -12379,6 +12704,7 @@ IL_00dd_2:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:194>
 				il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_31 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 				String_t* L_32 = __this->___roomCode;
@@ -12386,9 +12712,11 @@ IL_00dd_2:
 				L_33 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralD8078CAF73AFC7AC6DCDB7F05CB87C94D9485BA9, L_32, NULL);
 				NullCheck(L_31);
 				BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_31, L_33, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:195>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_34 = V_1;
 				NullCheck(L_34);
 				MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(L_34, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:196>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_35 = V_1;
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_36 = V_1;
 				NullCheck(L_36);
@@ -12397,6 +12725,7 @@ IL_00dd_2:
 				NullCheck(L_35);
 				Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_38;
 				L_38 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_35, L_37, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:197>
 				RuntimeObject* L_39;
 				L_39 = MultiplayerService_get_Instance_m2539E782EDA1C7926A81B0E655568FFEEB60014C_inline(NULL);
 				String_t* L_40 = __this->___roomCode;
@@ -12453,6 +12782,7 @@ IL_017c_2:
 
 IL_018d_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:201>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_53 = V_1;
 				NullCheck(L_53);
 				Task_1_t8705B9D087226C6298DF7A13F453626BE9900C8B* L_54;
@@ -12506,9 +12836,11 @@ IL_01e4_2:
 
 IL_01f3_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:204>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_66 = V_1;
 				NullCheck(L_66);
 				SessionManager_ConnectedToSession_m756BFA78DE134D16DCB710BFEA9E059879D88329(L_66, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:206>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_67 = V_1;
 				NullCheck(L_67);
 				RuntimeObject* L_68 = L_67->___m_CurrentSession;
@@ -12530,8 +12862,11 @@ CATCH_0205_1:
 		{
 			{
 				Exception_t* L_69 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:209>
 				V_5 = L_69;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:211>
 				V_6 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2193C459A9EE6F9366C235EEA1757BA695139147));
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:212>
 				Exception_t* L_70 = V_5;
 				NullCheck(L_70);
 				String_t* L_71;
@@ -12539,6 +12874,7 @@ CATCH_0205_1:
 				String_t* L_72;
 				L_72 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_71, NULL);
 				Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_72, 1, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:214>
 				Exception_t* L_73 = V_5;
 				if (!((LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8*)IsInstClass((RuntimeObject*)L_73, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8_il2cpp_TypeInfo_var)))))
 				{
@@ -12546,6 +12882,7 @@ CATCH_0205_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:216>
 				Exception_t* L_74 = V_5;
 				NullCheck(L_74);
 				String_t* L_75;
@@ -12554,6 +12891,7 @@ CATCH_0205_1:
 				String_t* L_76;
 				L_76 = String_ToLower_m6191ABA3DC514ED47C10BDA23FD0DDCEAE7ACFBD(L_75, NULL);
 				V_7 = L_76;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:218>
 				String_t* L_77 = V_7;
 				NullCheck(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF387294D4C727DAE46F0768706E7B6AB5AC67C68)));
 				String_t* L_78;
@@ -12567,12 +12905,14 @@ CATCH_0205_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:219>
 				V_6 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2DAE1B16A3675949A2E2AB54DF4964F962427101));
 				goto IL_027d_1;
 			}
 
 IL_0258_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:220>
 				String_t* L_80 = V_7;
 				NullCheck(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral53F8A371019AA3CFD98C0B7FCC968C8D231C6CDE)));
 				String_t* L_81;
@@ -12586,12 +12926,14 @@ IL_0258_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:221>
 				V_6 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral906F2782CC41D4EFEE807E7485AD09911C81C029));
 				goto IL_027d_1;
 			}
 
 IL_0274_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:223>
 				Exception_t* L_83 = V_5;
 				NullCheck(L_83);
 				String_t* L_84;
@@ -12601,11 +12943,13 @@ IL_0274_1:
 
 IL_027d_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:225>
 				String_t* L_85 = V_6;
 				Exception_t* L_86 = V_5;
 				String_t* L_87;
 				L_87 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral26B5EA44AEB55DBE2D3970255850937EB6A50626)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_85, L_86, NULL);
 				Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_87, 1, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:226>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_88 = V_1;
 				NullCheck(L_88);
 				Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_89 = L_88->___OnSessionFailed;
@@ -12647,6 +12991,7 @@ IL_02ad_1:
 
 IL_02b2_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:227>
 				V_2 = (RuntimeObject*)NULL;
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_02cf;
@@ -12678,6 +13023,7 @@ CATCH_02b6:
 
 IL_02cf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:229>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t05B9E5F7FD7FECFE5ECCCAEA3984AF3813052970* L_96 = (AsyncTaskMethodBuilder_1_t05B9E5F7FD7FECFE5ECCCAEA3984AF3813052970*)(&__this->___U3CU3Et__builder);
 		RuntimeObject* L_97 = V_2;
@@ -12697,7 +13043,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B70F5380CC938E20AC48
 	_thisAdjusted = reinterpret_cast<U3CJoinLobbyU3Ed__23_t42073ACE26C4C1A09901F9AD007871B2DBE02255*>(__this + _offset);
 	U3CJoinLobbyU3Ed__23_MoveNext_m9F37D70B70F5380CC938E20AC48CEAF03E2C8A56(_thisAdjusted, method);
 }
-// Method Definition Index: 118371
+// Method Definition Index: 118373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyU3Ed__23_SetStateMachine_m86B3D86CF2F1CCB8486319536B21FA8CE34DA50C (U3CJoinLobbyU3Ed__23_t42073ACE26C4C1A09901F9AD007871B2DBE02255* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12730,7 +13076,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbyU3Ed__23_SetStateMachine_m86B3D86CF2F1CCB84863
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118372
+// Method Definition Index: 118374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLeaveSessionU3Ed__29_MoveNext_mF55735EE22957E93BFD5466EC44241DEE1E59E88 (U3CLeaveSessionU3Ed__29_t3173E71AB6CB1D93E8A540E8576EECD88C290BF0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12766,6 +13112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLeaveSessionU3Ed__29_MoveNext_mF55735
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:333>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4 = L_3->___m_CurrentSession;
@@ -12775,6 +13122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLeaveSessionU3Ed__29_MoveNext_mF55735
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:335>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_5 = V_1;
 			NullCheck(L_5);
 			RuntimeObject* L_6 = L_5->___m_CurrentSession;
@@ -12783,6 +13131,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLeaveSessionU3Ed__29_MoveNext_mF55735
 			Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_8, L_7, (intptr_t)((void*)SessionManager_OnSessionPropertiesChanged_m03D101A374FC662913732C16DF72354FC2A74FD3_RuntimeMethod_var), NULL);
 			NullCheck(L_6);
 			InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(13, ISession_t431014F01D57B93188F25594C4172616EB4DB4E1_il2cpp_TypeInfo_var, L_6, L_8);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:336>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_9 = V_1;
 			NullCheck(L_9);
 			RuntimeObject* L_10 = L_9->___m_CurrentSession;
@@ -12827,6 +13176,7 @@ IL_006a_1:
 IL_0086_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:337>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_20 = V_1;
 			NullCheck(L_20);
 			L_20->___m_CurrentSession = (RuntimeObject*)NULL;
@@ -12836,6 +13186,7 @@ IL_0086_1:
 
 IL_0096_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:341>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral4CE5AE0219E0E1A56B4273A6C827B8E4F17704C4, 0, NULL);
 		}
 
@@ -12869,6 +13220,7 @@ CATCH_00a3:
 
 IL_00ba:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:343>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_24 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -12887,7 +13239,7 @@ IL2CPP_EXTERN_C  void U3CLeaveSessionU3Ed__29_MoveNext_mF55735EE22957E93BFD5466E
 	_thisAdjusted = reinterpret_cast<U3CLeaveSessionU3Ed__29_t3173E71AB6CB1D93E8A540E8576EECD88C290BF0*>(__this + _offset);
 	U3CLeaveSessionU3Ed__29_MoveNext_mF55735EE22957E93BFD5466EC44241DEE1E59E88(_thisAdjusted, method);
 }
-// Method Definition Index: 118373
+// Method Definition Index: 118375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLeaveSessionU3Ed__29_SetStateMachine_mF6132FDD0CA7A7252D93173F6CC7F13F4699F52F (U3CLeaveSessionU3Ed__29_t3173E71AB6CB1D93E8A540E8576EECD88C290BF0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12919,7 +13271,7 @@ IL2CPP_EXTERN_C  void U3CLeaveSessionU3Ed__29_SetStateMachine_mF6132FDD0CA7A7252
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118374
+// Method Definition Index: 118376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPlayConnectionMessageU3Ed__26__ctor_mC3F0076711CB6BBD18949B3DE3EC51B7ECCD1606 (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12929,14 +13281,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPlayConnectionMessageU3Ed__26__ctor_m
 		return;
 	}
 }
-// Method Definition Index: 118375
+// Method Definition Index: 118377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPlayConnectionMessageU3Ed__26_System_IDisposable_Dispose_mB0AE29977758AACEF212397ACD6B607663EF4DA9 (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118376
+// Method Definition Index: 118378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CPlayConnectionMessageU3Ed__26_MoveNext_m2EA26D41A282A555FF3152C22E21D4703EE3631A (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13002,6 +13354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CPlayConnectionMessageU3Ed__26_MoveNex
 IL_002f:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:297>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_2 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_2, (2.0f), NULL);
 		__this->___U3CU3E2__current = L_2;
@@ -13013,10 +13366,12 @@ IL_002f:
 IL_004f:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:298>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_3 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_3);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_3, _stringLiteral6CB6766EEFE5014677ABD322C663F417891D9663, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:299>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_4;
@@ -13028,10 +13383,12 @@ IL_004f:
 IL_007e:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:300>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_5 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_5);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_5, _stringLiteral14FC7ED3B70523363654486AC379D1479BC9E044, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:301>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_6 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_6, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_6;
@@ -13043,10 +13400,12 @@ IL_007e:
 IL_00ad:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:302>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_7 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_7);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_7, _stringLiteral25D5157B125D93FC2930884B57AA38F90BC946AB, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:303>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_8 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_8, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_8;
@@ -13058,10 +13417,12 @@ IL_00ad:
 IL_00dc:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:304>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_9 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_9);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_9, _stringLiteral4DDF7011CC94FFAE8BACFC92B73FF83C6CCCFD35, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:305>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_10 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_10, (1.0f), NULL);
 		__this->___U3CU3E2__current = L_10;
@@ -13073,10 +13434,12 @@ IL_00dc:
 IL_010b:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:306>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_11 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_11);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_11, _stringLiteral6918CCA1FBA787A66595F85A4FAA366DE517190D, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:307>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_12 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_12, (2.0f), NULL);
 		__this->___U3CU3E2__current = L_12;
@@ -13088,10 +13451,12 @@ IL_010b:
 IL_013a:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:308>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_13 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_13);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_13, _stringLiteral057807AB06DFB2F07D91B439FCC3390E48A63229, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:309>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_14 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_14, (3.0f), NULL);
 		__this->___U3CU3E2__current = L_14;
@@ -13103,14 +13468,16 @@ IL_013a:
 IL_0169:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:310>
 		il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_15 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 		NullCheck(L_15);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_15, _stringLiteral1163FB152A6A3E35C3B72520D509F9F5452E9F72, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:311>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118377
+// Method Definition Index: 118379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPlayConnectionMessageU3Ed__26_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mEAD51898E80D37956A3F10035740D493293B388C (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13118,7 +13485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPlayConnectionMessageU3Ed__
 		return L_0;
 	}
 }
-// Method Definition Index: 118378
+// Method Definition Index: 118380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPlayConnectionMessageU3Ed__26_System_Collections_IEnumerator_Reset_m31E4209469F07812AFF5368F7D6B4E96D0F0898A (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13127,7 +13494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CPlayConnectionMessageU3Ed__26_System_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CPlayConnectionMessageU3Ed__26_System_Collections_IEnumerator_Reset_m31E4209469F07812AFF5368F7D6B4E96D0F0898A_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118379
+// Method Definition Index: 118381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPlayConnectionMessageU3Ed__26_System_Collections_IEnumerator_get_Current_mE6342CCB2C06F2DB3BEDA48E1072AB2F617CFA78 (U3CPlayConnectionMessageU3Ed__26_tB965A201D1241460AFA14FB8976E464DB938C771* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13143,7 +13510,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CPlayConnectionMessageU3Ed__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118380
+// Method Definition Index: 118382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__22_MoveNext_m0A9BE61A82D54E20C4DCF4228D7B1604A57BE0C2 (U3CQuickJoinLobbyU3Ed__22_tBAF0645511B07815371C23AF321F08A27F0A1847* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13201,6 +13568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__22_MoveNext_m0A9B
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:130>
 			il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_3 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 			NullCheck(L_3);
@@ -13231,6 +13599,7 @@ IL_0021_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:134>
 				RuntimeObject* L_5;
 				L_5 = MultiplayerService_get_Instance_m2539E782EDA1C7926A81B0E655568FFEEB60014C_inline(NULL);
 				il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
@@ -13279,7 +13648,9 @@ IL_0094_2:
 				QuerySessionsResults_t61E1D647F90F719942F0467565974E68B7D603CF* L_16;
 				L_16 = TaskAwaiter_1_GetResult_m38FC6857E1C6A2CC2ADFE7A8C61EFC045EAA0B57((&V_4), TaskAwaiter_1_GetResult_m38FC6857E1C6A2CC2ADFE7A8C61EFC045EAA0B57_RuntimeMethod_var);
 				V_3 = L_16;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:136>
 				__this->___U3CcreateOwnU3E5__2 = (bool)1;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:137>
 				QuerySessionsResults_t61E1D647F90F719942F0467565974E68B7D603CF* L_17 = V_3;
 				NullCheck(L_17);
 				RuntimeObject* L_18;
@@ -13306,6 +13677,7 @@ IL_00b4_2:
 					}
 				}
 				{
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:142>
 					QuerySessionsResults_t61E1D647F90F719942F0467565974E68B7D603CF* L_21 = V_3;
 					NullCheck(L_21);
 					RuntimeObject* L_22;
@@ -13367,11 +13739,13 @@ IL_0196_3:
 
 IL_00d4_4:
 						{
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:142>
 							RuntimeObject* L_28 = __this->___U3CU3E7__wrap2;
 							NullCheck(L_28);
 							RuntimeObject* L_29;
 							L_29 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IEnumerator_1_t5513A59132B8ED647A58F453E7CA2EB51001269A_il2cpp_TypeInfo_var, L_28);
 							V_5 = L_29;
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:144>
 							RuntimeObject* L_30 = V_5;
 							NullCheck(L_30);
 							int32_t L_31;
@@ -13382,6 +13756,7 @@ IL_00d4_4:
 							}
 						}
 						{
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:146>
 							SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_32 = V_1;
 							RuntimeObject* L_33 = V_5;
 							NullCheck(L_32);
@@ -13426,12 +13801,15 @@ IL_0145_4:
 						{
 							RuntimeObject* L_43;
 							L_43 = TaskAwaiter_1_GetResult_mB67D7B8E32E0C9B55C27AA25CE7B59EC4B1DA0E8((&V_6), TaskAwaiter_1_GetResult_mB67D7B8E32E0C9B55C27AA25CE7B59EC4B1DA0E8_RuntimeMethod_var);
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:147>
 							__this->___U3CcreateOwnU3E5__2 = (bool)0;
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:148>
 							goto IL_017d_4;
 						}
 
 IL_0156_4:
 						{
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:152>
 							RuntimeObject* L_44 = V_5;
 							NullCheck(L_44);
 							String_t* L_45;
@@ -13443,6 +13821,7 @@ IL_0156_4:
 
 IL_016d_4:
 						{
+							//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:142>
 							RuntimeObject* L_47 = __this->___U3CU3E7__wrap2;
 							NullCheck(L_47);
 							bool L_48;
@@ -13468,6 +13847,7 @@ IL_0197_3:
 				{
 					__this->___U3CU3E7__wrap2 = (RuntimeObject*)NULL;
 					Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)(RuntimeObject*)NULL);
+					//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:155>
 					goto IL_01b5_2;
 				}
 			}
@@ -13484,17 +13864,21 @@ IL_0197_3:
 CATCH_01a0_2:
 			{
 				Exception_t* L_49 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:156>
 				V_7 = L_49;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:158>
 				Exception_t* L_50 = V_7;
 				String_t* L_51;
 				L_51 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral73C7EC2CB9D02466B8E1531815EA61B88AB02614)), L_50, NULL);
 				Utils_LogWarning_mC8231718BA8C01E6F8BD746AF522394449B561AC(L_51, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:159>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_01b5_2;
 			}
 
 IL_01b5_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:161>
 				bool L_52 = __this->___U3CcreateOwnU3E5__2;
 				if (!L_52)
 				{
@@ -13502,10 +13886,12 @@ IL_01b5_2:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:163>
 				il2cpp_codegen_runtime_class_init_inline(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_53 = ((SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_StaticFields*)il2cpp_codegen_static_fields_for(SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4_il2cpp_TypeInfo_var))->___m_Status;
 				NullCheck(L_53);
 				BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_53, _stringLiteralD26ECF8789C58DA68DCF4EF8022E1EAA54960306, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:164>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_54 = V_1;
 				NullCheck(L_54);
 				Task_1_t8705B9D087226C6298DF7A13F453626BE9900C8B* L_55;
@@ -13553,6 +13939,7 @@ IL_0224_2:
 
 IL_022c_2:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:166>
 				goto IL_0235_1;
 			}
 		}
@@ -13569,14 +13956,17 @@ IL_022c_2:
 CATCH_022e_1:
 		{
 			Exception_t* L_65 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:169>
 			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
 			Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_65, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:170>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_0235_1;
 		}
 
 IL_0235_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:172>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_66 = V_1;
 			NullCheck(L_66);
 			RuntimeObject* L_67 = L_66->___m_CurrentSession;
@@ -13609,6 +13999,7 @@ CATCH_023e:
 
 IL_0257:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:173>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t05B9E5F7FD7FECFE5ECCCAEA3984AF3813052970* L_71 = (AsyncTaskMethodBuilder_1_t05B9E5F7FD7FECFE5ECCCAEA3984AF3813052970*)(&__this->___U3CU3Et__builder);
 		RuntimeObject* L_72 = V_2;
@@ -13628,7 +14019,7 @@ IL2CPP_EXTERN_C  void U3CQuickJoinLobbyU3Ed__22_MoveNext_m0A9BE61A82D54E20C4DCF4
 	_thisAdjusted = reinterpret_cast<U3CQuickJoinLobbyU3Ed__22_tBAF0645511B07815371C23AF321F08A27F0A1847*>(__this + _offset);
 	U3CQuickJoinLobbyU3Ed__22_MoveNext_m0A9BE61A82D54E20C4DCF4228D7B1604A57BE0C2(_thisAdjusted, method);
 }
-// Method Definition Index: 118381
+// Method Definition Index: 118383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__22_SetStateMachine_m06A53CB148D375508A9C82F7D83B8CD74028B534 (U3CQuickJoinLobbyU3Ed__22_tBAF0645511B07815371C23AF321F08A27F0A1847* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13661,7 +14052,7 @@ IL2CPP_EXTERN_C  void U3CQuickJoinLobbyU3Ed__22_SetStateMachine_m06A53CB148D3755
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118382
+// Method Definition Index: 118384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateLobbyNameU3Ed__31_MoveNext_mA7405A2565AFC772750C3779D7BCC8DBE6B7A61E (U3CUpdateLobbyNameU3Ed__31_t64361043E60DF58E7E750CA39B5BD971344F35AE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13698,6 +14089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateLobbyNameU3Ed__31_MoveNext_mA74
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:357>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4 = L_3->___m_CurrentSession;
@@ -13732,13 +14124,16 @@ IL_002c_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:361>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_9 = V_1;
 				NullCheck(L_9);
 				RuntimeObject* L_10 = L_9->___m_CurrentSession;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:363>
 				RuntimeObject* L_11 = ((RuntimeObject*)IsInst((RuntimeObject*)L_10, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var));
 				String_t* L_12 = __this->___lobbyName;
 				NullCheck(L_11);
 				InterfaceActionInvoker1< String_t* >::Invoke(1, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var, L_11, L_12);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:364>
 				NullCheck(L_11);
 				Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_13;
 				L_13 = InterfaceFuncInvoker0< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* >::Invoke(16, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var, L_11);
@@ -13779,11 +14174,13 @@ IL_007e_2:
 IL_009a_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:366>
 				il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_22 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName;
 				String_t* L_23 = __this->___lobbyName;
 				NullCheck(L_22);
 				BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_22, L_23, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:367>
 				goto IL_00d7_1;
 			}
 		}
@@ -13800,17 +14197,21 @@ IL_009a_2:
 CATCH_00b3_1:
 		{
 			LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8* L_24 = ((LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8*)IL2CPP_GET_ACTIVE_EXCEPTION(LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8*));;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:368>
 			V_3 = L_24;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:370>
 			LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8* L_25 = V_3;
 			String_t* L_26;
 			L_26 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1FB9018D8BFC0FACF068B1067EF9E96C35FED1FE)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_25, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_26, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:371>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00d7_1;
 		}
 
 IL_00cc_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:375>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral4CE5AE0219E0E1A56B4273A6C827B8E4F17704C4, 0, NULL);
 		}
 
@@ -13843,6 +14244,7 @@ CATCH_00d9:
 
 IL_00f2:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:377>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_30 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_30, NULL);
@@ -13860,7 +14262,7 @@ IL2CPP_EXTERN_C  void U3CUpdateLobbyNameU3Ed__31_MoveNext_mA7405A2565AFC772750C3
 	_thisAdjusted = reinterpret_cast<U3CUpdateLobbyNameU3Ed__31_t64361043E60DF58E7E750CA39B5BD971344F35AE*>(__this + _offset);
 	U3CUpdateLobbyNameU3Ed__31_MoveNext_mA7405A2565AFC772750C3779D7BCC8DBE6B7A61E(_thisAdjusted, method);
 }
-// Method Definition Index: 118383
+// Method Definition Index: 118385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateLobbyNameU3Ed__31_SetStateMachine_mCCD1AA133420415FDF262B18F9739AEF0731C07F (U3CUpdateLobbyNameU3Ed__31_t64361043E60DF58E7E750CA39B5BD971344F35AE* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -13885,7 +14287,7 @@ IL2CPP_EXTERN_C  void U3CUpdateLobbyNameU3Ed__31_SetStateMachine_mCCD1AA13342041
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118384
+// Method Definition Index: 118386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateRoomPrivacyU3Ed__32_MoveNext_mB7255EA6C3B3911243B0C58978D436FC800FA376 (U3CUpdateRoomPrivacyU3Ed__32_t9C2858148B643B7C8FE99E319E4A2DCB7F108CFD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13919,6 +14321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateRoomPrivacyU3Ed__32_MoveNext_mB
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:385>
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4 = L_3->___m_CurrentSession;
@@ -13941,13 +14344,16 @@ IL_001c_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:389>
 				SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_6 = V_1;
 				NullCheck(L_6);
 				RuntimeObject* L_7 = L_6->___m_CurrentSession;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:390>
 				RuntimeObject* L_8 = ((RuntimeObject*)IsInst((RuntimeObject*)L_7, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var));
 				bool L_9 = __this->___privateRoom;
 				NullCheck(L_8);
 				InterfaceActionInvoker1< bool >::Invoke(3, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var, L_8, L_9);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:391>
 				NullCheck(L_8);
 				Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_10;
 				L_10 = InterfaceFuncInvoker0< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* >::Invoke(16, IHostSession_t8B2A85108F25A9669A0B06BA35884973737B5818_il2cpp_TypeInfo_var, L_8);
@@ -13988,6 +14394,7 @@ IL_006b_2:
 IL_0087_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:392>
 				goto IL_00b4_1;
 			}
 		}
@@ -14004,17 +14411,21 @@ IL_0087_2:
 CATCH_0090_1:
 		{
 			LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8* L_19 = ((LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8*)IL2CPP_GET_ACTIVE_EXCEPTION(LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8*));;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:393>
 			V_3 = L_19;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:395>
 			LobbyServiceException_tF0BBED73829AF61E7269FB337FCEB976F19CFAB8* L_20 = V_3;
 			String_t* L_21;
 			L_21 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1FB9018D8BFC0FACF068B1067EF9E96C35FED1FE)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral59B4D10CF01CE27276845C953F9EE22CB5689A89)), L_20, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_21, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:396>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00b4_1;
 		}
 
 IL_00a9_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:400>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral4CE5AE0219E0E1A56B4273A6C827B8E4F17704C4, 0, NULL);
 		}
 
@@ -14047,6 +14458,7 @@ CATCH_00b6:
 
 IL_00cf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:402>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_25 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_25, NULL);
@@ -14064,7 +14476,7 @@ IL2CPP_EXTERN_C  void U3CUpdateRoomPrivacyU3Ed__32_MoveNext_mB7255EA6C3B3911243B
 	_thisAdjusted = reinterpret_cast<U3CUpdateRoomPrivacyU3Ed__32_t9C2858148B643B7C8FE99E319E4A2DCB7F108CFD*>(__this + _offset);
 	U3CUpdateRoomPrivacyU3Ed__32_MoveNext_mB7255EA6C3B3911243B0C58978D436FC800FA376(_thisAdjusted, method);
 }
-// Method Definition Index: 118385
+// Method Definition Index: 118387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUpdateRoomPrivacyU3Ed__32_SetStateMachine_mB27F9536F1DCA5615B7FB70907C1DADFFC8FE368 (U3CUpdateRoomPrivacyU3Ed__32_t9C2858148B643B7C8FE99E319E4A2DCB7F108CFD* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -14089,99 +14501,111 @@ IL2CPP_EXTERN_C  void U3CUpdateRoomPrivacyU3Ed__32_SetStateMachine_mB27F9536F1DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118386
+// Method Definition Index: 118388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_get_selfMuted_mE710FD50AD46338805159BCC8C6BCB6AEE2F1861 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:38>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = __this->___m_SelfMuted;
 		return L_0;
 	}
 }
-// Method Definition Index: 118387
+// Method Definition Index: 118389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_get_connectionStatus_m3668697151361D5091E8C4E7FDC563B8D4930128 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:47>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_0 = __this->___m_ConnectionStatus;
 		return L_0;
 	}
 }
-// Method Definition Index: 118388
+// Method Definition Index: 118390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_AudibleDistance_mBFB286B3A3C75A83EBA4B28279F5AA7A8771919F (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:66>
 		int32_t L_0 = __this->___m_AudibleDistance;
 		return L_0;
 	}
 }
-// Method Definition Index: 118389
+// Method Definition Index: 118391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_set_AudibleDistance_m67045877B418FBB408628CD8F7E98834FD3E0BE0 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:67>
 		int32_t L_0 = ___0_value;
 		__this->___m_AudibleDistance = L_0;
 		return;
 	}
 }
-// Method Definition Index: 118390
+// Method Definition Index: 118392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_ConversationalDistance_m338FA84E85BDB52241C7C51F84DB4FB83584DF8E (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:78>
 		int32_t L_0 = __this->___m_ConversationalDistance;
 		return L_0;
 	}
 }
-// Method Definition Index: 118391
+// Method Definition Index: 118393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_set_ConversationalDistance_m50353E3900C662E84FF88F8F5278E11E74E0DDCC (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:79>
 		int32_t L_0 = ___0_value;
 		__this->___m_ConversationalDistance = L_0;
 		return;
 	}
 }
-// Method Definition Index: 118392
+// Method Definition Index: 118394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float VoiceChatManager_get_AudioFadeIntensity_mA6FD1F972FDF1B16E3B1DFCF4F7A739E0CD16ACD (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:89>
 		float L_0 = __this->___m_AudioFadeIntensity;
 		return L_0;
 	}
 }
-// Method Definition Index: 118393
+// Method Definition Index: 118395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_set_AudioFadeIntensity_mF7FD243DA6CAC38D85FC1C3124D58918283CADAB (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:90>
 		float L_0 = ___0_value;
 		__this->___m_AudioFadeIntensity = L_0;
 		return;
 	}
 }
-// Method Definition Index: 118394
+// Method Definition Index: 118396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_AudioFadeModel_m0139C494E4FD9403EA301967EC40609E26E60F31 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:102>
 		int32_t L_0 = __this->___m_AudioFadeModel;
 		return L_0;
 	}
 }
-// Method Definition Index: 118395
+// Method Definition Index: 118397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_set_AudioFadeModel_m25D6401E1649AA8F5585E9149A60CFC10570F199 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:103>
 		int32_t L_0 = ___0_value;
 		__this->___m_AudioFadeModel = L_0;
 		return;
 	}
 }
-// Method Definition Index: 118396
+// Method Definition Index: 118398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Awake_mE986339D12EDD319699C0D73FB89235BF3833CBE (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:141>
 		__this->___m_ConnectedToRoom = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 118397
+// Method Definition Index: 118399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Start_mF58AAAD1753422C7E4860D9D4F1E5E23DECA9EEB (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14197,6 +14621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Start_mF58AAAD1753422C7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:147>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
@@ -14206,11 +14631,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Start_mF58AAAD1753422C7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:148>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:150>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		RuntimeObject* L_1;
 		L_1 = XRINetworkGameManager_get_CurrentConnectionState_m47DB7BB3613662B5578AA7C6EE3E218BBBE091D8_inline(NULL);
@@ -14219,6 +14646,7 @@ IL_0009:
 		NullCheck(L_1);
 		RuntimeObject* L_3;
 		L_3 = InterfaceFuncInvoker1< RuntimeObject*, Action_1_t1E0B05113509153E00958EAB05C4CD729250335A* >::Invoke(0, IReadOnlyBindableVariable_1_t67D92FAFC1CE02D8CE2202DD3676D63AAFB5B697_il2cpp_TypeInfo_var, L_1, L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:151>
 		RuntimeObject* L_4;
 		L_4 = XRINetworkGameManager_get_Connected_mB44E03065837E38C34AF491CD49A9613180E5020_inline(NULL);
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_5 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
@@ -14226,10 +14654,11 @@ IL_0009:
 		NullCheck(L_4);
 		RuntimeObject* L_6;
 		L_6 = InterfaceFuncInvoker1< RuntimeObject*, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* >::Invoke(0, IReadOnlyBindableVariable_1_t4C3FE667B3AD26223F473D242EF54168369C496A_il2cpp_TypeInfo_var, L_4, L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:152>
 		return;
 	}
 }
-// Method Definition Index: 118398
+// Method Definition Index: 118400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnDestroy_m380F33581C87AA77D0FE7AF37618597F9BD6C91B (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14248,6 +14677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnDestroy_m380F33581C87
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:157>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		if (!L_0)
@@ -14256,17 +14686,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnDestroy_m380F33581C87
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:159>
 		RuntimeObject* L_1;
 		L_1 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)VoiceChatManager_LocalUserLoggedIn_m51B555C87304EFB63C30E564C1FC53F4FA979987_RuntimeMethod_var), NULL);
 		NullCheck(L_1);
 		InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_1, L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:160>
 		VoiceChatManager_UnbindParticipantEvents_mE6440AC7BBBB837BD28E38352FF2D0ED32CBD6AC(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:164>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		int32_t L_3;
 		L_3 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
@@ -14276,11 +14709,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:165>
 		return;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:167>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		RuntimeObject* L_4;
 		L_4 = XRINetworkGameManager_get_CurrentConnectionState_m47DB7BB3613662B5578AA7C6EE3E218BBBE091D8_inline(NULL);
@@ -14288,19 +14723,22 @@ IL_002c:
 		Action_1__ctor_mE9D0E9286A7BFACCBC8515C83A182AEA36400170(L_5, __this, (intptr_t)((void*)VoiceChatManager_ConnectionStateUpdated_m2517D8029BF0C4CA7D6F938D30A244EF9BDC607B_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		InterfaceActionInvoker1< Action_1_t1E0B05113509153E00958EAB05C4CD729250335A* >::Invoke(2, IReadOnlyBindableVariable_1_t67D92FAFC1CE02D8CE2202DD3676D63AAFB5B697_il2cpp_TypeInfo_var, L_4, L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:168>
 		RuntimeObject* L_6;
 		L_6 = XRINetworkGameManager_get_Connected_mB44E03065837E38C34AF491CD49A9613180E5020_inline(NULL);
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_7 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_7, __this, (intptr_t)((void*)VoiceChatManager_ConnectedToGame_m964AC80A02A6812CE30C5A1E6E65C155C9DD9490_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		InterfaceActionInvoker1< Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* >::Invoke(2, IReadOnlyBindableVariable_1_t4C3FE667B3AD26223F473D242EF54168369C496A_il2cpp_TypeInfo_var, L_6, L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:169>
 		return;
 	}
 }
-// Method Definition Index: 118399
+// Method Definition Index: 118401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectedToGame_m964AC80A02A6812CE30C5A1E6E65C155C9DD9490 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, bool ___0_connected, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:177>
 		bool L_0 = __this->___m_IsInitialized;
 		if (L_0)
 		{
@@ -14308,11 +14746,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectedToGame_m964AC8
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:177>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:179>
 		bool L_1 = ___0_connected;
 		if (!L_1)
 		{
@@ -14320,17 +14760,20 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:181>
 		VoiceChatManager_Login_mFEEAB0387499D8050D89A331DCCD1DAEB57A6FD8(__this, NULL);
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:185>
 		VoiceChatManager_LogOut_m603065649E0D3AA3ADD70EFE7F876AE4A2892F8E(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:187>
 		return;
 	}
 }
-// Method Definition Index: 118400
+// Method Definition Index: 118402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectionStateUpdated_m2517D8029BF0C4CA7D6F938D30A244EF9BDC607B (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, int32_t ___0_connectionState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14343,6 +14786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectionStateUpdated_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:191>
 		bool L_0 = __this->___m_IsInitialized;
 		if (L_0)
 		{
@@ -14357,12 +14801,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectionStateUpdated_
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:193>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral84541C2F8EF14A679B0E98EE9D5DA24A270A24DE, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:194>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_2 = __this->___m_ConnectionStatus;
 		NullCheck(L_2);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_2, _stringLiteral2FEAE0BEDDF91C9921DEEDE86EFBF3DF1ED44E01, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:195>
 		__this->___m_IsInitialized = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:196>
 		VoiceChatManager_EnableVoiceChat_mC67D20997D976114A2626D21359AED688EFDAA8C(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:197>
 		bool L_3;
 		L_3 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, NULL);
 		if (L_3)
@@ -14371,6 +14820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectionStateUpdated_
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:199>
 		RuntimeObject* L_4;
 		L_4 = VoiceChatManager_ShowPermissionsAfterDelay_m6F521ABE9AB3FD35B20237D8165403254EF3CDC1(__this, (1.0f), NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_5;
@@ -14380,15 +14830,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectionStateUpdated_
 
 IL_0053:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:203>
 		VoiceChatManager_MicrophonePermissionGranted_mBE76614221D166B04953227A9D28E59B423B78E0(__this, NULL);
 	}
 
 IL_0059:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:206>
 		return;
 	}
 }
-// Method Definition Index: 118401
+// Method Definition Index: 118403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_ShowPermissionsAfterDelay_m6F521ABE9AB3FD35B20237D8165403254EF3CDC1 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14411,7 +14863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_ShowPermissio
 		return L_2;
 	}
 }
-// Method Definition Index: 118402
+// Method Definition Index: 118404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionGrantedCallback_mD5B013B76ECD996A4B19A8754E5B85901B58A84F (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, String_t* ___0_permissionName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14421,6 +14873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionGrantedCallba
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:221>
 		String_t* L_0 = ___0_permissionName;
 		bool L_1;
 		L_1 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_0, _stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, NULL);
@@ -14430,15 +14883,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionGrantedCallba
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:223>
 		VoiceChatManager_MicrophonePermissionGranted_mBE76614221D166B04953227A9D28E59B423B78E0(__this, NULL);
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:225>
 		return;
 	}
 }
-// Method Definition Index: 118403
+// Method Definition Index: 118405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionDeniedCallback_mCBD4CF6C472FB51F4CEF019714CEDD200098CC43 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, String_t* ___0_permissionName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14450,6 +14905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionDeniedCallbac
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:229>
 		String_t* L_0 = ___0_permissionName;
 		bool L_1;
 		L_1 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_0, _stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, NULL);
@@ -14459,6 +14915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionDeniedCallbac
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:231>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_2 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_2);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_2, _stringLiteral25A2E1E2D110C6EBF86DEEAB9E8FE22FCA073F04, (3.0f), NULL);
@@ -14466,10 +14923,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_PermissionDeniedCallbac
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:233>
 		return;
 	}
 }
-// Method Definition Index: 118404
+// Method Definition Index: 118406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_MicrophonePermissionGranted_mBE76614221D166B04953227A9D28E59B423B78E0 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14483,18 +14941,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_MicrophonePermissionGra
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:237>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralA33FFA1766737A7CEFCF2FFE6ECEBD1C1168E6F3, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:238>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___s_HasMicrophonePermission;
 		NullCheck(L_0);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_0, (bool)1, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:239>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_1 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_1);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_1, _stringLiteralFE149D6FDF393D1E5F6587C43EB44BCC866FB6BA, (3.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:240>
 		return;
 	}
 }
-// Method Definition Index: 118405
+// Method Definition Index: 118407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_EnableVoiceChat_mC67D20997D976114A2626D21359AED688EFDAA8C (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14527,7 +14989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_EnableVoiceChat_mC67D20
 		return;
 	}
 }
-// Method Definition Index: 118406
+// Method Definition Index: 118408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Login_mFEEAB0387499D8050D89A331DCCD1DAEB57A6FD8 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14560,7 +15022,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Login_mFEEAB0387499D805
 		return;
 	}
 }
-// Method Definition Index: 118407
+// Method Definition Index: 118409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LocalUserLoggedIn_m51B555C87304EFB63C30E564C1FC53F4FA979987 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14573,6 +15035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LocalUserLoggedIn_m51B5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:304>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_0);
@@ -14584,19 +15047,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LocalUserLoggedIn_m51B5
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:306>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral4F841784531F51BF9A43B1A0A60AB515441FECB9, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:307>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_2 = __this->___m_ConnectionStatus;
 		NullCheck(L_2);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_2, _stringLiteralD9033B2121EEB62A04333CB2873E843233F50F95, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:308>
 		VoiceChatManager_ConnectToVoiceChannel_m13DE65772BCB184DCD48F555BF94894528D86FDD(__this, NULL);
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:310>
 		return;
 	}
 }
-// Method Definition Index: 118408
+// Method Definition Index: 118410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectToVoiceChannel_m13DE65772BCB184DCD48F555BF94894528D86FDD (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14629,7 +15096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ConnectToVoiceChannel_m
 		return;
 	}
 }
-// Method Definition Index: 118409
+// Method Definition Index: 118411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_BindToParticipantEvents_mB6E91F3C765FA64842C8E7D89ECF7FB149C9CE8E (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14642,22 +15109,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_BindToParticipantEvents
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:334>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* L_1 = (Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5*)il2cpp_codegen_object_new(Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4B6E56AD9595054B3B0A11B48419980B87EF6E1E(L_1, __this, (intptr_t)((void*)VoiceChatManager_OnParticipantAdded_mCC5DF96D9C2504B0946ED76E5F63A4D2828CF0EA_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		InterfaceActionInvoker1< Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* >::Invoke(22, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_0, L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:335>
 		RuntimeObject* L_2;
 		L_2 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* L_3 = (Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5*)il2cpp_codegen_object_new(Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4B6E56AD9595054B3B0A11B48419980B87EF6E1E(L_3, __this, (intptr_t)((void*)VoiceChatManager_OnParticipantRemoved_mD8D9967851066E0F60B0F7CCCD3C1182420B1CB3_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		InterfaceActionInvoker1< Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* >::Invoke(24, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_2, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:336>
 		return;
 	}
 }
-// Method Definition Index: 118410
+// Method Definition Index: 118412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_UnbindParticipantEvents_mE6440AC7BBBB837BD28E38352FF2D0ED32CBD6AC (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14670,22 +15140,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_UnbindParticipantEvents
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:340>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* L_1 = (Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5*)il2cpp_codegen_object_new(Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4B6E56AD9595054B3B0A11B48419980B87EF6E1E(L_1, __this, (intptr_t)((void*)VoiceChatManager_OnParticipantAdded_mCC5DF96D9C2504B0946ED76E5F63A4D2828CF0EA_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		InterfaceActionInvoker1< Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* >::Invoke(23, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_0, L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:341>
 		RuntimeObject* L_2;
 		L_2 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* L_3 = (Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5*)il2cpp_codegen_object_new(Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4B6E56AD9595054B3B0A11B48419980B87EF6E1E(L_3, __this, (intptr_t)((void*)VoiceChatManager_OnParticipantRemoved_mD8D9967851066E0F60B0F7CCCD3C1182420B1CB3_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		InterfaceActionInvoker1< Action_1_tBF9B0CD9E4DE6ABC389DFC5C3AEFF22C43377CA5* >::Invoke(25, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_2, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:342>
 		return;
 	}
 }
-// Method Definition Index: 118411
+// Method Definition Index: 118413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_DisconnectAsync_m7D2A3DC0FFF18F377461F8203384F274D8491479 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14718,7 +15191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_DisconnectAsync_m7D2A3D
 		return;
 	}
 }
-// Method Definition Index: 118412
+// Method Definition Index: 118414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Reconnect_m0E7FCF762702286EF1627641DC31F0DE72AE6F24 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14729,6 +15202,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Reconnect_m0E7FCF762702
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:353>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
@@ -14738,17 +15212,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Reconnect_m0E7FCF762702
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:355>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral2CF6F9F9B6A6DE52AF784D5EB22F4B6E20DBA8D4, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:356>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:358>
 		VoiceChatManager_ReconnectAsync_m05A1B0AD49C9892C90CFCDB2F2EE9CDAE696C51A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:359>
 		return;
 	}
 }
-// Method Definition Index: 118413
+// Method Definition Index: 118415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ReconnectAsync_m05A1B0AD49C9892C90CFCDB2F2EE9CDAE696C51A (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14781,7 +15259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ReconnectAsync_m05A1B0A
 		return;
 	}
 }
-// Method Definition Index: 118414
+// Method Definition Index: 118416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LogOut_m603065649E0D3AA3ADD70EFE7F876AE4A2892F8E (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14794,7 +15272,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LogOut_m603065649E0D3AA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:379>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral6A9DDAEA8EFDF56A71BB0276E73BC1AC2E4A9573, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:380>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_0);
@@ -14813,12 +15293,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LogOut_m603065649E0D3AA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:382>
 		__this->___m_ConnectedToRoom = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:383>
 		RuntimeObject* L_3;
 		L_3 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_3);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_4;
 		L_4 = InterfaceFuncInvoker0< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* >::Invoke(66, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:384>
 		RuntimeObject* L_5;
 		L_5 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_5);
@@ -14828,14 +15311,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_LogOut_m603065649E0D3AA
 
 IL_003c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:387>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_7 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		NullCheck(L_7);
 		Dictionary_2_Clear_m9919E2EBFA09B7D3AF45986B0F3F6FA6FE838970(L_7, Dictionary_2_Clear_m9919E2EBFA09B7D3AF45986B0F3F6FA6FE838970_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:388>
 		return;
 	}
 }
-// Method Definition Index: 118415
+// Method Definition Index: 118417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Set3DAudio_m0AC4D6589AF6B2B87D152FD2C35E5F205FE0437C (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_localPlayerHeadTransform, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14847,6 +15332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Set3DAudio_m0AC4D6589AF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:392>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_0);
@@ -14889,6 +15375,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Set3DAudio_m0AC4D6589AF
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:394>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:395>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:396>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:397>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:398>
 		RuntimeObject* L_10;
 		L_10 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = ___0_localPlayerHeadTransform;
@@ -14914,10 +15405,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Set3DAudio_m0AC4D6589AF
 
 IL_0064:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:400>
 		return;
 	}
 }
-// Method Definition Index: 118416
+// Method Definition Index: 118418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ToggleSelfMute_m7475E83F03520A8D636C8839D1CA1ED06C62A495 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, bool ___0_setManual, bool ___1_mutedOverrideValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14938,6 +15430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ToggleSelfMute_m7475E83
 	int32_t G_B4_0 = 0;
 	BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* G_B4_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:405>
 		bool L_0;
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, NULL);
 		if (!L_0)
@@ -14946,6 +15439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_ToggleSelfMute_m7475E83
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:407>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_1 = __this->___m_SelfMuted;
 		bool L_2 = ___0_setManual;
 		if (L_2)
@@ -14981,6 +15475,7 @@ IL_0026:
 
 IL_002d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:411>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_6 = __this->___m_SelfMuted;
 		NullCheck(L_6);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_6, (bool)0, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
@@ -14988,6 +15483,7 @@ IL_002d:
 
 IL_0039:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:414>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		int32_t L_7;
 		L_7 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
@@ -15008,6 +15504,7 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:416>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_10 = __this->___m_SelfMuted;
 		NullCheck(L_10);
 		bool L_11;
@@ -15018,6 +15515,7 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:418>
 		RuntimeObject* L_12;
 		L_12 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_12);
@@ -15027,6 +15525,7 @@ IL_0039:
 
 IL_0065:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:422>
 		RuntimeObject* L_13;
 		L_13 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_13);
@@ -15036,6 +15535,7 @@ IL_0065:
 
 IL_0071:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:427>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_14 = __this->___m_SelfMuted;
 		NullCheck(L_14);
 		bool L_15;
@@ -15046,6 +15546,7 @@ IL_0071:
 
 IL_0081:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:430>
 		bool L_16;
 		L_16 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, NULL);
 		if (L_16)
@@ -15054,6 +15555,7 @@ IL_0081:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:432>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_17 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_17);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_17, _stringLiteral88643E4D55612BC5CD011BE2FDC75EC352F70CA8, (3.0f), NULL);
@@ -15061,10 +15563,11 @@ IL_0081:
 
 IL_00a1:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:434>
 		return;
 	}
 }
-// Method Definition Index: 118417
+// Method Definition Index: 118419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetInputVolume_m0F5B91DC054DBB4C2DBF5AA35F374DC00336BB37 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, float ___0_volume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15074,6 +15577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetInputVolume_m0F5B91D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:438>
 		float L_0 = ___0_volume;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxVoiceInputVolume);
 		float L_2 = L_1->___x;
@@ -15082,11 +15586,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetInputVolume_m0F5B91D
 		float L_5;
 		L_5 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_0, L_2, L_4, NULL);
 		___0_volume = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:440>
 		RuntimeObject* L_6;
 		L_6 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		float L_7 = ___0_volume;
 		NullCheck(L_6);
 		InterfaceActionInvoker1< int32_t >::Invoke(73, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_6, il2cpp_codegen_cast_double_to_int<int32_t>(L_7));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:443>
 		float L_8 = ___0_volume;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_9 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxVoiceInputVolume);
 		float L_10 = L_9->___x;
@@ -15096,17 +15602,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetInputVolume_m0F5B91D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:445>
 		VoiceChatManager_ToggleSelfMute_m7475E83F03520A8D636C8839D1CA1ED06C62A495(__this, (bool)1, (bool)1, NULL);
 		return;
 	}
 
 IL_0047:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:449>
 		VoiceChatManager_ToggleSelfMute_m7475E83F03520A8D636C8839D1CA1ED06C62A495(__this, (bool)1, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:451>
 		return;
 	}
 }
-// Method Definition Index: 118418
+// Method Definition Index: 118420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetOutputVolume_m156BB407984146C57869A28C2917FB055DC9AB4C (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, float ___0_volume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15116,6 +15625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetOutputVolume_m156BB4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:455>
 		float L_0 = ___0_volume;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxVoiceOutputVolume);
 		float L_2 = L_1->___x;
@@ -15124,15 +15634,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_SetOutputVolume_m156BB4
 		float L_5;
 		L_5 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_0, L_2, L_4, NULL);
 		___0_volume = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:456>
 		RuntimeObject* L_6;
 		L_6 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		float L_7 = ___0_volume;
 		NullCheck(L_6);
 		InterfaceActionInvoker1< int32_t >::Invoke(74, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_6, il2cpp_codegen_cast_double_to_int<int32_t>(L_7));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:457>
 		return;
 	}
 }
-// Method Definition Index: 118419
+// Method Definition Index: 118421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantAdded_mCC5DF96D9C2504B0946ED76E5F63A4D2828CF0EA (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* ___0_participant, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15154,6 +15666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantAdded_mCC5
 	int32_t V_1 = 0;
 	XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:461>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_0 = ___0_participant;
 		NullCheck(L_0);
 		bool L_1;
@@ -15164,13 +15677,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantAdded_mCC5
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:463>
 		__this->___m_ConnectedToRoom = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:464>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_2 = ___0_participant;
 		__this->___m_LocalParticpant = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalParticpant), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:465>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_3 = __this->___m_SelfMuted;
 		NullCheck(L_3);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_3, (bool)0, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:466>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_4 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_5 = __this->___m_LocalParticpant;
 		NullCheck(L_5);
@@ -15178,13 +15695,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantAdded_mCC5
 		L_6 = VivoxParticipant_get_PlayerId_m708C0D4BEB86EB3D5817442D9167F0000D055664(L_5, NULL);
 		NullCheck(L_4);
 		XRINetworkPlayer_SetVoiceId_m1289B2A5F2DDA807B3429709A80581D380E555C3(L_4, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:467>
 		String_t* L_7 = __this->___m_CurrentLobbyId;
 		String_t* L_8;
 		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralEB7EB3B3E4DD0E33A5A9ED3BE82E396B996601F2, L_7, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_8, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:468>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_9 = __this->___m_ConnectionStatus;
 		NullCheck(L_9);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_9, _stringLiteral173EE01C3DA19203DFB03247F78FEC5197303E5D, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:469>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_10 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_10);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_10, _stringLiteralAA05621FA57DBBB813F751A61464801DD64C9C11, (3.0f), NULL);
@@ -15193,6 +15713,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantAdded_mCC5
 
 IL_0072:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:473>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_11 = ___0_participant;
 		NullCheck(L_11);
 		String_t* L_12;
@@ -15200,6 +15721,7 @@ IL_0072:
 		String_t* L_13;
 		L_13 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralADB6B1AB255E9E8418B573086FFFECEAFA913E79, L_12, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_13, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:474>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_14;
 		L_14 = Object_FindObjectsByType_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_mBCCD82AFC46344DEB830D42BED8088DD11AD817D(0, Object_FindObjectsByType_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_mBCCD82AFC46344DEB830D42BED8088DD11AD817D_RuntimeMethod_var);
@@ -15210,12 +15732,14 @@ IL_0072:
 
 IL_0093:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:474>
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_15 = V_0;
 		int32_t L_16 = V_1;
 		NullCheck(L_15);
 		int32_t L_17 = L_16;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
 		V_2 = L_18;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:476>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_19 = V_2;
 		NullCheck(L_19);
 		String_t* L_20;
@@ -15232,6 +15756,7 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:478>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_24 = V_2;
 		NullCheck(L_24);
 		XRINetworkPlayer_SetupVoicePlayer_mD71ECF80C57767348BE947F108B513FA34747778(L_24, NULL);
@@ -15245,6 +15770,7 @@ IL_00b0:
 
 IL_00b4:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:474>
 		int32_t L_26 = V_1;
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_27 = V_0;
 		NullCheck(L_27);
@@ -15254,10 +15780,11 @@ IL_00b4:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:482>
 		return;
 	}
 }
-// Method Definition Index: 118420
+// Method Definition Index: 118422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantRemoved_mD8D9967851066E0F60B0F7CCCD3C1182420B1CB3 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* ___0_participant, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15272,12 +15799,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantRemoved_mD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:486>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_0 = ___0_participant;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = VivoxParticipant_get_PlayerId_m708C0D4BEB86EB3D5817442D9167F0000D055664(L_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		VoiceChatManager_RemoveVivoxPlayer_m16D78A1A15CCFE28D4C46281AF0960F9108BE50B(L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:487>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_2 = ___0_participant;
 		NullCheck(L_2);
 		bool L_3;
@@ -15288,16 +15817,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantRemoved_mD
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:489>
 		String_t* L_4 = __this->___m_CurrentLobbyId;
 		String_t* L_5;
 		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralDE5F9FAA81E73007D63AA18DF0D5AF66070A6887, L_4, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_5, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:490>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_6 = __this->___m_ConnectionStatus;
 		NullCheck(L_6);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_6, _stringLiteralB493C8D30D801E57202A171C10A271641057E4A9, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:491>
 		__this->___m_ConnectedToRoom = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:492>
 		__this->___m_LocalParticpant = (VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalParticpant), (void*)(VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B*)NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:493>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_7 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_7);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_7, _stringLiteralEE2A95D8A7AB678A995D247CB84D843E84002A9C, (3.0f), NULL);
@@ -15305,10 +15839,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_OnParticipantRemoved_mD
 
 IL_005b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:495>
 		return;
 	}
 }
-// Method Definition Index: 118421
+// Method Definition Index: 118423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* VoiceChatManager_GetVivoxParticipantById_m596899C114B0730A4E62D09B12CAB224CA0A3141 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, String_t* ___0_participantPlayerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15326,6 +15861,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VivoxParticipant_t3D466D721E720F8B02617AB6819
 	VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* V_1 = NULL;
 	VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:499>
 		RuntimeObject* L_0;
 		L_0 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_0);
@@ -15373,11 +15909,13 @@ IL_0049:
 
 IL_001d_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:499>
 				RuntimeObject* L_7 = V_0;
 				NullCheck(L_7);
 				VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_8;
 				L_8 = InterfaceFuncInvoker0< VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* >::Invoke(0, IEnumerator_1_t1A03CA359F65C7111DBF12332E593A3A005245C9_il2cpp_TypeInfo_var, L_7);
 				V_1 = L_8;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:501>
 				String_t* L_9 = ___0_participantPlayerId;
 				VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_10 = V_1;
 				NullCheck(L_10);
@@ -15391,6 +15929,7 @@ IL_001d_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:502>
 				VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_13 = V_1;
 				V_2 = L_13;
 				goto IL_004c;
@@ -15398,6 +15937,7 @@ IL_001d_1:
 
 IL_0036_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:499>
 				RuntimeObject* L_14 = V_0;
 				NullCheck(L_14);
 				bool L_15;
@@ -15419,16 +15959,18 @@ IL_0036_1:
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:504>
 		return (VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B*)NULL;
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:505>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_16 = V_2;
 		return L_16;
 	}
 }
-// Method Definition Index: 118422
+// Method Definition Index: 118424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_AddNewVivoxPlayer_m901AF1F86C17DF2E1053EB1153412903228CBC9E (String_t* ___0_participantID, XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* ___1_networkPlayer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15441,6 +15983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_AddNewVivoxPlayer_m901A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:510>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_0 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		String_t* L_1 = ___0_participantID;
@@ -15453,6 +15996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_AddNewVivoxPlayer_m901A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:512>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_3 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		String_t* L_4 = ___0_participantID;
@@ -15464,14 +16008,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_AddNewVivoxPlayer_m901A
 
 IL_001a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:516>
 		String_t* L_6 = ___0_participantID;
 		String_t* L_7;
 		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral6737A93C07527EEAD70F87884EACFDA6DBBED6BB, L_6, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_7, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:518>
 		return;
 	}
 }
-// Method Definition Index: 118423
+// Method Definition Index: 118425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_RemoveVivoxPlayer_m16D78A1A15CCFE28D4C46281AF0960F9108BE50B (String_t* ___0_participantID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15485,6 +16031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_RemoveVivoxPlayer_m16D7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:522>
 		String_t* L_0 = ___0_participantID;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_1 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
 		NullCheck(L_1);
@@ -15498,12 +16045,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_RemoveVivoxPlayer_m16D7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:524>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralAD045F1AF7912660697799073761D01DB99D8A92, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:525>
 		return;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:527>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_4 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		String_t* L_5 = ___0_participantID;
@@ -15516,6 +16066,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:529>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_7 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		String_t* L_8 = ___0_participantID;
@@ -15526,18 +16077,21 @@ IL_001e:
 
 IL_0037:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:531>
 		return;
 	}
 }
-// Method Definition Index: 118424
+// Method Definition Index: 118426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_Disconnect_m6FAABC4B32BB28ED9E9BC20283A118E4C6A4F32F (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:536>
 		VoiceChatManager_DisconnectAsync_m7D2A3DC0FFF18F377461F8203384F274D8491479(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:537>
 		return;
 	}
 }
-// Method Definition Index: 118425
+// Method Definition Index: 118427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_DebugParticipants_m35F08B83820C74EC2FE7E732F04FA877E24BD988 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15561,9 +16115,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_DebugParticipants_m35F0
 	RuntimeObject* V_1 = NULL;
 	VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:542>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:543>
 		StringBuilder_t* L_1 = V_0;
 		String_t* L_2 = __this->___m_CurrentLobbyId;
 		String_t* L_3;
@@ -15571,6 +16127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager_DebugParticipants_m35F0
 		NullCheck(L_1);
 		StringBuilder_t* L_4;
 		L_4 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_1, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:544>
 		RuntimeObject* L_5;
 		L_5 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 		NullCheck(L_5);
@@ -15618,11 +16175,13 @@ IL_007b:
 
 IL_003f_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:544>
 				RuntimeObject* L_12 = V_1;
 				NullCheck(L_12);
 				VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_13;
 				L_13 = InterfaceFuncInvoker0< VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* >::Invoke(0, IEnumerator_1_t1A03CA359F65C7111DBF12332E593A3A005245C9_il2cpp_TypeInfo_var, L_12);
 				V_2 = L_13;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:546>
 				StringBuilder_t* L_14 = V_0;
 				VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_15 = V_2;
 				NullCheck(L_15);
@@ -15643,6 +16202,7 @@ IL_003f_1:
 
 IL_0068_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:544>
 				RuntimeObject* L_23 = V_1;
 				NullCheck(L_23);
 				bool L_24;
@@ -15664,14 +16224,16 @@ IL_0068_1:
 
 IL_007c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:548>
 		StringBuilder_t* L_25 = V_0;
 		String_t* L_26;
 		L_26 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral1FB9018D8BFC0FACF068B1067EF9E96C35FED1FE, _stringLiteralB1DA56674EB5E12071BB85BC7FDBFE180A637060, L_25, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_26, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:549>
 		return;
 	}
 }
-// Method Definition Index: 118426
+// Method Definition Index: 118428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__ctor_mAD8166046BF3B3BEEB2517AA57E167E312EA65A4 (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15684,24 +16246,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__ctor_mAD8166046BF3B3BE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:40>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = (BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50*)il2cpp_codegen_object_new(BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E(L_0, (bool)0, (bool)1, (Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3*)NULL, (bool)0, BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E_RuntimeMethod_var);
 		__this->___m_SelfMuted = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SelfMuted), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:49>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_1 = (BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2*)il2cpp_codegen_object_new(BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA(L_1, (String_t*)NULL, (bool)1, (Func_3_t0FFF2796668964ACABE470FF1DBB0508010292AB*)NULL, (bool)0, BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA_RuntimeMethod_var);
 		__this->___m_ConnectionStatus = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ConnectionStatus), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:54>
 		__this->___m_ChatCapability = 1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:59>
 		__this->___m_UpdateFrequency = 5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:71>
 		__this->___m_AudibleDistance = ((int32_t)32);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:82>
 		__this->___m_ConversationalDistance = 7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:93>
 		__this->___m_AudioFadeIntensity = (1.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:106>
 		__this->___m_AudioFadeModel = 2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:111>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), (-10.0f), (10.0f), NULL);
 		__this->___m_MinMaxVoiceOutputVolume = L_2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:116>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_3), (-10.0f), (10.0f), NULL);
@@ -15710,7 +16282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__ctor_mAD8166046BF3B3BE
 		return;
 	}
 }
-// Method Definition Index: 118427
+// Method Definition Index: 118429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__cctor_mF93F02D6C82F7183618AD490139B6D17C0312DFF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15724,10 +16296,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__cctor_mF93F02D6C82F718
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:27>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = (BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50*)il2cpp_codegen_object_new(BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E(L_0, (bool)0, (bool)1, (Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3*)NULL, (bool)0, BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E_RuntimeMethod_var);
 		((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___s_HasMicrophonePermission = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___s_HasMicrophonePermission), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:31>
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_1 = (Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64*)il2cpp_codegen_object_new(Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m362C9DF9C009555D7A10969DAE3CBBC146F97739(L_1, Dictionary_2__ctor_m362C9DF9C009555D7A10969DAE3CBBC146F97739_RuntimeMethod_var);
 		((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary = L_1;
@@ -15743,7 +16317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VoiceChatManager__cctor_mF93F02D6C82F718
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118428
+// Method Definition Index: 118430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_MoveNext_m0ADED15F19C7918953F04A5068B64C9E5B8D1BC2 (U3CConnectToVoiceChannelU3Ed__46_t5F5D62C674C468535AAA81E0BCF1F7464A80CDA9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15781,6 +16355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_MoveNex
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:314>
 			il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 			NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_3;
 			L_3 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -15796,6 +16371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_MoveNex
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:316>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_7 = V_1;
 			NullCheck(L_7);
 			int32_t L_8;
@@ -15815,6 +16391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_MoveNex
 			Channel3DProperties_t434B12745C68DC31C8F00EC7B60CBC577F438250* L_15 = (Channel3DProperties_t434B12745C68DC31C8F00EC7B60CBC577F438250*)il2cpp_codegen_object_new(Channel3DProperties_t434B12745C68DC31C8F00EC7B60CBC577F438250_il2cpp_TypeInfo_var);
 			Channel3DProperties__ctor_m2483383D4F4CC0A8B6F9CAAF54FF2B72E16C97C0(L_15, L_8, L_10, L_12, L_14, NULL);
 			V_2 = L_15;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:317>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_16 = V_1;
 			NullCheck(L_16);
 			String_t* L_17 = L_16->___m_CurrentLobbyId;
@@ -15822,6 +16399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_MoveNex
 			String_t* L_19;
 			L_19 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral96140E79A2CA772252F5522DFE2F79F10D1A5B0D, _stringLiteralB1DA56674EB5E12071BB85BC7FDBFE180A637060, L_17, L_18, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_19, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:318>
 			RuntimeObject* L_20;
 			L_20 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_21 = V_1;
@@ -15871,6 +16449,7 @@ IL_00ae_1:
 IL_00ca_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_3), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:321>
 			il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 			NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_35;
 			L_35 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -15883,6 +16462,7 @@ IL_00ca_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:323>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_37 = V_1;
 			NullCheck(L_37);
 			VoiceChatManager_Disconnect_m6FAABC4B32BB28ED9E9BC20283A118E4C6A4F32F(L_37, NULL);
@@ -15891,6 +16471,7 @@ IL_00ca_1:
 
 IL_00e5_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:328>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralCE7AF45637A442B52352314E12780D1EBEDB087A, 1, NULL);
 		}
 
@@ -15923,6 +16504,7 @@ CATCH_00f2:
 
 IL_010b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:330>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_41 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_41, NULL);
@@ -15940,7 +16522,7 @@ IL2CPP_EXTERN_C  void U3CConnectToVoiceChannelU3Ed__46_MoveNext_m0ADED15F19C7918
 	_thisAdjusted = reinterpret_cast<U3CConnectToVoiceChannelU3Ed__46_t5F5D62C674C468535AAA81E0BCF1F7464A80CDA9*>(__this + _offset);
 	U3CConnectToVoiceChannelU3Ed__46_MoveNext_m0ADED15F19C7918953F04A5068B64C9E5B8D1BC2(_thisAdjusted, method);
 }
-// Method Definition Index: 118429
+// Method Definition Index: 118431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectToVoiceChannelU3Ed__46_SetStateMachine_m10490668430CC06BB920E3A749D27F85B9C5B4AB (U3CConnectToVoiceChannelU3Ed__46_t5F5D62C674C468535AAA81E0BCF1F7464A80CDA9* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -15965,7 +16547,7 @@ IL2CPP_EXTERN_C  void U3CConnectToVoiceChannelU3Ed__46_SetStateMachine_m10490668
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118430
+// Method Definition Index: 118432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__49_MoveNext_mF6BDBCEEF007BF5258751D613F2215C03A6C22BF (U3CDisconnectAsyncU3Ed__49_t1F88A38762333B7A000D492F5D5FB77A1F28DC0D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15999,11 +16581,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__49_MoveNext_mF6B
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:346>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_3 = V_1;
 			NullCheck(L_3);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_4 = L_3->___m_ConnectionStatus;
 			NullCheck(L_4);
 			BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_4, _stringLiteralAD84331932357D17E196E8DAB65579A6BEDF9782, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:347>
 			RuntimeObject* L_5;
 			L_5 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_5);
@@ -16073,6 +16657,7 @@ CATCH_007f:
 
 IL_0096:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:348>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_18 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_18, NULL);
@@ -16090,7 +16675,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectAsyncU3Ed__49_MoveNext_mF6BDBCEEF007BF5258751
 	_thisAdjusted = reinterpret_cast<U3CDisconnectAsyncU3Ed__49_t1F88A38762333B7A000D492F5D5FB77A1F28DC0D*>(__this + _offset);
 	U3CDisconnectAsyncU3Ed__49_MoveNext_mF6BDBCEEF007BF5258751D613F2215C03A6C22BF(_thisAdjusted, method);
 }
-// Method Definition Index: 118431
+// Method Definition Index: 118433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__49_SetStateMachine_m54AACDB9434F99442633F18628735B56B6131E16 (U3CDisconnectAsyncU3Ed__49_t1F88A38762333B7A000D492F5D5FB77A1F28DC0D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16115,7 +16700,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectAsyncU3Ed__49_SetStateMachine_m54AACDB9434F99
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118432
+// Method Definition Index: 118434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnableVoiceChatU3Ed__43_MoveNext_mC5BAACC128BD1F3AF0099D428D6914A3F0E5D4F1 (U3CEnableVoiceChatU3Ed__43_tC37DBFD491BB41BE4BF6A2692880A7AD78681C2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16157,6 +16742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnableVoiceChatU3Ed__43_MoveNext_mC5B
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:246>
 				RuntimeObject* L_4;
 				L_4 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 				NullCheck(L_4);
@@ -16199,11 +16785,13 @@ IL_0051_2:
 IL_006d_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:247>
 				VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_14 = V_1;
 				NullCheck(L_14);
 				BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_15 = L_14->___m_ConnectionStatus;
 				NullCheck(L_15);
 				BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_15, _stringLiteral7B3BB9367DE4C9EFCB4B331B91288046D09234B6, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:248>
 				RuntimeObject* L_16;
 				L_16 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 				VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_17 = V_1;
@@ -16211,9 +16799,11 @@ IL_006d_2:
 				Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_18, L_17, (intptr_t)((void*)VoiceChatManager_LocalUserLoggedIn_m51B555C87304EFB63C30E564C1FC53F4FA979987_RuntimeMethod_var), NULL);
 				NullCheck(L_16);
 				InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(0, IVivoxService_t8F2327D96FE9E9F5E3B71C50608725B85618005F_il2cpp_TypeInfo_var, L_16, L_18);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:249>
 				VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_19 = V_1;
 				NullCheck(L_19);
 				VoiceChatManager_BindToParticipantEvents_mB6E91F3C765FA64842C8E7D89ECF7FB149C9CE8E(L_19, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:250>
 				goto IL_00bb_1;
 			}
 		}
@@ -16230,11 +16820,14 @@ IL_006d_2:
 CATCH_00a2_1:
 		{
 			Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:251>
 			V_3 = L_20;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:257>
 			Exception_t* L_21 = V_3;
 			String_t* L_22;
 			L_22 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC6DBC4D3B1EB048B74CC11A149357B0B560C6FA4)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB1DA56674EB5E12071BB85BC7FDBFE180A637060)), L_21, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_22, 2, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:259>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00bb_1;
 		}
@@ -16268,6 +16861,7 @@ CATCH_00bd:
 
 IL_00d6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:260>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_26 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_26, NULL);
@@ -16285,7 +16879,7 @@ IL2CPP_EXTERN_C  void U3CEnableVoiceChatU3Ed__43_MoveNext_mC5BAACC128BD1F3AF0099
 	_thisAdjusted = reinterpret_cast<U3CEnableVoiceChatU3Ed__43_tC37DBFD491BB41BE4BF6A2692880A7AD78681C2E*>(__this + _offset);
 	U3CEnableVoiceChatU3Ed__43_MoveNext_mC5BAACC128BD1F3AF0099D428D6914A3F0E5D4F1(_thisAdjusted, method);
 }
-// Method Definition Index: 118433
+// Method Definition Index: 118435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnableVoiceChatU3Ed__43_SetStateMachine_mA8CDFF8FF4E537959CA8D704BA78F22C41508729 (U3CEnableVoiceChatU3Ed__43_tC37DBFD491BB41BE4BF6A2692880A7AD78681C2E* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16310,7 +16904,7 @@ IL2CPP_EXTERN_C  void U3CEnableVoiceChatU3Ed__43_SetStateMachine_mA8CDFF8FF4E537
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118434
+// Method Definition Index: 118436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840FFFCD3268889F431FE8F17646C8 (U3CLoginU3Ed__44_tBC4C22617AD001DC8F3BF7E9675312BD220F85BC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16359,10 +16953,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:274>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			String_t* L_4 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___AuthenicationId;
 			__this->___U3CdisplayNameU3E5__2 = L_4;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdisplayNameU3E5__2), (void*)L_4);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:275>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_5 = V_1;
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_6;
 			L_6 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -16378,6 +16974,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840
 			NullCheck(L_5);
 			L_5->___m_CurrentLobbyId = L_9;
 			Il2CppCodeGenWriteBarrier((void**)(&L_5->___m_CurrentLobbyId), (void*)L_9);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:277>
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:278>
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:279>
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:280>
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:281>
 			LoginOptions_t4ECED1438C7DB7A5F40C103CA5EF4C41B07CB309* L_10 = (LoginOptions_t4ECED1438C7DB7A5F40C103CA5EF4C41B07CB309*)il2cpp_codegen_object_new(LoginOptions_t4ECED1438C7DB7A5F40C103CA5EF4C41B07CB309_il2cpp_TypeInfo_var);
 			LoginOptions__ctor_m21607C89813C618A26017A3D3B8607C6593A13CF(L_10, NULL);
 			LoginOptions_t4ECED1438C7DB7A5F40C103CA5EF4C41B07CB309* L_11 = L_10;
@@ -16392,6 +16993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840
 			LoginOptions_set_ParticipantUpdateFrequency_m023759E29524F9AED36ECC61481A7FB927DB5B44_inline(L_13, L_15, NULL);
 			__this->___U3CloginOptionsU3E5__3 = L_13;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CloginOptionsU3E5__3), (void*)L_13);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:283>
 			RuntimeObject* L_16;
 			L_16 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_16);
@@ -16403,12 +17005,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:285>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral820171DE19B49F88578C69014B2EC9F5400A4EFD, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:286>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_18 = V_1;
 			NullCheck(L_18);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_19 = L_18->___m_ConnectionStatus;
 			NullCheck(L_19);
 			BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_19, _stringLiteral3FB7205C81D484520BA6B890DC399C460827AA1D, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:287>
 			RuntimeObject* L_20;
 			L_20 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_20);
@@ -16455,6 +17060,7 @@ IL_00e2_1:
 
 IL_00e9_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:290>
 			RuntimeObject* L_30;
 			L_30 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_30);
@@ -16466,6 +17072,7 @@ IL_00e9_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:292>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_32 = V_1;
 			NullCheck(L_32);
 			String_t* L_33 = L_32->___m_CurrentLobbyId;
@@ -16473,11 +17080,13 @@ IL_00e9_1:
 			String_t* L_35;
 			L_35 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral13BEE396E7CDEB1FFC70F297BDEFE086C0315690, L_33, _stringLiteral78735BBF1A49A24D20FA1DC3BA557903EB098102, L_34, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_35, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:293>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_36 = V_1;
 			NullCheck(L_36);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_37 = L_36->___m_ConnectionStatus;
 			NullCheck(L_37);
 			BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_37, _stringLiteralEBF233D1E08580235CBF5C6964742A976F849CCC, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:294>
 			RuntimeObject* L_38;
 			L_38 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			LoginOptions_t4ECED1438C7DB7A5F40C103CA5EF4C41B07CB309* L_39 = __this->___U3CloginOptionsU3E5__3;
@@ -16526,6 +17135,7 @@ IL_0184_1:
 
 IL_018d_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:298>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralE4241FC16A33526A2BC27B17F684769281FB9992, 1, NULL);
 		}
 
@@ -16562,6 +17172,7 @@ CATCH_019a:
 
 IL_01bf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:300>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		__this->___U3CdisplayNameU3E5__2 = (String_t*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CdisplayNameU3E5__2), (void*)(String_t*)NULL);
@@ -16583,7 +17194,7 @@ IL2CPP_EXTERN_C  void U3CLoginU3Ed__44_MoveNext_m5CF48A708F840FFFCD3268889F431FE
 	_thisAdjusted = reinterpret_cast<U3CLoginU3Ed__44_tBC4C22617AD001DC8F3BF7E9675312BD220F85BC*>(__this + _offset);
 	U3CLoginU3Ed__44_MoveNext_m5CF48A708F840FFFCD3268889F431FE8F17646C8(_thisAdjusted, method);
 }
-// Method Definition Index: 118435
+// Method Definition Index: 118437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CLoginU3Ed__44_SetStateMachine_m1F4859963C6B921CD7B5477075E76E71753FA88E (U3CLoginU3Ed__44_tBC4C22617AD001DC8F3BF7E9675312BD220F85BC* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16608,7 +17219,7 @@ IL2CPP_EXTERN_C  void U3CLoginU3Ed__44_SetStateMachine_m1F4859963C6B921CD7B54770
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118436
+// Method Definition Index: 118438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReconnectAsyncU3Ed__51_MoveNext_m167ACA12AD2F52CC72CEB3104BAF9D93F8C806E1 (U3CReconnectAsyncU3Ed__51_t77DE93AEDE9B9B94E55A87AD57DC2D5D3C44FC18* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16643,11 +17254,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReconnectAsyncU3Ed__51_MoveNext_m167A
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:363>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_3 = V_1;
 			NullCheck(L_3);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_4 = L_3->___m_ConnectionStatus;
 			NullCheck(L_4);
 			BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_4, _stringLiteralAD84331932357D17E196E8DAB65579A6BEDF9782, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:364>
 			RuntimeObject* L_5;
 			L_5 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_5);
@@ -16690,6 +17303,7 @@ IL_005a_1:
 IL_0076_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:366>
 			RuntimeObject* L_15;
 			L_15 = VivoxService_get_Instance_m6349A1612582BD42642B68C11ED75CACE59BC4AF_inline(NULL);
 			NullCheck(L_15);
@@ -16701,6 +17315,7 @@ IL_0076_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:368>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_17 = V_1;
 			NullCheck(L_17);
 			VoiceChatManager_ConnectToVoiceChannel_m13DE65772BCB184DCD48F555BF94894528D86FDD(L_17, NULL);
@@ -16709,11 +17324,13 @@ IL_0076_1:
 
 IL_0091_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:372>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_18 = V_1;
 			NullCheck(L_18);
 			BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_19 = L_18->___m_ConnectionStatus;
 			NullCheck(L_19);
 			BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_19, _stringLiteralA8D8354B2FFD4E4C0753468C601108EAC27BA435, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:373>
 			VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_20 = V_1;
 			NullCheck(L_20);
 			VoiceChatManager_Login_mFEEAB0387499D8050D89A331DCCD1DAEB57A6FD8(L_20, NULL);
@@ -16748,6 +17365,7 @@ CATCH_00a9:
 
 IL_00c0:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:375>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_24, NULL);
@@ -16765,7 +17383,7 @@ IL2CPP_EXTERN_C  void U3CReconnectAsyncU3Ed__51_MoveNext_m167ACA12AD2F52CC72CEB3
 	_thisAdjusted = reinterpret_cast<U3CReconnectAsyncU3Ed__51_t77DE93AEDE9B9B94E55A87AD57DC2D5D3C44FC18*>(__this + _offset);
 	U3CReconnectAsyncU3Ed__51_MoveNext_m167ACA12AD2F52CC72CEB3104BAF9D93F8C806E1(_thisAdjusted, method);
 }
-// Method Definition Index: 118437
+// Method Definition Index: 118439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReconnectAsyncU3Ed__51_SetStateMachine_m80ED6F59A7926CEA676372D00D59310C5803AB2E (U3CReconnectAsyncU3Ed__51_t77DE93AEDE9B9B94E55A87AD57DC2D5D3C44FC18* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16790,7 +17408,7 @@ IL2CPP_EXTERN_C  void U3CReconnectAsyncU3Ed__51_SetStateMachine_m80ED6F59A7926CE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118438
+// Method Definition Index: 118440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShowPermissionsAfterDelayU3Ed__39__ctor_m3BD83F0AEE0F4275C67BB449693A4775D45FA5AC (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -16800,14 +17418,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShowPermissionsAfterDelayU3Ed__39__ct
 		return;
 	}
 }
-// Method Definition Index: 118439
+// Method Definition Index: 118441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShowPermissionsAfterDelayU3Ed__39_System_IDisposable_Dispose_mCD44C434D04F9452A66AE1A56BE73DB478CBAB42 (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 118440
+// Method Definition Index: 118442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CShowPermissionsAfterDelayU3Ed__39_MoveNext_m679DC15D41488B76BF05C6545CF690D734543ABE (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16852,10 +17470,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CShowPermissionsAfterDelayU3Ed__39_Mov
 IL_0017:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:210>
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral442598EE047F74F82FD368856ABE142364495CFB, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:211>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_4 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_4);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_4, _stringLiteralBEACBD01E8493A71D98D336F9F0DB99B4390943F, (3.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:212>
 		float L_5 = __this->___delay;
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_6 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_6, L_5, NULL);
@@ -16868,27 +17489,32 @@ IL_0017:
 IL_0057:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:213>
 		PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F* L_7 = (PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F*)il2cpp_codegen_object_new(PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F_il2cpp_TypeInfo_var);
 		PermissionCallbacks__ctor_m91B14BBBC8913C131E400BA0D13576822AAE7A75(L_7, NULL);
 		V_2 = L_7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:214>
 		PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F* L_8 = V_2;
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_9 = V_1;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_10, L_9, (intptr_t)((void*)VoiceChatManager_PermissionDeniedCallback_mCBD4CF6C472FB51F4CEF019714CEDD200098CC43_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		PermissionCallbacks_add_PermissionDenied_mE0B2826463785B050C999C70F443FCC3822563D0(L_8, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:215>
 		PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F* L_11 = V_2;
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_12 = V_1;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_13 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_13, L_12, (intptr_t)((void*)VoiceChatManager_PermissionGrantedCallback_mD5B013B76ECD996A4B19A8754E5B85901B58A84F_RuntimeMethod_var), NULL);
 		NullCheck(L_11);
 		PermissionCallbacks_add_PermissionGranted_m74335D4200D9B1A7C80AB9C133F95C61FCDCDF89(L_11, L_13, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:216>
 		PermissionCallbacks_t6C5002298E6649261FCB52C244695459E5C9890F* L_14 = V_2;
 		Permission_RequestUserPermission_m7B8E817C03FDB5C99F22002C7181F27BF031F117(_stringLiteral6D2C56060B3F7353031AD314517C27945CC39748, L_14, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:217>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118441
+// Method Definition Index: 118443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CShowPermissionsAfterDelayU3Ed__39_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m04B880694D9FD98F8D0D7BC67194A7CC7D4F4A67 (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16896,7 +17522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CShowPermissionsAfterDelayU3
 		return L_0;
 	}
 }
-// Method Definition Index: 118442
+// Method Definition Index: 118444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShowPermissionsAfterDelayU3Ed__39_System_Collections_IEnumerator_Reset_m24000F8A62C5FEC2B3724E24B88CBFDB7805A9B7 (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16905,7 +17531,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShowPermissionsAfterDelayU3Ed__39_Sys
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CShowPermissionsAfterDelayU3Ed__39_System_Collections_IEnumerator_Reset_m24000F8A62C5FEC2B3724E24B88CBFDB7805A9B7_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 118443
+// Method Definition Index: 118445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CShowPermissionsAfterDelayU3Ed__39_System_Collections_IEnumerator_get_Current_m00B6BF9349A145702078CF0E0FAE10B5E44CFB8F (U3CShowPermissionsAfterDelayU3Ed__39_t692498BE58379050B795BC2975BE8ECF9551C5A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16921,7 +17547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CShowPermissionsAfterDelayU3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118444
+// Method Definition Index: 118446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16931,12 +17557,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:52>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance;
 		return L_0;
 	}
 }
-// Method Definition Index: 118445
+// Method Definition Index: 118447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_Connected_mB44E03065837E38C34AF491CD49A9613180E5020 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16946,12 +17573,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_Conn
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:95>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 		return L_0;
 	}
 }
-// Method Definition Index: 118446
+// Method Definition Index: 118448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_CurrentConnectionState_m47DB7BB3613662B5578AA7C6EE3E218BBBE091D8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16961,12 +17589,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_Curr
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:105>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		return L_0;
 	}
 }
-// Method Definition Index: 118447
+// Method Definition Index: 118449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16982,6 +17611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRINetworkGameManager_get_CurrentSess
 	try
 	{
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:126>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0;
 			L_0 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -16992,6 +17622,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRINetworkGameManager_get_CurrentSess
 			int32_t L_2;
 			L_2 = SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB_inline(L_1, NULL);
 			V_0 = L_2;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:129>
 			int32_t L_3 = V_0;
 			if (L_3)
 			{
@@ -17008,11 +17639,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRINetworkGameManager_get_CurrentSess
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:130>
 			V_0 = 1;
 		}
 
 IL_001c_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:131>
 			goto IL_0039;
 		}
 	}
@@ -17029,7 +17662,9 @@ IL_001c_1:
 CATCH_001e:
 	{
 		Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:132>
 		V_1 = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:135>
 		Exception_t* L_6 = V_1;
 		NullCheck(L_6);
 		String_t* L_7;
@@ -17037,42 +17672,48 @@ CATCH_001e:
 		String_t* L_8;
 		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1BC80234EA3CA05905CBF96010E9D46CDCEC5A4E)), L_7, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_8, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:136>
 		V_0 = 1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:137>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0039;
 	}
 
 IL_0039:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:139>
 		int32_t L_9 = V_0;
 		return L_9;
 	}
 }
-// Method Definition Index: 118448
+// Method Definition Index: 118450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_get_autoConnectOnLobbyJoin_m4C1510E893E265A20C48B0B13CDD057020EA4A7A (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:147>
 		bool L_0 = __this->___m_AutoConnectOnLobbyJoin;
 		return L_0;
 	}
 }
-// Method Definition Index: 118449
+// Method Definition Index: 118451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* XRINetworkGameManager_get_sessionManager_m6F3C1EA9C2147044F2EBF7E7A4D0FCC2E3619465 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:178>
 		SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_0 = __this->___m_SessionManager;
 		return L_0;
 	}
 }
-// Method Definition Index: 118450
+// Method Definition Index: 118452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* XRINetworkGameManager_get_authenticationManager_m75A01E1454C20A13E631FE67DBF646AD73D72246 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:184>
 		AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* L_0 = __this->___m_AuthenticationManager;
 		return L_0;
 	}
 }
-// Method Definition Index: 118451
+// Method Definition Index: 118453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Awake_mDD11A3040CEAA058C443384BA6D09429AA0A14E7 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17105,7 +17746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Awake_mDD11A3040CE
 		return;
 	}
 }
-// Method Definition Index: 118452
+// Method Definition Index: 118454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Start_m69C8BEE6D0C0BD79D294A62356FBBC2C0D4B43B7 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17118,6 +17759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Start_m69C8BEE6D0C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:271>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_0;
 		L_0 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -17125,16 +17767,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Start_m69C8BEE6D0C
 		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_1, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 7)), NULL);
 		NullCheck(L_0);
 		NetworkManager_add_OnClientStopped_m4467B2946FE3293E385E5D53BA088B8E0DD44930(L_0, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:272>
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_2;
 		L_2 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
 		OnSessionOwnerPromotedDelegateHandler_tBCD29D20349708D053212C932547D0D077AB978A* L_3 = (OnSessionOwnerPromotedDelegateHandler_tBCD29D20349708D053212C932547D0D077AB978A*)il2cpp_codegen_object_new(OnSessionOwnerPromotedDelegateHandler_tBCD29D20349708D053212C932547D0D077AB978A_il2cpp_TypeInfo_var);
 		OnSessionOwnerPromotedDelegateHandler__ctor_m75BD255818808658008850B40394CFC0EDB70D02(L_3, __this, (intptr_t)((void*)XRINetworkGameManager_SessionOwnerPromoted_m33D6DD18234BBAE8B043318F8D04588FA060D06A_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		NetworkManager_add_OnSessionOwnerPromoted_m3007CA1609E086D917EAF0FF6FFC2EA2C3EDDD6B(L_2, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 118453
+// Method Definition Index: 118455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_SessionOwnerPromoted_m33D6DD18234BBAE8B043318F8D04588FA060D06A (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, uint64_t ___0_sessionOwnerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17149,6 +17793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_SessionOwnerPromot
 	Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C* G_B2_0 = NULL;
 	Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:277>
 		Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C* L_0 = __this->___OnSessionOwnerPromoted;
 		Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C* L_1 = L_0;
 		if (L_1)
@@ -17171,6 +17816,7 @@ IL_000c:
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:278>
 		uint64_t L_3 = ___0_sessionOwnerId;
 		bool L_4;
 		L_4 = VirtualFuncInvoker2< bool, uint64_t, XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** >::Invoke(8, __this, L_3, (&V_0));
@@ -17180,6 +17826,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:280>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_5 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_6 = V_0;
 		NullCheck(L_6);
@@ -17193,26 +17840,31 @@ IL_0012:
 
 IL_0041:
 	{
-		return;
-	}
-}
-// Method Definition Index: 118454
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnDestroy_m0443B7ECF3B843A744A4915C9C9A283C74A9C0C4 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
-{
-	{
-		XRINetworkGameManager_ShutDown_m19F2F39082E28A7F93E7C3E4169709F398FF7BB2(__this, NULL);
-		return;
-	}
-}
-// Method Definition Index: 118455
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnApplicationQuit_mBF7E59D51C292A7D112275AE41ABF431487E551D (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
-{
-	{
-		XRINetworkGameManager_ShutDown_m19F2F39082E28A7F93E7C3E4169709F398FF7BB2(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:282>
 		return;
 	}
 }
 // Method Definition Index: 118456
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnDestroy_m0443B7ECF3B843A744A4915C9C9A283C74A9C0C4 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:289>
+		XRINetworkGameManager_ShutDown_m19F2F39082E28A7F93E7C3E4169709F398FF7BB2(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:290>
+		return;
+	}
+}
+// Method Definition Index: 118457
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnApplicationQuit_mBF7E59D51C292A7D112275AE41ABF431487E551D (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:297>
+		XRINetworkGameManager_ShutDown_m19F2F39082E28A7F93E7C3E4169709F398FF7BB2(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:298>
+		return;
+	}
+}
+// Method Definition Index: 118458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ShutDown_m19F2F39082E28A7F93E7C3E4169709F398FF7BB2 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17245,10 +17897,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ShutDown_m19F2F390
 		return;
 	}
 }
-// Method Definition Index: 118457
+// Method Definition Index: 118459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_IsAuthenticated_m66CC947C9364A8CE5CCE54777AC7C8F1EB8162F4 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:316>
 		SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_0 = __this->___m_SessionManager;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -17269,7 +17922,7 @@ IL_0013:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 118458
+// Method Definition Index: 118460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnLocalClientStarted_m3754D89D0633B84BE1013DABE7EE555DBBA2F6BE (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, uint64_t ___0_localPlayerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17284,25 +17937,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_OnLocalClientStart
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:324>
 		uint64_t L_0 = ___0_localPlayerId;
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalId = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:325>
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_1 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		NullCheck(L_1);
 		BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B(L_1, 4, BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:326>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_2 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_2);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_2, _stringLiteral262847796422338E70E129D94A00283E172214C0, (3.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:327>
 		uint64_t L_3 = ___0_localPlayerId;
 		uint64_t L_4 = L_3;
 		RuntimeObject* L_5 = Box(il2cpp_defaults.uint64_class, &L_4);
 		String_t* L_6;
 		L_6 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralA4677C608D5A3490C4DCEAFC5E266D8837ADB351, _stringLiteral700E667329B6982B4D964D56C34240C0FDFD1B29, L_5, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_6, 0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:328>
 		return;
 	}
 }
-// Method Definition Index: 118459
+// Method Definition Index: 118461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LocalClientStopped_mDE6C94F6F701F9176FE4FFF178C7E82B287B90CA (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, bool ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17317,16 +17975,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LocalClientStopped
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:338>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 		NullCheck(L_0);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_0, (bool)0, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:339>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_1 = __this->___m_CurrentPlayerIDs;
 		NullCheck(L_1);
 		List_1_Clear_mD2A675BAFA11C99FA8AD3E39B5CC99AF8AA55CFD_inline(L_1, List_1_Clear_mD2A675BAFA11C99FA8AD3E39B5CC99AF8AA55CFD_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:340>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_2 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_2);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_2, _stringLiteral4C2ECCD01481C54D3EB3524AFD48C80D62847482, (3.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:342>
 		bool L_3;
 		L_3 = XRINetworkGameManager_IsAuthenticated_m66CC947C9364A8CE5CCE54777AC7C8F1EB8162F4(__this, NULL);
 		if (!L_3)
@@ -17335,6 +17997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LocalClientStopped
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:344>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_4 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		NullCheck(L_4);
@@ -17344,14 +18007,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LocalClientStopped
 
 IL_003e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:348>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_5 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		NullCheck(L_5);
 		BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B(L_5, 0, BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:350>
 		return;
 	}
 }
-// Method Definition Index: 118460
+// Method Definition Index: 118462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_TryGetPlayerByID_m09167586EADD0532F1BFDEBF3D31C06093D1B489 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, uint64_t ___0_id, XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** ___1_player, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17365,9 +18030,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_TryGetPlayerByID_m
 	int32_t V_1 = 0;
 	XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:368>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_0;
 		L_0 = Object_FindObjectsByType_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_mBCCD82AFC46344DEB830D42BED8088DD11AD817D(0, Object_FindObjectsByType_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_mBCCD82AFC46344DEB830D42BED8088DD11AD817D_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:371>
 		V_0 = L_0;
 		V_1 = 0;
 		goto IL_0026;
@@ -17375,12 +18042,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_TryGetPlayerByID_m
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:371>
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:373>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_5 = V_2;
 		NullCheck(L_5);
 		NetworkObject_t8D6F76C7440A9E6176FC7F9268E5720C346A7366* L_6;
@@ -17395,10 +18064,12 @@ IL_000b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:375>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** L_9 = ___1_player;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_10 = V_2;
 		*((RuntimeObject**)L_9) = (RuntimeObject*)L_10;
 		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_9, (void*)(RuntimeObject*)L_10);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:376>
 		return (bool)1;
 	}
 
@@ -17410,6 +18081,7 @@ IL_0022:
 
 IL_0026:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:371>
 		int32_t L_12 = V_1;
 		XRINetworkPlayerU5BU5D_tC12FC725238D196FD8312FFDF7DF3CBFDD09EE37* L_13 = V_0;
 		NullCheck(L_13);
@@ -17419,13 +18091,15 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:379>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** L_14 = ___1_player;
 		*((RuntimeObject**)L_14) = (RuntimeObject*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_14, (void*)(RuntimeObject*)NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:380>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 118461
+// Method Definition Index: 118463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ShowAllNetworkClients_mE51CA8D5431F5FA1307AC6DEE774F9EAA6287DD1 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17446,6 +18120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ShowAllNetworkClie
 	KeyValuePair_2_t83E43462EAE089D2792B34367B65667184A2B91B V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:386>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_0;
 		L_0 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -17490,11 +18165,13 @@ IL_0058:
 
 IL_0012_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:386>
 				RuntimeObject* L_5 = V_0;
 				NullCheck(L_5);
 				KeyValuePair_2_t83E43462EAE089D2792B34367B65667184A2B91B L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t83E43462EAE089D2792B34367B65667184A2B91B >::Invoke(0, IEnumerator_1_t96571B6DD36ADE5D8304929F37C040CAE349E671_il2cpp_TypeInfo_var, L_5);
 				V_1 = L_6;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:388>
 				uint64_t L_7;
 				L_7 = KeyValuePair_2_get_Key_m2436B5AA9B2A20EB535900DA63BADE43960B2909_inline((&V_1), KeyValuePair_2_get_Key_m2436B5AA9B2A20EB535900DA63BADE43960B2909_RuntimeMethod_var);
 				uint64_t L_8 = L_7;
@@ -17514,6 +18191,7 @@ IL_0012_1:
 
 IL_0045_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:386>
 				RuntimeObject* L_14 = V_0;
 				NullCheck(L_14);
 				bool L_15;
@@ -17535,10 +18213,11 @@ IL_0045_1:
 
 IL_0059:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:390>
 		return;
 	}
 }
-// Method Definition Index: 118462
+// Method Definition Index: 118464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerJoined_m3CB32FD5CFC358CB523F8D1A44A242E3EF6A8101 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, uint64_t ___0_playerID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17553,6 +18232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerJoined_m3CB3
 	Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* G_B3_0 = NULL;
 	Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* G_B2_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:401>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_0 = __this->___m_CurrentPlayerIDs;
 		uint64_t L_1 = ___0_playerID;
 		NullCheck(L_0);
@@ -17564,10 +18244,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerJoined_m3CB3
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:403>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_3 = __this->___m_CurrentPlayerIDs;
 		uint64_t L_4 = ___0_playerID;
 		NullCheck(L_3);
 		List_1_Add_m553050C87F0BF32427648D10CE6B6452B32ABB71_inline(L_3, L_4, List_1_Add_m553050C87F0BF32427648D10CE6B6452B32ABB71_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:404>
 		Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* L_5 = __this->___OnPlayerStateChanged;
 		Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* L_6 = L_5;
 		if (L_6)
@@ -17591,16 +18273,18 @@ IL_0025:
 
 IL_002d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:408>
 		uint64_t L_8 = ___0_playerID;
 		uint64_t L_9 = L_8;
 		RuntimeObject* L_10 = Box(il2cpp_defaults.uint64_class, &L_9);
 		String_t* L_11;
 		L_11 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralB6E09E665F2F55B21164F0E1ABF1F508D91502DE, _stringLiteral700E667329B6982B4D964D56C34240C0FDFD1B29, L_10, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_11, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:410>
 		return;
 	}
 }
-// Method Definition Index: 118463
+// Method Definition Index: 118465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerLeft_m509F2A88AE33FA7E0A5DBA1641EC44A94CF665BF (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, uint64_t ___0_playerID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17615,6 +18299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerLeft_m509F2A
 	Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* G_B3_0 = NULL;
 	Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* G_B2_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:419>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_0 = __this->___m_CurrentPlayerIDs;
 		uint64_t L_1 = ___0_playerID;
 		NullCheck(L_0);
@@ -17626,11 +18311,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_PlayerLeft_m509F2A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:421>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_3 = __this->___m_CurrentPlayerIDs;
 		uint64_t L_4 = ___0_playerID;
 		NullCheck(L_3);
 		bool L_5;
 		L_5 = List_1_Remove_m853978499BEB388A47544C11EF397203F12DB35D(L_3, L_4, List_1_Remove_m853978499BEB388A47544C11EF397203F12DB35D_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:422>
 		Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* L_6 = __this->___OnPlayerStateChanged;
 		Action_2_tDBB3CA1E07CF34B6EE70F044CD209FED6BFD1D71* L_7 = L_6;
 		if (L_7)
@@ -17654,16 +18341,18 @@ IL_0026:
 
 IL_002e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:426>
 		uint64_t L_9 = ___0_playerID;
 		uint64_t L_10 = L_9;
 		RuntimeObject* L_11 = Box(il2cpp_defaults.uint64_class, &L_10);
 		String_t* L_12;
 		L_12 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralF1A36D8BD736CFABE17EC73A34A032117215B041, _stringLiteral700E667329B6982B4D964D56C34240C0FDFD1B29, L_11, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_12, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:428>
 		return;
 	}
 }
-// Method Definition Index: 118464
+// Method Definition Index: 118466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectionFailed_m332E345678BDC5116DCE1C8553C8D2D625DE5317 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, String_t* ___0_reason, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17680,6 +18369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectionFailed_m
 	int32_t G_B6_0 = 0;
 	BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* G_B6_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:436>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___OnConnectionFailedAction;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
 		if (L_1)
@@ -17702,6 +18392,7 @@ IL_000c:
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:437>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_3 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		bool L_4;
@@ -17729,15 +18420,17 @@ IL_0023:
 	{
 		NullCheck(G_B6_1);
 		BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B(G_B6_1, G_B6_0, BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:438>
 		return;
 	}
 }
-// Method Definition Index: 118465
+// Method Definition Index: 118467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectionUpdated_m4E3F247AD712546971FAB0CC4DEADEB2080CF8AD (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, String_t* ___0_update, const RuntimeMethod* method) 
 {
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:446>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___OnConnectionUpdated;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
 		if (L_1)
@@ -17756,10 +18449,11 @@ IL_000b:
 		String_t* L_2 = ___0_update;
 		NullCheck(G_B2_0);
 		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B2_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:447>
 		return;
 	}
 }
-// Method Definition Index: 118466
+// Method Definition Index: 118468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_QuickJoinLobby_m45793E1A44B70DAB0F1B99E470A564E149F73394 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17792,7 +18486,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_QuickJoinLobby_m45
 		return;
 	}
 }
-// Method Definition Index: 118467
+// Method Definition Index: 118469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_JoinLobbyByCode_m24F23D36744346451A578978A3D2AA20F96F0A15 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, String_t* ___0_code, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17828,7 +18522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_JoinLobbyByCode_m2
 		return;
 	}
 }
-// Method Definition Index: 118468
+// Method Definition Index: 118470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_JoinLobbySpecific_mA9974B0970F0F3436A686A8F0A55867DFA436FCF (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, RuntimeObject* ___0_session, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17864,7 +18558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_JoinLobbySpecific_
 		return;
 	}
 }
-// Method Definition Index: 118469
+// Method Definition Index: 118471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_CreateNewLobby_m0059ADE01E8065CA9048D6F4ECE69B3C5A77B68D (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, String_t* ___0_roomName, bool ___1_isPrivate, int32_t ___2_playerCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17904,7 +18598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_CreateNewLobby_m00
 		return;
 	}
 }
-// Method Definition Index: 118470
+// Method Definition Index: 118472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* XRINetworkGameManager_AbleToConnect_mD22A57EBD15448A19FC4178075820F046608ADD1 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17941,7 +18635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6
 		return L_3;
 	}
 }
-// Method Definition Index: 118471
+// Method Definition Index: 118473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectToSession_m5169484CDA160E2140F32E3D89A10120B4654620 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, RuntimeObject* ___0_session, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17954,6 +18648,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectToSession_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:540>
 		RuntimeObject* L_0 = ___0_session;
 		if (L_0)
 		{
@@ -17961,12 +18656,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_ConnectToSession_m
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:542>
 		VirtualActionInvoker1< String_t* >::Invoke(19, __this, (String_t*)NULL);
 		return;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:546>
 		RuntimeObject* L_1 = ___0_session;
 		NullCheck(L_1);
 		String_t* L_2;
@@ -17974,6 +18671,7 @@ IL_000b:
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:547>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_3 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName;
 		RuntimeObject* L_4 = ___0_session;
 		NullCheck(L_4);
@@ -17981,13 +18679,15 @@ IL_000b:
 		L_5 = InterfaceFuncInvoker0< String_t* >::Invoke(25, ISession_t431014F01D57B93188F25594C4172616EB4DB4E1_il2cpp_TypeInfo_var, L_4);
 		NullCheck(L_3);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_3, L_5, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:548>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_6 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 		NullCheck(L_6);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_6, (bool)1, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:550>
 		return;
 	}
 }
-// Method Definition Index: 118472
+// Method Definition Index: 118474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_FailedToConnect_mCD07877791384517AA1EDD4F18F2BF9EE4E14F5A (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, String_t* ___0_reason, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18002,7 +18702,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_FailedToConnect_mC
 	String_t* G_B3_0 = NULL;
 	String_t* G_B2_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:557>
 		V_0 = _stringLiteral679EC09012D652F782725EA8877E71FB3DAB62F2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:558>
 		String_t* L_0 = ___0_reason;
 		if (!L_0)
 		{
@@ -18010,6 +18712,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_FailedToConnect_mC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:560>
 		String_t* L_1 = ___0_reason;
 		String_t* L_2 = L_1;
 		if (L_2)
@@ -18030,14 +18733,16 @@ IL_0013:
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:562>
 		String_t* L_3 = V_0;
 		String_t* L_4;
 		L_4 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral700E667329B6982B4D964D56C34240C0FDFD1B29, L_3, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_4, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:563>
 		return;
 	}
 }
-// Method Definition Index: 118473
+// Method Definition Index: 118475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_CancelMatchmaking_m925AA2FBCC06DEBDF14EEE7D26506141F2ECB8A0 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18070,7 +18775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_CancelMatchmaking_
 		return;
 	}
 }
-// Method Definition Index: 118474
+// Method Definition Index: 118476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Disconnect_m3E869E898CF90E2BDDECD92994DF1F9A991985ED (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18103,7 +18808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_Disconnect_m3E869E
 		return;
 	}
 }
-// Method Definition Index: 118475
+// Method Definition Index: 118477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* XRINetworkGameManager_DisconnectAsync_m4BE6AF675D97B2CEDE71095A4CE68A9F2275983C (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18138,7 +18843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 118476
+// Method Definition Index: 118478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_HostLocalConnection_m7D5AFF23303186EE2B08368567F46F8C4A99B676 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18153,9 +18858,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_HostLocalConnectio
 	}
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:615>
 		String_t* L_0;
 		L_0 = VirtualFuncInvoker0< String_t* >::Invoke(26, __this);
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:617>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_1;
 		L_1 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -18163,18 +18870,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_HostLocalConnectio
 		NetworkConfig_tBDA76D459879B7025939BE0E2AF6D82B4A925113* L_2 = L_1->___NetworkConfig;
 		NullCheck(L_2);
 		NetworkTransport_t55E07951299283974C86476F46CC977780560B64* L_3 = L_2->___NetworkTransport;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:619>
 		NullCheck(((UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4*)IsInstClass((RuntimeObject*)L_3, UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var)));
 		ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865* L_4 = (ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865*)(&((UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4*)IsInstClass((RuntimeObject*)L_3, UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var))->___ConnectionData);
 		String_t* L_5 = V_0;
 		L_4->___Address = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___Address), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:620>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_6 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName;
 		NullCheck(L_6);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_6, _stringLiteral3E088FFEB30DE093B1CEEE165FFC4ECCE9C6A715, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:621>
 		String_t* L_7 = V_0;
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:622>
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_8;
 		L_8 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
 		NullCheck(L_8);
@@ -18183,7 +18894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_HostLocalConnectio
 		return L_9;
 	}
 }
-// Method Definition Index: 118477
+// Method Definition Index: 118479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_JoinLocalConnection_m099F4176E5B5EE581F8F0CCD76492AB9B37D793D (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18197,6 +18908,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_JoinLocalConnectio
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:631>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_0;
 		L_0 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -18204,15 +18916,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_JoinLocalConnectio
 		NetworkConfig_tBDA76D459879B7025939BE0E2AF6D82B4A925113* L_1 = L_0->___NetworkConfig;
 		NullCheck(L_1);
 		NetworkTransport_t55E07951299283974C86476F46CC977780560B64* L_2 = L_1->___NetworkTransport;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:632>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_3 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName;
 		NullCheck(L_3);
 		BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2(L_3, _stringLiteral3E088FFEB30DE093B1CEEE165FFC4ECCE9C6A715, BindableVariableBase_1_set_Value_m7570F64097A84720111B9A2E0D27F80CD6A5A0D2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:633>
 		NullCheck(((UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4*)IsInstClass((RuntimeObject*)L_2, UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var)));
 		ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865* L_4 = (ConnectionAddressData_tE074DBD643B591CD8B01A9847B16376BBA2F1865*)(&((UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4*)IsInstClass((RuntimeObject*)L_2, UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var))->___ConnectionData);
 		String_t* L_5 = L_4->___Address;
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomCode), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:634>
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_6;
 		L_6 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
 		NullCheck(L_6);
@@ -18221,7 +18936,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRINetworkGameManager_JoinLocalConnectio
 		return L_7;
 	}
 }
-// Method Definition Index: 118478
+// Method Definition Index: 118480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LeaveLocalConnection_m296FB586E2A8DA597D624635499096CB138DC692 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18231,15 +18946,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager_LeaveLocalConnecti
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:642>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_0;
 		L_0 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
 		NullCheck(L_0);
 		NetworkManager_Shutdown_m0625BB67384A7507B5671F5927CF7760ABD1C0A8(L_0, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:643>
 		return;
 	}
 }
-// Method Definition Index: 118479
+// Method Definition Index: 118481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkGameManager_GetLocalIPAddress_mF633E25B94692A9DA2397981BA2BDDF69F98CB95 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18259,13 +18976,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkGameManager_GetLocalIPAdd
 	Exception_t* V_4 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:653>
 		V_0 = _stringLiteral76C3D4024DE9EE847070E35CC5A197DC21F66FEE;
 	}
 	try
 	{
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:656>
 			V_1 = _stringLiteral996430AB1219869666B45814CA370C998C55A879;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:657>
 			V_2 = ((int32_t)65530);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:659>
 			Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_0 = (Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E*)il2cpp_codegen_object_new(Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E_il2cpp_TypeInfo_var);
 			Socket__ctor_m35F1F4B4872E251867DA16460F06E903A30E4595(L_0, 2, 2, 0, NULL);
 			V_3 = L_0;
@@ -18297,15 +19018,18 @@ IL_0044_1:
 			});
 			try
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:661>
 				Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_3 = V_3;
 				String_t* L_4 = V_1;
 				int32_t L_5 = V_2;
 				NullCheck(L_3);
 				Socket_Connect_m993753041D265405B096790E1989EB5895A9CD5E(L_3, L_4, L_5, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:662>
 				Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_6 = V_3;
 				NullCheck(L_6);
 				EndPoint_t6233F4E2EB9F0F2D36E187F12BE050E6D8B73564* L_7;
 				L_7 = Socket_get_LocalEndPoint_m3A2B4E60F0096E2DB31F7C28EF3CDE148D256E26(L_6, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:663>
 				NullCheck(((IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB*)IsInstClass((RuntimeObject*)L_7, IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB_il2cpp_TypeInfo_var)));
 				IPAddress_t2F4486449B0D73FF2D3B36A9FE5E9C3F63116484* L_8;
 				L_8 = IPEndPoint_get_Address_m72F783CB76E10E9DBDF680CCC1DAAED201BABB1C_inline(((IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB*)IsInstClass((RuntimeObject*)L_7, IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB_il2cpp_TypeInfo_var)), NULL);
@@ -18313,6 +19037,7 @@ IL_0044_1:
 				String_t* L_9;
 				L_9 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_8);
 				V_0 = L_9;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:664>
 				goto IL_0045_1;
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -18323,6 +19048,7 @@ IL_0044_1:
 
 IL_0045_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:665>
 			goto IL_0062;
 		}
 	}
@@ -18339,7 +19065,9 @@ IL_0045_1:
 CATCH_0047:
 	{
 		Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:666>
 		V_4 = L_10;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:668>
 		Exception_t* L_11 = V_4;
 		NullCheck(L_11);
 		String_t* L_12;
@@ -18347,17 +19075,19 @@ CATCH_0047:
 		String_t* L_13;
 		L_13 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral99FBBBCBAD50C7D63C214D60DB7EBBE47302426B)), L_12, NULL);
 		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_13, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:669>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0062;
 	}
 
 IL_0062:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:670>
 		String_t* L_14 = V_0;
 		return L_14;
 	}
 }
-// Method Definition Index: 118480
+// Method Definition Index: 118482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__ctor_m1E0D6F5D43E593B53FAA2270ACA2141EB64D3440 (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18368,7 +19098,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__ctor_m1E0D6F5D43E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:148>
 		__this->___m_AutoConnectOnLobbyJoin = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:192>
 		List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284* L_0 = (List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284*)il2cpp_codegen_object_new(List_1_tB88E7361EE76DFB3EBB7FCD60CC59ACC3E48C284_il2cpp_TypeInfo_var);
 		List_1__ctor_m29BEDE660794161B463CE980419121848921671C(L_0, List_1__ctor_m29BEDE660794161B463CE980419121848921671C_RuntimeMethod_var);
 		__this->___m_CurrentPlayerIDs = L_0;
@@ -18377,7 +19109,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__ctor_m1E0D6F5D43E
 		return;
 	}
 }
-// Method Definition Index: 118481
+// Method Definition Index: 118483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__cctor_m385821D1588D181131AF99B557B355A7B64A4623 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18397,24 +19129,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__cctor_m385821D158
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:78>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_0 = (BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2*)il2cpp_codegen_object_new(BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, (bool)1, (Func_3_t0FFF2796668964ACABE470FF1DBB0508010292AB*)NULL, (bool)0, BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA_RuntimeMethod_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___ConnectedRoomName), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:83>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_1 = (BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2*)il2cpp_codegen_object_new(BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA(L_1, _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70, (bool)1, (Func_3_t0FFF2796668964ACABE470FF1DBB0508010292AB*)NULL, (bool)0, BindableVariable_1__ctor_mE3FC453A5AA4D382E06E7D62B03E070A6F38C9CA_RuntimeMethod_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:88>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2;
 		L_2 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB* L_3 = (BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB*)il2cpp_codegen_object_new(BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_m46454FD2616E16C958CBF75FACF06DC26354C3D6(L_3, L_2, (bool)1, (Func_3_t694ADFBBF2CEA4DEF1F1F1F9B00D5DCAE200F97E*)NULL, (bool)0, BindableVariable_1__ctor_m46454FD2616E16C958CBF75FACF06DC26354C3D6_RuntimeMethod_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:97>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_4 = (BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50*)il2cpp_codegen_object_new(BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E(L_4, (bool)0, (bool)1, (Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3*)NULL, (bool)0, BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E_RuntimeMethod_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected), (void*)L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:107>
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_5 = (BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025*)il2cpp_codegen_object_new(BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025_il2cpp_TypeInfo_var);
 		BindableEnum_1__ctor_m038AD77217A9E7020F2F416131E54D8A8B7801EC(L_5, 0, (bool)1, (Func_3_t8B812941F1725406BEDD309BFED0D8676AC3C08E*)NULL, (bool)0, BindableEnum_1__ctor_m038AD77217A9E7020F2F416131E54D8A8B7801EC_RuntimeMethod_var);
 		((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState = L_5;
@@ -18438,7 +19175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkGameManager__cctor_m385821D158
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118482
+// Method Definition Index: 118484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAbleToConnectU3Ed__56_MoveNext_mE22F2A51FEDE245D37850C0C776194C3C716FF81 (U3CAbleToConnectU3Ed__56_tF99A7C3BB37CBF4BD8C4BE0A6DA8D224AF902710* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18488,6 +19225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAbleToConnectU3Ed__56_MoveNext_mE22F2
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:510>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_4 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_4);
@@ -18499,21 +19237,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAbleToConnectU3Ed__56_MoveNext_mE22F2
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:512>
 			V_3 = _stringLiteralD91893064C52F51686510A3F86E2CFE524A26866;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:513>
 			String_t* L_6 = V_3;
 			String_t* L_7;
 			L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral700E667329B6982B4D964D56C34240C0FDFD1B29, L_6, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_7, 1, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:514>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_8 = V_1;
 			String_t* L_9 = V_3;
 			NullCheck(L_8);
 			VirtualActionInvoker1< String_t* >::Invoke(11, L_8, L_9);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:515>
 			V_2 = (bool)0;
 			goto IL_0156;
 		}
 
 IL_004d_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:519>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			RuntimeObject* L_10;
 			L_10 = XRINetworkGameManager_get_Connected_mB44E03065837E38C34AF491CD49A9613180E5020_inline(NULL);
@@ -18539,7 +19282,9 @@ IL_004d_1:
 
 IL_0069_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:521>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral53A31E8A6C511341008C01FA2922FD44E0542DDB, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:522>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_14 = V_1;
 			NullCheck(L_14);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_15;
@@ -18582,6 +19327,7 @@ IL_00ae_1:
 IL_00cb_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_4), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:526>
 			il2cpp_codegen_runtime_class_init_inline(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_24;
 			L_24 = Task_Delay_m4B84654B4DAADEC41096D9F01C099CCEA9927A48(((int32_t)100), NULL);
@@ -18627,10 +19373,12 @@ IL_0127_1:
 
 IL_012e_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:529>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_33 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_33);
 			BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B(L_33, 3, BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:530>
 			V_2 = (bool)1;
 			goto IL_0156;
 		}
@@ -18660,6 +19408,7 @@ CATCH_013d:
 
 IL_0156:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:531>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_37 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
 		bool L_38 = V_2;
@@ -18679,7 +19428,7 @@ IL2CPP_EXTERN_C  void U3CAbleToConnectU3Ed__56_MoveNext_mE22F2A51FEDE245D37850C0
 	_thisAdjusted = reinterpret_cast<U3CAbleToConnectU3Ed__56_tF99A7C3BB37CBF4BD8C4BE0A6DA8D224AF902710*>(__this + _offset);
 	U3CAbleToConnectU3Ed__56_MoveNext_mE22F2A51FEDE245D37850C0C776194C3C716FF81(_thisAdjusted, method);
 }
-// Method Definition Index: 118483
+// Method Definition Index: 118485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAbleToConnectU3Ed__56_SetStateMachine_m00EBCDC1F35708A13CC640E061F21268A95434B9 (U3CAbleToConnectU3Ed__56_tF99A7C3BB37CBF4BD8C4BE0A6DA8D224AF902710* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18712,7 +19461,7 @@ IL2CPP_EXTERN_C  void U3CAbleToConnectU3Ed__56_SetStateMachine_m00EBCDC1F35708A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118484
+// Method Definition Index: 118486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAwakeU3Ed__37_MoveNext_m2F77B844046EB8B6986868BF0BF51E875F3DFCE9 (U3CAwakeU3Ed__37_t83C6B85890D823D95C1C72C3B6604A4F6FD02ACD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18758,6 +19507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAwakeU3Ed__37_MoveNext_m2F77B844046EB
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:207>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_3 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance;
 			il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -18769,22 +19519,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAwakeU3Ed__37_MoveNext_m2F77B844046EB
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:209>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral5960E5ED4DCB8BF7DE95C1FF4C9EF552D107B520, 2, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:210>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_5 = V_1;
 			NullCheck(L_5);
 			GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
 			L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
 			il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 			Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_6, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:211>
 			goto IL_0171;
 		}
 
 IL_003c_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:213>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_7 = V_1;
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance = L_7;
 			Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance), (void*)L_7);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:216>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_8 = V_1;
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_9 = V_1;
 			NullCheck(L_9);
@@ -18811,6 +19566,7 @@ IL_003c_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:218>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_16 = V_1;
 			NullCheck(L_16);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_17 = L_16->___m_SessionManager;
@@ -18831,22 +19587,28 @@ IL_003c_1:
 
 IL_0088_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:222>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralD716F08D5FECDFDFE8B1F57CC6BEE7C1AC63065E, 2, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:223>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_24 = V_1;
 			NullCheck(L_24);
 			Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_24, (bool)0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:224>
 			goto IL_0171;
 		}
 
 IL_009f_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:246>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_25 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 			NullCheck(L_25);
 			BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_25, (bool)0, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:248>
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_26 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_26);
 			BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B(L_26, 1, BindableVariableBase_1_set_Value_m0D97593620210D76BF58EBB7463B9E83FE0D301B_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:251>
 			int32_t L_27;
 			L_27 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
 			if (L_27)
@@ -18855,6 +19617,7 @@ IL_009f_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:253>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_28 = V_1;
 			NullCheck(L_28);
 			AuthenticationManager_t319781D07CCEB78CA789E13ABA2A7E1041B78A1F* L_29 = L_28->___m_AuthenticationManager;
@@ -18899,24 +19662,30 @@ IL_0118_1:
 		{
 			bool L_39;
 			L_39 = TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B((&V_2), TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:254>
 			if (L_39)
 			{
 				goto IL_014d_1;
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:256>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral2726121DD6FD00A0A8192E5FB135674AA3704D87, 1, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:257>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_40 = V_1;
 			NullCheck(L_40);
 			VirtualActionInvoker1< String_t* >::Invoke(11, L_40, _stringLiteral1926127CCB209517F387EAED98BBDA0CFACEA0E5);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:258>
 			PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_41 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 			NullCheck(L_41);
 			PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_41, _stringLiteral1926127CCB209517F387EAED98BBDA0CFACEA0E5, (3.0f), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:259>
 			goto IL_0171;
 		}
 
 IL_014d_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:263>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_42 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_42);
@@ -18948,6 +19717,7 @@ CATCH_015a:
 
 IL_0171:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:264>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_46 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_46, NULL);
@@ -18965,7 +19735,7 @@ IL2CPP_EXTERN_C  void U3CAwakeU3Ed__37_MoveNext_m2F77B844046EB8B6986868BF0BF51E8
 	_thisAdjusted = reinterpret_cast<U3CAwakeU3Ed__37_t83C6B85890D823D95C1C72C3B6604A4F6FD02ACD*>(__this + _offset);
 	U3CAwakeU3Ed__37_MoveNext_m2F77B844046EB8B6986868BF0BF51E875F3DFCE9(_thisAdjusted, method);
 }
-// Method Definition Index: 118485
+// Method Definition Index: 118487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CAwakeU3Ed__37_SetStateMachine_m7B82AB7E04078AFD8C9EA535137EC07420F9D441 (U3CAwakeU3Ed__37_t83C6B85890D823D95C1C72C3B6604A4F6FD02ACD* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18990,7 +19760,7 @@ IL2CPP_EXTERN_C  void U3CAwakeU3Ed__37_SetStateMachine_m7B82AB7E04078AFD8C9EA535
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118486
+// Method Definition Index: 118488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCancelMatchmakingU3Ed__59_MoveNext_m5D1DA7B3A0285DBFA3BB45D2843D419295E8AC60 (U3CCancelMatchmakingU3Ed__59_tE52F517AE697AD6FBC256A31DDB86DCAF16309E1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19023,6 +19793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCancelMatchmakingU3Ed__59_MoveNext_m5
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:571>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_3 = V_1;
 			NullCheck(L_3);
 			bool L_4;
@@ -19033,6 +19804,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCancelMatchmakingU3Ed__59_MoveNext_m5
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:573>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_5 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_5);
@@ -19041,6 +19813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCancelMatchmakingU3Ed__59_MoveNext_m5
 
 IL_0024_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:576>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_6 = V_1;
 			NullCheck(L_6);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_7 = L_6->___m_SessionManager;
@@ -19111,6 +19884,7 @@ CATCH_0083:
 
 IL_009a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:577>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_20 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_20, NULL);
@@ -19128,7 +19902,7 @@ IL2CPP_EXTERN_C  void U3CCancelMatchmakingU3Ed__59_MoveNext_m5D1DA7B3A0285DBFA3B
 	_thisAdjusted = reinterpret_cast<U3CCancelMatchmakingU3Ed__59_tE52F517AE697AD6FBC256A31DDB86DCAF16309E1*>(__this + _offset);
 	U3CCancelMatchmakingU3Ed__59_MoveNext_m5D1DA7B3A0285DBFA3BB45D2843D419295E8AC60(_thisAdjusted, method);
 }
-// Method Definition Index: 118487
+// Method Definition Index: 118489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCancelMatchmakingU3Ed__59_SetStateMachine_m293286228BBBA9130A665400ADAFB11F72140421 (U3CCancelMatchmakingU3Ed__59_tE52F517AE697AD6FBC256A31DDB86DCAF16309E1* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19153,7 +19927,7 @@ IL2CPP_EXTERN_C  void U3CCancelMatchmakingU3Ed__59_SetStateMachine_m293286228BBB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118488
+// Method Definition Index: 118490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateNewLobbyU3Ed__55_MoveNext_m1DC5281006464A3D6A48C71C534C9F928FE63CA0 (U3CCreateNewLobbyU3Ed__55_tC4909F3629DF41BAC023BDF159DFDE2617BAC7BF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19203,10 +19977,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateNewLobbyU3Ed__55_MoveNext_m1DC5
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:495>
 			String_t* L_4 = __this->___roomName;
 			String_t* L_5;
 			L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral3B179FAF064A50FDD4B18983690ABB3AE8C549A5, L_4, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_5, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:496>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_6 = V_1;
 			NullCheck(L_6);
 			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_7;
@@ -19255,6 +20031,7 @@ IL_0087_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:498>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_17 = V_1;
 			NullCheck(L_17);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_18 = L_17->___m_SessionManager;
@@ -19338,6 +20115,7 @@ CATCH_010c:
 
 IL_0125:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:500>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_37 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_37, NULL);
@@ -19355,7 +20133,7 @@ IL2CPP_EXTERN_C  void U3CCreateNewLobbyU3Ed__55_MoveNext_m1DC5281006464A3D6A48C7
 	_thisAdjusted = reinterpret_cast<U3CCreateNewLobbyU3Ed__55_tC4909F3629DF41BAC023BDF159DFDE2617BAC7BF*>(__this + _offset);
 	U3CCreateNewLobbyU3Ed__55_MoveNext_m1DC5281006464A3D6A48C71C534C9F928FE63CA0(_thisAdjusted, method);
 }
-// Method Definition Index: 118489
+// Method Definition Index: 118491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCreateNewLobbyU3Ed__55_SetStateMachine_mF3ACF3414E187BDA6A4004DCCF1716DB9B76FC3B (U3CCreateNewLobbyU3Ed__55_tC4909F3629DF41BAC023BDF159DFDE2617BAC7BF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19380,7 +20158,7 @@ IL2CPP_EXTERN_C  void U3CCreateNewLobbyU3Ed__55_SetStateMachine_mF3ACF3414E187BD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118490
+// Method Definition Index: 118492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectU3Ed__60_MoveNext_m07B55A85C88911C320D0166AFD29C63939ABCE23 (U3CDisconnectU3Ed__60_t0BD2131788A816BC5C10CED639688F8C1AB8F193* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19412,6 +20190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectU3Ed__60_MoveNext_m07B55A85
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:584>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			int32_t L_3;
 			L_3 = XRINetworkGameManager_get_CurrentSessionType_m2E5CA65A8458F677CEA275E60F75C38A654A79C1(NULL);
@@ -19421,6 +20200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectU3Ed__60_MoveNext_m07B55A85
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:585>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_4 = V_1;
 			NullCheck(L_4);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_5;
@@ -19467,6 +20247,7 @@ IL_0069_1:
 
 IL_0072_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:587>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_14 = V_1;
 			NullCheck(L_14);
 			VirtualActionInvoker0::Invoke(25, L_14);
@@ -19501,6 +20282,7 @@ CATCH_007a:
 
 IL_0091:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:588>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_18 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_18, NULL);
@@ -19518,7 +20300,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectU3Ed__60_MoveNext_m07B55A85C88911C320D0166AFD
 	_thisAdjusted = reinterpret_cast<U3CDisconnectU3Ed__60_t0BD2131788A816BC5C10CED639688F8C1AB8F193*>(__this + _offset);
 	U3CDisconnectU3Ed__60_MoveNext_m07B55A85C88911C320D0166AFD29C63939ABCE23(_thisAdjusted, method);
 }
-// Method Definition Index: 118491
+// Method Definition Index: 118493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectU3Ed__60_SetStateMachine_mFEC7D7A778387F1A8B24FA412153A5C2253470AA (U3CDisconnectU3Ed__60_t0BD2131788A816BC5C10CED639688F8C1AB8F193* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19543,7 +20325,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectU3Ed__60_SetStateMachine_mFEC7D7A778387F1A8B2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118492
+// Method Definition Index: 118494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__61_MoveNext_m291C780BB99391337CE23ECDE6E22CC5466D417A (U3CDisconnectAsyncU3Ed__61_tFDFFD779C9BEB2EB2F71BD1D0B5A1C0B233C288E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19579,6 +20361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__61_MoveNext_m291
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:596>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_3 = V_1;
 			NullCheck(L_3);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_4 = L_3->___m_SessionManager;
@@ -19623,10 +20406,12 @@ IL_004e_1:
 IL_006a_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:597>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_14 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 			NullCheck(L_14);
 			BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_14, (bool)0, BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:598>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_15 = V_1;
 			NullCheck(L_15);
 			bool L_16;
@@ -19637,6 +20422,7 @@ IL_006a_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:600>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_17 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_17);
@@ -19646,6 +20432,7 @@ IL_006a_1:
 
 IL_0091_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:604>
 			il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 			BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_18 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 			NullCheck(L_18);
@@ -19654,6 +20441,7 @@ IL_0091_1:
 
 IL_009c_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:606>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral1D0CC842D34AA6154726A59F27409E95F7A5606C, 0, NULL);
 			goto IL_00c0;
 		}
@@ -19683,6 +20471,7 @@ CATCH_00a9:
 
 IL_00c0:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:607>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_22 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -19701,7 +20490,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectAsyncU3Ed__61_MoveNext_m291C780BB99391337CE23
 	_thisAdjusted = reinterpret_cast<U3CDisconnectAsyncU3Ed__61_tFDFFD779C9BEB2EB2F71BD1D0B5A1C0B233C288E*>(__this + _offset);
 	U3CDisconnectAsyncU3Ed__61_MoveNext_m291C780BB99391337CE23ECDE6E22CC5466D417A(_thisAdjusted, method);
 }
-// Method Definition Index: 118493
+// Method Definition Index: 118495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDisconnectAsyncU3Ed__61_SetStateMachine_m9D3EF9962C58F2B5D45F6A82C68ADE957222A590 (U3CDisconnectAsyncU3Ed__61_tFDFFD779C9BEB2EB2F71BD1D0B5A1C0B233C288E* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19733,7 +20522,7 @@ IL2CPP_EXTERN_C  void U3CDisconnectAsyncU3Ed__61_SetStateMachine_m9D3EF9962C58F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118494
+// Method Definition Index: 118496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyByCodeU3Ed__53_MoveNext_m32B81DADB69D2D8D41343D70BC58C49CA1A33039 (U3CJoinLobbyByCodeU3Ed__53_tB10A8AD3046E34E2ED0E0B4113558D986549A8C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19783,10 +20572,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyByCodeU3Ed__53_MoveNext_m32B
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:467>
 			String_t* L_4 = __this->___code;
 			String_t* L_5;
 			L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralB18C43942B7F6D62905494105C5FC2D1685CD314, L_4, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_5, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:468>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_6 = V_1;
 			NullCheck(L_6);
 			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_7;
@@ -19835,6 +20626,7 @@ IL_0087_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:470>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_17 = V_1;
 			NullCheck(L_17);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_18 = L_17->___m_SessionManager;
@@ -19916,6 +20708,7 @@ CATCH_0101:
 
 IL_011a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:472>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_35 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_35, NULL);
@@ -19933,7 +20726,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbyByCodeU3Ed__53_MoveNext_m32B81DADB69D2D8D41343
 	_thisAdjusted = reinterpret_cast<U3CJoinLobbyByCodeU3Ed__53_tB10A8AD3046E34E2ED0E0B4113558D986549A8C2*>(__this + _offset);
 	U3CJoinLobbyByCodeU3Ed__53_MoveNext_m32B81DADB69D2D8D41343D70BC58C49CA1A33039(_thisAdjusted, method);
 }
-// Method Definition Index: 118495
+// Method Definition Index: 118497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbyByCodeU3Ed__53_SetStateMachine_m03BF2013136BA5271CBEEA60665EF957AD94C773 (U3CJoinLobbyByCodeU3Ed__53_tB10A8AD3046E34E2ED0E0B4113558D986549A8C2* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19958,7 +20751,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbyByCodeU3Ed__53_SetStateMachine_m03BF2013136BA5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118496
+// Method Definition Index: 118498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbySpecificU3Ed__54_MoveNext_m3796EA27B50AE37844CA3A51F269B3DD33F66D81 (U3CJoinLobbySpecificU3Ed__54_t0F54D9719696686C2B2FA1A70F5B0472817A2CD7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20009,6 +20802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbySpecificU3Ed__54_MoveNext_m3
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:480>
 			RuntimeObject* L_4 = __this->___session;
 			NullCheck(L_4);
 			String_t* L_5;
@@ -20016,6 +20810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbySpecificU3Ed__54_MoveNext_m3
 			String_t* L_6;
 			L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral6207E3441814ED05173BC617E260CC9DDC9B92D4, L_5, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, NULL);
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(L_6, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:481>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_7 = V_1;
 			NullCheck(L_7);
 			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_8;
@@ -20064,6 +20859,7 @@ IL_008c_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:483>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_18 = V_1;
 			NullCheck(L_18);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_19 = L_18->___m_SessionManager;
@@ -20145,6 +20941,7 @@ CATCH_0106:
 
 IL_011f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:485>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_36 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_36, NULL);
@@ -20162,7 +20959,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbySpecificU3Ed__54_MoveNext_m3796EA27B50AE37844C
 	_thisAdjusted = reinterpret_cast<U3CJoinLobbySpecificU3Ed__54_t0F54D9719696686C2B2FA1A70F5B0472817A2CD7*>(__this + _offset);
 	U3CJoinLobbySpecificU3Ed__54_MoveNext_m3796EA27B50AE37844CA3A51F269B3DD33F66D81(_thisAdjusted, method);
 }
-// Method Definition Index: 118497
+// Method Definition Index: 118499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CJoinLobbySpecificU3Ed__54_SetStateMachine_m23454A0DD7EC4C3BE7B88A90B80D5BD0679D0D76 (U3CJoinLobbySpecificU3Ed__54_t0F54D9719696686C2B2FA1A70F5B0472817A2CD7* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20187,7 +20984,7 @@ IL2CPP_EXTERN_C  void U3CJoinLobbySpecificU3Ed__54_SetStateMachine_m23454A0DD7EC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118498
+// Method Definition Index: 118500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__52_MoveNext_mB13170F6EEEB550204F2DD0B2DB6A5905A0B96A3 (U3CQuickJoinLobbyU3Ed__52_t9A5F71B11462DC6E71B3E62CCCA3C3AF3A0B1F58* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20236,7 +21033,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__52_MoveNext_mB131
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:454>
 			Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteralA4EB3AABF08F76E64A537B3C01469A23D0681403, 0, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:455>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_4 = V_1;
 			NullCheck(L_4);
 			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_5;
@@ -20285,6 +21084,7 @@ IL_0077_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:457>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_15 = V_1;
 			NullCheck(L_15);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_16 = L_15->___m_SessionManager;
@@ -20365,6 +21165,7 @@ CATCH_00ea:
 
 IL_0103:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:459>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_32 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_32, NULL);
@@ -20382,7 +21183,7 @@ IL2CPP_EXTERN_C  void U3CQuickJoinLobbyU3Ed__52_MoveNext_mB13170F6EEEB550204F2DD
 	_thisAdjusted = reinterpret_cast<U3CQuickJoinLobbyU3Ed__52_t9A5F71B11462DC6E71B3E62CCCA3C3AF3A0B1F58*>(__this + _offset);
 	U3CQuickJoinLobbyU3Ed__52_MoveNext_mB13170F6EEEB550204F2DD0B2DB6A5905A0B96A3(_thisAdjusted, method);
 }
-// Method Definition Index: 118499
+// Method Definition Index: 118501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CQuickJoinLobbyU3Ed__52_SetStateMachine_m1DD6E04A7B2451F67ADFEB5B99F4E77C957F4563 (U3CQuickJoinLobbyU3Ed__52_t9A5F71B11462DC6E71B3E62CCCA3C3AF3A0B1F58* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20407,7 +21208,7 @@ IL2CPP_EXTERN_C  void U3CQuickJoinLobbyU3Ed__52_SetStateMachine_m1DD6E04A7B2451F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118500
+// Method Definition Index: 118502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShutDownU3Ed__42_MoveNext_m862E7FFFAFF9C83CCB8C80F9CE1BEFD6D8EE486D (U3CShutDownU3Ed__42_t589B3538DF5E79B2C62C3C77FC31FE259DA41595* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20441,6 +21242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShutDownU3Ed__42_MoveNext_m862E7FFFAF
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:302>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_3 = V_1;
 			NullCheck(L_3);
 			bool L_4 = L_3->___m_IsShuttingDown;
@@ -20450,14 +21252,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShutDownU3Ed__42_MoveNext_m862E7FFFAF
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:302>
 			goto IL_00bf;
 		}
 
 IL_001e_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:303>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_5 = V_1;
 			NullCheck(L_5);
 			L_5->___m_IsShuttingDown = (bool)1;
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:306>
 			il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 			NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_6;
 			L_6 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -20470,6 +21275,7 @@ IL_001e_1:
 			}
 		}
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:308>
 			il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 			NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_8;
 			L_8 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -20483,6 +21289,7 @@ IL_001e_1:
 
 IL_0049_1:
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:311>
 			XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_12 = V_1;
 			NullCheck(L_12);
 			SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_13 = L_12->___m_SessionManager;
@@ -20553,6 +21360,7 @@ CATCH_00a8:
 
 IL_00bf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:312>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_26 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_26, NULL);
@@ -20570,7 +21378,7 @@ IL2CPP_EXTERN_C  void U3CShutDownU3Ed__42_MoveNext_m862E7FFFAFF9C83CCB8C80F9CE1B
 	_thisAdjusted = reinterpret_cast<U3CShutDownU3Ed__42_t589B3538DF5E79B2C62C3C77FC31FE259DA41595*>(__this + _offset);
 	U3CShutDownU3Ed__42_MoveNext_m862E7FFFAFF9C83CCB8C80F9CE1BEFD6D8EE486D(_thisAdjusted, method);
 }
-// Method Definition Index: 118501
+// Method Definition Index: 118503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CShutDownU3Ed__42_SetStateMachine_m06B2EF95C062FCF665AAC0A854BB13F37F437F8B (U3CShutDownU3Ed__42_t589B3538DF5E79B2C62C3C77FC31FE259DA41595* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20595,7 +21403,7 @@ IL2CPP_EXTERN_C  void U3CShutDownU3Ed__42_SetStateMachine_m06B2EF95C062FCF665AAC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118502
+// Method Definition Index: 118504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Start_m580E6FE03B88657BF301006D530E8BF6DFDA0E71 (XRAvatarIK_t685D0974C7C610BDA848D0CB694C77C5A66E8974* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20605,10 +21413,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Start_m580E6FE03B88657BF30100
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:59>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_GetComponent_TisTransform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_m60E86366B3E431D4C4A549CF4FE5951087686F7F(__this, Component_GetComponent_TisTransform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_m60E86366B3E431D4C4A549CF4FE5951087686F7F_RuntimeMethod_var);
 		__this->___m_Transform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Transform), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:60>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___m_HeadTransform;
 		NullCheck(L_1);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
@@ -20618,13 +21428,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Start_m580E6FE03B88657BF30100
 		L_3 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_2, NULL);
 		float L_4 = L_3.___y;
 		__this->___m_DestinationY = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 118503
+// Method Definition Index: 118505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A475457E4C861A2D4533E4 (XRAvatarIK_t685D0974C7C610BDA848D0CB694C77C5A66E8974* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:67>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_HeadVisualsRoot;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___m_HeadTransform;
 		NullCheck(L_1);
@@ -20632,6 +21444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
 		NullCheck(L_0);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:68>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_HeadVisualsRoot;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = L_3;
 		NullCheck(L_4);
@@ -20648,6 +21461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		L_10 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_5, L_9, NULL);
 		NullCheck(L_4);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_4, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:69>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___m_Neck;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_HeadTransform;
 		NullCheck(L_12);
@@ -20655,6 +21469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		L_13 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_12, NULL);
 		NullCheck(L_11);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_11, L_13, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:72>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___m_Transform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_HeadTransform;
 		NullCheck(L_15);
@@ -20662,6 +21477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		L_16 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_15, NULL);
 		NullCheck(L_14);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_14, L_16, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:73>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_TorsoParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___m_TorsoParentTransform;
 		NullCheck(L_18);
@@ -20680,6 +21496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		L_25 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15(L_19, L_22, ((float)il2cpp_codegen_multiply(L_23, L_24)), NULL);
 		NullCheck(L_17);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_17, L_25, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:76>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26 = __this->___m_TorsoParentTransform;
 		NullCheck(L_26);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
@@ -20699,6 +21516,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:78>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_34 = __this->___m_HeadTransform;
 		NullCheck(L_34);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35;
@@ -20712,6 +21530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK_Update_mE057209D52FB8827B8A47
 
 IL_00f8:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:82>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38 = __this->___m_HeadVisualsRoot;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39 = __this->___m_HeadTransform;
 		NullCheck(L_39);
@@ -20719,15 +21538,19 @@ IL_00f8:
 		L_40 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_39, NULL);
 		NullCheck(L_38);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_38, L_40, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 118504
+// Method Definition Index: 118506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK__ctor_mE4870E18F6C8433504CE72815B46CCD0F02EAE96 (XRAvatarIK_t685D0974C7C610BDA848D0CB694C77C5A66E8974* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:33>
 		__this->___m_HeadHeightOffset = (0.300000012f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:39>
 		__this->___m_RotateThreshold = (25.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarIK.cs:44>
 		__this->___m_RotateSpeed = (3.0f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -20741,7 +21564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarIK__ctor_mE4870E18F6C8433504CE72
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118505
+// Method Definition Index: 118507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_Awake_m51BC54BA08EDB90A212ED9B132386CDE73697DFF (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20756,6 +21579,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_Awake_m51BC54BA08EDB90A2
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:47>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F** L_0 = (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F**)(&__this->___m_NetworkPlayer);
 		bool L_1;
 		L_1 = Component_TryGetComponent_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_m23CE6D1DD851F0B90F68163094109AA7A3A68821(__this, L_0, Component_TryGetComponent_TisXRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_m23CE6D1DD851F0B90F68163094109AA7A3A68821_RuntimeMethod_var);
@@ -20765,13 +21589,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_Awake_m51BC54BA08EDB90A2
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:49>
 		Utils_LogError_mA13C6E05C91B26B5D35C890167B0D9CB05668B67(_stringLiteral2F7D2FB149A3669791CDE8F843A13E428DD32BF9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:50>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:51>
 		return;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:54>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_2 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_3 = L_2;
 		NullCheck(L_3);
@@ -20783,6 +21611,7 @@ IL_0020:
 		NullCheck(L_3);
 		L_3->___onSpawnedLocal = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_6, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___onSpawnedLocal), (void*)((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_6, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:55>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_7 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_8 = L_7;
 		NullCheck(L_8);
@@ -20794,6 +21623,7 @@ IL_0020:
 		NullCheck(L_8);
 		L_8->___onSpawnedAll = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_11, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___onSpawnedAll), (void*)((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_11, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:56>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_12 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_13 = L_12;
 		NullCheck(L_13);
@@ -20805,6 +21635,7 @@ IL_0020:
 		NullCheck(L_13);
 		L_13->___onColorUpdated = ((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)Castclass((RuntimeObject*)L_16, Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_13->___onColorUpdated), (void*)((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)Castclass((RuntimeObject*)L_16, Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:57>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_17;
 		L_17 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -20818,10 +21649,11 @@ IL_0020:
 		NullCheck(L_18);
 		L_18->___OnSessionOwnerPromoted = ((Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C*)Castclass((RuntimeObject*)L_21, Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_18->___OnSessionOwnerPromoted), (void*)((Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C*)Castclass((RuntimeObject*)L_21, Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 118506
+// Method Definition Index: 118508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4DB96306DDF71C158519CA9479DA (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20834,6 +21666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:62>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_0 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_1 = L_0;
 		NullCheck(L_1);
@@ -20845,6 +21678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4
 		NullCheck(L_1);
 		L_1->___onSpawnedLocal = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___onSpawnedLocal), (void*)((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:63>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_5 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_6 = L_5;
 		NullCheck(L_6);
@@ -20856,6 +21690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4
 		NullCheck(L_6);
 		L_6->___onSpawnedAll = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_9, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___onSpawnedAll), (void*)((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_9, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:64>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_10 = __this->___m_NetworkPlayer;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_11 = L_10;
 		NullCheck(L_11);
@@ -20867,6 +21702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4
 		NullCheck(L_11);
 		L_11->___onColorUpdated = ((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)Castclass((RuntimeObject*)L_14, Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_11->___onColorUpdated), (void*)((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)Castclass((RuntimeObject*)L_14, Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:66>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_15;
 		L_15 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -20880,18 +21716,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_OnDestroy_m61FBE1BE15EE4
 		NullCheck(L_16);
 		L_16->___OnSessionOwnerPromoted = ((Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C*)Castclass((RuntimeObject*)L_19, Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_16->___OnSessionOwnerPromoted), (void*)((Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C*)Castclass((RuntimeObject*)L_19, Action_1_t2F07B42BD085A4AC03ECE5676157E93B9A344C1C_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 118507
+// Method Definition Index: 118509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_Update_m8BACDDC8DF0A7E10E776E5D228760CE1EBE0CB99 (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:71>
 		VirtualActionInvoker0::Invoke(7, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:72>
 		return;
 	}
 }
-// Method Definition Index: 118508
+// Method Definition Index: 118510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_UpdateMouth_mBF590C280EA4BDF218D08AA0875EBA1EA09CC146 (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20901,6 +21740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_UpdateMouth_mBF590C280EA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:76>
 		SkinnedMeshRenderer_t020C4E8648EA1C4C6BA5C41502919B387E7E1C2E* L_0 = __this->___m_headRend;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -20911,6 +21751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_UpdateMouth_mBF590C280EA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:77>
 		SkinnedMeshRenderer_t020C4E8648EA1C4C6BA5C41502919B387E7E1C2E* L_2 = __this->___m_headRend;
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_3 = __this->___m_NetworkPlayer;
 		NullCheck(L_3);
@@ -20922,10 +21763,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_UpdateMouth_mBF590C280EA
 
 IL_0031:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 118509
+// Method Definition Index: 118511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_PlayerSpawnedLocal_mF72DBC2BF56C8D374F2CC7AD2D70A842C5E540C8 (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20938,12 +21780,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_PlayerSpawnedLocal_mF72D
 	RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:82>
 		LocalPlayerMaterialSwap_tE4232EC406C7D41A75EBC5287CC0DA1B8BBED47D* L_0 = __this->___m_LocalPlayerMaterialSwap;
 		NullCheck(L_0);
 		LocalPlayerMaterialSwap_SwapMaterials_m9EAC8B8796954F426DBDAF4C053FA8C2DB1AE579(L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:83>
 		int32_t L_1;
 		L_1 = LayerMask_NameToLayer_m2764C530EDA9EC3226A36E3FD43E020B413AF139(_stringLiteral912442824ED2541E869B8E73F3EDEF87ADCD4A7D, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:84>
 		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_2 = __this->___m_HeadRends;
 		V_1 = L_2;
 		V_2 = 0;
@@ -20952,11 +21797,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_PlayerSpawnedLocal_mF72D
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:84>
 		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:86>
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_7 = L_6;
 		NullCheck(L_7);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
@@ -20964,6 +21811,7 @@ IL_0021:
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
 		GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0(L_8, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:87>
 		NullCheck(L_7);
 		Renderer_set_shadowCastingMode_mB0CD3D153E43044388AEFF7AEFDA93E80EB36D11(L_7, 1, NULL);
 		int32_t L_10 = V_2;
@@ -20972,6 +21820,7 @@ IL_0021:
 
 IL_003a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:84>
 		int32_t L_11 = V_2;
 		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_12 = V_1;
 		NullCheck(L_12);
@@ -20981,10 +21830,11 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 118510
+// Method Definition Index: 118512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_PlayerSpawnedAll_m702BCDE5B0A587C712D12FEA0434F270B1B95973 (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20998,6 +21848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_PlayerSpawnedAll_m702BCD
 	int32_t G_B3_0 = 0;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:93>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_HostVisuals;
 		bool L_1 = __this->___m_ShowHostVisuals;
 		if (!L_1)
@@ -21036,10 +21887,11 @@ IL_002d:
 	{
 		NullCheck(G_B3_1);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(G_B3_1, (bool)G_B3_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 118511
+// Method Definition Index: 118513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_SetPlayerColor_mDFD891C6AFB4B5D63C90DEB9E309C7FF282958E5 (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_newColor, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21049,6 +21901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_SetPlayerColor_mDFD891C6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:98>
 		SkinnedMeshRenderer_t020C4E8648EA1C4C6BA5C41502919B387E7E1C2E* L_0 = __this->___m_headRend;
 		NullCheck(L_0);
 		MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* L_1;
@@ -21059,10 +21912,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_SetPlayerColor_mDFD891C6
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4 = ___0_newColor;
 		NullCheck(L_3);
 		Material_SetColor_mFAB32FAA44461E46FD707B34184EC080CBB3539F(L_3, _stringLiteral51282E2AAC09AC6EDBC2C1C237C0183F97FEE379, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 118512
+// Method Definition Index: 118514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_HostUpdated_m97C6D0500C236F64F9D504A2C10CAE2B3F7FAABC (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, uint64_t ___0_newHostId, const RuntimeMethod* method) 
 {
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B2_0 = NULL;
@@ -21070,6 +21924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals_HostUpdated_m97C6D0500C2
 	int32_t G_B3_0 = 0;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:103>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_HostVisuals;
 		bool L_1 = __this->___m_ShowHostVisuals;
 		if (!L_1)
@@ -21103,13 +21958,15 @@ IL_0024:
 	{
 		NullCheck(G_B3_1);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(G_B3_1, (bool)G_B3_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 118513
+// Method Definition Index: 118515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals__ctor_m62F7FF72AD13D1D09612D5BF8A810DF311EA59AA (XRAvatarVisuals_t80C844E042CB5FB4A6ACA227B4B2F2B74473972F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRAvatarVisuals.cs:32>
 		__this->___m_ShowHostVisuals = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -21123,10 +21980,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRAvatarVisuals__ctor_m62F7FF72AD13D1D09
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118514
+// Method Definition Index: 118516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRHandPoseReplicator_get_trackingType_m2B4DB02C78ED2A7F3C0F97C97582C8A7C85B5C33 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:50>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_0 = __this->___m_TrackingType;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -21134,7 +21992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRHandPoseReplicator_get_trackingType
 		return L_1;
 	}
 }
-// Method Definition Index: 118515
+// Method Definition Index: 118517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_Awake_mD34A7AAD3E9B0F60E09F86F6A75DE7FF54212AD8 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21152,36 +22010,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_Awake_mD34A7AAD3E9B
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:69>
 		List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B* L_0 = (List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B*)il2cpp_codegen_object_new(List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B_il2cpp_TypeInfo_var);
 		List_1__ctor_mC54E2BCBE43279A96FC082F5CDE2D76388BD8F9C(L_0, List_1__ctor_mC54E2BCBE43279A96FC082F5CDE2D76388BD8F9C_RuntimeMethod_var);
 		NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_1 = (NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4*)il2cpp_codegen_object_new(NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4_il2cpp_TypeInfo_var);
 		NetworkList_1__ctor_m1FF0A38937F8A382680646A716B9684EFA76C50F(L_1, L_0, 0, 1, NetworkList_1__ctor_m1FF0A38937F8A382680646A716B9684EFA76C50F_RuntimeMethod_var);
 		__this->___m_FingerRotationsLeft = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FingerRotationsLeft), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:70>
 		List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B* L_2 = (List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B*)il2cpp_codegen_object_new(List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B_il2cpp_TypeInfo_var);
 		List_1__ctor_mC54E2BCBE43279A96FC082F5CDE2D76388BD8F9C(L_2, List_1__ctor_mC54E2BCBE43279A96FC082F5CDE2D76388BD8F9C_RuntimeMethod_var);
 		NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_3 = (NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4*)il2cpp_codegen_object_new(NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4_il2cpp_TypeInfo_var);
 		NetworkList_1__ctor_m1FF0A38937F8A382680646A716B9684EFA76C50F(L_3, L_2, 0, 1, NetworkList_1__ctor_m1FF0A38937F8A382680646A716B9684EFA76C50F_RuntimeMethod_var);
 		__this->___m_FingerRotationsRight = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FingerRotationsRight), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:72>
 		List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918* L_4 = (List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918*)il2cpp_codegen_object_new(List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918_il2cpp_TypeInfo_var);
 		List_1__ctor_mC29D3D824786832A31096310B3B3016B8B42B802(L_4, List_1__ctor_mC29D3D824786832A31096310B3B3016B8B42B802_RuntimeMethod_var);
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_5 = (NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376*)il2cpp_codegen_object_new(NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376_il2cpp_TypeInfo_var);
 		NetworkList_1__ctor_mDA6FEFD0607D5577A043973B970296C39F5CAA72(L_5, L_4, 0, 1, NetworkList_1__ctor_mDA6FEFD0607D5577A043973B970296C39F5CAA72_RuntimeMethod_var);
 		__this->___m_FingerCurlLeft = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FingerCurlLeft), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:73>
 		List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918* L_6 = (List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918*)il2cpp_codegen_object_new(List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918_il2cpp_TypeInfo_var);
 		List_1__ctor_mC29D3D824786832A31096310B3B3016B8B42B802(L_6, List_1__ctor_mC29D3D824786832A31096310B3B3016B8B42B802_RuntimeMethod_var);
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_7 = (NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376*)il2cpp_codegen_object_new(NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376_il2cpp_TypeInfo_var);
 		NetworkList_1__ctor_mDA6FEFD0607D5577A043973B970296C39F5CAA72(L_7, L_6, 0, 1, NetworkList_1__ctor_mDA6FEFD0607D5577A043973B970296C39F5CAA72_RuntimeMethod_var);
 		__this->___m_FingerCurlRight = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FingerCurlRight), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:75>
 		V_0 = 0;
 		goto IL_0096;
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:77>
 		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_8 = __this->___m_handTrackedStartPose;
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
@@ -21197,6 +22061,7 @@ IL_004c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
 		L_15 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_14, NULL);
 		((L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)))->___position = L_15;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:78>
 		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_16 = __this->___m_handTrackedStartPose;
 		int32_t L_17 = V_0;
 		NullCheck(L_16);
@@ -21212,12 +22077,14 @@ IL_004c:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_23;
 		L_23 = Transform_get_localRotation_mD53D37611A5DAE93EC6C7BBCAC337408C5CACA77(L_22, NULL);
 		((L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_17)))->___rotation = L_23;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:75>
 		int32_t L_24 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_0096:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:75>
 		int32_t L_25 = V_0;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_26 = __this->___m_HandCurler;
 		NullCheck(L_26);
@@ -21227,10 +22094,11 @@ IL_0096:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 118516
+// Method Definition Index: 118518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnEnable_mC21A29AD36E139E3BFCA12C48C03CCA6AEEF28DC (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21241,6 +22109,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnEnable_mC21A29AD3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:84>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_0 = __this->___m_TrackingType;
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_1 = L_0;
 		NullCheck(L_1);
@@ -21252,10 +22121,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnEnable_mC21A29AD3
 		NullCheck(L_1);
 		L_1->___OnValueChanged = ((OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___OnValueChanged), (void*)((OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 118517
+// Method Definition Index: 118519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDisable_mC14336CB18C776F5808EDE97FFF4CB58A66E16E1 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21266,6 +22136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDisable_mC14336CB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:89>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_0 = __this->___m_TrackingType;
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_1 = L_0;
 		NullCheck(L_1);
@@ -21277,10 +22148,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDisable_mC14336CB
 		NullCheck(L_1);
 		L_1->___OnValueChanged = ((OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___OnValueChanged), (void*)((OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_tAFF5DDB03FD667A1CF4036F04385912A6E4817BC_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 118518
+// Method Definition Index: 118520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDestroy_m72BF5090F720ED19F815F63E1425B546F93B1207 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21292,7 +22164,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDestroy_m72BF5090
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:94>
 		NetworkBehaviour_OnDestroy_mC06988815DDD6C0A80ABD839038EAF238ECDB7CC(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:95>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -21301,6 +22175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDestroy_m72BF5090
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:97>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_1 = __this->___m_XRModalityManager;
 		NullCheck(L_1);
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_2;
@@ -21309,6 +22184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDestroy_m72BF5090
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_3, __this, (intptr_t)((void*)XRHandPoseReplicator_SwapToHands_mFDE04AE419E1BE21BE3BFD75890A482B715C186D_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		UnityEvent_RemoveListener_m0E138F5575CB4363019D3DA570E98FAD502B812C(L_2, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:98>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_4 = __this->___m_XRModalityManager;
 		NullCheck(L_4);
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_5;
@@ -21321,14 +22197,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnDestroy_m72BF5090
 
 IL_0046:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:100>
 		return;
 	}
 }
-// Method Definition Index: 118519
+// Method Definition Index: 118521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_Update_mB3C9C553CE2DC446FFA2B948E6A9976FFC1BF296 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:104>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = __this->___m_IsInitialized;
 		NullCheck(L_0);
 		bool L_1;
@@ -21363,11 +22241,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_Update_mB3C9C553CE2
 
 IL_0027:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:104>
 		return;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:106>
 		int32_t L_6;
 		L_6 = XRHandPoseReplicator_get_trackingType_m2B4DB02C78ED2A7F3C0F97C97582C8A7C85B5C33(__this, NULL);
 		if ((!(((uint32_t)L_6) == ((uint32_t)1))))
@@ -21376,6 +22256,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:108>
 		int32_t L_7 = __this->___m_FidelityLevel;
 		V_0 = L_7;
 		int32_t L_8 = V_0;
@@ -21401,29 +22282,37 @@ IL_0028:
 
 IL_004b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:111>
 		XRHandPoseReplicator_SyncAllFingerData_mA76C87EB36B3F13FC342AC244AC2F10FC1A4FEEB(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:112>
 		return;
 	}
 
 IL_0052:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:114>
 		XRHandPoseReplicator_SyncFingerCurl_mBE605C4847554D7D3C8E08620FCC3E4C176B4A2D(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:115>
 		return;
 	}
 
 IL_0059:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:117>
 		XRHandPoseReplicator_SyncFingerCurlLimited_m5A8B44EEE58B01108CCACA49D5507030DBCF4102(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:118>
 		return;
 	}
 
 IL_0060:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:123>
 		XRHandPoseReplicator_SyncControllerTracking_mEE01E19884DD6DF3E4E73F3D01A6E59A98497281(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 118520
+// Method Definition Index: 118522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnNetworkSpawn_m0BDAAD94F3AEE0C5A53589515F1D1297E8254549 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21435,7 +22324,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnNetworkSpawn_m0BD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:129>
 		NetworkBehaviour_OnNetworkSpawn_mBFEBC954734CA528CDDEF67B75F3680BBBDED176(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:131>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -21444,11 +22335,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnNetworkSpawn_m0BD
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:133>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_1;
 		L_1 = Object_FindFirstObjectByType_TisXROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE_m5DF86C6F6E4EA017A319E7149E3E5B6A1CF6B917(Object_FindFirstObjectByType_TisXROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE_m5DF86C6F6E4EA017A319E7149E3E5B6A1CF6B917_RuntimeMethod_var);
 		__this->___m_XROrigin = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_XROrigin), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:134>
 		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_2 = __this->___m_XROrigin;
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA** L_3 = (XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA**)(&__this->___m_XRModalityManager);
 		NullCheck(L_2);
@@ -21460,35 +22353,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_OnNetworkSpawn_m0BD
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:136>
 		XRHandPoseReplicator_SetupLocalHands_mBB302FB57CB2F2EC6CDE4415104F7D1749BE700D(__this, NULL);
 	}
 
 IL_0032:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:139>
 		XRHandPoseReplicator_SetupLocalFingerReferences_m2B207A5CE9D64530A6249ECDB2CB601710215179(__this, NULL);
 		return;
 	}
 
 IL_0039:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:143>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_5 = __this->___m_TrackingType;
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = VirtualFuncInvoker0< int32_t >::Invoke(18, L_5);
 		XRHandPoseReplicator_ChangeControllerType_mB84391792D12C5980C0B25E83FF5451613C26B47(__this, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 118521
+// Method Definition Index: 118523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_UpdateTrackingType_m377C5855A5C7A3F4EE5EB5B47275A47F8328B6F0 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_old, int32_t ___1_current, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:149>
 		int32_t L_0 = ___1_current;
 		XRHandPoseReplicator_ChangeControllerType_mB84391792D12C5980C0B25E83FF5451613C26B47(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:150>
 		return;
 	}
 }
-// Method Definition Index: 118522
+// Method Definition Index: 118524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalHands_mBB302FB57CB2F2EC6CDE4415104F7D1749BE700D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21506,6 +22405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalHands_mBB
 	XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* V_0 = NULL;
 	XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* V_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:154>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_0 = __this->___m_XRModalityManager;
 		NullCheck(L_0);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
@@ -21519,6 +22419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalHands_mBB
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:155>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_3 = __this->___m_XRModalityManager;
 		NullCheck(L_3);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
@@ -21532,6 +22433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalHands_mBB
 
 IL_0029:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:156>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_6 = __this->___m_XRModalityManager;
 		NullCheck(L_6);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
@@ -21545,6 +22447,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:157>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_9 = __this->___m_XRModalityManager;
 		NullCheck(L_9);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
@@ -21558,6 +22461,7 @@ IL_0029:
 
 IL_0052:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:159>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_12 = __this->___m_XRModalityManager;
 		NullCheck(L_12);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
@@ -21571,18 +22475,22 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:161>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_LeftControllerTransformReference;
 		__this->___m_LeftHandTransformReference = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LeftHandTransformReference), (void*)L_15);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:162>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___m_RightControllerTransformReference;
 		__this->___m_RightHandTransformReference = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RightHandTransformReference), (void*)L_16);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:163>
 		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, 2, NULL);
 		return;
 	}
 
 IL_0085:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:167>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_17 = __this->___m_XRModalityManager;
 		NullCheck(L_17);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18;
@@ -21591,6 +22499,7 @@ IL_0085:
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_19;
 		L_19 = GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39(L_18, GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39_RuntimeMethod_var);
 		V_0 = L_19;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:168>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_20 = __this->___m_XRModalityManager;
 		NullCheck(L_20);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21;
@@ -21599,6 +22508,7 @@ IL_0085:
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_22;
 		L_22 = GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39(L_21, GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39_RuntimeMethod_var);
 		V_1 = L_22;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:170>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_23 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_24;
@@ -21609,6 +22519,7 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:171>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_25 = V_0;
 		NullCheck(L_25);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
@@ -21619,6 +22530,7 @@ IL_0085:
 
 IL_00bc:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:173>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_27 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_28;
@@ -21629,6 +22541,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:174>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_29 = V_1;
 		NullCheck(L_29);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_30;
@@ -21639,6 +22552,7 @@ IL_00bc:
 
 IL_00d1:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:177>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_31 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_32;
@@ -21661,6 +22575,7 @@ IL_00d1:
 
 IL_00e3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:179>
 		il2cpp_codegen_runtime_class_init_inline(XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA_il2cpp_TypeInfo_var);
 		RuntimeObject* L_35;
 		L_35 = XRInputModalityManager_get_currentInputMode_mB1DA93919438CB21EC914838131BE1102E0D3CE1_inline(NULL);
@@ -21668,6 +22583,7 @@ IL_00e3:
 		int32_t L_36;
 		L_36 = InterfaceFuncInvoker0< int32_t >::Invoke(3, IReadOnlyBindableVariable_1_t77B5C17247D8EF66C3CDCADCF835850924849D09_il2cpp_TypeInfo_var, L_35);
 		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, L_36, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:181>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_37 = __this->___m_XRModalityManager;
 		NullCheck(L_37);
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_38;
@@ -21676,6 +22592,7 @@ IL_00e3:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_39, __this, (intptr_t)((void*)XRHandPoseReplicator_SwapToHands_mFDE04AE419E1BE21BE3BFD75890A482B715C186D_RuntimeMethod_var), NULL);
 		NullCheck(L_38);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_38, L_39, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:182>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_40 = __this->___m_XRModalityManager;
 		NullCheck(L_40);
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_41;
@@ -21688,10 +22605,11 @@ IL_00e3:
 
 IL_012b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:185>
 		return;
 	}
 }
-// Method Definition Index: 118523
+// Method Definition Index: 118525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalFingerReferences_m2B207A5CE9D64530A6249ECDB2CB601710215179 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21736,10 +22654,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalFingerRef
 	memset((&V_13), 0, sizeof(V_13));
 	XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* G_B14_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:189>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_0;
 		L_0 = Object_FindFirstObjectByType_TisXRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA_mCC66E7AE5B24B8C3AD1AEE411C5573FBE9B128B8(Object_FindFirstObjectByType_TisXRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA_mCC66E7AE5B24B8C3AD1AEE411C5573FBE9B128B8_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:192>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_1 = V_0;
 		NullCheck(L_1);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
@@ -21752,24 +22672,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetupLocalFingerRef
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:195>
 		V_3 = 0;
 		goto IL_003c;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:197>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_4 = __this->___m_FingerCurlLeft;
 		NullCheck(L_4);
 		NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662(L_4, (0.0f), NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:198>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_5 = __this->___m_FingerCurlRight;
 		NullCheck(L_5);
 		NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662(L_5, (0.0f), NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:195>
 		int32_t L_6 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:195>
 		int32_t L_7 = V_3;
 		if ((((int32_t)L_7) < ((int32_t)3)))
 		{
@@ -21777,15 +22702,19 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:201>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_8 = __this->___m_IsInitialized;
 		NullCheck(L_8);
 		VirtualActionInvoker1< bool >::Invoke(19, L_8, (bool)1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:202>
 		XRHandPoseReplicator_ChangeControllerType_mB84391792D12C5980C0B25E83FF5451613C26B47(__this, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:203>
 		return;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:207>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_9 = V_0;
 		NullCheck(L_9);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
@@ -21794,6 +22723,7 @@ IL_0054:
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_11;
 		L_11 = GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39(L_10, GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39_RuntimeMethod_var);
 		V_1 = L_11;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:208>
 		XRInputModalityManager_tF0478EEA921FE18830A3B2C01AB9AF15A0FEEAAA* L_12 = V_0;
 		NullCheck(L_12);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
@@ -21802,6 +22732,7 @@ IL_0054:
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_14;
 		L_14 = GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39(L_13, GameObject_GetComponentInChildren_TisXRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9_m3A50AD99257F5073463F991E53A24386015B5F39_RuntimeMethod_var);
 		V_2 = L_14;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:209>
 		XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* L_15 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_16;
@@ -21824,32 +22755,38 @@ IL_0054:
 
 IL_007e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:210>
 		return;
 	}
 
 IL_007f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:212>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_19 = (HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8*)(HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8*)SZArrayNew(HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8_il2cpp_TypeInfo_var, (uint32_t)2);
 		__this->___m_LocalHandFidelityOptions = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalHandFidelityOptions), (void*)L_19);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:213>
 		V_4 = 0;
 		goto IL_021e;
 	}
 
 IL_0093:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:215>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_20 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_21 = V_4;
 		NullCheck(L_20);
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_22 = (FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750*)(FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750*)SZArrayNew(FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750_il2cpp_TypeInfo_var, (uint32_t)5);
 		((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_21)))->___fingerJoints = L_22;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_21)))->___fingerJoints), (void*)L_22);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:218>
 		V_5 = 0;
 		goto IL_01fd;
 	}
 
 IL_00b3:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:220>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_23 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_24 = V_4;
 		NullCheck(L_23);
@@ -21870,6 +22807,7 @@ IL_00b3:
 		String_t* L_34 = ((L_32)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_33)))->___fingerName;
 		((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_26)))->___fingerName = L_34;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_26)))->___fingerName), (void*)L_34);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:221>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_35 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_36 = V_4;
 		NullCheck(L_35);
@@ -21880,12 +22818,14 @@ IL_00b3:
 		List_1__ctor_mF9E011AC0B45B83F28F733B52084915C67A264CD(L_39, List_1__ctor_mF9E011AC0B45B83F28F733B52084915C67A264CD_RuntimeMethod_var);
 		((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)))->___jointTransformReferences = L_39;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)))->___jointTransformReferences), (void*)L_39);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:224>
 		V_6 = 0;
 		goto IL_01c6;
 	}
 
 IL_0121:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:226>
 		int32_t L_40 = V_4;
 		if (!((int32_t)(L_40%2)))
 		{
@@ -21906,6 +22846,7 @@ IL_012a:
 
 IL_012b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:228>
 		NullCheck(G_B14_0);
 		List_1_t6374200280C9D4D9E197123BCF3B71CB8726B89F* L_43;
 		L_43 = XRHandSkeletonDriver_get_jointTransformReferences_m11FAA540585CB0A29A3A1EFE54CAD133545736F0_inline(G_B14_0, NULL);
@@ -21932,9 +22873,11 @@ FINALLY_01b2:
 
 IL_0139_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:228>
 				JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 L_45;
 				L_45 = Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_inline((&V_7), Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_RuntimeMethod_var);
 				V_8 = L_45;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:230>
 				JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_46 = __this->___m_HandCurler;
 				int32_t L_47 = V_4;
 				NullCheck(L_46);
@@ -21962,6 +22905,7 @@ IL_0139_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:232>
 				HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_58 = __this->___m_LocalHandFidelityOptions;
 				int32_t L_59 = V_4;
 				NullCheck(L_58);
@@ -21972,11 +22916,13 @@ IL_0139_1:
 				JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 L_63 = V_8;
 				NullCheck(L_62);
 				List_1_Add_m5846AF681EA24C14885F8CA1024296F032052168_inline(L_62, L_63, List_1_Add_m5846AF681EA24C14885F8CA1024296F032052168_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:233>
 				goto IL_01c0;
 			}
 
 IL_01a7_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:228>
 				bool L_64;
 				L_64 = Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418((&V_7), Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418_RuntimeMethod_var);
 				if (L_64)
@@ -21996,12 +22942,14 @@ IL_01a7_1:
 
 IL_01c0:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:224>
 		int32_t L_65 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_65, 1));
 	}
 
 IL_01c6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:224>
 		int32_t L_66 = V_6;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_67 = __this->___m_HandCurler;
 		int32_t L_68 = V_4;
@@ -22024,12 +22972,14 @@ IL_01c6:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:218>
 		int32_t L_76 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_76, 1));
 	}
 
 IL_01fd:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:218>
 		int32_t L_77 = V_5;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_78 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_79 = V_4;
@@ -22042,12 +22992,14 @@ IL_01fd:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:213>
 		int32_t L_81 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_81, 1));
 	}
 
 IL_021e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:213>
 		int32_t L_82 = V_4;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_83 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_83);
@@ -22057,6 +23009,7 @@ IL_021e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:240>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_84 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_84);
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_85 = ((L_84)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___fingerJoints;
@@ -22067,11 +23020,13 @@ IL_021e:
 
 IL_0245:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:240>
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_86 = V_10;
 		int32_t L_87 = V_11;
 		NullCheck(L_86);
 		int32_t L_88 = L_87;
 		FingerJoints_t97AD53F2CB0A9917FB31F9551F886006E8625B92 L_89 = (L_86)->GetAt(static_cast<il2cpp_array_size_t>(L_88));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:242>
 		List_1_t6374200280C9D4D9E197123BCF3B71CB8726B89F* L_90 = L_89.___jointTransformReferences;
 		NullCheck(L_90);
 		Enumerator_tF55423845EBFA2E05B71EB400F041B29177256B0 L_91;
@@ -22096,9 +23051,11 @@ FINALLY_0287:
 
 IL_025c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:242>
 				JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 L_92;
 				L_92 = Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_inline((&V_7), Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_RuntimeMethod_var);
 				V_12 = L_92;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:244>
 				NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_93 = __this->___m_FingerRotationsLeft;
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_94;
 				L_94 = JointToTransformReference_get_jointTransform_m81EAC20A1665D7F6AA85653F77AFFD9E4980AC40_inline((&V_12), NULL);
@@ -22111,6 +23068,7 @@ IL_025c_1:
 
 IL_027c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:242>
 				bool L_96;
 				L_96 = Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418((&V_7), Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418_RuntimeMethod_var);
 				if (L_96)
@@ -22136,6 +23094,7 @@ IL_0295:
 
 IL_029b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:240>
 		int32_t L_98 = V_11;
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_99 = V_10;
 		NullCheck(L_99);
@@ -22145,6 +23104,7 @@ IL_029b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:248>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_100 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_100);
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_101 = ((L_100)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___fingerJoints;
@@ -22155,11 +23115,13 @@ IL_029b:
 
 IL_02bb:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:248>
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_102 = V_10;
 		int32_t L_103 = V_11;
 		NullCheck(L_102);
 		int32_t L_104 = L_103;
 		FingerJoints_t97AD53F2CB0A9917FB31F9551F886006E8625B92 L_105 = (L_102)->GetAt(static_cast<il2cpp_array_size_t>(L_104));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:250>
 		List_1_t6374200280C9D4D9E197123BCF3B71CB8726B89F* L_106 = L_105.___jointTransformReferences;
 		NullCheck(L_106);
 		Enumerator_tF55423845EBFA2E05B71EB400F041B29177256B0 L_107;
@@ -22184,9 +23146,11 @@ FINALLY_02fd:
 
 IL_02d2_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:250>
 				JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 L_108;
 				L_108 = Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_inline((&V_7), Enumerator_get_Current_mE7ABDD996617211C825544D41F9CB47C4D95C553_RuntimeMethod_var);
 				V_13 = L_108;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:252>
 				NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_109 = __this->___m_FingerRotationsRight;
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_110;
 				L_110 = JointToTransformReference_get_jointTransform_m81EAC20A1665D7F6AA85653F77AFFD9E4980AC40_inline((&V_13), NULL);
@@ -22199,6 +23163,7 @@ IL_02d2_1:
 
 IL_02f2_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:250>
 				bool L_112;
 				L_112 = Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418((&V_7), Enumerator_MoveNext_m53DB606BA720D59C72998F52F761D2F22B455418_RuntimeMethod_var);
 				if (L_112)
@@ -22224,6 +23189,7 @@ IL_030b:
 
 IL_0311:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:248>
 		int32_t L_114 = V_11;
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_115 = V_10;
 		NullCheck(L_115);
@@ -22233,6 +23199,7 @@ IL_0311:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:258>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_116 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_116);
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_117 = ((L_116)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___fingerJoints;
@@ -22243,9 +23210,11 @@ IL_0311:
 
 IL_0331:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:258>
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_118 = V_10;
 		int32_t L_119 = V_11;
 		NullCheck(L_118);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:260>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_120 = __this->___m_FingerCurlLeft;
 		NullCheck(L_120);
 		NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662(L_120, (0.0f), NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662_RuntimeMethod_var);
@@ -22255,6 +23224,7 @@ IL_0331:
 
 IL_0351:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:258>
 		int32_t L_122 = V_11;
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_123 = V_10;
 		NullCheck(L_123);
@@ -22264,6 +23234,7 @@ IL_0351:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:263>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_124 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_124);
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_125 = ((L_124)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___fingerJoints;
@@ -22274,9 +23245,11 @@ IL_0351:
 
 IL_0371:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:263>
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_126 = V_10;
 		int32_t L_127 = V_11;
 		NullCheck(L_126);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:265>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_128 = __this->___m_FingerCurlRight;
 		NullCheck(L_128);
 		NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662(L_128, (0.0f), NetworkList_1_Add_mAAB82C961260069927624A77490DFA5398952662_RuntimeMethod_var);
@@ -22286,6 +23259,7 @@ IL_0371:
 
 IL_0391:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:263>
 		int32_t L_130 = V_11;
 		FingerJointsU5BU5D_t42B2CBD063243289F8210D5E097ED1E5EBFDE750* L_131 = V_10;
 		NullCheck(L_131);
@@ -22295,18 +23269,22 @@ IL_0391:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:269>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_132 = __this->___m_IsInitialized;
 		NullCheck(L_132);
 		VirtualActionInvoker1< bool >::Invoke(19, L_132, (bool)1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:271>
 		int32_t L_133 = __this->___m_FidelityLevel;
 		XRHandPoseReplicator_SetFidelity_m85867689E05BCD451F899896C2EFDA1FFCB2C350(__this, L_133, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:272>
 		return;
 	}
 }
-// Method Definition Index: 118524
+// Method Definition Index: 118526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_ChangeControllerType_mB84391792D12C5980C0B25E83FF5451613C26B47 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_inputMode, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:276>
 		int32_t L_0 = ___0_inputMode;
 		if ((!(((uint32_t)L_0) == ((uint32_t)2))))
 		{
@@ -22314,27 +23292,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_ChangeControllerTyp
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:278>
 		XRHandPoseReplicator_SetFidelity_m85867689E05BCD451F899896C2EFDA1FFCB2C350(__this, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:279>
 		XRHandPoseReplicator_SetHandsToControllerOffset_m52F03676B9F01DE487756F5EC2EF178D0949519E(__this, NULL);
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:283>
 		int32_t L_1 = __this->___m_FidelityLevel;
 		XRHandPoseReplicator_SetFidelity_m85867689E05BCD451F899896C2EFDA1FFCB2C350(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:284>
 		XRHandPoseReplicator_ResetHandsToStart_m242AEE90C1635B328B61CA5507C1539E784E68E0(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:286>
 		return;
 	}
 }
-// Method Definition Index: 118525
+// Method Definition Index: 118527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetFidelity_m85867689E05BCD451F899896C2EFDA1FFCB2C350 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_fidelity, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:290>
 		int32_t L_0 = ___0_fidelity;
 		int32_t L_1;
 		L_1 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_0, 0, 2, NULL);
 		___0_fidelity = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:292>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_2 = __this->___m_HandCurler;
 		NullCheck(L_2);
 		int32_t L_3 = 0;
@@ -22342,6 +23327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetFidelity_m858676
 		int32_t L_5 = ___0_fidelity;
 		NullCheck(L_4);
 		JointBasedHand_set_fidelityLevel_m68A12D5073B9D7140415D3D009BA2788DF5915CA_inline(L_4, L_5, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:293>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_6 = __this->___m_HandCurler;
 		NullCheck(L_6);
 		int32_t L_7 = 1;
@@ -22349,6 +23335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetFidelity_m858676
 		int32_t L_9 = ___0_fidelity;
 		NullCheck(L_8);
 		JointBasedHand_set_fidelityLevel_m68A12D5073B9D7140415D3D009BA2788DF5915CA_inline(L_8, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:295>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_10 = __this->___m_HandCurler;
 		NullCheck(L_10);
 		int32_t L_11 = 0;
@@ -22356,6 +23343,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetFidelity_m858676
 		int32_t L_13 = ___0_fidelity;
 		NullCheck(L_12);
 		JointBasedHand_set_useCurl_m766E6A627679E79C17DAB415B40950D6964C1125_inline(L_12, (bool)((((int32_t)L_13) > ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:296>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_14 = __this->___m_HandCurler;
 		NullCheck(L_14);
 		int32_t L_15 = 1;
@@ -22363,13 +23351,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetFidelity_m858676
 		int32_t L_17 = ___0_fidelity;
 		NullCheck(L_16);
 		JointBasedHand_set_useCurl_m766E6A627679E79C17DAB415B40950D6964C1125_inline(L_16, (bool)((((int32_t)L_17) > ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:297>
 		return;
 	}
 }
-// Method Definition Index: 118526
+// Method Definition Index: 118528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncAllFingerData_mA76C87EB36B3F13FC342AC244AC2F10FC1A4FEEB (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:301>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -22378,7 +23368,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncAllFingerData_m
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:303>
 		XRHandPoseReplicator_SetNetworkFingerRotations_mF9620232A5698BCB3B8FD589121C050847987EEA(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:305>
 		bool L_1 = __this->___m_UpdateHandsLocally;
 		if (!L_1)
 		{
@@ -22386,21 +23378,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncAllFingerData_m
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:307>
 		XRHandPoseReplicator_GetNetworkFingerRotations_m5328DD4CC4B50BBC2AC7584F8B25CF7B23B5A3BF(__this, NULL);
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:312>
 		XRHandPoseReplicator_GetNetworkFingerRotations_m5328DD4CC4B50BBC2AC7584F8B25CF7B23B5A3BF(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:314>
 		return;
 	}
 }
-// Method Definition Index: 118527
+// Method Definition Index: 118529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkFingerRotations_mF9620232A5698BCB3B8FD589121C050847987EEA (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22419,19 +23414,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkFingerRot
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:318>
 		V_0 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:319>
 		V_1 = 0;
 		goto IL_0075;
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:321>
 		V_2 = 0;
 		goto IL_004d;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:323>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:324>
 		NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_0 = __this->___m_FingerRotationsLeft;
 		int32_t L_1 = V_0;
 		int32_t L_2 = L_1;
@@ -22454,12 +23454,14 @@ IL_000a:
 		L_10 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_9, NULL);
 		NullCheck(L_0);
 		NetworkList_1_set_Item_mE6C1B993B4A587F05C8435294347FF98AB27C718(L_0, L_2, L_10, NetworkList_1_set_Item_mE6C1B993B4A587F05C8435294347FF98AB27C718_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:321>
 		int32_t L_11 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_004d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:321>
 		int32_t L_12 = V_2;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_13 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_13);
@@ -22476,12 +23478,14 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:319>
 		int32_t L_18 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0075:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:319>
 		int32_t L_19 = V_1;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_20 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_20);
@@ -22493,19 +23497,24 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:329>
 		V_0 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:330>
 		V_4 = 0;
 		goto IL_010d;
 	}
 
 IL_0095:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:332>
 		V_5 = 0;
 		goto IL_00e1;
 	}
 
 IL_009a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:334>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:335>
 		NetworkList_1_tFCF8DD28F4A831C4153627451330B072DD8639F4* L_22 = __this->___m_FingerRotationsRight;
 		int32_t L_23 = V_0;
 		int32_t L_24 = L_23;
@@ -22528,12 +23537,14 @@ IL_009a:
 		L_32 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_31, NULL);
 		NullCheck(L_22);
 		NetworkList_1_set_Item_mE6C1B993B4A587F05C8435294347FF98AB27C718(L_22, L_24, L_32, NetworkList_1_set_Item_mE6C1B993B4A587F05C8435294347FF98AB27C718_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:332>
 		int32_t L_33 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_33, 1));
 	}
 
 IL_00e1:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:332>
 		int32_t L_34 = V_5;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_35 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_35);
@@ -22550,12 +23561,14 @@ IL_00e1:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:330>
 		int32_t L_40 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_010d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:330>
 		int32_t L_41 = V_4;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_42 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_42);
@@ -22567,10 +23580,11 @@ IL_010d:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:338>
 		return;
 	}
 }
-// Method Definition Index: 118528
+// Method Definition Index: 118530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkFingerRotations_m5328DD4CC4B50BBC2AC7584F8B25CF7B23B5A3BF (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22590,20 +23604,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkFingerRot
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:342>
 		V_0 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:343>
 		V_1 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:344>
 		V_2 = 0;
 		goto IL_00dc;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:346>
 		V_3 = 0;
 		goto IL_00aa;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:348>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:349>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:350>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:351>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_0 = __this->___m_HandCurler;
 		int32_t L_1 = V_1;
 		NullCheck(L_0);
@@ -22661,12 +23683,14 @@ IL_0012:
 		L_30 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15(L_22, L_27, ((float)il2cpp_codegen_multiply(L_28, L_29)), NULL);
 		NullCheck(L_10);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_10, L_30, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:346>
 		int32_t L_31 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_31, 1));
 	}
 
 IL_00aa:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:346>
 		int32_t L_32 = V_3;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_33 = __this->___m_HandCurler;
 		int32_t L_34 = V_1;
@@ -22689,12 +23713,14 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:344>
 		int32_t L_42 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00dc:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:344>
 		int32_t L_43 = V_2;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_44 = __this->___m_HandCurler;
 		int32_t L_45 = V_1;
@@ -22712,20 +23738,28 @@ IL_00dc:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:355>
 		V_0 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:356>
 		V_1 = 1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:357>
 		V_5 = 0;
 		goto IL_01e4;
 	}
 
 IL_0108:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:359>
 		V_6 = 0;
 		goto IL_01ae;
 	}
 
 IL_0110:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:361>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:362>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:363>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:364>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_50 = __this->___m_HandCurler;
 		int32_t L_51 = V_1;
 		NullCheck(L_50);
@@ -22783,12 +23817,14 @@ IL_0110:
 		L_80 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15(L_72, L_77, ((float)il2cpp_codegen_multiply(L_78, L_79)), NULL);
 		NullCheck(L_60);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_60, L_80, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:359>
 		int32_t L_81 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_81, 1));
 	}
 
 IL_01ae:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:359>
 		int32_t L_82 = V_6;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_83 = __this->___m_HandCurler;
 		int32_t L_84 = V_1;
@@ -22811,12 +23847,14 @@ IL_01ae:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:357>
 		int32_t L_92 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_92, 1));
 	}
 
 IL_01e4:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:357>
 		int32_t L_93 = V_5;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_94 = __this->___m_HandCurler;
 		int32_t L_95 = V_1;
@@ -22834,13 +23872,15 @@ IL_01e4:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:367>
 		return;
 	}
 }
-// Method Definition Index: 118529
+// Method Definition Index: 118531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurl_mBE605C4847554D7D3C8E08620FCC3E4C176B4A2D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:371>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -22849,7 +23889,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurl_mBE6
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:373>
 		XRHandPoseReplicator_SetNetworkCurl_mD136A23B75ED10BB3E34CD1A3489F655C3055707(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:375>
 		bool L_1 = __this->___m_UpdateHandsLocally;
 		if (!L_1)
 		{
@@ -22857,43 +23899,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurl_mBE6
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:377>
 		XRHandPoseReplicator_SyncNetworkCurl_mD6EC3AA7354F18BFA204BA02577E94CA5C3058AE(__this, NULL);
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:382>
 		XRHandPoseReplicator_SyncNetworkCurl_mD6EC3AA7354F18BFA204BA02577E94CA5C3058AE(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:384>
 		return;
 	}
 }
-// Method Definition Index: 118530
+// Method Definition Index: 118532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkCurl_mD136A23B75ED10BB3E34CD1A3489F655C3055707 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:388>
 		V_0 = 0;
 		goto IL_0018;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:390>
 		int32_t L_0 = V_0;
 		int32_t L_1 = V_0;
 		float L_2;
 		L_2 = XRHandPoseReplicator_GetAverageX_m6D0CFD21E96DFA2444971E17BEDBB6B174ECFB77(__this, 0, L_1, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 0, L_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:388>
 		int32_t L_3 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:388>
 		int32_t L_4 = V_0;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_5 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_5);
@@ -22905,23 +23954,27 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:393>
 		V_1 = 0;
 		goto IL_0046;
 	}
 
 IL_0032:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:395>
 		int32_t L_7 = V_1;
 		int32_t L_8 = V_1;
 		float L_9;
 		L_9 = XRHandPoseReplicator_GetAverageX_m6D0CFD21E96DFA2444971E17BEDBB6B174ECFB77(__this, 1, L_8, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 1, L_7, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:393>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0046:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:393>
 		int32_t L_11 = V_1;
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_12 = __this->___m_LocalHandFidelityOptions;
 		NullCheck(L_12);
@@ -22933,10 +23986,11 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:397>
 		return;
 	}
 }
-// Method Definition Index: 118531
+// Method Definition Index: 118533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncNetworkCurl_mD6EC3AA7354F18BFA204BA02577E94CA5C3058AE (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22948,12 +24002,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncNetworkCurl_mD6
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:402>
 		V_0 = 0;
 		goto IL_0022;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:404>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_0 = __this->___m_HandCurler;
 		NullCheck(L_0);
 		int32_t L_1 = 0;
@@ -22966,12 +24022,14 @@ IL_0004:
 		L_6 = NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F(L_4, L_5, NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F_RuntimeMethod_var);
 		NullCheck(L_2);
 		JointBasedHand_SetCurl_m173E6C89E8B097350ED6FA2C6353D56FBFB69C2C(L_2, L_3, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:402>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:402>
 		int32_t L_8 = V_0;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_9 = __this->___m_HandCurler;
 		NullCheck(L_9);
@@ -22988,12 +24046,14 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:407>
 		V_1 = 0;
 		goto IL_0061;
 	}
 
 IL_0043:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:409>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_14 = __this->___m_HandCurler;
 		NullCheck(L_14);
 		int32_t L_15 = 1;
@@ -23006,12 +24066,14 @@ IL_0043:
 		L_20 = NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F(L_18, L_19, NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F_RuntimeMethod_var);
 		NullCheck(L_16);
 		JointBasedHand_SetCurl_m173E6C89E8B097350ED6FA2C6353D56FBFB69C2C(L_16, L_17, L_20, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:407>
 		int32_t L_21 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0061:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:407>
 		int32_t L_22 = V_1;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_23 = __this->___m_HandCurler;
 		NullCheck(L_23);
@@ -23028,10 +24090,11 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:411>
 		return;
 	}
 }
-// Method Definition Index: 118532
+// Method Definition Index: 118534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRHandPoseReplicator_GetAverageX_m6D0CFD21E96DFA2444971E17BEDBB6B174ECFB77 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_hand, int32_t ___1_finger, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23047,8 +24110,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRHandPoseReplicator_GetAverageX_m6D0CF
 	JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:416>
 		V_0 = (0.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:417>
 		V_1 = 4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:419>
 		int32_t L_0 = ___1_finger;
 		if (L_0)
 		{
@@ -23056,18 +24122,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRHandPoseReplicator_GetAverageX_m6D0CF
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:421>
 		int32_t L_1 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:424>
 		V_2 = 1;
 		goto IL_0067;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:426>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_2 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_3 = ___0_hand;
 		NullCheck(L_2);
@@ -23087,6 +24156,7 @@ IL_0013:
 		L_10 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_9, NULL);
 		float L_11 = L_10.___x;
 		V_3 = L_11;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:427>
 		float L_12 = V_3;
 		if ((((float)L_12) < ((float)(0.0f))))
 		{
@@ -23103,20 +24173,24 @@ IL_0013:
 
 IL_0059:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:429>
 		V_3 = (0.0f);
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:431>
 		float L_14 = V_0;
 		float L_15 = V_3;
 		V_0 = ((float)il2cpp_codegen_add(L_14, L_15));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:424>
 		int32_t L_16 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0067:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:424>
 		int32_t L_17 = V_2;
 		int32_t L_18 = V_1;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -23125,17 +24199,20 @@ IL_0067:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:434>
 		float L_19 = V_0;
 		int32_t L_20 = V_1;
 		float L_21;
 		L_21 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)(L_19/((float)((int32_t)il2cpp_codegen_subtract(L_20, 1))))), (0.0f), (100.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:436>
 		return ((float)(L_21/(100.0f)));
 	}
 }
-// Method Definition Index: 118533
+// Method Definition Index: 118535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurlLimited_m5A8B44EEE58B01108CCACA49D5507030DBCF4102 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:441>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -23144,7 +24221,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurlLimit
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:443>
 		XRHandPoseReplicator_SetNetworkCurlLimited_mFB8D1C4C681C652B64BC88F48734C6758F48FA8C(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:445>
 		bool L_1 = __this->___m_UpdateHandsLocally;
 		if (!L_1)
 		{
@@ -23152,43 +24231,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncFingerCurlLimit
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:447>
 		XRHandPoseReplicator_GetNetworkCurlLimited_m7864FE3F45E531126C3823D4C63FECF21A20431D(__this, NULL);
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:452>
 		XRHandPoseReplicator_GetNetworkCurlLimited_m7864FE3F45E531126C3823D4C63FECF21A20431D(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:454>
 		return;
 	}
 }
-// Method Definition Index: 118534
+// Method Definition Index: 118536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkCurlLimited_mFB8D1C4C681C652B64BC88F48734C6758F48FA8C (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:459>
 		V_0 = 0;
 		goto IL_0018;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:461>
 		int32_t L_0 = V_0;
 		int32_t L_1 = V_0;
 		float L_2;
 		L_2 = XRHandPoseReplicator_GetAverageX_m6D0CFD21E96DFA2444971E17BEDBB6B174ECFB77(__this, 0, L_1, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 0, L_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:459>
 		int32_t L_3 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:459>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) < ((int32_t)2)))
 		{
@@ -23196,23 +24282,27 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:464>
 		V_1 = 0;
 		goto IL_0034;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:466>
 		int32_t L_5 = V_1;
 		int32_t L_6 = V_1;
 		float L_7;
 		L_7 = XRHandPoseReplicator_GetAverageX_m6D0CFD21E96DFA2444971E17BEDBB6B174ECFB77(__this, 1, L_6, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 1, L_5, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:464>
 		int32_t L_8 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_8, 1));
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:464>
 		int32_t L_9 = V_1;
 		if ((((int32_t)L_9) < ((int32_t)2)))
 		{
@@ -23220,16 +24310,19 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:469>
 		float L_10;
 		L_10 = XRHandPoseReplicator_GetAverageXCombined_mEC3EE0C96B1428B5A43A4EE78924C8F0313A7BCB(__this, 0, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 0, 2, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:470>
 		float L_11;
 		L_11 = XRHandPoseReplicator_GetAverageXCombined_mEC3EE0C96B1428B5A43A4EE78924C8F0313A7BCB(__this, 1, NULL);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(__this, 1, 2, L_11, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:471>
 		return;
 	}
 }
-// Method Definition Index: 118535
+// Method Definition Index: 118537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkCurlLimited_m7864FE3F45E531126C3823D4C63FECF21A20431D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23241,12 +24334,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkCurlLimit
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:475>
 		V_0 = 0;
 		goto IL_0022;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:477>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_0 = __this->___m_HandCurler;
 		NullCheck(L_0);
 		int32_t L_1 = 0;
@@ -23259,12 +24354,14 @@ IL_0004:
 		L_6 = NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F(L_4, L_5, NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F_RuntimeMethod_var);
 		NullCheck(L_2);
 		JointBasedHand_SetCurl_m173E6C89E8B097350ED6FA2C6353D56FBFB69C2C(L_2, L_3, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:475>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:475>
 		int32_t L_8 = V_0;
 		if ((((int32_t)L_8) < ((int32_t)3)))
 		{
@@ -23272,12 +24369,14 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:480>
 		V_1 = 0;
 		goto IL_0048;
 	}
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:482>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_9 = __this->___m_HandCurler;
 		NullCheck(L_9);
 		int32_t L_10 = 1;
@@ -23290,12 +24389,14 @@ IL_002a:
 		L_15 = NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F(L_13, L_14, NetworkList_1_get_Item_m7A023802312A1693B01E744618258E8D755EFD3F_RuntimeMethod_var);
 		NullCheck(L_11);
 		JointBasedHand_SetCurl_m173E6C89E8B097350ED6FA2C6353D56FBFB69C2C(L_11, L_12, L_15, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:480>
 		int32_t L_16 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0048:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:480>
 		int32_t L_17 = V_1;
 		if ((((int32_t)L_17) < ((int32_t)3)))
 		{
@@ -23303,10 +24404,11 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:484>
 		return;
 	}
 }
-// Method Definition Index: 118536
+// Method Definition Index: 118538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRHandPoseReplicator_GetAverageXCombined_mEC3EE0C96B1428B5A43A4EE78924C8F0313A7BCB (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_hand, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23325,22 +24427,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRHandPoseReplicator_GetAverageXCombine
 	JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202 V_7;
 	memset((&V_7), 0, sizeof(V_7));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:488>
 		V_0 = (0.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:490>
 		V_1 = 4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:491>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:492>
 		V_2 = 5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:494>
 		V_3 = 0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:495>
 		V_4 = 2;
 		goto IL_0082;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:497>
 		V_5 = 1;
 		goto IL_0077;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:499>
 		HandFidelityOptionU5BU5D_tA56111A96C1A5ADAE78C4068D7B44455F3A4CEF8* L_0 = __this->___m_LocalHandFidelityOptions;
 		int32_t L_1 = ___0_hand;
 		NullCheck(L_0);
@@ -23360,6 +24470,7 @@ IL_0016:
 		L_8 = Transform_get_localEulerAngles_m358AA9AE8FA24FD1BB7842D231C8644D1C2910C6(L_7, NULL);
 		float L_9 = L_8.___x;
 		V_6 = L_9;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:500>
 		float L_10 = V_6;
 		if ((((float)L_10) < ((float)(0.0f))))
 		{
@@ -23376,22 +24487,27 @@ IL_0016:
 
 IL_0061:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:502>
 		V_6 = (0.0f);
 	}
 
 IL_0068:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:504>
 		float L_12 = V_0;
 		float L_13 = V_6;
 		V_0 = ((float)il2cpp_codegen_add(L_12, L_13));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:505>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:497>
 		int32_t L_15 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0077:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:497>
 		int32_t L_16 = V_5;
 		int32_t L_17 = V_1;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -23400,12 +24516,14 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:495>
 		int32_t L_18 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0082:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:495>
 		int32_t L_19 = V_4;
 		int32_t L_20 = V_2;
 		if ((((int32_t)L_19) < ((int32_t)L_20)))
@@ -23414,17 +24532,20 @@ IL_0082:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:509>
 		float L_21 = V_0;
 		int32_t L_22 = V_3;
 		float L_23;
 		L_23 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)(L_21/((float)L_22))), (0.0f), (100.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:511>
 		return ((float)(L_23/(100.0f)));
 	}
 }
-// Method Definition Index: 118537
+// Method Definition Index: 118539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncControllerTracking_mEE01E19884DD6DF3E4E73F3D01A6E59A98497281 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:517>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -23433,7 +24554,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncControllerTrack
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:519>
 		XRHandPoseReplicator_SetNetworkControllerFingerSync_mFAB9FB0161B5FDC9A1663B3519B5A375F7E1DF85(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:520>
 		bool L_1 = __this->___m_UpdateHandsLocally;
 		if (!L_1)
 		{
@@ -23441,21 +24564,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SyncControllerTrack
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:522>
 		XRHandPoseReplicator_GetNetworkedControllerFingerSync_m21DC1285276990834941EED6D869755702B9FAD9(__this, NULL);
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:527>
 		XRHandPoseReplicator_GetNetworkedControllerFingerSync_m21DC1285276990834941EED6D869755702B9FAD9(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:529>
 		return;
 	}
 }
-// Method Definition Index: 118538
+// Method Definition Index: 118540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkControllerFingerSync_mFAB9FB0161B5FDC9A1663B3519B5A375F7E1DF85 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23537,6 +24663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetNetworkControlle
 	int32_t G_B18_2 = 0;
 	XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* G_B18_3 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:533>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_0 = __this->___m_ThumbTouchProperties;
 		NullCheck(L_0);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_1;
@@ -23578,6 +24705,7 @@ IL_0024:
 	{
 		NullCheck(G_B3_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B3_3, G_B3_2, G_B3_1, G_B3_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:534>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_4 = __this->___m_TriggerInputProperties;
 		NullCheck(L_4);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_5;
@@ -23619,6 +24747,7 @@ IL_004d:
 	{
 		NullCheck(G_B6_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B6_3, G_B6_2, G_B6_1, G_B6_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:535>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_8 = __this->___m_GripInputProperties;
 		NullCheck(L_8);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_9;
@@ -23660,6 +24789,7 @@ IL_0076:
 	{
 		NullCheck(G_B9_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B9_3, G_B9_2, G_B9_1, G_B9_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:537>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_12 = __this->___m_ThumbTouchProperties;
 		NullCheck(L_12);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_13;
@@ -23701,6 +24831,7 @@ IL_009f:
 	{
 		NullCheck(G_B12_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B12_3, G_B12_2, G_B12_1, G_B12_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:538>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_16 = __this->___m_TriggerInputProperties;
 		NullCheck(L_16);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_17;
@@ -23742,6 +24873,7 @@ IL_00c8:
 	{
 		NullCheck(G_B15_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B15_3, G_B15_2, G_B15_1, G_B15_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:539>
 		InputActionPropertyU5BU5D_t53D1D012F800C097770FB26623F11DED4A29EDB8* L_20 = __this->___m_GripInputProperties;
 		NullCheck(L_20);
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_21;
@@ -23783,10 +24915,11 @@ IL_00f1:
 	{
 		NullCheck(G_B18_3);
 		XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9(G_B18_3, G_B18_2, G_B18_1, G_B18_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:540>
 		return;
 	}
 }
-// Method Definition Index: 118539
+// Method Definition Index: 118541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetLocalNetworkFingerCurl_mDFDCA37E0551D6B9FE525A32897D6A438AB35FB9 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_hand, int32_t ___1_finger, float ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23797,6 +24930,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetLocalNetworkFing
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:544>
 		int32_t L_0 = ___0_hand;
 		if (L_0)
 		{
@@ -23804,6 +24938,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetLocalNetworkFing
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:546>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_1 = __this->___m_FingerCurlLeft;
 		int32_t L_2 = ___1_finger;
 		NullCheck(L_1);
@@ -23819,6 +24954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetLocalNetworkFing
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:547>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_7 = __this->___m_FingerCurlLeft;
 		int32_t L_8 = ___1_finger;
 		float L_9 = ___2_value;
@@ -23829,6 +24965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetLocalNetworkFing
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:551>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_10 = __this->___m_FingerCurlRight;
 		int32_t L_11 = ___1_finger;
 		NullCheck(L_10);
@@ -23844,6 +24981,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:552>
 		NetworkList_1_tD9861B67C317689B0F0E9175A24FD1CEB93D5376* L_16 = __this->___m_FingerCurlRight;
 		int32_t L_17 = ___1_finger;
 		float L_18 = ___2_value;
@@ -23853,34 +24991,41 @@ IL_002c:
 
 IL_0054:
 	{
-		return;
-	}
-}
-// Method Definition Index: 118540
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkedControllerFingerSync_m21DC1285276990834941EED6D869755702B9FAD9 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
-{
-	{
-		XRHandPoseReplicator_GetNetworkCurlLimited_m7864FE3F45E531126C3823D4C63FECF21A20431D(__this, NULL);
-		return;
-	}
-}
-// Method Definition Index: 118541
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SwapToHands_mFDE04AE419E1BE21BE3BFD75890A482B715C186D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
-{
-	{
-		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:554>
 		return;
 	}
 }
 // Method Definition Index: 118542
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SwapToControllers_mCBA68B39838A6489328B968D4ABA133DBACB25EE (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_GetNetworkedControllerFingerSync_m21DC1285276990834941EED6D869755702B9FAD9 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
-		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:558>
+		XRHandPoseReplicator_GetNetworkCurlLimited_m7864FE3F45E531126C3823D4C63FECF21A20431D(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:559>
 		return;
 	}
 }
 // Method Definition Index: 118543
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SwapToHands_mFDE04AE419E1BE21BE3BFD75890A482B715C186D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:563>
+		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, 1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:564>
+		return;
+	}
+}
+// Method Definition Index: 118544
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SwapToControllers_mCBA68B39838A6489328B968D4ABA133DBACB25EE (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:568>
+		XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39(__this, 2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:569>
+		return;
+	}
+}
+// Method Definition Index: 118545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetTrackingType_m6A21F6B17ED0FF0CA1D50241EF3C330D0AADFB39 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, int32_t ___0_trackingType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23890,10 +25035,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetTrackingType_m6A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:573>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_0 = __this->___m_TrackingType;
 		int32_t L_1 = ___0_trackingType;
 		NullCheck(L_0);
 		VirtualActionInvoker1< int32_t >::Invoke(19, L_0, L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:574>
 		int32_t L_2 = ___0_trackingType;
 		if ((!(((uint32_t)L_2) == ((uint32_t)2))))
 		{
@@ -23901,9 +25048,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetTrackingType_m6A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:576>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_LeftControllerTransformReference;
 		__this->___m_LeftHandOrigin = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LeftHandOrigin), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:577>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_RightControllerTransformReference;
 		__this->___m_RightHandOrigin = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RightHandOrigin), (void*)L_4);
@@ -23912,9 +25061,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetTrackingType_m6A
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:581>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___m_LeftHandTransformReference;
 		__this->___m_LeftHandOrigin = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LeftHandOrigin), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:582>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = __this->___m_RightHandTransformReference;
 		__this->___m_RightHandOrigin = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RightHandOrigin), (void*)L_6);
@@ -23922,25 +25073,29 @@ IL_002a:
 
 IL_0042:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:585>
 		XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* L_7 = ((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_LeftHandOrigin;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___m_RightHandOrigin;
 		NullCheck(L_7);
 		XRINetworkPlayer_SetHandOrigins_m12D7D775D7AEFD080CFF23EF11C4BBC3C40372C0(L_7, L_8, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:586>
 		return;
 	}
 }
-// Method Definition Index: 118544
+// Method Definition Index: 118546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_ResetHandsToStart_m242AEE90C1635B328B61CA5507C1539E784E68E0 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:590>
 		V_0 = 0;
 		goto IL_004e;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:592>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_0 = __this->___m_HandCurler;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -23955,6 +25110,7 @@ IL_0004:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)))->___position;
 		NullCheck(L_4);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_4, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:593>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_8 = __this->___m_HandCurler;
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
@@ -23969,12 +25125,14 @@ IL_0004:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)))->___rotation;
 		NullCheck(L_12);
 		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_12, L_15, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:590>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_004e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:590>
 		int32_t L_17 = V_0;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_18 = __this->___m_HandCurler;
 		NullCheck(L_18);
@@ -23984,20 +25142,23 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:595>
 		return;
 	}
 }
-// Method Definition Index: 118545
+// Method Definition Index: 118547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator_SetHandsToControllerOffset_m52F03676B9F01DE487756F5EC2EF178D0949519E (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:599>
 		V_0 = 0;
 		goto IL_0049;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:601>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_0 = __this->___m_HandCurler;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -24013,6 +25174,7 @@ IL_0004:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		NullCheck(L_4);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_4, L_8, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:602>
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_9 = __this->___m_HandCurler;
 		int32_t L_10 = V_0;
 		NullCheck(L_9);
@@ -24030,12 +25192,14 @@ IL_0004:
 		L_18 = Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline(L_17, NULL);
 		NullCheck(L_13);
 		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_13, L_18, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:599>
 		int32_t L_19 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0049:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:599>
 		int32_t L_20 = V_0;
 		JointBasedHandU5BU5D_t303D6F2D5DA7D90B9090DF174BE95861ACCDC0A2* L_21 = __this->___m_HandCurler;
 		NullCheck(L_21);
@@ -24045,10 +25209,11 @@ IL_0049:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:604>
 		return;
 	}
 }
-// Method Definition Index: 118546
+// Method Definition Index: 118548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator__ctor_m27F40209289D3944B8756511D15E2A2A0B06F4CE (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24063,15 +25228,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator__ctor_m27F40209289D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:24>
 		__this->___m_MinUpdateDelta = (0.100000001f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:27>
 		__this->___m_FingerLerpSpeed = (20.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:41>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = (NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4*)il2cpp_codegen_object_new(NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D(L_0, (bool)0, 0, 1, NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D_RuntimeMethod_var);
 		__this->___m_IsInitialized = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_IsInitialized), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:43>
 		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_1 = (PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)SZArrayNew(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB_il2cpp_TypeInfo_var, (uint32_t)2);
 		__this->___m_handTrackedStartPose = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_handTrackedStartPose), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRHandPoseReplicator.cs:51>
 		NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B* L_2 = (NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B*)il2cpp_codegen_object_new(NetworkVariable_1_tC84972B82D7ED83B98F99A72A8868729B7C96F0B_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m73176D86187970ED9B5395F58AFF3AD2C3D91468(L_2, 0, 0, 1, NetworkVariable_1__ctor_m73176D86187970ED9B5395F58AFF3AD2C3D91468_RuntimeMethod_var);
 		__this->___m_TrackingType = L_2;
@@ -24081,7 +25251,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator__ctor_m27F40209289D
 		return;
 	}
 }
-// Method Definition Index: 118547
+// Method Definition Index: 118549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator___initializeVariables_m82F21EC29891006B9FC4265F906BE3C5282D372D (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24252,7 +25422,7 @@ IL_019e:
 		return;
 	}
 }
-// Method Definition Index: 118548
+// Method Definition Index: 118550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator___initializeRpcs_m68B39D0758F2D8DFA24719C4B05597AE005CEDFF (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24260,7 +25430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRHandPoseReplicator___initializeRpcs_m6
 		return;
 	}
 }
-// Method Definition Index: 118549
+// Method Definition Index: 118551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRHandPoseReplicator___getTypeName_m504B0373CF42382A22DD274338C68D13880F0FC1 (XRHandPoseReplicator_tA06281333805AE2818ED203DE6C1614BE5623E46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24281,20 +25451,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRHandPoseReplicator___getTypeName_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118550
+// Method Definition Index: 118552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRINetworkPlayer_get_playerVoiceAmp_mFE1AE786A5D807ED70CD544830FC47CD19E62749 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:76>
 		float L_0 = __this->___m_VoiceAmplitudeCurrent;
 		return L_0;
 	}
 }
-// Method Definition Index: 118551
+// Method Definition Index: 118553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer_get_playerVoiceId_m79B76A076BF2FFB5117F4FAA9F18D0C9A8F17580 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:82>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_0 = __this->___m_PlayerVoiceId;
 		NullCheck(L_0);
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_1;
@@ -24305,12 +25477,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer_get_playerVoiceId_
 		return L_2;
 	}
 }
-// Method Definition Index: 118552
+// Method Definition Index: 118554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer_get_playerName_m514320758271AC9FE08767C5FBCE95CDB4A0A367 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:88>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_0 = __this->___m_PlayerName;
 		NullCheck(L_0);
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_1;
@@ -24321,10 +25494,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer_get_playerName_m51
 		return L_2;
 	}
 }
-// Method Definition Index: 118553
+// Method Definition Index: 118555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F XRINetworkPlayer_get_playerColor_m9A1C707FEC64F775012863D461E390EFF69194C4 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:94>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_0 = __this->___m_PlayerColor;
 		NullCheck(L_0);
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1;
@@ -24332,15 +25506,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 		return L_1;
 	}
 }
-// Method Definition Index: 118554
+// Method Definition Index: 118556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* XRINetworkPlayer_get_platformType_m29019372D1BE8804CF979D5044353AF09A7BDF5E (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:97>
 		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_0 = __this->___m_PlatformType;
 		return L_0;
 	}
 }
-// Method Definition Index: 118555
+// Method Definition Index: 118557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Awake_m0A788BAAB2707897626804F135632416A8D5C71C (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24351,17 +25526,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Awake_m0A788BAAB2707897
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:171>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_0;
 		L_0 = Object_FindFirstObjectByType_TisVoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_m128ACE2EA19E4927B1CB084805877036677AD305(Object_FindFirstObjectByType_TisVoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_m128ACE2EA19E4927B1CB084805877036677AD305_RuntimeMethod_var);
 		__this->___m_VoiceChat = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_VoiceChat), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:172>
 		float L_1 = __this->___m_VoicePositionUpdateTime;
 		__this->___m_VoicePositionCheckTimer = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 118556
+// Method Definition Index: 118558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnEnable_m2F39ABCF135786C49C0CA9A1A0607983D2F9A8FC (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24374,6 +25552,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnEnable_m2F39ABCF13578
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:178>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_0 = __this->___m_PlayerName;
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_1 = L_0;
 		NullCheck(L_1);
@@ -24385,6 +25564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnEnable_m2F39ABCF13578
 		NullCheck(L_1);
 		L_1->___OnValueChanged = ((OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___OnValueChanged), (void*)((OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:179>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_5 = __this->___m_PlayerColor;
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_6 = L_5;
 		NullCheck(L_6);
@@ -24396,10 +25576,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnEnable_m2F39ABCF13578
 		NullCheck(L_6);
 		L_6->___OnValueChanged = ((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_9, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___OnValueChanged), (void*)((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_9, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:180>
 		return;
 	}
 }
-// Method Definition Index: 118557
+// Method Definition Index: 118559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDisable_m071471EDA01BBDC86BFDA50AC2F79A09346C8561 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24412,6 +25593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDisable_m071471EDA01B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:185>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_0 = __this->___m_PlayerName;
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_1 = L_0;
 		NullCheck(L_1);
@@ -24423,6 +25605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDisable_m071471EDA01B
 		NullCheck(L_1);
 		L_1->___OnValueChanged = ((OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___OnValueChanged), (void*)((OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0*)Castclass((RuntimeObject*)L_4, OnValueChangedDelegate_t439FD8A620C2CA8A06B84F95137D4FCC52CEB5E0_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:186>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_5 = __this->___m_PlayerColor;
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_6 = L_5;
 		NullCheck(L_6);
@@ -24434,10 +25617,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDisable_m071471EDA01B
 		NullCheck(L_6);
 		L_6->___OnValueChanged = ((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_9, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_6->___OnValueChanged), (void*)((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_9, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:187>
 		return;
 	}
 }
-// Method Definition Index: 118558
+// Method Definition Index: 118560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C2C1614B215FB4238619D8060D (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24447,6 +25631,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:192>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -24466,6 +25651,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:194>
 		float L_3;
 		L_3 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
 		float L_4 = __this->___m_VoicePositionCheckTimer;
@@ -24475,9 +25661,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:196>
 		float L_5 = __this->___m_VoicePositionCheckTimer;
 		float L_6 = __this->___m_VoicePositionUpdateTime;
 		__this->___m_VoicePositionCheckTimer = ((float)il2cpp_codegen_add(L_5, L_6));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:198>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = __this->___m_PrevHeadPos;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_HeadOrigin;
 		NullCheck(L_8);
@@ -24492,11 +25680,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:200>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_HeadOrigin;
 		NullCheck(L_12);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
 		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
 		__this->___m_PrevHeadPos = L_13;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:201>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_14;
 		L_14 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -24508,6 +25698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:203>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_16 = __this->___m_VoiceChat;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_HeadOrigin;
 		NullCheck(L_16);
@@ -24516,6 +25707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_Update_m14168DAC6307D0C
 
 IL_0080:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:209>
 		float L_18 = __this->___m_VoiceAmplitudeCurrent;
 		float L_19 = __this->___m_VoiceAmplitudeDestination;
 		float L_20;
@@ -24523,10 +25715,11 @@ IL_0080:
 		float L_21;
 		L_21 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_18, L_19, ((float)il2cpp_codegen_multiply(L_20, (15.0f))), NULL);
 		__this->___m_VoiceAmplitudeCurrent = L_21;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:210>
 		return;
 	}
 }
-// Method Definition Index: 118559
+// Method Definition Index: 118561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_LateUpdate_m7964F5145B385F14D61BB784E876055FEDDE802D (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24536,6 +25729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_LateUpdate_m7964F5145B3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:215>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (L_0)
@@ -24544,11 +25738,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_LateUpdate_m7964F5145B3
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:215>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:217>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___m_HeadOrigin;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -24559,6 +25755,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:218>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___head;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_HeadOrigin;
 		NullCheck(L_4);
@@ -24574,6 +25771,7 @@ IL_0009:
 
 IL_0038:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:220>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_LeftHandOrigin;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -24584,6 +25782,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:221>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___leftHand;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___m_LeftHandOrigin;
 		NullCheck(L_11);
@@ -24599,6 +25798,7 @@ IL_0038:
 
 IL_0067:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:223>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_RightHandOrigin;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_16;
@@ -24609,6 +25809,7 @@ IL_0067:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:224>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___rightHand;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___m_RightHandOrigin;
 		NullCheck(L_18);
@@ -24624,10 +25825,11 @@ IL_0067:
 
 IL_0096:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:225>
 		return;
 	}
 }
-// Method Definition Index: 118560
+// Method Definition Index: 118562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDestroy_m78A563151E24580B4DB9B163922B6CCA60D6FC6D (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24648,7 +25850,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDestroy_m78A563151E24
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:230>
 		NetworkBehaviour_OnDestroy_mC06988815DDD6C0A80ABD839038EAF238ECDB7CC(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:232>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -24657,17 +25861,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDestroy_m78A563151E24
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:235>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_1 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_2, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 33)), NULL);
 		NullCheck(L_1);
 		BindableVariableBase_1_Unsubscribe_m658BF149483F2E5245DCB999570EB1498291576C(L_1, L_2, BindableVariableBase_1_Unsubscribe_m658BF149483F2E5245DCB999570EB1498291576C_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:236>
 		BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB* L_3 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor;
 		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_4 = (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)il2cpp_codegen_object_new(Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var);
 		Action_1__ctor_m70AF9CE4487C14BA970B8973DD1BBC74C75F583F(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 32)), NULL);
 		NullCheck(L_3);
 		BindableVariableBase_1_Unsubscribe_m63F43C8CB4EF896442C280D8495F72A7885F6465(L_3, L_4, BindableVariableBase_1_Unsubscribe_m63F43C8CB4EF896442C280D8495F72A7885F6465_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:237>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_5 = __this->___m_VoiceChat;
 		NullCheck(L_5);
 		RuntimeObject* L_6;
@@ -24681,6 +25888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnDestroy_m78A563151E24
 
 IL_005a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:239>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_8;
 		L_8 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -24705,6 +25913,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:242>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_12;
 		L_12 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -24719,6 +25928,7 @@ IL_005a:
 
 IL_0088:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:246>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_15 = __this->___m_PlayerColor;
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_16 = L_15;
 		NullCheck(L_16);
@@ -24730,37 +25940,41 @@ IL_0088:
 		NullCheck(L_16);
 		L_16->___OnValueChanged = ((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_19, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&L_16->___OnValueChanged), (void*)((OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B*)Castclass((RuntimeObject*)L_19, OnValueChangedDelegate_tE40423CBA32356838A755CC21FDA8402F39D0E7B_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:247>
 		return;
 	}
 }
-// Method Definition Index: 118561
+// Method Definition Index: 118563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkSpawn_mE0416EE26EB4B30976B5B9A326AD1DA5005DEF4E (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisNetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B_mF6207B723AAD4183AE7E86EEC843556FA958369E_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisXROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE_m5DF86C6F6E4EA017A319E7149E3E5B6A1CF6B917_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRPlatformUnderstanding_t2407222723E549B0C656490E803C199D128D3B4C_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5FC78328562619AB2F38B38A1FF470CD3FF1CA08);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8D7964FC1545D2C13294C2041510E1B2F26E3A87);
 		s_Il2CppMethodInitialized = true;
 	}
+	NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:252>
 		NetworkBehaviour_OnNetworkSpawn_mBFEBC954734CA528CDDEF67B75F3680BBBDED176(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:254>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsLocalPlayer_m7F03351D42B4BA857F9770EE2241A10804025301_inline(__this, NULL);
 		if (!L_0)
 		{
-			goto IL_009d;
+			goto IL_0089;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:256>
 		((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F_il2cpp_TypeInfo_var))->___LocalPlayer), (void*)__this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:257>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_1;
 		L_1 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -24771,36 +25985,57 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkSpawn_mE0416EE
 		L_3 = NetworkObject_get_OwnerClientId_m049930D5FE84BDA9104F03995AC29953BAB247E4_inline(L_2, NULL);
 		NullCheck(L_1);
 		VirtualActionInvoker1< uint64_t >::Invoke(6, L_1, L_3);
-		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_4 = __this->___m_PlatformType;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:259>
+		VirtualActionInvoker0::Invoke(31, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:261>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* L_4;
+		L_4 = Object_FindFirstObjectByType_TisNetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B_mF6207B723AAD4183AE7E86EEC843556FA958369E(Object_FindFirstObjectByType_TisNetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B_mF6207B723AAD4183AE7E86EEC843556FA958369E_RuntimeMethod_var);
+		V_0 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:262>
+		NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* L_5 = V_0;
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:264>
+		NetworkMessageBoard_t4A5A50E2EDA6A7E8B742321BE30AD8FD1A6DED2B* L_7 = V_0;
+		String_t* L_8;
+		L_8 = XRINetworkPlayer_get_playerName_m514320758271AC9FE08767C5FBCE95CDB4A0A367(__this, NULL);
+		NullCheck(L_7);
+		NetworkMessageBoard_AnnouncePlayerJoined_m828CE019864437AB7F6AF265722EFF8CCBF753AF(L_7, L_8, NULL);
+	}
+
+IL_004a:
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:268>
+		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_9 = __this->___m_PlatformType;
 		il2cpp_codegen_runtime_class_init_inline(XRPlatformUnderstanding_t2407222723E549B0C656490E803C199D128D3B4C_il2cpp_TypeInfo_var);
-		int32_t L_5;
-		L_5 = XRPlatformUnderstanding_get_CurrentPlatform_m949C2F11FE1EDB1E2AB1CE626A97D3A0C29AD229(NULL);
-		NullCheck(L_4);
-		VirtualActionInvoker1< int32_t >::Invoke(19, L_4, L_5);
-		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_6 = __this->___m_PlatformType;
-		NullCheck(L_6);
-		int32_t L_7;
-		L_7 = VirtualFuncInvoker0< int32_t >::Invoke(18, L_6);
-		int32_t L_8 = L_7;
-		RuntimeObject* L_9 = Box(il2cpp_defaults.int32_class, &L_8);
-		String_t* L_10;
-		L_10 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral5FC78328562619AB2F38B38A1FF470CD3FF1CA08, L_9, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_10, NULL);
+		int32_t L_10;
+		L_10 = XRPlatformUnderstanding_get_CurrentPlatform_m949C2F11FE1EDB1E2AB1CE626A97D3A0C29AD229(NULL);
+		NullCheck(L_9);
+		VirtualActionInvoker1< int32_t >::Invoke(19, L_9, L_10);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:270>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_11;
 		L_11 = Object_FindFirstObjectByType_TisXROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE_m5DF86C6F6E4EA017A319E7149E3E5B6A1CF6B917(Object_FindFirstObjectByType_TisXROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE_m5DF86C6F6E4EA017A319E7149E3E5B6A1CF6B917_RuntimeMethod_var);
 		__this->___m_XROrigin = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_XROrigin), (void*)L_11);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:271>
 		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_12 = __this->___m_XROrigin;
 		bool L_13;
 		L_13 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_13)
 		{
-			goto IL_008c;
+			goto IL_0089;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:273>
 		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_14 = __this->___m_XROrigin;
 		NullCheck(L_14);
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_15;
@@ -24810,26 +26045,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkSpawn_mE0416EE
 		L_16 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_15, NULL);
 		__this->___m_HeadOrigin = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HeadOrigin), (void*)L_16);
-		goto IL_0097;
 	}
 
-IL_008c:
+IL_0089:
 	{
-		Utils_Log_m49FBE991E2391B11E745D4AAA6E8BB6E3D6463A3(_stringLiteral8D7964FC1545D2C13294C2041510E1B2F26E3A87, 1, NULL);
-	}
-
-IL_0097:
-	{
-		VirtualActionInvoker0::Invoke(31, __this);
-	}
-
-IL_009d:
-	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:278>
 		XRINetworkPlayer_CompleteSetup_m285FDADA99705614C03644E50E8296C9A960CDD7(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:279>
 		return;
 	}
 }
-// Method Definition Index: 118562
+// Method Definition Index: 118564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkDespawn_m7855D8B78C691507B11A0BE407EA8F279E49FB58 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24843,7 +26069,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkDespawn_m7855D
 	Action_1_t33A567DDC6EAAAD2D560A5981DF331148305B700* G_B2_0 = NULL;
 	Action_1_t33A567DDC6EAAAD2D560A5981DF331148305B700* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:284>
 		NetworkBehaviour_OnNetworkDespawn_m22326FF84F9398C456A1B972286203A8BBCC4C2D(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:285>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_0 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_1 = __this->___m_PlayerName;
 		NullCheck(L_1);
@@ -24855,6 +26083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_OnNetworkDespawn_m7855D
 		L_5 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral51B4917AACCD8AD1A4DDB75C257CB1DDB3994EBA, L_4, NULL);
 		NullCheck(L_0);
 		PlayerHudNotification_ShowText_m671BE9A75F2291A0E5EF1A3D4D91369D5B929FCF(L_0, L_5, (3.0f), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:286>
 		Action_1_t33A567DDC6EAAAD2D560A5981DF331148305B700* L_6 = __this->___onDisconnected;
 		Action_1_t33A567DDC6EAAAD2D560A5981DF331148305B700* L_7 = L_6;
 		if (L_7)
@@ -24872,23 +26101,27 @@ IL_003a:
 	{
 		NullCheck(G_B2_0);
 		Action_1_Invoke_m538F36A1983FE93AF68B03BCC533693353526ADF_inline(G_B2_0, __this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:287>
 		return;
 	}
 }
-// Method Definition Index: 118563
+// Method Definition Index: 118565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetHandOrigins_m12D7D775D7AEFD080CFF23EF11C4BBC3C40372C0 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_left, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_right, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:296>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_left;
 		__this->___m_LeftHandOrigin = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LeftHandOrigin), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:297>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___1_right;
 		__this->___m_RightHandOrigin = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RightHandOrigin), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:298>
 		return;
 	}
 }
-// Method Definition Index: 118564
+// Method Definition Index: 118566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupLocalPlayer_mDC0AC512F9C3105AC9ADF3765821244658DEE510 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24911,6 +26144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupLocalPlayer_mDC0AC
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B5_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:308>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0 = __this->___m_handsObjects;
 		V_0 = L_0;
 		V_1 = 0;
@@ -24919,11 +26153,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupLocalPlayer_mDC0AC
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:308>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:310>
 		NullCheck(L_4);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
 		int32_t L_5 = V_1;
@@ -24932,6 +26168,7 @@ IL_000b:
 
 IL_0018:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:308>
 		int32_t L_6 = V_1;
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_7 = V_0;
 		NullCheck(L_7);
@@ -24941,6 +26178,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:313>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_8 = __this->___m_PlayerColor;
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB* L_9 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor;
@@ -24949,6 +26187,7 @@ IL_0018:
 		L_10 = BindableVariableBase_1_get_Value_m91CB4186D9501A8357D89A87382E0AA9662E151E_inline(L_9, BindableVariableBase_1_get_Value_m91CB4186D9501A8357D89A87382E0AA9662E151E_RuntimeMethod_var);
 		NullCheck(L_8);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(19, L_8, L_10);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:314>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_11 = __this->___m_PlayerName;
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_12 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName;
 		NullCheck(L_12);
@@ -24959,18 +26198,21 @@ IL_0018:
 		FixedString128Bytes__ctor_mB0E30CB7FA5CAFF30C1D4FDE75043FD7D7F2AA40((&L_14), L_13, NULL);
 		NullCheck(L_11);
 		VirtualActionInvoker1< FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 >::Invoke(19, L_11, L_14);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:315>
 		BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB* L_15 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor;
 		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_16 = (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*)il2cpp_codegen_object_new(Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_il2cpp_TypeInfo_var);
 		Action_1__ctor_m70AF9CE4487C14BA970B8973DD1BBC74C75F583F(L_16, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 32)), NULL);
 		NullCheck(L_15);
 		RuntimeObject* L_17;
 		L_17 = BindableVariableBase_1_Subscribe_mD8B7F9C52247FD0AF326DFF058A55EDE02E20BA3(L_15, L_16, BindableVariableBase_1_Subscribe_mD8B7F9C52247FD0AF326DFF058A55EDE02E20BA3_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:316>
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_18 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_19 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_19, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 33)), NULL);
 		NullCheck(L_18);
 		RuntimeObject* L_20;
 		L_20 = BindableVariableBase_1_Subscribe_mABE77629DC36BDE155FE25450A7B84134016714D(L_18, L_19, BindableVariableBase_1_Subscribe_mABE77629DC36BDE155FE25450A7B84134016714D_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:317>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_21 = __this->___m_VoiceChat;
 		NullCheck(L_21);
 		RuntimeObject* L_22;
@@ -24980,9 +26222,11 @@ IL_0018:
 		NullCheck(L_22);
 		RuntimeObject* L_24;
 		L_24 = InterfaceFuncInvoker1< RuntimeObject*, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* >::Invoke(0, IReadOnlyBindableVariable_1_t4C3FE667B3AD26223F473D242EF54168369C496A_il2cpp_TypeInfo_var, L_22, L_23);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:318>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_25 = __this->___m_VoiceChat;
 		NullCheck(L_25);
 		VoiceChatManager_ToggleSelfMute_m7475E83F03520A8D636C8839D1CA1ED06C62A495(L_25, (bool)1, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:320>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_26 = __this->___onSpawnedLocal;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_27 = L_26;
 		if (L_27)
@@ -25000,21 +26244,24 @@ IL_00b2:
 	{
 		NullCheck(G_B5_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B5_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:321>
 		return;
 	}
 }
-// Method Definition Index: 118565
+// Method Definition Index: 118567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SelfMutedChanged_m8CE31206CFBB833E8274C1D3FE113180B2CED25E (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, bool ___0_muted, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:329>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_0 = __this->___selfMuted;
 		bool L_1 = ___0_muted;
 		NullCheck(L_0);
 		VirtualActionInvoker1< bool >::Invoke(19, L_0, L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:330>
 		return;
 	}
 }
-// Method Definition Index: 118566
+// Method Definition Index: 118568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerColor_mB9E79CA093DCAAD6DC6248768D9CC57706DE7B85 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25025,6 +26272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerColor_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:339>
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_0 = __this->___m_PlayerColor;
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tB1E8CB1BE6FC0FC0ADBA23B797014B9E0D2BBEDB* L_1 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerColor;
@@ -25033,10 +26281,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerColor_
 		L_2 = BindableVariableBase_1_get_Value_m91CB4186D9501A8357D89A87382E0AA9662E151E_inline(L_1, BindableVariableBase_1_get_Value_m91CB4186D9501A8357D89A87382E0AA9662E151E_RuntimeMethod_var);
 		NullCheck(L_0);
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(19, L_0, L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:340>
 		return;
 	}
 }
-// Method Definition Index: 118567
+// Method Definition Index: 118569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerName_m5EBCA1663EA1AF95D1F7E72515880FA11A857647 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25047,6 +26296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerName_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:349>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_0 = __this->___m_PlayerName;
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_tA112180CF5CFF03CB1E00CEB75B50BE8A805DDF2* L_1 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___LocalPlayerName;
@@ -25058,10 +26308,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdateLocalPlayerName_m
 		FixedString128Bytes__ctor_mB0E30CB7FA5CAFF30C1D4FDE75043FD7D7F2AA40((&L_3), L_2, NULL);
 		NullCheck(L_0);
 		VirtualActionInvoker1< FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 >::Invoke(19, L_0, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:350>
 		return;
 	}
 }
-// Method Definition Index: 118568
+// Method Definition Index: 118570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA99705614C03644E50E8296C9A960CDD7 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25078,6 +26329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B5_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:358>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0;
 		L_0 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -25088,6 +26340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 		L_2 = NetworkObject_get_OwnerClientId_m049930D5FE84BDA9104F03995AC29953BAB247E4_inline(L_1, NULL);
 		NullCheck(L_0);
 		VirtualActionInvoker1< uint64_t >::Invoke(9, L_0, L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:361>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3;
 		L_3 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_4 = __this->___m_PlayerColor;
@@ -25095,6 +26348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_5;
 		L_5 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(18, L_4);
 		XRINetworkPlayer_UpdatePlayerColor_m1DF4BBBD5CEA78C797E81A194E567853E875A685(__this, L_3, L_5, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:362>
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_6;
 		memset((&L_6), 0, sizeof(L_6));
 		FixedString128Bytes__ctor_mB0E30CB7FA5CAFF30C1D4FDE75043FD7D7F2AA40((&L_6), _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
@@ -25103,10 +26357,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_8;
 		L_8 = VirtualFuncInvoker0< FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 >::Invoke(18, L_7);
 		XRINetworkPlayer_UpdatePlayerName_m6F8EA16DAFE46EB5CE2C45715027D81276F10C3F(__this, L_6, L_8, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:365>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		WorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956* L_9;
 		L_9 = Object_FindFirstObjectByType_TisWorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956_mFAC059841F049535C1ECF49F2C6F64C12E704D09(Object_FindFirstObjectByType_TisWorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956_mFAC059841F049535C1ECF49F2C6F64C12E704D09_RuntimeMethod_var);
 		V_0 = L_9;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:366>
 		WorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956* L_10 = V_0;
 		bool L_11;
 		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
@@ -25116,14 +26372,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:369>
 		PlayerNameTag_t1AF3892AD11BF94EEBA5ED6CD6672B1870FD4790* L_12 = __this->___m_PlayerNameTag;
 		NullCheck(L_12);
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_13;
 		L_13 = Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3(L_12, Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:370>
 		WorldCanvas_t5481AC578054F4C745E01791D2D4F871C8913956* L_14 = V_0;
 		PlayerNameTag_t1AF3892AD11BF94EEBA5ED6CD6672B1870FD4790* L_15 = __this->___m_PlayerNameTag;
 		NullCheck(L_14);
 		WorldCanvas_SetupPlayerNameTag_mA64BF7AE032895931FBDBC7D1EDABEEA1C030ABD(L_14, __this, L_15, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:371>
 		NullCheck(L_13);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
 		L_16 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_13, NULL);
@@ -25134,6 +26393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_CompleteSetup_m285FDADA
 
 IL_0079:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:376>
 		PlayerNameTag_t1AF3892AD11BF94EEBA5ED6CD6672B1870FD4790* L_17 = __this->___m_PlayerNameTag;
 		NullCheck(L_17);
 		PlayerNameTag_SetupNameTag_m2F78CE0558193CEE067E9AAD4F2E4ACD921E6A47(L_17, __this, NULL);
@@ -25141,6 +26401,7 @@ IL_0079:
 
 IL_0085:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:379>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_18 = __this->___onSpawnedAll;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_19 = L_18;
 		if (L_19)
@@ -25158,10 +26419,11 @@ IL_0090:
 	{
 		NullCheck(G_B5_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B5_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:380>
 		return;
 	}
 }
-// Method Definition Index: 118569
+// Method Definition Index: 118571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdatePlayerName_m6F8EA16DAFE46EB5CE2C45715027D81276F10C3F (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 ___0_oldName, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 ___1_currentName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25175,6 +26437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdatePlayerName_m6F8EA
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:386>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___onNameUpdated;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
 		if (L_1)
@@ -25198,6 +26461,7 @@ IL_000c:
 
 IL_001e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:388>
 		bool L_3 = __this->___m_InitialConnected;
 		String_t* L_4;
 		L_4 = FixedString128Bytes_ToString_m1CD5B095D5A80759EF2E7F60AA95921369958A29((&___1_currentName), NULL);
@@ -25209,7 +26473,9 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:390>
 		__this->___m_InitialConnected = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:391>
 		bool L_6;
 		L_6 = NetworkBehaviour_get_IsLocalPlayer_m7F03351D42B4BA857F9770EE2241A10804025301_inline(__this, NULL);
 		if (L_6)
@@ -25218,6 +26484,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:392>
 		PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3* L_7 = ((PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_StaticFields*)il2cpp_codegen_static_fields_for(PlayerHudNotification_t0849A130B982CAE05D374378D8957C978ED507E3_il2cpp_TypeInfo_var))->___Instance;
 		String_t* L_8;
 		L_8 = XRINetworkPlayer_get_playerName_m514320758271AC9FE08767C5FBCE95CDB4A0A367(__this, NULL);
@@ -25229,6 +26496,7 @@ IL_001e:
 
 IL_0072:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:395>
 		bool L_10 = __this->___m_UpdateObjectName;
 		if (!L_10)
 		{
@@ -25236,6 +26504,7 @@ IL_0072:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:396>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
 		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		String_t* L_12;
@@ -25246,15 +26515,17 @@ IL_0072:
 
 IL_0092:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:397>
 		return;
 	}
 }
-// Method Definition Index: 118570
+// Method Definition Index: 118572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdatePlayerColor_m1DF4BBBD5CEA78C797E81A194E567853E875A685 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_oldColor, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_newColor, const RuntimeMethod* method) 
 {
 	Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* G_B2_0 = NULL;
 	Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:404>
 		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_0 = __this->___onColorUpdated;
 		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_1 = L_0;
 		if (L_1)
@@ -25273,21 +26544,24 @@ IL_000b:
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = ___1_newColor;
 		NullCheck(G_B2_0);
 		Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_inline(G_B2_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:405>
 		return;
 	}
 }
-// Method Definition Index: 118571
+// Method Definition Index: 118573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_UpdatePlayerVoiceEnergy_mF5F71A8892871A096D30DAC48C030CACC9C5AEB7 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, float ___0_current, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:409>
 		float L_0 = ___0_current;
 		float L_1;
 		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
 		__this->___m_VoiceAmplitudeDestination = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:410>
 		return;
 	}
 }
-// Method Definition Index: 118572
+// Method Definition Index: 118574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupVoicePlayer_mD71ECF80C57767348BE947F108B513FA34747778 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25301,6 +26575,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupVoicePlayer_mD71EC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:418>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_0 = __this->___m_VoiceChat;
 		String_t* L_1;
 		L_1 = XRINetworkPlayer_get_playerVoiceId_m79B76A076BF2FFB5117F4FAA9F18D0C9A8F17580(__this, NULL);
@@ -25309,6 +26584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupVoicePlayer_mD71EC
 		L_2 = VoiceChatManager_GetVivoxParticipantById_m596899C114B0730A4E62D09B12CAB224CA0A3141(L_0, L_1, NULL);
 		__this->___m_VivoxParticipant = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_VivoxParticipant), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:419>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_3 = __this->___m_VivoxParticipant;
 		if (!L_3)
 		{
@@ -25316,6 +26592,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupVoicePlayer_mD71EC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:421>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_4 = __this->___m_VivoxParticipant;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_5, __this, (intptr_t)((void*)XRINetworkPlayer_ParticipantAudioEnergyChanged_mA35541870201890EDC8F31BA9B3E9D6A45B40D34_RuntimeMethod_var), NULL);
@@ -25326,6 +26603,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetupVoicePlayer_mD71EC
 
 IL_0038:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:425>
 		String_t* L_6;
 		L_6 = XRINetworkPlayer_get_playerVoiceId_m79B76A076BF2FFB5117F4FAA9F18D0C9A8F17580(__this, NULL);
 		String_t* L_7;
@@ -25335,6 +26613,7 @@ IL_0038:
 
 IL_004e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:428>
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
 		Dictionary_2_t8A424597764610E0B37AFB1884173D7741A5DC64* L_8 = ((VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_StaticFields*)il2cpp_codegen_static_fields_for(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var))->___m_PlayersDictionary;
 		String_t* L_9;
@@ -25348,6 +26627,7 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:430>
 		String_t* L_11;
 		L_11 = XRINetworkPlayer_get_playerVoiceId_m79B76A076BF2FFB5117F4FAA9F18D0C9A8F17580(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254_il2cpp_TypeInfo_var);
@@ -25356,22 +26636,25 @@ IL_004e:
 
 IL_006c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:432>
 		return;
 	}
 }
-// Method Definition Index: 118573
+// Method Definition Index: 118575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ParticipantAudioEnergyChanged_mA35541870201890EDC8F31BA9B3E9D6A45B40D34 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:435>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_0 = __this->___m_VivoxParticipant;
 		NullCheck(L_0);
 		double L_1;
 		L_1 = VivoxParticipant_get_AudioEnergy_m63773D04C431D96EBE5F6B13A2CCEA23ADEA283F(L_0, NULL);
 		XRINetworkPlayer_UpdatePlayerVoiceEnergy_mF5F71A8892871A096D30DAC48C030CACC9C5AEB7(__this, ((float)L_1), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:436>
 		return;
 	}
 }
-// Method Definition Index: 118574
+// Method Definition Index: 118576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetVoiceId_m1289B2A5F2DDA807B3429709A80581D380E555C3 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, String_t* ___0_voiceId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25381,6 +26664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetVoiceId_m1289B2A5F2D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:440>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (L_0)
@@ -25389,11 +26673,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_SetVoiceId_m1289B2A5F2D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:440>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:441>
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_1 = __this->___m_PlayerVoiceId;
 		String_t* L_2 = ___0_voiceId;
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_3;
@@ -25401,7 +26687,9 @@ IL_0009:
 		FixedString128Bytes__ctor_mB0E30CB7FA5CAFF30C1D4FDE75043FD7D7F2AA40((&L_3), L_2, NULL);
 		NullCheck(L_1);
 		VirtualActionInvoker1< FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 >::Invoke(19, L_1, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:442>
 		XRINetworkPlayer_SetupVoicePlayer_mD71ECF80C57767348BE947F108B513FA34747778(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:443>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_4;
 		L_4 = XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline(NULL);
@@ -25413,6 +26701,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:445>
 		VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* L_6 = __this->___m_VoiceChat;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___m_HeadOrigin;
 		NullCheck(L_6);
@@ -25421,10 +26710,11 @@ IL_0009:
 
 IL_003d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:447>
 		return;
 	}
 }
-// Method Definition Index: 118575
+// Method Definition Index: 118577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB74BE084C1C6C88C9B3EF11B35BFB8E4C4 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25435,6 +26725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:454>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_0 = __this->___m_VivoxParticipant;
 		if (!L_0)
 		{
@@ -25442,6 +26733,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:456>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_1 = __this->___squelched;
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_2 = __this->___squelched;
 		NullCheck(L_2);
@@ -25449,6 +26741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB7
 		L_3 = BindableVariableBase_1_get_Value_m96A23183488FDBF672E87540BD3CEC1FFE13A43A_inline(L_2, BindableVariableBase_1_get_Value_m96A23183488FDBF672E87540BD3CEC1FFE13A43A_RuntimeMethod_var);
 		NullCheck(L_1);
 		BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766(L_1, (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0), BindableVariableBase_1_set_Value_mE065373AAB357806B5E3822354B3C8035AD16766_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:457>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_4 = __this->___squelched;
 		NullCheck(L_4);
 		bool L_5;
@@ -25459,6 +26752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:458>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_6 = __this->___m_VivoxParticipant;
 		NullCheck(L_6);
 		VivoxParticipant_MutePlayerLocally_m6F2985DB55E00519FF84CCCF3C2955C9C9D20A26(L_6, NULL);
@@ -25467,6 +26761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer_ToggleSquelch_m742C4FB7
 
 IL_003a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:460>
 		VivoxParticipant_t3D466D721E720F8B02617AB68190457765531D3B* L_7 = __this->___m_VivoxParticipant;
 		NullCheck(L_7);
 		VivoxParticipant_UnmutePlayerLocally_mAFAE26478CD3B8FCD40B87C323A158760921498F(L_7, NULL);
@@ -25474,10 +26769,11 @@ IL_003a:
 
 IL_0045:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:462>
 		return;
 	}
 }
-// Method Definition Index: 118576
+// Method Definition Index: 118578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer__ctor_m470AFF9283E4EC5C3ACC41D54A1E2884F04FD59E (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25498,45 +26794,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer__ctor_m470AFF9283E4EC5C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:71>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = (BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50*)il2cpp_codegen_object_new(BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50_il2cpp_TypeInfo_var);
 		BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E(L_0, (bool)0, (bool)1, (Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3*)NULL, (bool)0, BindableVariable_1__ctor_m7C30B2C383AF364137D643B30B117C4F702D213E_RuntimeMethod_var);
 		__this->___squelched = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___squelched), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:83>
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_1;
 		L_1 = FixedString128Bytes_op_Implicit_mC1EF3D019A34577624853F21B956303E569C116E(_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_2 = (NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB*)il2cpp_codegen_object_new(NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m4E3A455D8FCE78BDDCCF0A51C2D948E7366FED71(L_2, L_1, 0, 1, NetworkVariable_1__ctor_m4E3A455D8FCE78BDDCCF0A51C2D948E7366FED71_RuntimeMethod_var);
 		__this->___m_PlayerVoiceId = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlayerVoiceId), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:89>
 		FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 L_3;
 		L_3 = FixedString128Bytes_op_Implicit_mC1EF3D019A34577624853F21B956303E569C116E(_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
 		NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB* L_4 = (NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB*)il2cpp_codegen_object_new(NetworkVariable_1_t4F12E4D0943860F9D786373734F871AA1450B8DB_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m4E3A455D8FCE78BDDCCF0A51C2D948E7366FED71(L_4, L_3, 0, 1, NetworkVariable_1__ctor_m4E3A455D8FCE78BDDCCF0A51C2D948E7366FED71_RuntimeMethod_var);
 		__this->___m_PlayerName = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlayerName), (void*)L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:95>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_5;
 		L_5 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299* L_6 = (NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299*)il2cpp_codegen_object_new(NetworkVariable_1_tEF943EE6EB9F8725C83456269A1C905441EF7299_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m930B18BCD220875615AE9C585C4559180CA10CEC(L_6, L_5, 0, 1, NetworkVariable_1__ctor_m930B18BCD220875615AE9C585C4559180CA10CEC_RuntimeMethod_var);
 		__this->___m_PlayerColor = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlayerColor), (void*)L_6);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:98>
 		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_7 = (NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504*)il2cpp_codegen_object_new(NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_mC1E2E7E88A5A7C3855CF1AF8EA9E2047F8C92B84(L_7, 0, 0, 1, NetworkVariable_1__ctor_mC1E2E7E88A5A7C3855CF1AF8EA9E2047F8C92B84_RuntimeMethod_var);
 		__this->___m_PlatformType = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlatformType), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:100>
 		NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4* L_8 = (NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4*)il2cpp_codegen_object_new(NetworkVariable_1_tCB4418FFEA24AD2A98C0844C95D1DC715452D4C4_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D(L_8, (bool)0, 0, 1, NetworkVariable_1__ctor_m5368F2A8B3D4A7FD4BF19BFC75680D70AB8AA66D_RuntimeMethod_var);
 		__this->___selfMuted = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___selfMuted), (void*)L_8);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:106>
 		__this->___m_UpdateObjectName = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:152>
 		__this->___m_VoicePositionUpdateTime = (0.100000001f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:152>
 		__this->___m_VoiceUpdatePosotionDelta = (0.0500000007f);
 		il2cpp_codegen_runtime_class_init_inline(NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE_il2cpp_TypeInfo_var);
 		NetworkBehaviour__ctor_m0BFD04A5D02376F13DD2E85274836CD4A3AD38E6(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 118577
+// Method Definition Index: 118579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer___initializeVariables_mA8EB3A4D8B2B951CE3ED9EC123418EDE03A6AA4A (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25681,7 +26986,7 @@ IL_0151:
 		return;
 	}
 }
-// Method Definition Index: 118578
+// Method Definition Index: 118580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer___initializeRpcs_mDCE2EF547408B1D8F3FA9215296972A3D4E4E5C6 (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25689,7 +26994,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRINetworkPlayer___initializeRpcs_mDCE2E
 		return;
 	}
 }
-// Method Definition Index: 118579
+// Method Definition Index: 118581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer___getTypeName_m75AC743CF8B4C1534596599A02F1D941610A2D6E (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25710,15 +27015,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRINetworkPlayer___getTypeName_m75A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118580
+// Method Definition Index: 118582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientNetworkTransform_OnIsServerAuthoritative_mB5F50295DFEE205B0E3BF8347E2B18FC14975457 (ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/ClientNetworkTransform.cs:21>
 		bool L_0 = __this->___isServerAuthoritative;
 		return L_0;
 	}
 }
-// Method Definition Index: 118581
+// Method Definition Index: 118583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform__ctor_mFD05B1E06B17509038CA992521F213D38BDDA016 (ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25733,7 +27039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform__ctor_mFD05B1E06B
 		return;
 	}
 }
-// Method Definition Index: 118582
+// Method Definition Index: 118584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform___initializeVariables_m8BF2EE4141132B22492E2378BFB1FBE08BD17299 (ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -25742,7 +27048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform___initializeVaria
 		return;
 	}
 }
-// Method Definition Index: 118583
+// Method Definition Index: 118585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform___initializeRpcs_m60817F0226BA9FD8775E06DA9B1D9A393645CD56 (ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25750,7 +27056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientNetworkTransform___initializeRpcs_
 		return;
 	}
 }
-// Method Definition Index: 118584
+// Method Definition Index: 118586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientNetworkTransform___getTypeName_mB7F2152BB226768C771A6383DB0F445365197CAD (ClientNetworkTransform_t605EE41AD48EB74C1E741F7B42764AF33C724EC5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25771,7 +27077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientNetworkTransform___getTypeNam
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118585
+// Method Definition Index: 118587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton_Awake_m6ADB4218F95A1B7F60720B000832001279265750 (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25783,10 +27089,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton_Awake_m6ADB4218F95A1B7F6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:21>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0;
 		L_0 = Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB(__this, Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
 		__this->___m_Button = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Button), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:22>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_1 = __this->___m_Button;
 		NullCheck(L_1);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_2;
@@ -25795,18 +27103,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton_Awake_m6ADB4218F95A1B7F6
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_3, __this, (intptr_t)((void*)NetworkedButton_ButtonClicked_m1D47D6A164295417F268A70CE368BF1C7A15D5A9_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_2, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 118586
+// Method Definition Index: 118588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton_ButtonClicked_m1D47D6A164295417F268A70CE368BF1C7A15D5A9 (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:30>
 		NetworkedButton_ClickButtonRpc_m8350F84540B81893E8B16809B9D8CF6BF1A733CB(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 118587
+// Method Definition Index: 118589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton_ClickButtonRpc_m8350F84540B81893E8B16809B9D8CF6BF1A733CB (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25888,6 +27199,7 @@ IL_008f:
 IL_00a3:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:40>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_11 = __this->___m_Button;
 		NullCheck(L_11);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_12;
@@ -25896,12 +27208,14 @@ IL_00a3:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_13, __this, (intptr_t)((void*)NetworkedButton_ButtonClicked_m1D47D6A164295417F268A70CE368BF1C7A15D5A9_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
 		UnityEvent_RemoveListener_m0E138F5575CB4363019D3DA570E98FAD502B812C(L_12, L_13, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:41>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_14 = __this->___m_Button;
 		NullCheck(L_14);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_15;
 		L_15 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_14, NULL);
 		NullCheck(L_15);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_15, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:42>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_16 = __this->___m_Button;
 		NullCheck(L_16);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_17;
@@ -25910,10 +27224,11 @@ IL_00a3:
 		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_18, __this, (intptr_t)((void*)NetworkedButton_ButtonClicked_m1D47D6A164295417F268A70CE368BF1C7A15D5A9_RuntimeMethod_var), NULL);
 		NullCheck(L_17);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_17, L_18, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedButton.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 118588
+// Method Definition Index: 118590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton__ctor_m98CAD3C1F8BC382513AB8EF122CF0791899C0AF7 (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25928,7 +27243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton__ctor_m98CAD3C1F8BC38251
 		return;
 	}
 }
-// Method Definition Index: 118589
+// Method Definition Index: 118591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton___initializeVariables_m05BE5C26876E589A9AA4BCD928F92734FCA1DC85 (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -25937,7 +27252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton___initializeVariables_m0
 		return;
 	}
 }
-// Method Definition Index: 118590
+// Method Definition Index: 118592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton___initializeRpcs_m355B303A702AE4C2877D941D4B355EFF0EA6C712 (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25956,7 +27271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton___initializeRpcs_m355B30
 		return;
 	}
 }
-// Method Definition Index: 118591
+// Method Definition Index: 118593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedButton___rpc_handler_4043425653_mE609CC2A0FBD65072EC7520DBABD0B5494EC22AE (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26008,7 +27323,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 118592
+// Method Definition Index: 118594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedButton___getTypeName_m11AA2802A86E3B4AAB14098059B779AEF10C679E (NetworkedButton_t417D09BDE870B092F4BA8FAC17841AF5BAADC12E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26029,7 +27344,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedButton___getTypeName_m11AA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118593
+// Method Definition Index: 118595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_Awake_m3B016E7214BC6C8B25A93D84B424E38BCFA70465 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26044,10 +27359,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_Awake_m3B016E7214BC6C8
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:29>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_0;
 		L_0 = Component_GetComponent_TisTMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504_mA71EFA5792332E2F54A044CF9EBFE77C01F55FC8(__this, Component_GetComponent_TisTMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504_mA71EFA5792332E2F54A044CF9EBFE77C01F55FC8_RuntimeMethod_var);
 		__this->___m_Dropdown = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Dropdown), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:30>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_1 = __this->___m_Dropdown;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -26056,6 +27373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_Awake_m3B016E7214BC6C8
 		NetworkVariable_1__ctor_mC1E2E7E88A5A7C3855CF1AF8EA9E2047F8C92B84(L_3, L_2, 0, 1, NetworkVariable_1__ctor_mC1E2E7E88A5A7C3855CF1AF8EA9E2047F8C92B84_RuntimeMethod_var);
 		__this->___m_CurrentDropdownNetworkValue = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentDropdownNetworkValue), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:31>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_4 = __this->___m_Dropdown;
 		NullCheck(L_4);
 		DropdownEvent_tFD4609E80240BC887A6D31F9F3C252A8A6843E91* L_5;
@@ -26064,14 +27382,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_Awake_m3B016E7214BC6C8
 		UnityAction_1__ctor_m48C26C8BF8CF832FAFF2818DC9246BACBC3CCF2B(L_6, __this, (intptr_t)((void*)NetworkedDropdown_UpdateDropdown_mB8834A2CD32D6344A98B703FF7C313BBD61A54D2_RuntimeMethod_var), NULL);
 		NullCheck(L_5);
 		UnityEvent_1_AddListener_m846E66E06483E90ED947176C8DB2BE23495A93AE(L_5, L_6, UnityEvent_1_AddListener_m846E66E06483E90ED947176C8DB2BE23495A93AE_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 118594
+// Method Definition Index: 118596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_OnNetworkSpawn_m31BCBC258490F41F9439D67F5EB0832765FDF2A9 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:37>
 		NetworkBehaviour_OnNetworkSpawn_mBFEBC954734CA528CDDEF67B75F3680BBBDED176(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:39>
 		bool L_0 = __this->___m_BroadcastValueOnJoin;
 		if (!L_0)
 		{
@@ -26079,6 +27400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_OnNetworkSpawn_m31BCBC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:42>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_1 = __this->___m_Dropdown;
 		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_2 = __this->___m_CurrentDropdownNetworkValue;
 		NullCheck(L_2);
@@ -26091,6 +27413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_OnNetworkSpawn_m31BCBC
 
 IL_0025:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:46>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_4 = __this->___m_Dropdown;
 		NetworkVariable_1_t72006E2365F7131BBF61213343C271666361F504* L_5 = __this->___m_CurrentDropdownNetworkValue;
 		NullCheck(L_5);
@@ -26098,19 +27421,22 @@ IL_0025:
 		L_6 = VirtualFuncInvoker0< int32_t >::Invoke(18, L_5);
 		NullCheck(L_4);
 		TMP_Dropdown_SetValueWithoutNotify_m619A7D38D1EBCCA60EB1F5891FAD9FD0FB4839FD(L_4, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 118595
+// Method Definition Index: 118597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_UpdateDropdown_mB8834A2CD32D6344A98B703FF7C313BBD61A54D2 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, int32_t ___0_dropdownValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:56>
 		int32_t L_0 = ___0_dropdownValue;
 		NetworkedDropdown_UpdateDropdownRpc_mD8CF0DA6A3B6278A99CC06F97A0987B74092CE37(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 118596
+// Method Definition Index: 118598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown_UpdateDropdownRpc_mD8CF0DA6A3B6278A99CC06F97A0987B74092CE37 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, int32_t ___0_dropdownValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26197,6 +27523,7 @@ IL_009c:
 IL_00b0:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:67>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_13 = __this->___m_Dropdown;
 		NullCheck(L_13);
 		DropdownEvent_tFD4609E80240BC887A6D31F9F3C252A8A6843E91* L_14;
@@ -26205,10 +27532,12 @@ IL_00b0:
 		UnityAction_1__ctor_m48C26C8BF8CF832FAFF2818DC9246BACBC3CCF2B(L_15, __this, (intptr_t)((void*)NetworkedDropdown_UpdateDropdown_mB8834A2CD32D6344A98B703FF7C313BBD61A54D2_RuntimeMethod_var), NULL);
 		NullCheck(L_14);
 		UnityEvent_1_RemoveListener_mD81513B3123F689887508A7179B564B88D802BC1(L_14, L_15, UnityEvent_1_RemoveListener_mD81513B3123F689887508A7179B564B88D802BC1_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:68>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_16 = __this->___m_Dropdown;
 		int32_t L_17 = ___0_dropdownValue;
 		NullCheck(L_16);
 		TMP_Dropdown_set_value_m8362A866D571975FECFD1FE47D3C4D83559795BF(L_16, L_17, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:69>
 		TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* L_18 = __this->___m_Dropdown;
 		NullCheck(L_18);
 		DropdownEvent_tFD4609E80240BC887A6D31F9F3C252A8A6843E91* L_19;
@@ -26217,10 +27546,11 @@ IL_00b0:
 		UnityAction_1__ctor_m48C26C8BF8CF832FAFF2818DC9246BACBC3CCF2B(L_20, __this, (intptr_t)((void*)NetworkedDropdown_UpdateDropdown_mB8834A2CD32D6344A98B703FF7C313BBD61A54D2_RuntimeMethod_var), NULL);
 		NullCheck(L_19);
 		UnityEvent_1_AddListener_m846E66E06483E90ED947176C8DB2BE23495A93AE(L_19, L_20, UnityEvent_1_AddListener_m846E66E06483E90ED947176C8DB2BE23495A93AE_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedDropdown.cs:70>
 		return;
 	}
 }
-// Method Definition Index: 118597
+// Method Definition Index: 118599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown__ctor_m2E3B1B74A38C2EA3F8553B99B23E18792AB982E4 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26235,7 +27565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown__ctor_m2E3B1B74A38C2EA
 		return;
 	}
 }
-// Method Definition Index: 118598
+// Method Definition Index: 118600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown___initializeVariables_m584C35A42397BB9A48AFE6F807F4F3F56766F76D (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26276,7 +27606,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 118599
+// Method Definition Index: 118601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown___initializeRpcs_m7BC9BB26DEA32766FA654B98622F83C76FB923D0 (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26295,7 +27625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown___initializeRpcs_m7BC9
 		return;
 	}
 }
-// Method Definition Index: 118600
+// Method Definition Index: 118602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedDropdown___rpc_handler_3828426356_m41E9164D3C88EC24CC3D43C7752C52733D37259A (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26351,7 +27681,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 118601
+// Method Definition Index: 118603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedDropdown___getTypeName_m7B3415B7B9ADD06A60E7802EF57E768B25E73CDE (NetworkedDropdown_tCA8D68DB2B151DB92B406CCCADCACD919F8D2675* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26372,7 +27702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedDropdown___getTypeName_m7B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 118602
+// Method Definition Index: 118604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_Awake_m045E9E6E563BA0950F46B687E998FE9814F1299E (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26387,10 +27717,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_Awake_m045E9E6E563BA0950
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:34>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_0;
 		L_0 = Component_GetComponent_TisSlider_t87EA570E3D6556CABF57456C2F3873FFD86E652F_mCE53A354B934E9BDB2E8D3094F4E33EBA8FFAFBA(__this, Component_GetComponent_TisSlider_t87EA570E3D6556CABF57456C2F3873FFD86E652F_mCE53A354B934E9BDB2E8D3094F4E33EBA8FFAFBA_RuntimeMethod_var);
 		__this->___m_Slider = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Slider), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:35>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_1 = __this->___m_Slider;
 		NullCheck(L_1);
 		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_2;
@@ -26399,24 +27731,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_Awake_m045E9E6E563BA0950
 		UnityAction_1__ctor_mF770070D0A4FE93F6E04DA37D2EC60429EA545E5(L_3, __this, (intptr_t)((void*)NetworkedSlider_SliderChanged_mCFFC59716F99749E9E7BD93C3ED029F45B1A8BD3_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC(L_2, L_3, UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:36>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_4 = __this->___m_Slider;
 		NullCheck(L_4);
 		float L_5;
 		L_5 = VirtualFuncInvoker0< float >::Invoke(46, L_4);
 		__this->___m_StartValue = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:37>
 		float L_6 = __this->___m_StartValue;
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_7 = (NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB*)il2cpp_codegen_object_new(NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB_il2cpp_TypeInfo_var);
 		NetworkVariable_1__ctor_m186811D6C4B3F3B351FADFF5ED2655AF95E8835D(L_7, L_6, 0, 1, NetworkVariable_1__ctor_m186811D6C4B3F3B351FADFF5ED2655AF95E8835D_RuntimeMethod_var);
 		__this->___m_NetworkSliderValue = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_NetworkSliderValue), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 118603
+// Method Definition Index: 118605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkSpawn_m5CF105A11CB07AB195C4E046552A399306C4CECF (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:43>
 		NetworkBehaviour_OnNetworkSpawn_mBFEBC954734CA528CDDEF67B75F3680BBBDED176(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:45>
 		bool L_0 = __this->___m_BroadcastValueOnJoin;
 		if (!L_0)
 		{
@@ -26424,6 +27761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkSpawn_m5CF105A1
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:48>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_1 = __this->___m_Slider;
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_2 = __this->___m_NetworkSliderValue;
 		NullCheck(L_2);
@@ -26436,6 +27774,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkSpawn_m5CF105A1
 
 IL_0025:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:52>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_4 = __this->___m_Slider;
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_5 = __this->___m_NetworkSliderValue;
 		NullCheck(L_5);
@@ -26443,14 +27782,17 @@ IL_0025:
 		L_6 = VirtualFuncInvoker0< float >::Invoke(18, L_5);
 		NullCheck(L_4);
 		VirtualActionInvoker1< float >::Invoke(48, L_4, L_6);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 118604
+// Method Definition Index: 118606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkDespawn_m5309E731268C5854D04EB32C23DDF99FA764D79E (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:58>
 		NetworkBehaviour_OnNetworkDespawn_m22326FF84F9398C456A1B972286203A8BBCC4C2D(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:59>
 		bool L_0;
 		L_0 = NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline(__this, NULL);
 		if (!L_0)
@@ -26466,6 +27808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkDespawn_m5309E7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:61>
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_2 = __this->___m_NetworkSliderValue;
 		if (!L_2)
 		{
@@ -26473,6 +27816,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkDespawn_m5309E7
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:62>
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_3 = __this->___m_NetworkSliderValue;
 		float L_4 = __this->___m_StartValue;
 		NullCheck(L_3);
@@ -26481,10 +27825,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_OnNetworkDespawn_m5309E7
 
 IL_002f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 118605
+// Method Definition Index: 118607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_SliderChanged_mCFFC59716F99749E9E7BD93C3ED029F45B1A8BD3 (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, float ___0_newValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26494,6 +27839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_SliderChanged_mCFFC59716
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:72>
 		float L_0 = ___0_newValue;
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_1;
@@ -26502,10 +27848,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_SliderChanged_mCFFC59716
 		uint64_t L_2;
 		L_2 = NetworkManager_get_LocalClientId_m1B93454E7949ACBF20043DCDD884F63E119E6577(L_1, NULL);
 		NetworkedSlider_SliderChangedOwnerRpc_mDFD56693B02F60D6CA31486921C63B8140F5E0F8(__this, L_0, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 118606
+// Method Definition Index: 118608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_SliderChangedOwnerRpc_mDFD56693B02F60D6CA31486921C63B8140F5E0F8 (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, float ___0_newValue, uint64_t ___1_clientId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26596,17 +27943,20 @@ IL_00b7:
 IL_00cb:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:83>
 		NetworkVariable_1_t05568979F40C9FE47CC10A404849F6B415B333EB* L_14 = __this->___m_NetworkSliderValue;
 		float L_15 = ___0_newValue;
 		NullCheck(L_14);
 		VirtualActionInvoker1< float >::Invoke(19, L_14, L_15);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:84>
 		float L_16 = ___0_newValue;
 		uint64_t L_17 = ___1_clientId;
 		NetworkedSlider_SliderChangedRpc_mE8B3EB5748E02C85770A6FC731DA1EB028079B9D(__this, L_16, L_17, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 118607
+// Method Definition Index: 118609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider_SliderChangedRpc_mE8B3EB5748E02C85770A6FC731DA1EB028079B9D (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, float ___0_newValue, uint64_t ___1_clientId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26702,6 +28052,7 @@ IL_00b7:
 IL_00cb:
 	{
 		((NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE*)__this)->_____rpc_exec_stage = ((int32_t)0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:96>
 		il2cpp_codegen_runtime_class_init_inline(NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468_il2cpp_TypeInfo_var);
 		NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* L_14;
 		L_14 = NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline(NULL);
@@ -26715,6 +28066,7 @@ IL_00cb:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:99>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_17 = __this->___m_Slider;
 		NullCheck(L_17);
 		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_18;
@@ -26723,10 +28075,12 @@ IL_00cb:
 		UnityAction_1__ctor_mF770070D0A4FE93F6E04DA37D2EC60429EA545E5(L_19, __this, (intptr_t)((void*)NetworkedSlider_SliderChanged_mCFFC59716F99749E9E7BD93C3ED029F45B1A8BD3_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		UnityEvent_1_RemoveListener_m6F51818308066F0E5EA7B37AC25ABDF12FADAEA9(L_18, L_19, UnityEvent_1_RemoveListener_m6F51818308066F0E5EA7B37AC25ABDF12FADAEA9_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:100>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_20 = __this->___m_Slider;
 		float L_21 = ___0_newValue;
 		NullCheck(L_20);
 		VirtualActionInvoker1< float >::Invoke(47, L_20, L_21);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:101>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_22 = __this->___m_Slider;
 		NullCheck(L_22);
 		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_23;
@@ -26739,10 +28093,11 @@ IL_00cb:
 
 IL_0128:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 118608
+// Method Definition Index: 118610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider__ctor_m2E2F96C5AF80D435ED6601201E85599D738A6B40 (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26752,13 +28107,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider__ctor_m2E2F96C5AF80D435E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkUtilityComponents/NetworkUI/NetworkedSlider.cs:17>
 		__this->___m_ResetValueOnDespawn = (bool)1;
 		il2cpp_codegen_runtime_class_init_inline(NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE_il2cpp_TypeInfo_var);
 		NetworkBehaviour__ctor_m0BFD04A5D02376F13DD2E85274836CD4A3AD38E6(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 118609
+// Method Definition Index: 118611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider___initializeVariables_mAC8ABE00BDCF73FFB84A328504776836705BF191 (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26799,7 +28155,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 118610
+// Method Definition Index: 118612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider___initializeRpcs_mA096A0A54294D06A2584AF0D537694E677F3AF27 (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26823,7 +28179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider___initializeRpcs_mA096A0
 		return;
 	}
 }
-// Method Definition Index: 118611
+// Method Definition Index: 118613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider___rpc_handler_411627720_m6FC75AA34CB5472E549C7DE7A1F8A80410B524F5 (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26887,7 +28243,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 118612
+// Method Definition Index: 118614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkedSlider___rpc_handler_453192985_m11D152B247E9A95AD27027FEAD7A158712A04F5D (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* ___0_target, FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99 ___1_reader, __RpcParams_tA4F5B2601A930BA667C4084C62B0FA7CABA5980E ___2_rpcParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26951,7 +28307,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 118613
+// Method Definition Index: 118615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedSlider___getTypeName_mA168B344B4C1B75951A7B9E402D444DB7193607C (NetworkedSlider_t4909E5528E05B65883F1CF125BC8839F1D3C9417* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26967,10 +28323,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NetworkedSlider___getTypeName_mA168
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 118226
+// Method Definition Index: 118228
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* NetworkBaseInteractable_get_baseInteractable_mDD06805DE293B7065E0CEF3C27A20716E73563E3_inline (NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:171>
 		XRBaseInteractable_t76185BD6DF3BC86B3CDD82E6368C3C7157E39AE4* L_0 = __this->___m_BaseInteractable;
 		return L_0;
 	}
@@ -26984,15 +28341,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRBaseInteractable_get_isSel
 		return L_0;
 	}
 }
-// Method Definition Index: 118209
+// Method Definition Index: 118211
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NetworkBaseInteractable_get_interactionCheckTime_m2AC983BD2FC961A5A848045143B15BE0F9208764_inline (NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:48>
 		float L_0 = __this->___m_InteractionCheckTime;
 		return L_0;
 	}
 }
-// Method Definition Index: 97792
+// Method Definition Index: 97793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsOwner_m2C408A356ACBD9AF0C991BF01B5F20C75891FAB3_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27001,10 +28359,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsOwner
 		return L_0;
 	}
 }
-// Method Definition Index: 118217
+// Method Definition Index: 118219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NetworkBaseInteractable_get_relinquishOwnershipTime_m8B63EB6BFA75F4B46BFF4D4E49B57415DD77A9C5_inline (NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:92>
 		float L_0 = __this->___m_RelinquishOwnershipTime;
 		return L_0;
 	}
@@ -27122,15 +28481,16 @@ IL_0030:
 		return L_13;
 	}
 }
-// Method Definition Index: 118222
+// Method Definition Index: 118224
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBaseInteractable_get_syncSelect_m6B07B0FEF908E984906A7C56091CE48417479A8B_inline (NetworkBaseInteractable_tE047AE3B8BE774F955732974015FD43DD8BA7865* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkInteractions/NetworkBaseInteractable.cs:141>
 		bool L_0 = __this->___m_SyncSelect;
 		return L_0;
 	}
 }
-// Method Definition Index: 97948
+// Method Definition Index: 97949
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* NetworkManager_get_Singleton_m0F86FB1D52C8EDB866101D9CAE0CAA1D7DAE2266_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27146,7 +28506,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NetworkManager_t3C1F76E0C1B39BB36
 		return L_0;
 	}
 }
-// Method Definition Index: 97945
+// Method Definition Index: 97946
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkManager_get_ShutdownInProgress_mF9E146A3C71F83E8E5B36E720CB16610324D7109_inline (NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27212,7 +28572,7 @@ IL_0034:
 		return L_7;
 	}
 }
-// Method Definition Index: 98082
+// Method Definition Index: 98083
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkObject_get_IsSpawned_mDAF52C8099FE7F21C7AFF36622F74688E9E07CDA_inline (NetworkObject_t8D6F76C7440A9E6176FC7F9268E5720C346A7366* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27221,15 +28581,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkObject_get_IsSpawned_
 		return L_0;
 	}
 }
-// Method Definition Index: 118346
+// Method Definition Index: 118348
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SessionManager_get_sessionType_m08B7FF85D4CED9681C5F424F8B088774D7F868EB_inline (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:37>
 		int32_t L_0 = __this->___m_SessionType;
 		return L_0;
 	}
 }
-// Method Definition Index: 118444
+// Method Definition Index: 118446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* XRINetworkGameManager_get_Instance_m085772D28C4E93EF53F54A6B7D5E960B2F7628F9_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27239,12 +28600,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRINetworkGameManager_tCFF0AAFD1E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:52>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___s_Instance;
 		return L_0;
 	}
 }
-// Method Definition Index: 87544
+// Method Definition Index: 87545
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_Name_mBEA25C12A2AD50E63BA824A3E67288918CA06DFA_inline (SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27255,7 +28617,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_Name_mBEA
 		return;
 	}
 }
-// Method Definition Index: 87546
+// Method Definition Index: 87547
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_MaxPlayers_m48521B440DC21CE019AF6AAF975387E5F7989CDC_inline (SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27265,7 +28627,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_MaxPlayer
 		return;
 	}
 }
-// Method Definition Index: 87554
+// Method Definition Index: 87555
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_SessionProperties_mE4111F14215DB868E1F96DB903DC13078FBA2DB7_inline (SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* __this, Dictionary_2_t86F4ED69E65AD3F321F7F4590486C845A1E45A86* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27276,7 +28638,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_SessionPr
 		return;
 	}
 }
-// Method Definition Index: 87550
+// Method Definition Index: 87551
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_IsPrivate_mFB4683C162E383A22C4BCB840C1754F6D7BDECC4_inline (SessionOptions_t07924414DE1BC393CB9F963B3D4EC1BD0BA1EFBF* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27286,23 +28648,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionOptions_set_IsPrivate
 		return;
 	}
 }
-// Method Definition Index: 118449
+// Method Definition Index: 118451
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* XRINetworkGameManager_get_sessionManager_m6F3C1EA9C2147044F2EBF7E7A4D0FCC2E3619465_inline (XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:178>
 		SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* L_0 = __this->___m_SessionManager;
 		return L_0;
 	}
 }
-// Method Definition Index: 118347
+// Method Definition Index: 118349
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* SessionManager_get_currentSession_mC6C6071C666B1A19CC8E9E602FA28F522F239512_inline (SessionManager_t89CCA16F2B53F0FF1382700D4DD22D8715CEFAD4* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/SessionManager.cs:48>
 		RuntimeObject* L_0 = __this->___m_CurrentSession;
 		return L_0;
 	}
 }
-// Method Definition Index: 87452
+// Method Definition Index: 87453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MultiplayerService_get_Instance_m2539E782EDA1C7926A81B0E655568FFEEB60014C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27317,7 +28681,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MultiplayerService
 		return L_0;
 	}
 }
-// Method Definition Index: 87890
+// Method Definition Index: 87891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* QuerySessionsResults_get_Sessions_m01FBA505E3025619BCD7C917BFB7D832A862BFE9_inline (QuerySessionsResults_t61E1D647F90F719942F0467565974E68B7D603CF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27326,7 +28690,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* QuerySessionsResul
 		return L_0;
 	}
 }
-// Method Definition Index: 118446
+// Method Definition Index: 118448
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_CurrentConnectionState_m47DB7BB3613662B5578AA7C6EE3E218BBBE091D8_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27336,12 +28700,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameMana
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:105>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableEnum_1_tFC3CD218E33ABBC3D7C6885D279EEC1B4D99C025* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_ConnectionState;
 		return L_0;
 	}
 }
-// Method Definition Index: 118445
+// Method Definition Index: 118447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameManager_get_Connected_mB44E03065837E38C34AF491CD49A9613180E5020_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27351,6 +28716,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* XRINetworkGameMana
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/XRINetworkGameManager.cs:95>
 		il2cpp_codegen_runtime_class_init_inline(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var);
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = ((XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_StaticFields*)il2cpp_codegen_static_fields_for(XRINetworkGameManager_tCFF0AAFD1EDEFAF5892A2D53F2F48BEB01323070_il2cpp_TypeInfo_var))->___m_Connected;
 		return L_0;
@@ -27433,34 +28799,38 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 118388
+// Method Definition Index: 118390
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_AudibleDistance_mBFB286B3A3C75A83EBA4B28279F5AA7A8771919F_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:66>
 		int32_t L_0 = __this->___m_AudibleDistance;
 		return L_0;
 	}
 }
-// Method Definition Index: 118390
+// Method Definition Index: 118392
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_ConversationalDistance_m338FA84E85BDB52241C7C51F84DB4FB83584DF8E_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:78>
 		int32_t L_0 = __this->___m_ConversationalDistance;
 		return L_0;
 	}
 }
-// Method Definition Index: 118392
+// Method Definition Index: 118394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float VoiceChatManager_get_AudioFadeIntensity_mA6FD1F972FDF1B16E3B1DFCF4F7A739E0CD16ACD_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:89>
 		float L_0 = __this->___m_AudioFadeIntensity;
 		return L_0;
 	}
 }
-// Method Definition Index: 118394
+// Method Definition Index: 118396
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t VoiceChatManager_get_AudioFadeModel_m0139C494E4FD9403EA301967EC40609E26E60F31_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:102>
 		int32_t L_0 = __this->___m_AudioFadeModel;
 		return L_0;
 	}
@@ -27486,7 +28856,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LoginOptions_set_Participant
 		return;
 	}
 }
-// Method Definition Index: 98075
+// Method Definition Index: 98076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t NetworkObject_get_OwnerClientId_m049930D5FE84BDA9104F03995AC29953BAB247E4_inline (NetworkObject_t8D6F76C7440A9E6176FC7F9268E5720C346A7366* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27575,15 +28945,16 @@ IL_0014:
 		return L_3;
 	}
 }
-// Method Definition Index: 118550
+// Method Definition Index: 118552
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float XRINetworkPlayer_get_playerVoiceAmp_mFE1AE786A5D807ED70CD544830FC47CD19E62749_inline (XRINetworkPlayer_t263DEC20B43B366F94DE9F9F26D72E462951A44F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkPlayer/XRINetworkPlayer.cs:76>
 		float L_0 = __this->___m_VoiceAmplitudeCurrent;
 		return L_0;
 	}
 }
-// Method Definition Index: 97904
+// Method Definition Index: 97905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t NetworkManager_get_CurrentSessionOwner_mE022F11B1CED331FA3CFB980D53A02EA8398A932_inline (NetworkManager_t3C1F76E0C1B39BB363D1C5C7667A5CC90A6CE468* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27646,7 +29017,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9
 		return L_0;
 	}
 }
-// Method Definition Index: 128545
+// Method Definition Index: 128547
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* XRHandSkeletonDriver_get_rootTransform_m68FD98427DF91F4C7746C2242115FDE9940E3946_inline (XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27671,7 +29042,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* XRInputModalityMan
 		return L_0;
 	}
 }
-// Method Definition Index: 128543
+// Method Definition Index: 128545
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t6374200280C9D4D9E197123BCF3B71CB8726B89F* XRHandSkeletonDriver_get_jointTransformReferences_m11FAA540585CB0A29A3A1EFE54CAD133545736F0_inline (XRHandSkeletonDriver_t549956F17FD2C98A8FC1C9DF04ED4218610321A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27680,7 +29051,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t6374200280C9D4D9E197123BC
 		return L_0;
 	}
 }
-// Method Definition Index: 128535
+// Method Definition Index: 128537
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JointToTransformReference_get_xrHandJointID_m07248164E6B8E31BA297F25AFEBA64AF30F79BF4_inline (JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27689,7 +29060,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JointToTransformReference
 		return L_0;
 	}
 }
-// Method Definition Index: 128537
+// Method Definition Index: 128539
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* JointToTransformReference_get_jointTransform_m81EAC20A1665D7F6AA85653F77AFFD9E4980AC40_inline (JointToTransformReference_t5DC7424A5741B60B0DFA15056D7F7EBF38721202* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27749,19 +29120,21 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 118666
+// Method Definition Index: 118668
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JointBasedHand_set_fidelityLevel_m68A12D5073B9D7140415D3D009BA2788DF5915CA_inline (JointBasedHand_t19BA287E21350A1BF91AD8194397806C3938E4CB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Player/JointBasedHand.cs:37>
 		int32_t L_0 = ___0_value;
 		__this->___m_FidelityLevel = L_0;
 		return;
 	}
 }
-// Method Definition Index: 118664
+// Method Definition Index: 118666
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JointBasedHand_set_useCurl_m766E6A627679E79C17DAB415B40950D6964C1125_inline (JointBasedHand_t19BA287E21350A1BF91AD8194397806C3938E4CB* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Player/JointBasedHand.cs:26>
 		bool L_0 = ___0_value;
 		__this->___m_UseCurl = L_0;
 		return;
@@ -27836,15 +29209,16 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 118386
+// Method Definition Index: 118388
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* VoiceChatManager_get_selfMuted_mE710FD50AD46338805159BCC8C6BCB6AEE2F1861_inline (VoiceChatManager_tD1CCE593BD0CEE909A60111656022C9377BE3254* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/VRMPAssets/Scripts/Network/NetworkManagers/VoiceChatManager.cs:38>
 		BindableVariable_1_t0A132E58B7C86338FD58C5F09A28A660DB5A4F50* L_0 = __this->___m_SelfMuted;
 		return L_0;
 	}
 }
-// Method Definition Index: 97790
+// Method Definition Index: 97791
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsLocalPlayer_m7F03351D42B4BA857F9770EE2241A10804025301_inline (NetworkBehaviour_t1F9CC6E5B76D29ECECBB61F02D8E8EDE24CDDDCE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27853,7 +29227,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NetworkBehaviour_get_IsLocal
 		return L_0;
 	}
 }
-// Method Definition Index: 132827
+// Method Definition Index: 132829
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* XROrigin_get_Camera_m8959027D616F5BD9AEAE3E41ADEE23BBC2CE3629_inline (XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27916,7 +29290,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 115002
+// Method Definition Index: 115003
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27925,7 +29299,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1
 		return L_0;
 	}
 }
-// Method Definition Index: 104892
+// Method Definition Index: 104893
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TMP_Dropdown_get_value_m5916A6D1897431E8ED789FEC24551A311D1B5C70_inline (TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27934,7 +29308,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TMP_Dropdown_get_value_m5
 		return L_0;
 	}
 }
-// Method Definition Index: 104888
+// Method Definition Index: 104889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DropdownEvent_tFD4609E80240BC887A6D31F9F3C252A8A6843E91* TMP_Dropdown_get_onValueChanged_mC5A65068BFDC48C26FAC4B6FB2C0983633168BFF_inline (TMP_Dropdown_t73B37BFDA0D005451C7B750938AFB1748E5EA504* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27943,7 +29317,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DropdownEvent_tFD4609E80240BC887A
 		return L_0;
 	}
 }
-// Method Definition Index: 116136
+// Method Definition Index: 116137
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6_inline (Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27990,7 +29364,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 133012
+// Method Definition Index: 133014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* BindableVariableBase_1_get_Value_m208CA6EDBD86330F91B7DA0DFA498E13E8B0C062_gshared_inline (BindableVariableBase_1_tE5353AC51C4D4D65221D476411C34CF0396F49A8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28005,7 +29379,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 133012
+// Method Definition Index: 133014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BindableVariableBase_1_get_Value_m96A23183488FDBF672E87540BD3CEC1FFE13A43A_gshared_inline (BindableVariableBase_1_t34283BBB8834571B5098A369036AEFA405EAC90C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28100,7 +29474,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m5C4507B6E04
 	typedef void (*FunctionPointerType) (RuntimeObject*, uint64_t, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 133012
+// Method Definition Index: 133014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BindableVariableBase_1_get_Value_mC412EC0392D6CDA386D4E83A0615067AB99929F0_gshared_inline (BindableVariableBase_1_t9E98D971B506CF9B28B829E832171C4DE7175A46* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28163,7 +29537,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m209A9B2
 		return L_0;
 	}
 }
-// Method Definition Index: 133012
+// Method Definition Index: 133014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F BindableVariableBase_1_get_Value_m91CB4186D9501A8357D89A87382E0AA9662E151E_gshared_inline (BindableVariableBase_1_tB87521E1348B0B8E54F53C1261B839682F8D655F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28178,7 +29552,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mB242D744D5F
 	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 99915
+// Method Definition Index: 99916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteValueSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mDFA9B9ED9720515B9FCBBC0F6D35A1F9572CDCEC_gshared_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, float* ___0_value, ForPrimitives_t4120884959A3BC3EAC3D4980A4DA8010E09DA292 ___1_unused, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -28194,7 +29568,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteValueS
 		return;
 	}
 }
-// Method Definition Index: 99792
+// Method Definition Index: 99793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadValueSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m75B00CC543B79B01824FFDFB32684BDEDDAC729D_gshared_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, float* ___0_value, ForPrimitives_t4120884959A3BC3EAC3D4980A4DA8010E09DA292 ___1_unused, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -28220,7 +29594,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 99893
+// Method Definition Index: 99894
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteUnmanagedSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mD5F9D23D48A171B29C651DCB82BAD7CCAF800748_gshared_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, float* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28249,7 +29623,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteUnmana
 		return;
 	}
 }
-// Method Definition Index: 99772
+// Method Definition Index: 99773
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadUnmanagedSafe_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m456DA814AF45C8ACDF18D0F14659B3B497339349_gshared_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, float* ___0_value, const RuntimeMethod* method) 
 {
 	float* V_0 = NULL;
@@ -28271,7 +29645,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadUnmanag
 		return;
 	}
 }
-// Method Definition Index: 99879
+// Method Definition Index: 99880
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferWriter_WriteBytesSafe_mD6983BBB2B1A249EA173F6CF20B1B2D93B1079F6_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, uint8_t* ___0_value, int32_t ___1_size, int32_t ___2_offset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28336,7 +29710,7 @@ IL_003b:
 		return;
 	}
 }
-// Method Definition Index: 99768
+// Method Definition Index: 99769
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FastBufferReader_ReadBytesSafe_m109629AE2B684CFCCFF9111790DE4E1E26445649_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, uint8_t* ___0_value, int32_t ___1_size, int32_t ___2_offset, const RuntimeMethod* method) 
 {
 	{
@@ -28381,7 +29755,7 @@ IL_0014:
 		return;
 	}
 }
-// Method Definition Index: 99862
+// Method Definition Index: 99863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FastBufferWriter_TryBeginWriteInternal_m9DD6CDBDC49E5AF7A760EA05882BE4F52BEA1883_inline (FastBufferWriter_tE6AFE9436BD125AF309056A81B70F95625FB96EC* __this, int32_t ___0_bytes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28457,7 +29831,7 @@ IL_0059:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 99749
+// Method Definition Index: 99750
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FastBufferReader_TryBeginReadInternal_m5C597FDF5DF8DA7AE28A0A441AF6542DD05B05B1_inline (FastBufferReader_t1FA49C2063B2EAAADB8DE7FF571FF284719D0E99* __this, int32_t ___0_bytes, const RuntimeMethod* method) 
 {
 	{

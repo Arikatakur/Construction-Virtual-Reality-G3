@@ -845,7 +845,7 @@ static const int32_t s_InvokerIndices[367] =
 {
 	20882,
 	20882,
-	34787,
+	34788,
 	20882,
 	-1,
 	-1,

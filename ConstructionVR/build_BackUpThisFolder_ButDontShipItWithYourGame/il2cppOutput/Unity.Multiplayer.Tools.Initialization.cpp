@@ -378,7 +378,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 140579
+// Method Definition Index: 140581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m8B1D9CB1C5CE3E42EBB232B4667482BA8F279B2F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -412,7 +412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8
 		return L_6;
 	}
 }
-// Method Definition Index: 140580
+// Method Definition Index: 140582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m5F26542670A0D608EFC6ED092D19B7AD6DA1880F (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tDCF3734AD2623505E481718F185291414C01926B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -498,7 +498,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 140581
+// Method Definition Index: 140583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* ContextsDefinition_get_Contexts_mF450DA5D67AD6F491AD086EE5ED8FA138F133C11 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -514,7 +514,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039
 		return L_0;
 	}
 }
-// Method Definition Index: 140582
+// Method Definition Index: 140584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition__cctor_m7604EE718951A69521AF579D32E98D71911E6A8C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -550,7 +550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition__cctor_m7604EE718951A
 		return;
 	}
 }
-// Method Definition Index: 140583
+// Method Definition Index: 140585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisContexts_m50604EC7CC64F5B9B401486E7C02AB1A0C6067AB (RuntimeObject* ___0_runtimeUpdater, List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* ___1_contexts, const RuntimeMethod* method) 
 {
 	{
@@ -566,7 +566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisConte
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 140584
+// Method Definition Index: 140586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A446B919854A4DE1EE0CE1FDB58FB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -595,7 +595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A
 		return;
 	}
 }
-// Method Definition Index: 140585
+// Method Definition Index: 140587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableEditorContexts_m8FC064FA2B08C4E3DECFF0F9C05C9812E4FD8B10 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -662,7 +662,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 140586
+// Method Definition Index: 140588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableRuntimeContexts_m73426613931500F441DCC7C3948F4980D0D2E3FF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -729,7 +729,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 140587
+// Method Definition Index: 140589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_DisableRuntimeContexts_mD007C46B7C34B2311167F70AAE6A3FA436AF5ABD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -823,7 +823,7 @@ IL_0020:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 140581
+// Method Definition Index: 140583
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* ContextsDefinition_get_Contexts_mF450DA5D67AD6F491AD086EE5ED8FA138F133C11_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
