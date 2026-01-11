@@ -1,9 +1,12 @@
 using System.Collections.Generic;
+using System;
 using System.IO;
+using System.Linq;
 using UnityEngine;
 
 namespace Replay
 {
+
     public class ReplayPlayback : MonoBehaviour
     {
         [Header("Ghost Prefab")]
@@ -26,6 +29,10 @@ namespace Replay
         // trackFullId => index pointer (for fast seeking)
         private readonly Dictionary<string, int> _indices = new();
 
+        // spawned ghost rigs (for cleanup)
+        private readonly List<ReplayGhostRig> _spawnedGhosts = new();
+
+
         private void Start()
         {
             if (playOnStart && !string.IsNullOrWhiteSpace(loadSessionId))
@@ -46,6 +53,7 @@ namespace Replay
         {
             _playing = false;
             _t = 0f;
+            ClearGhosts();
         }
 
         private void Update()
@@ -88,6 +96,32 @@ namespace Replay
             }
         }
 
+        public void LoadLatestAndPlay()
+        {
+            ClearGhosts();
+            var sessionsRoot = Path.Combine(Application.persistentDataPath, "ReplaySessions");
+            if (!Directory.Exists(sessionsRoot))
+            {
+                Debug.LogError("[ReplayPlayback] ReplaySessions folder not found.");
+                return;
+            }
+
+            var latestDir = new DirectoryInfo(sessionsRoot)
+                .GetDirectories()
+                .OrderByDescending(d => d.LastWriteTimeUtc)
+                .FirstOrDefault();
+
+            if (latestDir == null)
+            {
+                Debug.LogError("[ReplayPlayback] No replay sessions found.");
+                return;
+            }
+
+            Debug.Log($"[ReplayPlayback] Loading latest session: {latestDir.Name}");
+            LoadAndPlay(latestDir.Name);
+        }   
+
+
         private void Load(string sessionId)
         {
             _ghosts.Clear();
@@ -121,9 +155,21 @@ namespace Replay
                 if (_ghosts.ContainsKey(participantId)) continue;
 
                 var rig = Instantiate(ghostPrefab, Vector3.zero, Quaternion.identity);
+                _spawnedGhosts.Add(rig);
                 rig.name = $"Ghost_{participantId}";
                 _ghosts[participantId] = rig;
             }
+        }
+
+        public void ClearGhosts()
+        {
+            for (int i = _spawnedGhosts.Count - 1; i >= 0; i--)
+            {
+                if (_spawnedGhosts[i] != null)
+                    Destroy(_spawnedGhosts[i].gameObject);
+            }
+
+            _spawnedGhosts.Clear();
         }
 
         private static void SplitTrackId(string full, out string participantId, out string trackId)
