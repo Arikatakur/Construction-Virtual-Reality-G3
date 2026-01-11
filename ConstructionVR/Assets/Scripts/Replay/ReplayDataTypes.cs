@@ -1,0 +1,30 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Replay
+{
+    [Serializable]
+    public class ReplaySessionHeader
+    {
+        public string sessionId;
+        public string createdUtc;
+        public float sampleInterval;
+        public List<string> trackFullIds = new();
+    }
+
+    // One pose sample
+    public struct PoseFrame
+    {
+        public float t;              // seconds since start
+        public Vector3 pos;
+        public Quaternion rot;
+
+        public PoseFrame(float t, Vector3 pos, Quaternion rot)
+        {
+            this.t = t;
+            this.pos = pos;
+            this.rot = rot;
+        }
+    }
+}
