@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Replay
 {
-    public class ReplayGhostRig : MonoBehaviour
+public class ReplayGhostRig : MonoBehaviour, IReplayPoseApplier
     {
         public Transform head;
         public Transform leftHand;

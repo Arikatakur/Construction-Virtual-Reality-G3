@@ -10,7 +10,7 @@ namespace Replay
     public class ReplayPlayback : MonoBehaviour
     {
         [Header("Ghost Prefab")]
-        public ReplayGhostRig ghostPrefab;
+        public GameObject ghostPrefab;
 
         [Header("Controls")]
         public bool playOnStart = false;
@@ -24,13 +24,13 @@ namespace Replay
         private bool _playing;
 
         // participantId => rig instance
-        private readonly Dictionary<string, ReplayGhostRig> _ghosts = new();
+        private readonly Dictionary<string, IReplayPoseApplier> _ghosts = new();
 
         // trackFullId => index pointer (for fast seeking)
         private readonly Dictionary<string, int> _indices = new();
 
         // spawned ghost rigs (for cleanup)
-        private readonly List<ReplayGhostRig> _spawnedGhosts = new();
+        private readonly List<GameObject> _spawnedGhosts = new();
 
 
         private void Start()
@@ -154,10 +154,21 @@ namespace Replay
 
                 if (_ghosts.ContainsKey(participantId)) continue;
 
-                var rig = Instantiate(ghostPrefab, Vector3.zero, Quaternion.identity);
-                _spawnedGhosts.Add(rig);
-                rig.name = $"Ghost_{participantId}";
-                _ghosts[participantId] = rig;
+                var go = Instantiate(ghostPrefab, Vector3.zero, Quaternion.identity);
+                go.name = $"Ghost_{participantId}";
+
+                var applier = go.GetComponentInChildren<IReplayPoseApplier>();
+                if (applier == null)
+                {
+                    Debug.LogError("[ReplayPlayback] Ghost prefab missing a component that implements IReplayPoseApplier.");
+                    Destroy(go);
+                    continue;
+                }
+
+                _spawnedGhosts.Add(go);
+                _ghosts[participantId] = applier;
+
+
             }
         }
 
