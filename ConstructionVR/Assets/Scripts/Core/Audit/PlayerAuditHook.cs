@@ -7,13 +7,23 @@ public class PlayerAuditHook : MonoBehaviour
     private void Start()
     {
         userId = SystemInfo.deviceUniqueIdentifier;
-        FindObjectOfType<AuditLogger>()
-            ?.LogEvent("[AUDIT] JOIN_MEETING | User:" + userId);
+
+        if (AuditLogger.Instance != null)
+        {
+            AuditLogger.Instance.LogEvent(
+                new AuditEvent(userId, AuditEventType.Join)
+            );
+        }
     }
 
     private void OnDestroy()
     {
-        FindObjectOfType<AuditLogger>()
-            ?.LogEvent("[AUDIT] LEAVE_MEETING | User:" + userId);
+        if (AuditLogger.Instance != null)
+        {
+            // Leave implicitly forces StopSpeaking via the aggregator
+            AuditLogger.Instance.LogEvent(
+                new AuditEvent(userId, AuditEventType.Leave)
+            );
+        }
     }
 }

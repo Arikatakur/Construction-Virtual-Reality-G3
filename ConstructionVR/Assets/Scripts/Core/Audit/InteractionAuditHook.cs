@@ -10,10 +10,14 @@ public class InteractionAuditHook : MonoBehaviour
         userId = SystemInfo.deviceUniqueIdentifier;
     }
 
+    // Hook this to the XR Teleport / Select Enter event
     public void OnSelectEnter(SelectEnterEventArgs args)
     {
-        FindObjectOfType<AuditLogger>()
-         ?.LogEvent("[AUDIT] INTERACTION | Teleport");
+        if (AuditLogger.Instance == null)
+            return;
 
+        AuditLogger.Instance.LogEvent(
+            new AuditEvent(userId, AuditEventType.Teleport)
+        );
     }
 }

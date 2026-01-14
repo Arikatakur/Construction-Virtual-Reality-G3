@@ -1,15 +1,13 @@
 using System.Collections.Generic;
-using System.IO;
 using UnityEngine;
 
 public class AuditLogger : MonoBehaviour
 {
     public static AuditLogger Instance { get; private set; }
 
-    private List<string> auditTrail = new List<string>();
-    private string filePath;
+    private readonly List<AuditEvent> auditEvents = new List<AuditEvent>();
 
-    void Awake()
+    private void Awake()
     {
         if (Instance != null && Instance != this)
         {
@@ -19,35 +17,24 @@ public class AuditLogger : MonoBehaviour
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
-
-        filePath = Path.Combine(Application.persistentDataPath, "audit_log.json");
     }
 
-    // 🔹 נקרא מכל ה-Hooks
-    public void LogEvent(string auditEvent)
+    public void LogEvent(AuditEvent auditEvent)
     {
-        auditTrail.Add(auditEvent);
-        SaveAuditToFile();
+        if (auditEvent == null)
+            return;
+
+        auditEvents.Add(auditEvent);
+
+        // Forward event to stats aggregator (if present)
+        if (AuditStatsAggregator.Instance != null)
+        {
+            AuditStatsAggregator.Instance.ProcessEvent(auditEvent);
+        }
     }
 
-    // 🔹 נדרש ע"י AuditTrailViewer
-    public List<string> GetAuditTrail()
+    public IReadOnlyList<AuditEvent> GetAllEvents()
     {
-        return new List<string>(auditTrail);
-    }
-
-    // 🔹 נדרש ע"י AuditTrailViewer
-    public void SaveAuditToFile()
-    {
-        string json = JsonUtility.ToJson(
-            new AuditWrapper { logs = auditTrail }, true);
-
-        File.WriteAllText(filePath, json);
-    }
-
-    [System.Serializable]
-    private class AuditWrapper
-    {
-        public List<string> logs;
+        return auditEvents.AsReadOnly();
     }
 }
