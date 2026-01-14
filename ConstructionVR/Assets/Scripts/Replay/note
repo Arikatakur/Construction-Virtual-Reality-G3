@@ -1,0 +1,47 @@
+1) Make replay work per-player in multiplayer (most important)
+
+Right now your replay likely uses a single participant id (P0) or mixes players.
+
+Goal: each player records their own head/left/right with a unique id.
+
+What to do:
+
+Generate participantId from the network identity (Photon/Netcode)
+
+example: OwnerClientId or PhotonView.OwnerActorNr
+
+When registering tracks, prefix track ids:
+
+P{participantId}:Head
+
+P{participantId}:Left
+
+P{participantId}:Right
+
+Result: replay can show multiple ghosts at once, correctly.
+
+5) Replay events (if your project has actions)
+
+If your VR app has:
+
+measurements
+
+object grab/move
+
+annotations
+
+Record them as events alongside poses, then replay them.
+
+This is exactly what a construction-site tool would need.
+
+6) Voice replay (optional, only if required)
+
+If your instructor expects it:
+
+record microphone PCM chunks
+
+sync with timestamps
+
+play back with replay
+
+This is more work than everything above.

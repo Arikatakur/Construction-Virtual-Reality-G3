@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -10,7 +11,11 @@ namespace Replay
         public Toggle recordToggle;
         public TMP_Text statusText;
 
+        [Header("Sync")]
+        public float uiSyncInterval = 0.2f;
+
         private bool _ignoreToggleCallback;
+        private Coroutine _syncRoutine;
 
         private void Awake()
         {
@@ -18,14 +23,22 @@ namespace Replay
                 recordToggle = GetComponentInChildren<Toggle>(true);
         }
 
-        private void Start()
+        private void OnEnable()
         {
-            SyncUI();
+            _syncRoutine = StartCoroutine(SyncLoop());
+        }
+
+        private void OnDisable()
+        {
+            if (_syncRoutine != null) StopCoroutine(_syncRoutine);
+            _syncRoutine = null;
         }
 
         public void OnRecordToggleChanged(bool isOn)
         {
             if (_ignoreToggleCallback) return;
+
+            // Debug.Log($"[RecordToggle] clicked -> {isOn}"); // Uncomment for debugging
 
             var mgr = ReplayManager.Instance;
             if (mgr == null || mgr.recorder == null)
@@ -33,6 +46,20 @@ namespace Replay
                 Debug.LogError("[ReplayToggle] ReplayManager/Recorder missing in scene.");
                 ForceToggleOff();
                 SetStatus("Recorder missing");
+                return;
+            }
+
+            // If toggle says ON but recorder already ON, do nothing
+            if (isOn && mgr.recorder.IsRecording)
+            {
+                SetStatus("Recording...");
+                return;
+            }
+
+            // If toggle says OFF but recorder already OFF, do nothing
+            if (!isOn && !mgr.recorder.IsRecording)
+            {
+                SetStatus("Idle");
                 return;
             }
 
@@ -46,6 +73,19 @@ namespace Replay
                 mgr.StopRecording();
                 SetStatus("Idle");
             }
+
+            // After changing state, force UI to match the actual recorder state
+            SyncUI();
+        }
+
+        private IEnumerator SyncLoop()
+        {
+            // Keeps UI correct even if XR toggle misses an OFF event
+            while (true)
+            {
+                SyncUI();
+                yield return new WaitForSeconds(uiSyncInterval);
+            }
         }
 
         public void SyncUI()
@@ -55,7 +95,7 @@ namespace Replay
 
             SetStatus(isRecording ? "Recording..." : "Idle");
 
-            if (recordToggle != null)
+            if (recordToggle != null && recordToggle.isOn != isRecording)
             {
                 _ignoreToggleCallback = true;
                 recordToggle.isOn = isRecording;
