@@ -24,9 +24,12 @@ public class AuditLogger : MonoBehaviour
         if (auditEvent == null)
             return;
 
+        // Do not log until username is known
+        if (string.IsNullOrEmpty(AuditUserContext.CurrentUserName))
+            return;
+
         auditEvents.Add(auditEvent);
 
-        // Forward event to stats aggregator (if present)
         if (AuditStatsAggregator.Instance != null)
         {
             AuditStatsAggregator.Instance.ProcessEvent(auditEvent);

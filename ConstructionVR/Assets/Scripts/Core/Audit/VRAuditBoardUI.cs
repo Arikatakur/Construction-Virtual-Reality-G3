@@ -34,13 +34,11 @@ public class VRAuditBoardUI : MonoBehaviour
         foreach (var userId in AuditStatsAggregator.Instance.GetAllUserIds())
         {
             float speakingTime = AuditStatsAggregator.Instance.GetTotalSpeakingTime(userId);
-            float joinTime = AuditStatsAggregator.Instance.GetJoinTime(userId);
             int interactions = AuditStatsAggregator.Instance.GetInteractionCount(userId);
             float lastActivity = AuditStatsAggregator.Instance.GetLastActivityTime(userId);
 
-            sb.AppendLine($"User: {ShortUserId(userId)}");
+            sb.AppendLine($"User: {userId}");
             sb.AppendLine($"Speaking: {FormatDuration(speakingTime)}");
-            sb.AppendLine($"Joined at: {FormatTimestamp(joinTime)}");
             sb.AppendLine($"Interactions: {interactions}");
             sb.AppendLine($"Last activity: {FormatTimestamp(lastActivity)}");
             sb.AppendLine("----------------------------");
@@ -69,13 +67,5 @@ public class VRAuditBoardUI : MonoBehaviour
         int secs = Mathf.FloorToInt(time % 60f);
 
         return $"{mins:D2}:{secs:D2}";
-    }
-
-    private string ShortUserId(string userId)
-    {
-        if (string.IsNullOrEmpty(userId))
-            return "Unknown";
-
-        return userId.Length > 6 ? userId.Substring(0, 6) : userId;
     }
 }

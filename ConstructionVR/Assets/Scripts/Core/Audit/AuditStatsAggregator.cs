@@ -7,9 +7,6 @@ public class AuditStatsAggregator : MonoBehaviour
 
     private class ParticipantStats
     {
-        public float joinTime = -1f;
-        public float leaveTime = -1f;
-
         public float totalSpeakingTime = 0f;
         public float speakingStartTime = -1f; // -1 means not currently speaking
 
@@ -47,15 +44,6 @@ public class AuditStatsAggregator : MonoBehaviour
 
         switch (auditEvent.eventType)
         {
-            case AuditEventType.Join:
-                stats.joinTime = auditEvent.timestamp;
-                break;
-
-            case AuditEventType.Leave:
-                ForceStopSpeakingIfNeeded(stats, auditEvent.timestamp);
-                stats.leaveTime = auditEvent.timestamp;
-                break;
-
             case AuditEventType.StartSpeaking:
                 if (stats.speakingStartTime < 0f)
                 {
@@ -64,6 +52,7 @@ public class AuditStatsAggregator : MonoBehaviour
                 break;
 
             case AuditEventType.StopSpeaking:
+            case AuditEventType.Leave:
                 ForceStopSpeakingIfNeeded(stats, auditEvent.timestamp);
                 break;
 
@@ -96,20 +85,6 @@ public class AuditStatsAggregator : MonoBehaviour
         return statsByUser.TryGetValue(userId, out var stats)
             ? stats.totalSpeakingTime
             : 0f;
-    }
-
-    public float GetJoinTime(string userId)
-    {
-        return statsByUser.TryGetValue(userId, out var stats)
-            ? stats.joinTime
-            : -1f;
-    }
-
-    public float GetLeaveTime(string userId)
-    {
-        return statsByUser.TryGetValue(userId, out var stats)
-            ? stats.leaveTime
-            : -1f;
     }
 
     public int GetInteractionCount(string userId)

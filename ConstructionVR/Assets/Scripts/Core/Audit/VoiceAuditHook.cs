@@ -3,7 +3,6 @@ using Unity.Services.Vivox;
 
 public class VoiceAuditHook : MonoBehaviour
 {
-    private string userId;
     private VivoxParticipant selfParticipant;
 
     private bool lastSpeechState = false;
@@ -12,7 +11,7 @@ public class VoiceAuditHook : MonoBehaviour
 
     private void Start()
     {
-        userId = SystemInfo.deviceUniqueIdentifier;
+        Debug.Log("[VOICE AUDIT] VoiceAuditHook started");
 
         VivoxService.Instance.ParticipantAddedToChannel += OnParticipantAdded;
         VivoxService.Instance.ParticipantRemovedFromChannel += OnParticipantRemoved;
@@ -23,9 +22,9 @@ public class VoiceAuditHook : MonoBehaviour
         VivoxService.Instance.ParticipantAddedToChannel -= OnParticipantAdded;
         VivoxService.Instance.ParticipantRemovedFromChannel -= OnParticipantRemoved;
 
-        // Safety: close speaking interval if still open
         if (lastSpeechState)
         {
+            Debug.Log("[VOICE AUDIT] Destroy while speaking → forcing StopSpeaking");
             EmitStopSpeaking();
         }
     }
@@ -37,6 +36,8 @@ public class VoiceAuditHook : MonoBehaviour
 
         selfParticipant = participant;
         lastSpeechState = participant.SpeechDetected;
+
+        Debug.Log($"[VOICE AUDIT] Self participant added | Initial SpeechDetected = {lastSpeechState}");
     }
 
     private void OnParticipantRemoved(VivoxParticipant participant)
@@ -44,8 +45,11 @@ public class VoiceAuditHook : MonoBehaviour
         if (!participant.IsSelf)
             return;
 
+        Debug.Log("[VOICE AUDIT] Self participant removed from channel");
+
         if (lastSpeechState)
         {
+            Debug.Log("[VOICE AUDIT] Participant removed while speaking → StopSpeaking");
             EmitStopSpeaking();
         }
 
@@ -66,7 +70,10 @@ public class VoiceAuditHook : MonoBehaviour
 
         if (currentSpeechState != lastSpeechState)
         {
-            Debug.Log($"Vivox SpeechDetected changed: {currentSpeechState}");
+            string user = AuditUserContext.CurrentUserName;
+            Debug.Log(
+                $"[VOICE AUDIT] SpeechDetected changed → {currentSpeechState} | User = {user}"
+            );
 
             if (currentSpeechState)
             {
@@ -83,15 +90,33 @@ public class VoiceAuditHook : MonoBehaviour
 
     private void EmitStartSpeaking()
     {
+        string user = AuditUserContext.CurrentUserName;
+        if (string.IsNullOrEmpty(user))
+        {
+            Debug.LogWarning("[VOICE AUDIT] StartSpeaking ignored (no user identity yet)");
+            return;
+        }
+
+        Debug.Log($"[VOICE AUDIT] START_SPEAKING emitted | User = {user}");
+
         AuditLogger.Instance?.LogEvent(
-            new AuditEvent(userId, AuditEventType.StartSpeaking)
+            new AuditEvent(user, AuditEventType.StartSpeaking)
         );
     }
 
     private void EmitStopSpeaking()
     {
+        string user = AuditUserContext.CurrentUserName;
+        if (string.IsNullOrEmpty(user))
+        {
+            Debug.LogWarning("[VOICE AUDIT] StopSpeaking ignored (no user identity yet)");
+            return;
+        }
+
+        Debug.Log($"[VOICE AUDIT] STOP_SPEAKING emitted | User = {user}");
+
         AuditLogger.Instance?.LogEvent(
-            new AuditEvent(userId, AuditEventType.StopSpeaking)
+            new AuditEvent(user, AuditEventType.StopSpeaking)
         );
     }
 }

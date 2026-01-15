@@ -257,6 +257,9 @@ namespace XRMultiplayer
                 XRINetworkGameManager.Instance.OnLocalClientStarted(NetworkObject.OwnerClientId);
 
                 SetupLocalPlayer();
+                
+                AuditUserContext.SetUserName(playerName);
+
                 // ADD HERE ⬇⬇⬇
                 var board = FindFirstObjectByType<NetworkMessageBoard>();
                 if (board != null)
@@ -394,6 +397,11 @@ namespace XRMultiplayer
 
             if (m_UpdateObjectName)
                 gameObject.name = currentName.ToString();
+
+            if (IsLocalPlayer)
+            {
+                AuditUserContext.SetUserName(currentName.ToString());
+            }
         }
 
         /// <summary>

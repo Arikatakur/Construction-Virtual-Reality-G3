@@ -2,28 +2,25 @@ using UnityEngine;
 
 public class PlayerAuditHook : MonoBehaviour
 {
-    private string userId;
-
     private void Start()
     {
-        userId = SystemInfo.deviceUniqueIdentifier;
+        string user = AuditUserContext.CurrentUserName;
+        if (string.IsNullOrEmpty(user))
+            return;
 
-        if (AuditLogger.Instance != null)
-        {
-            AuditLogger.Instance.LogEvent(
-                new AuditEvent(userId, AuditEventType.Join)
-            );
-        }
+        AuditLogger.Instance?.LogEvent(
+            new AuditEvent(user, AuditEventType.Join)
+        );
     }
 
     private void OnDestroy()
     {
-        if (AuditLogger.Instance != null)
-        {
-            // Leave implicitly forces StopSpeaking via the aggregator
-            AuditLogger.Instance.LogEvent(
-                new AuditEvent(userId, AuditEventType.Leave)
-            );
-        }
+        string user = AuditUserContext.CurrentUserName;
+        if (string.IsNullOrEmpty(user))
+            return;
+
+        AuditLogger.Instance?.LogEvent(
+            new AuditEvent(user, AuditEventType.Leave)
+        );
     }
 }
