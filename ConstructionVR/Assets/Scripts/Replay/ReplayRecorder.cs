@@ -19,6 +19,9 @@ namespace Replay
         private readonly Dictionary<string, ReplayTrack> _tracks = new();
         private readonly Dictionary<string, List<PoseFrame>> _frames = new();
 
+        Dictionary<string, List<BoolFrame>> _boolTracks = new();
+        public float RecordingTime { get; private set; }
+
         private ReplaySessionHeader _header;
 
         public void RegisterTrack(ReplayTrack track)
@@ -87,7 +90,7 @@ namespace Replay
 
             if (Time.time < _nextSampleTime) return;
             _nextSampleTime += sampleInterval;
-
+            RecordingTime += UnityEngine.Time.deltaTime; // approximate
             float t = Time.time - _startTime;
 
             foreach (var kv in _tracks)
@@ -96,6 +99,36 @@ namespace Replay
                 var tr = kv.Value.transform;
                 _frames[id].Add(new PoseFrame(t, tr.position, tr.rotation));
             }
+        }
+
+
+        private readonly System.Collections.Generic.List<ReplayEvent> _events = new();
+
+        public void AddEvent(ReplayEvent e)
+        {
+            if (!IsRecording) return;
+            _events.Add(e);
+        }
+
+
+
+        public void RecordBool(string id, bool value)
+        {
+            if (!IsRecording) return;
+
+            if (!_boolTracks.TryGetValue(id, out var list))
+            {
+                list = new List<BoolFrame>(64);
+                _boolTracks[id] = list;
+                list.Add(new BoolFrame(RecordingTime, value));
+                return;
+            }
+
+            // only store on change
+            if (list.Count > 0 && list[list.Count - 1].value == value)
+                return;
+
+            list.Add(new BoolFrame(RecordingTime, value));
         }
 
         // Binary format:

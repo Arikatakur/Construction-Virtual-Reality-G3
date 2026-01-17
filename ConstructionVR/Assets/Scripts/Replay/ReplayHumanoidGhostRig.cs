@@ -2,26 +2,25 @@ using UnityEngine;
 
 namespace Replay
 {
+    // Humanoid ghost that keeps Animator enabled (human-looking),
+    // follows recorded head movement for root position/yaw,
+    // and does NOT directly overwrite humanoid bones (prevents T-pose / twisting).
     public class ReplayHumanoidGhostRig : MonoBehaviour, IReplayPoseApplier
     {
         [Header("Avatar")]
         public Animator animator;
 
         [Header("Root follow")]
-        [Tooltip("Where the avatar root should be relative to the headset position.")]
+        [Tooltip("Offset from recorded head position to place the avatar root on the floor.")]
         public Vector3 rootPositionOffset = new Vector3(0f, -1.6f, 0f);
 
-        [Tooltip("Apply only Y (yaw) from head rotation to the body root.")]
+        [Tooltip("Use only Y rotation from the head for the body facing direction.")]
         public bool rootYawOnly = true;
 
-        [Header("Bone rotation offsets (optional)")]
-        public Quaternion headRotOffset = Quaternion.identity;
-        public Quaternion leftHandRotOffset = Quaternion.identity;
-        public Quaternion rightHandRotOffset = Quaternion.identity;
-
-        private Transform _headBone;
-        private Transform _leftHandBone;
-        private Transform _rightHandBone;
+        [Header("Optional hand targets (for later IK)")]
+        public Transform leftHandTarget;
+        public Transform rightHandTarget;
+        public Transform headTarget;
 
         private bool _hasHeadPose;
         private Vector3 _headPos;
@@ -29,60 +28,67 @@ namespace Replay
 
         private void Awake()
         {
-            if (animator == null) animator = GetComponentInChildren<Animator>(true);
+            if (animator == null)
+                animator = GetComponentInChildren<Animator>(true);
 
-            if (animator == null || !animator.isHuman)
+            if (animator == null)
             {
-                Debug.LogError("[ReplayHumanoidGhostRig] Animator missing or avatar is not Humanoid.");
+                Debug.LogError("[ReplayHumanoidGhostRig] Animator missing on ghost prefab.");
                 return;
             }
 
-            // Important: initialize bind pose before disabling Animator
+            // Keep animator ON so the avatar looks human.
             animator.Rebind();
             animator.Update(0f);
-            animator.enabled = false;
-
-            _headBone = animator.GetBoneTransform(HumanBodyBones.Head);
-            _leftHandBone = animator.GetBoneTransform(HumanBodyBones.LeftHand);
-            _rightHandBone = animator.GetBoneTransform(HumanBodyBones.RightHand);
-
-            if (_headBone == null) Debug.LogWarning("[ReplayHumanoidGhostRig] Head bone not found.");
-            if (_leftHandBone == null) Debug.LogWarning("[ReplayHumanoidGhostRig] LeftHand bone not found.");
-            if (_rightHandBone == null) Debug.LogWarning("[ReplayHumanoidGhostRig] RightHand bone not found.");
+            animator.enabled = true;
+            animator.applyRootMotion = false; // replay drives root transform
         }
 
+        // Called by ReplayPlayback each frame for each track ("Head", "Left", "Right")
         public void ApplyPose(string trackId, Vector3 pos, Quaternion rot)
         {
-            // Store head pose so LateUpdate can position the root once per frame
-            if (trackId == "Head")
-            {
-                _hasHeadPose = true;
-                _headPos = pos;
-                _headRot = rot;
-            }
-
-            // Rotate bones only (do NOT set positions)
             switch (trackId)
             {
                 case "Head":
-                    if (_headBone != null) _headBone.rotation = rot * headRotOffset;
+                    _hasHeadPose = true;
+                    _headPos = pos;
+                    _headRot = rot;
+
+                    // Optional: drive a head IK target if you add Animation Rigging later
+                    if (headTarget != null)
+                    {
+                        headTarget.position = pos;
+                        headTarget.rotation = rot;
+                    }
                     break;
 
                 case "Left":
-                    if (_leftHandBone != null) _leftHandBone.rotation = rot * leftHandRotOffset;
+                    if (leftHandTarget != null)
+                    {
+                        leftHandTarget.position = pos;
+                        leftHandTarget.rotation = rot;
+                    }
                     break;
 
                 case "Right":
-                    if (_rightHandBone != null) _rightHandBone.rotation = rot * rightHandRotOffset;
+                    if (rightHandTarget != null)
+                    {
+                        rightHandTarget.position = pos;
+                        rightHandTarget.rotation = rot;
+                    }
                     break;
             }
+
+            // IMPORTANT:
+            // Do not set humanoid bone rotations here. Animator should control the body.
+            // Hands/head posing should be done via IK targets (Animation Rigging) later.
         }
 
         private void LateUpdate()
         {
             if (!_hasHeadPose) return;
 
-            // Move the whole avatar to follow the recorded headset
+            // Face direction from head yaw (human-like)
             if (rootYawOnly)
             {
                 float yaw = _headRot.eulerAngles.y;
@@ -93,6 +99,7 @@ namespace Replay
                 transform.rotation = _headRot;
             }
 
+            // Place avatar root relative to head position (human height)
             transform.position = _headPos + rootPositionOffset;
         }
     }

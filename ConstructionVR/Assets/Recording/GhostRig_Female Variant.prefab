@@ -71,6 +71,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 5113878447676102582}
+    - targetCorrespondingSourceObject: {fileID: 7501788059647666026, guid: bcc8c8f342f71a7439ac0579aa86f030,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1645784664197497440}
   m_SourcePrefab: {fileID: 100100000, guid: bcc8c8f342f71a7439ac0579aa86f030, type: 3}
 --- !u!1 &3462098820481628091 stripped
 GameObject:
@@ -93,9 +97,29 @@ MonoBehaviour:
   animator: {fileID: 7899354363306882939}
   rootPositionOffset: {x: 0, y: -1.4, z: 0}
   rootYawOnly: 1
-  headRotOffset: {x: 0, y: 0, z: 0, w: 1}
-  leftHandRotOffset: {x: 0, y: 0, z: 0, w: 1}
-  rightHandRotOffset: {x: 0, y: 0, z: 0, w: 1}
+  leftHandTarget: {fileID: 0}
+  rightHandTarget: {fileID: 0}
+  headTarget: {fileID: 0}
+--- !u!114 &-1645784664197497440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3462098820481628091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a9977515d66ec0498e4f84263f11508, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayAvatarAnimDriver
+  animator: {fileID: 0}
+  speedParam: Speed
+  moveSpeedParam: MoveSpeed
+  velocityParam: Velocity
+  isWalkingParam: IsWalking
+  smooth: 12
+  walkThreshold: 0.1
+  maxSpeed: 2
 --- !u!95 &7899354363306882939 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3868671272202102698, guid: bcc8c8f342f71a7439ac0579aa86f030,

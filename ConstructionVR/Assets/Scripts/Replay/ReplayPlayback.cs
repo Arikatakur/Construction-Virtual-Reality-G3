@@ -77,6 +77,12 @@ namespace Replay
                 if (!_indices.TryGetValue(trackFullId, out int i))
                     i = 0;
 
+                while (_eventIndex < _events.Count && _events[_eventIndex].t <= _t)
+                {
+                    ExecuteEvent(_events[_eventIndex]);
+                    _eventIndex++;
+                }
+
                 // advance pointer while next frame is behind current time
                 while (i < frames.Count - 2 && frames[i + 1].t <= _t)
                     i++;
@@ -95,6 +101,36 @@ namespace Replay
                 rig.ApplyPose(trackId, pos, rot);
             }
         }
+
+        private void ExecuteEvent(ReplayEvent e)
+        {
+            // Find target by ReplayEventId.id
+            var all = GameObject.FindObjectsOfType<ReplayEventId>(true);
+            ReplayEventId target = null;
+            foreach (var x in all)
+                if (x.id == e.targetId) { target = x; break; }
+
+            if (target == null)
+            {
+                Debug.LogWarning($"[ReplayPlayback] Target not found: {e.targetId}");
+                return;
+            }
+
+            switch (e.type)
+            {
+                case ReplayEventType.JoinTeleportSpot:
+                    target.gameObject.SendMessage("JoinTeleportSpot_Original", SendMessageOptions.DontRequireReceiver);
+                    break;
+
+                case ReplayEventType.LeaveTeleportSpot:
+                    target.gameObject.SendMessage("LeaveTeleportSpot_Original", SendMessageOptions.DontRequireReceiver);
+                    break;
+            }
+        }
+
+
+        private System.Collections.Generic.List<ReplayEvent> _events = new();
+        private int _eventIndex = 0;
 
         public void LoadLatestAndPlay()
         {
@@ -119,7 +155,7 @@ namespace Replay
 
             Debug.Log($"[ReplayPlayback] Loading latest session: {latestDir.Name}");
             LoadAndPlay(latestDir.Name);
-        }   
+        }
 
 
         private void Load(string sessionId)

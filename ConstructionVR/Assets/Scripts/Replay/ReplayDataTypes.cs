@@ -13,6 +13,14 @@ namespace Replay
         public List<string> trackFullIds = new();
     }
 
+    [System.Serializable]
+    public struct BoolFrame
+    {
+        public float t;
+        public bool value;
+        public BoolFrame(float t, bool v) { this.t = t; value = v; }
+    }
+
     // One pose sample
     public struct PoseFrame
     {
