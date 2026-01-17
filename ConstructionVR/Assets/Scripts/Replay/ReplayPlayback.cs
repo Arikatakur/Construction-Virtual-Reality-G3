@@ -1,12 +1,10 @@
 using System.Collections.Generic;
-using System;
 using System.IO;
 using System.Linq;
 using UnityEngine;
 
 namespace Replay
 {
-
     public class ReplayPlayback : MonoBehaviour
     {
         [Header("Ghost Prefab")]
@@ -14,8 +12,11 @@ namespace Replay
 
         [Header("Controls")]
         public bool playOnStart = false;
-        public string loadSessionId = ""; // folder name in persistentDataPath/ReplaySessions/<id>
+        public string loadSessionId = "";
         public float playbackSpeed = 1f;
+
+        [Header("Voice")]
+        public ReplayVoicePlayback voicePlayback;
 
         private ReplaySessionHeader _header;
         private Dictionary<string, List<PoseFrame>> _data = new();
@@ -23,15 +24,12 @@ namespace Replay
         private float _t;
         private bool _playing;
 
-        // participantId => rig instance
         private readonly Dictionary<string, IReplayPoseApplier> _ghosts = new();
-
-        // trackFullId => index pointer (for fast seeking)
         private readonly Dictionary<string, int> _indices = new();
-
-        // spawned ghost rigs (for cleanup)
         private readonly List<GameObject> _spawnedGhosts = new();
 
+        private List<ReplayEvent> _events = new();
+        private int _eventIndex = 0;
 
         private void Start()
         {
@@ -43,16 +41,25 @@ namespace Replay
         {
             Load(sessionId);
             BuildGhosts();
+
             _t = 0f;
             _playing = true;
+
+            if (voicePlayback != null && ReplayManager.Instance != null)
+            {
+                string folder = Path.Combine(Application.persistentDataPath, "ReplaySessions", sessionId);
+                voicePlayback.PlayVoice(folder, ReplayManager.Instance.ParticipantId);
+            }
         }
 
         public void Pause() => _playing = false;
         public void Resume() => _playing = true;
+
         public void Stop()
         {
             _playing = false;
             _t = 0f;
+            voicePlayback?.StopVoice();
             ClearGhosts();
         }
 
@@ -62,28 +69,26 @@ namespace Replay
 
             _t += Time.deltaTime * playbackSpeed;
 
+            // ✅ events executed once per frame (not inside track loop)
+            while (_eventIndex < _events.Count && _events[_eventIndex].t <= _t)
+            {
+                ExecuteEvent(_events[_eventIndex]);
+                _eventIndex++;
+            }
+
             foreach (var trackFullId in _header.trackFullIds)
             {
                 if (!_data.TryGetValue(trackFullId, out var frames) || frames.Count < 2)
                     continue;
 
-                // find participant + trackId
                 SplitTrackId(trackFullId, out var participantId, out var trackId);
 
                 if (!_ghosts.TryGetValue(participantId, out var rig))
                     continue;
 
-                // fast pointer
                 if (!_indices.TryGetValue(trackFullId, out int i))
                     i = 0;
 
-                while (_eventIndex < _events.Count && _events[_eventIndex].t <= _t)
-                {
-                    ExecuteEvent(_events[_eventIndex]);
-                    _eventIndex++;
-                }
-
-                // advance pointer while next frame is behind current time
                 while (i < frames.Count - 2 && frames[i + 1].t <= _t)
                     i++;
 
@@ -104,11 +109,8 @@ namespace Replay
 
         private void ExecuteEvent(ReplayEvent e)
         {
-            // Find target by ReplayEventId.id
             var all = GameObject.FindObjectsOfType<ReplayEventId>(true);
-            ReplayEventId target = null;
-            foreach (var x in all)
-                if (x.id == e.targetId) { target = x; break; }
+            ReplayEventId target = all.FirstOrDefault(x => x.id == e.targetId);
 
             if (target == null)
             {
@@ -128,13 +130,10 @@ namespace Replay
             }
         }
 
-
-        private System.Collections.Generic.List<ReplayEvent> _events = new();
-        private int _eventIndex = 0;
-
         public void LoadLatestAndPlay()
         {
             ClearGhosts();
+
             var sessionsRoot = Path.Combine(Application.persistentDataPath, "ReplaySessions");
             if (!Directory.Exists(sessionsRoot))
             {
@@ -157,7 +156,6 @@ namespace Replay
             LoadAndPlay(latestDir.Name);
         }
 
-
         private void Load(string sessionId)
         {
             _ghosts.Clear();
@@ -165,9 +163,13 @@ namespace Replay
             _data.Clear();
             _header = null;
 
+            _events.Clear();
+            _eventIndex = 0;
+
             var folder = Path.Combine(Application.persistentDataPath, "ReplaySessions", sessionId);
             var headerPath = Path.Combine(folder, "header.json");
             var dataPath = Path.Combine(folder, "poses.bin");
+            var eventsPath = Path.Combine(folder, "events.json");
 
             if (!File.Exists(headerPath) || !File.Exists(dataPath))
             {
@@ -178,12 +180,26 @@ namespace Replay
             _header = JsonUtility.FromJson<ReplaySessionHeader>(File.ReadAllText(headerPath));
             ReadBinary(dataPath);
 
-            Debug.Log($"[ReplayPlayback] Loaded session {sessionId}, tracks={_header.trackFullIds.Count}");
+            // events are optional
+            if (File.Exists(eventsPath))
+            {
+                try
+                {
+                    var list = JsonUtility.FromJson<ReplayEventList>(File.ReadAllText(eventsPath));
+                    if (list != null && list.events != null)
+                        _events = list.events.OrderBy(x => x.t).ToList();
+                }
+                catch (System.Exception ex)
+                {
+                    Debug.LogWarning("[ReplayPlayback] Failed to read events.json: " + ex.Message);
+                }
+            }
+
+            Debug.Log($"[ReplayPlayback] Loaded session {sessionId}, tracks={_header.trackFullIds.Count}, events={_events.Count}");
         }
 
         private void BuildGhosts()
         {
-            // One ghost per participant id found in tracks
             foreach (var trackFullId in _header.trackFullIds)
             {
                 SplitTrackId(trackFullId, out var participantId, out _);
@@ -196,15 +212,13 @@ namespace Replay
                 var applier = go.GetComponentInChildren<IReplayPoseApplier>();
                 if (applier == null)
                 {
-                    Debug.LogError("[ReplayPlayback] Ghost prefab missing a component that implements IReplayPoseApplier.");
+                    Debug.LogError("[ReplayPlayback] Ghost prefab missing IReplayPoseApplier.");
                     Destroy(go);
                     continue;
                 }
 
                 _spawnedGhosts.Add(go);
                 _ghosts[participantId] = applier;
-
-
             }
         }
 
@@ -213,17 +227,16 @@ namespace Replay
             for (int i = _spawnedGhosts.Count - 1; i >= 0; i--)
             {
                 if (_spawnedGhosts[i] != null)
-                    Destroy(_spawnedGhosts[i].gameObject);
+                    Destroy(_spawnedGhosts[i]);
             }
-
             _spawnedGhosts.Clear();
         }
 
         private static void SplitTrackId(string full, out string participantId, out string trackId)
         {
-            // format: "P1:Head"
             int idx = full.IndexOf(':');
             if (idx < 0) { participantId = "P0"; trackId = full; return; }
+
             participantId = full.Substring(0, idx);
             trackId = full.Substring(idx + 1);
         }
@@ -236,7 +249,7 @@ namespace Replay
             int trackCount = br.ReadInt32();
             for (int t = 0; t < trackCount; t++)
             {
-                string trackId = br.ReadString();
+                string trackFullId = br.ReadString();
                 int frameCount = br.ReadInt32();
 
                 var list = new List<PoseFrame>(frameCount);
@@ -257,7 +270,7 @@ namespace Replay
                     list.Add(new PoseFrame(time, new Vector3(px, py, pz), new Quaternion(qx, qy, qz, qw)));
                 }
 
-                _data[trackId] = list;
+                _data[trackFullId] = list;
             }
         }
     }

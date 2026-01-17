@@ -9,9 +9,11 @@ namespace Replay
     {
         [Header("Recording")]
         [Range(0.02f, 0.2f)]
-        public float sampleInterval = 0.05f; // 20Hz (0.1f = 10Hz)
+        public float sampleInterval = 0.05f; // 20Hz
 
         public bool IsRecording { get; private set; }
+        public float RecordingTime { get; private set; }      // seconds since start
+        public string CurrentSessionId { get; private set; }  // folder name
 
         private float _startTime;
         private float _nextSampleTime;
@@ -19,19 +21,20 @@ namespace Replay
         private readonly Dictionary<string, ReplayTrack> _tracks = new();
         private readonly Dictionary<string, List<PoseFrame>> _frames = new();
 
-        Dictionary<string, List<BoolFrame>> _boolTracks = new();
-        public float RecordingTime { get; private set; }
+        private readonly Dictionary<string, List<BoolFrame>> _boolTracks = new();
+        private readonly List<ReplayEvent> _events = new();
 
         private ReplaySessionHeader _header;
 
         public void RegisterTrack(ReplayTrack track)
         {
             if (track == null) return;
+
             var id = track.FullId;
             _tracks[id] = track;
 
             if (!_frames.ContainsKey(id))
-                _frames[id] = new List<PoseFrame>(capacity: 4096);
+                _frames[id] = new List<PoseFrame>(4096);
         }
 
         public void ClearTracks()
@@ -47,6 +50,8 @@ namespace Replay
             if (string.IsNullOrWhiteSpace(sessionId))
                 sessionId = Guid.NewGuid().ToString("N");
 
+            CurrentSessionId = sessionId;
+
             _header = new ReplaySessionHeader
             {
                 sessionId = sessionId,
@@ -58,7 +63,10 @@ namespace Replay
             _startTime = Time.time;
             _nextSampleTime = Time.time;
 
-            // clear previous data
+            RecordingTime = 0f;
+            _events.Clear();
+            _boolTracks.Clear();
+
             foreach (var k in new List<string>(_frames.Keys))
                 _frames[k].Clear();
 
@@ -76,9 +84,21 @@ namespace Replay
 
             var headerPath = Path.Combine(folder, "header.json");
             var dataPath = Path.Combine(folder, "poses.bin");
+            var eventsPath = Path.Combine(folder, "events.json");
 
             File.WriteAllText(headerPath, JsonUtility.ToJson(_header, prettyPrint: true));
             WriteBinary(dataPath);
+
+            // Save events (if you already use ReplayEvent elsewhere)
+            try
+            {
+                var eventsJson = JsonUtility.ToJson(new ReplayEventList { events = _events.ToArray() }, true);
+                File.WriteAllText(eventsPath, eventsJson);
+            }
+            catch (Exception ex)
+            {
+                Debug.LogWarning("[ReplayRecorder] Could not save events.json: " + ex.Message);
+            }
 
             Debug.Log($"[ReplayRecorder] Saved replay to:\n{folder}");
             return folder;
@@ -90,8 +110,9 @@ namespace Replay
 
             if (Time.time < _nextSampleTime) return;
             _nextSampleTime += sampleInterval;
-            RecordingTime += UnityEngine.Time.deltaTime; // approximate
+
             float t = Time.time - _startTime;
+            RecordingTime = t;
 
             foreach (var kv in _tracks)
             {
@@ -101,16 +122,16 @@ namespace Replay
             }
         }
 
-
-        private readonly System.Collections.Generic.List<ReplayEvent> _events = new();
+        public string GetCurrentSessionFolder()
+        {
+            return Path.Combine(Application.persistentDataPath, "ReplaySessions", CurrentSessionId);
+        }
 
         public void AddEvent(ReplayEvent e)
         {
             if (!IsRecording) return;
             _events.Add(e);
         }
-
-
 
         public void RecordBool(string id, bool value)
         {
@@ -124,7 +145,6 @@ namespace Replay
                 return;
             }
 
-            // only store on change
             if (list.Count > 0 && list[list.Count - 1].value == value)
                 return;
 
@@ -134,7 +154,7 @@ namespace Replay
         // Binary format:
         // int trackCount
         // for each track:
-        //   string trackId
+        //   string trackFullId
         //   int frameCount
         //   for each frame:
         //     float t, float px,py,pz, float qx,qy,qz,qw
@@ -145,11 +165,11 @@ namespace Replay
 
             bw.Write(_header.trackFullIds.Count);
 
-            foreach (var trackId in _header.trackFullIds)
+            foreach (var trackFullId in _header.trackFullIds)
             {
-                bw.Write(trackId);
+                bw.Write(trackFullId);
 
-                var list = _frames.TryGetValue(trackId, out var framesList)
+                var list = _frames.TryGetValue(trackFullId, out var framesList)
                     ? framesList
                     : new List<PoseFrame>();
 
@@ -161,7 +181,6 @@ namespace Replay
                     bw.Write(f.t);
 
                     bw.Write(f.pos.x); bw.Write(f.pos.y); bw.Write(f.pos.z);
-
                     bw.Write(f.rot.x); bw.Write(f.rot.y); bw.Write(f.rot.z); bw.Write(f.rot.w);
                 }
             }
