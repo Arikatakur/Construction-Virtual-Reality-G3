@@ -149,7 +149,7 @@ namespace Replay
             for (int i = 0; i < buffer.Length; i++)
                 peak = Mathf.Max(peak, Mathf.Abs(buffer[i]));
 
-            Debug.Log("[Voice REC] peak=" + peak.ToString("0.0000"));
+            //Debug.Log("[Voice REC] peak=" + peak.ToString("0.0000"));
         }
 
         private static void WriteFloatsAs16BitPCM(Stream s, float[] data)

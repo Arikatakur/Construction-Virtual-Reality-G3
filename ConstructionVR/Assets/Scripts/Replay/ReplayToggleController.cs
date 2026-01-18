@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -11,109 +10,67 @@ namespace Replay
         public Toggle recordToggle;
         public TMP_Text statusText;
 
-        [Header("Sync")]
-        public float uiSyncInterval = 0.2f;
-
-        private bool _ignoreToggleCallback;
-        private Coroutine _syncRoutine;
+        private bool _ignore;
 
         private void Awake()
         {
-            if (recordToggle == null)
+            if (!recordToggle)
                 recordToggle = GetComponentInChildren<Toggle>(true);
+
+            recordToggle.onValueChanged.AddListener(OnToggleChanged);
+            SyncFromRecorder();
         }
 
-        private void OnEnable()
+        private void OnDestroy()
         {
-            _syncRoutine = StartCoroutine(SyncLoop());
+            recordToggle.onValueChanged.RemoveListener(OnToggleChanged);
         }
 
-        private void OnDisable()
+        private void OnToggleChanged(bool isOn)
         {
-            if (_syncRoutine != null) StopCoroutine(_syncRoutine);
-            _syncRoutine = null;
-        }
-
-        public void OnRecordToggleChanged(bool isOn)
-        {
-            if (_ignoreToggleCallback) return;
-
-            // Debug.Log($"[RecordToggle] clicked -> {isOn}"); // Uncomment for debugging
+            if (_ignore) return;
 
             var mgr = ReplayManager.Instance;
             if (mgr == null || mgr.recorder == null)
             {
-                Debug.LogError("[ReplayToggle] ReplayManager/Recorder missing in scene.");
-                ForceToggleOff();
+                ForceToggle(false);
                 SetStatus("Recorder missing");
-                return;
-            }
-
-            // If toggle says ON but recorder already ON, do nothing
-            if (isOn && mgr.recorder.IsRecording)
-            {
-                SetStatus("Recording...");
-                return;
-            }
-
-            // If toggle says OFF but recorder already OFF, do nothing
-            if (!isOn && !mgr.recorder.IsRecording)
-            {
-                SetStatus("Idle");
                 return;
             }
 
             if (isOn)
             {
+                Debug.Log("[ReplayToggle] UI → START");
                 mgr.StartRecording();
-                SetStatus("Recording...");
             }
             else
             {
+                Debug.Log("[ReplayToggle] UI → STOP");
                 mgr.StopRecording();
-                SetStatus("Idle");
             }
 
-            // After changing state, force UI to match the actual recorder state
-            SyncUI();
+            SyncFromRecorder();
         }
 
-        private IEnumerator SyncLoop()
-        {
-            // Keeps UI correct even if XR toggle misses an OFF event
-            while (true)
-            {
-                SyncUI();
-                yield return new WaitForSeconds(uiSyncInterval);
-            }
-        }
-
-        public void SyncUI()
+        private void SyncFromRecorder()
         {
             var mgr = ReplayManager.Instance;
-            bool isRecording = (mgr != null && mgr.recorder != null && mgr.recorder.IsRecording);
+            bool recording = mgr != null && mgr.recorder != null && mgr.recorder.IsRecording;
 
-            SetStatus(isRecording ? "Recording..." : "Idle");
-
-            if (recordToggle != null && recordToggle.isOn != isRecording)
-            {
-                _ignoreToggleCallback = true;
-                recordToggle.isOn = isRecording;
-                _ignoreToggleCallback = false;
-            }
+            ForceToggle(recording);
+            SetStatus(recording ? "Recording..." : "Idle");
         }
 
-        private void ForceToggleOff()
+        private void ForceToggle(bool value)
         {
-            if (recordToggle == null) return;
-            _ignoreToggleCallback = true;
-            recordToggle.isOn = false;
-            _ignoreToggleCallback = false;
+            _ignore = true;
+            recordToggle.isOn = value;
+            _ignore = false;
         }
 
         private void SetStatus(string text)
         {
-            if (statusText != null)
+            if (statusText)
                 statusText.text = text;
         }
     }
