@@ -1,82 +1,63 @@
 using UnityEngine;
-using Unity.Services.Vivox;
+using XRMultiplayer;
 
 public class VoiceAuditHook : MonoBehaviour
 {
-    private VivoxParticipant selfParticipant;
+    private XRINetworkPlayer localPlayer;
 
     private bool isSpeaking = false;
 
-    // Tune these if needed
-    private const float SPEECH_START_THRESHOLD = 0.02f;
-    private const float SPEECH_STOP_THRESHOLD = 0.01f;
+    // Tune if needed (these work well in practice)
+    private const float START_THRESHOLD = 0.02f;
+    private const float STOP_THRESHOLD  = 0.01f;
+
     private const float POLL_INTERVAL = 0.15f;
-
     private float nextPollTime = 0f;
-
-    private void Start()
-    {
-        Debug.Log("[VOICE AUDIT] VoiceAuditHook started");
-
-        VivoxService.Instance.ParticipantAddedToChannel += OnParticipantAdded;
-        VivoxService.Instance.ParticipantRemovedFromChannel += OnParticipantRemoved;
-    }
-
-    private void OnDestroy()
-    {
-        VivoxService.Instance.ParticipantAddedToChannel -= OnParticipantAdded;
-        VivoxService.Instance.ParticipantRemovedFromChannel -= OnParticipantRemoved;
-
-        if (isSpeaking)
-        {
-            EmitStopSpeaking();
-        }
-    }
-
-    private void OnParticipantAdded(VivoxParticipant participant)
-    {
-        if (!participant.IsSelf)
-            return;
-
-        selfParticipant = participant;
-        Debug.Log("[VOICE AUDIT] Self participant added");
-    }
-
-    private void OnParticipantRemoved(VivoxParticipant participant)
-    {
-        if (!participant.IsSelf)
-            return;
-
-        if (isSpeaking)
-        {
-            EmitStopSpeaking();
-        }
-
-        selfParticipant = null;
-    }
 
     private void Update()
     {
-        if (selfParticipant == null)
-            return;
-
         if (Time.time < nextPollTime)
             return;
 
         nextPollTime = Time.time + POLL_INTERVAL;
 
-        float energy = (float)selfParticipant.AudioEnergy;
-
-        if (!isSpeaking && energy > SPEECH_START_THRESHOLD)
+        // 1) Get local XRINetworkPlayer
+        if (localPlayer == null)
         {
-            Debug.Log($"[VOICE AUDIT] START speaking (energy={energy:F3})");
+            localPlayer = XRINetworkPlayer.LocalPlayer;
+            if (localPlayer == null)
+                return;
+
+            Debug.Log("[VOICE AUDIT] Local XRINetworkPlayer acquired");
+        }
+
+        // 2) Respect mute state
+        if (localPlayer.selfMuted.Value)
+        {
+            if (isSpeaking)
+            {
+                isSpeaking = false;
+                EmitStopSpeaking();
+            }
+            return;
+        }
+
+        // 3) Read voice amplitude from VRMP (THIS is the fix)
+        float amp = localPlayer.playerVoiceAmp;
+
+        // Optional debug (enable temporarily if needed)
+        // Debug.Log($"[VOICE AUDIT] amp={amp:F3}");
+
+        if (!isSpeaking && amp > START_THRESHOLD)
+        {
             isSpeaking = true;
+            Debug.Log($"[VOICE AUDIT] START speaking | amp={amp:F3}");
             EmitStartSpeaking();
         }
-        else if (isSpeaking && energy < SPEECH_STOP_THRESHOLD)
+        else if (isSpeaking && amp < STOP_THRESHOLD)
         {
-            Debug.Log($"[VOICE AUDIT] STOP speaking (energy={energy:F3})");
             isSpeaking = false;
+            Debug.Log($"[VOICE AUDIT] STOP speaking | amp={amp:F3}");
             EmitStopSpeaking();
         }
     }
