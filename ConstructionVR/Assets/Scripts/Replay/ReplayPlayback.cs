@@ -7,13 +7,17 @@ namespace Replay
 {
     public class ReplayPlayback : MonoBehaviour
     {
+        public const float DEFAULT_SPEED = 1.0f;
+        public const float MIN_SPEED = 0.25f;
+        public const float MAX_SPEED = 3.0f;
+
         [Header("Ghost Prefab")]
         public GameObject ghostPrefab;
 
         [Header("Controls")]
         public bool playOnStart = false;
         public string loadSessionId = "";
-        public float playbackSpeed = 1f;
+        public float playbackSpeed = DEFAULT_SPEED;
 
         [Header("Voice")]
         public ReplayVoicePlayback voicePlayback;
@@ -39,15 +43,24 @@ namespace Replay
 
         public void LoadAndPlay(string sessionId)
         {
+            // 🔒 HARD RESET — CRITICAL
+            playbackSpeed = DEFAULT_SPEED;
+
             Load(sessionId);
             BuildGhosts();
 
             _t = 0f;
+            _eventIndex = 0;
             _playing = true;
 
             if (voicePlayback != null && ReplayManager.Instance != null)
             {
-                string folder = Path.Combine(Application.persistentDataPath, "ReplaySessions", sessionId);
+                string folder = Path.Combine(
+                    Application.persistentDataPath,
+                    "ReplaySessions",
+                    sessionId
+                );
+
                 voicePlayback.PlayVoice(folder, ReplayManager.Instance.ParticipantId);
             }
         }
@@ -67,9 +80,10 @@ namespace Replay
         {
             if (!_playing || _header == null) return;
 
-            _t += Time.deltaTime * playbackSpeed;
+            float speed = Mathf.Clamp(playbackSpeed, MIN_SPEED, MAX_SPEED);
+            _t += Time.deltaTime * speed;
 
-            // ✅ events executed once per frame (not inside track loop)
+            // Execute events
             while (_eventIndex < _events.Count && _events[_eventIndex].t <= _t)
             {
                 ExecuteEvent(_events[_eventIndex]);
@@ -134,26 +148,25 @@ namespace Replay
         {
             ClearGhosts();
 
-            var sessionsRoot = Path.Combine(Application.persistentDataPath, "ReplaySessions");
-            if (!Directory.Exists(sessionsRoot))
+            var root = Path.Combine(Application.persistentDataPath, "ReplaySessions");
+            if (!Directory.Exists(root))
             {
                 Debug.LogError("[ReplayPlayback] ReplaySessions folder not found.");
                 return;
             }
 
-            var latestDir = new DirectoryInfo(sessionsRoot)
+            var latest = new DirectoryInfo(root)
                 .GetDirectories()
                 .OrderByDescending(d => d.LastWriteTimeUtc)
                 .FirstOrDefault();
 
-            if (latestDir == null)
+            if (latest == null)
             {
                 Debug.LogError("[ReplayPlayback] No replay sessions found.");
                 return;
             }
 
-            Debug.Log($"[ReplayPlayback] Loading latest session: {latestDir.Name}");
-            LoadAndPlay(latestDir.Name);
+            LoadAndPlay(latest.Name);
         }
 
         private void Load(string sessionId)
@@ -161,9 +174,9 @@ namespace Replay
             _ghosts.Clear();
             _indices.Clear();
             _data.Clear();
+            _events.Clear();
             _header = null;
 
-            _events.Clear();
             _eventIndex = 0;
 
             var folder = Path.Combine(Application.persistentDataPath, "ReplaySessions", sessionId);
@@ -180,22 +193,16 @@ namespace Replay
             _header = JsonUtility.FromJson<ReplaySessionHeader>(File.ReadAllText(headerPath));
             ReadBinary(dataPath);
 
-            // events are optional
             if (File.Exists(eventsPath))
             {
                 try
                 {
                     var list = JsonUtility.FromJson<ReplayEventList>(File.ReadAllText(eventsPath));
-                    if (list != null && list.events != null)
+                    if (list?.events != null)
                         _events = list.events.OrderBy(x => x.t).ToList();
                 }
-                catch (System.Exception ex)
-                {
-                    Debug.LogWarning("[ReplayPlayback] Failed to read events.json: " + ex.Message);
-                }
+                catch { }
             }
-
-            Debug.Log($"[ReplayPlayback] Loaded session {sessionId}, tracks={_header.trackFullIds.Count}, events={_events.Count}");
         }
 
         private void BuildGhosts()
@@ -203,74 +210,59 @@ namespace Replay
             foreach (var trackFullId in _header.trackFullIds)
             {
                 SplitTrackId(trackFullId, out var participantId, out _);
-
                 if (_ghosts.ContainsKey(participantId)) continue;
 
-                var go = Instantiate(ghostPrefab, Vector3.zero, Quaternion.identity);
+                var go = Instantiate(ghostPrefab);
                 go.name = $"Ghost_{participantId}";
 
                 var applier = go.GetComponentInChildren<IReplayPoseApplier>();
                 if (applier == null)
                 {
-                    Debug.LogError("[ReplayPlayback] Ghost prefab missing IReplayPoseApplier.");
                     Destroy(go);
                     continue;
                 }
 
-                _spawnedGhosts.Add(go);
                 _ghosts[participantId] = applier;
+                _spawnedGhosts.Add(go);
             }
         }
 
         public void ClearGhosts()
         {
-            for (int i = _spawnedGhosts.Count - 1; i >= 0; i--)
-            {
-                if (_spawnedGhosts[i] != null)
-                    Destroy(_spawnedGhosts[i]);
-            }
+            foreach (var g in _spawnedGhosts)
+                if (g != null) Destroy(g);
+
             _spawnedGhosts.Clear();
         }
 
         private static void SplitTrackId(string full, out string participantId, out string trackId)
         {
             int idx = full.IndexOf(':');
-            if (idx < 0) { participantId = "P0"; trackId = full; return; }
-
-            participantId = full.Substring(0, idx);
-            trackId = full.Substring(idx + 1);
+            participantId = idx < 0 ? "P0" : full[..idx];
+            trackId = idx < 0 ? full : full[(idx + 1)..];
         }
 
         private void ReadBinary(string path)
         {
-            using var fs = new FileStream(path, FileMode.Open, FileAccess.Read);
+            using var fs = new FileStream(path, FileMode.Open);
             using var br = new BinaryReader(fs);
 
-            int trackCount = br.ReadInt32();
-            for (int t = 0; t < trackCount; t++)
+            int count = br.ReadInt32();
+            for (int t = 0; t < count; t++)
             {
-                string trackFullId = br.ReadString();
-                int frameCount = br.ReadInt32();
+                string id = br.ReadString();
+                int frames = br.ReadInt32();
 
-                var list = new List<PoseFrame>(frameCount);
-
-                for (int i = 0; i < frameCount; i++)
+                var list = new List<PoseFrame>(frames);
+                for (int i = 0; i < frames; i++)
                 {
                     float time = br.ReadSingle();
-
-                    float px = br.ReadSingle();
-                    float py = br.ReadSingle();
-                    float pz = br.ReadSingle();
-
-                    float qx = br.ReadSingle();
-                    float qy = br.ReadSingle();
-                    float qz = br.ReadSingle();
-                    float qw = br.ReadSingle();
-
-                    list.Add(new PoseFrame(time, new Vector3(px, py, pz), new Quaternion(qx, qy, qz, qw)));
+                    Vector3 pos = new(br.ReadSingle(), br.ReadSingle(), br.ReadSingle());
+                    Quaternion rot = new(br.ReadSingle(), br.ReadSingle(), br.ReadSingle(), br.ReadSingle());
+                    list.Add(new PoseFrame(time, pos, rot));
                 }
 
-                _data[trackFullId] = list;
+                _data[id] = list;
             }
         }
     }

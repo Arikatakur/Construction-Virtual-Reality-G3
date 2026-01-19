@@ -6,32 +6,31 @@ namespace Replay
 {
     public class ReplayUIPlaybackController : MonoBehaviour
     {
-        [Header("Optional UI")]
-        public TMP_Text playbackStatusText;   // e.g. "Idle / Playing / Paused"
-        public TMP_Text speedValueText;       // e.g. "1.00x"
-        public Slider speedSlider;            // min 0.25 max 3.0
+        public TMP_Text playbackStatusText;
+        public TMP_Text speedValueText;
+        public Slider speedSlider;
 
         private ReplayPlayback _playback;
         private bool _paused;
 
         private void Start()
         {
-            // Find in scene at runtime (works even when this script is inside a prefab)
             _playback = FindFirstObjectByType<ReplayPlayback>();
-
             if (_playback == null)
             {
                 SetStatus("ReplayPlayback missing");
                 return;
             }
 
-            // Initialize speed UI
             if (speedSlider != null)
             {
-                speedSlider.minValue = 0.25f;
-                speedSlider.maxValue = 3.0f;
-                speedSlider.value = _playback.playbackSpeed;
-                UpdateSpeedText(_playback.playbackSpeed);
+                speedSlider.minValue = ReplayPlayback.MIN_SPEED;
+                speedSlider.maxValue = ReplayPlayback.MAX_SPEED;
+
+                speedSlider.value = ReplayPlayback.DEFAULT_SPEED;
+                _playback.playbackSpeed = ReplayPlayback.DEFAULT_SPEED;
+
+                UpdateSpeedText(ReplayPlayback.DEFAULT_SPEED);
             }
 
             SetStatus("Idle");
@@ -39,17 +38,17 @@ namespace Replay
 
         public void PlayLatest()
         {
-            if (!EnsurePlayback()) return;
+            if (!Ensure()) return;
             _paused = false;
             _playback.LoadLatestAndPlay();
             SetStatus("Playing");
         }
 
-        public void PauseResume(bool isPaused)
+        public void PauseResume(bool pause)
         {
-            if (!EnsurePlayback()) return;
+            if (!Ensure()) return;
 
-            _paused = isPaused;
+            _paused = pause;
             if (_paused)
             {
                 _playback.Pause();
@@ -64,7 +63,7 @@ namespace Replay
 
         public void Stop()
         {
-            if (!EnsurePlayback()) return;
+            if (!Ensure()) return;
             _paused = false;
             _playback.Stop();
             SetStatus("Idle");
@@ -72,39 +71,35 @@ namespace Replay
 
         public void ClearGhosts()
         {
-            if (!EnsurePlayback()) return;
+            if (!Ensure()) return;
             _playback.ClearGhosts();
             SetStatus("Idle");
         }
 
         public void SetSpeed(float speed)
         {
-            if (!EnsurePlayback()) return;
+            if (!Ensure()) return;
+
+            speed = Mathf.Clamp(speed, ReplayPlayback.MIN_SPEED, ReplayPlayback.MAX_SPEED);
             _playback.playbackSpeed = speed;
             UpdateSpeedText(speed);
         }
 
-        private bool EnsurePlayback()
+        private bool Ensure()
         {
             if (_playback != null) return true;
-
             _playback = FindFirstObjectByType<ReplayPlayback>();
-            if (_playback == null)
-            {
-                SetStatus("ReplayPlayback missing");
-                return false;
-            }
-            return true;
+            return _playback != null;
         }
 
         private void SetStatus(string s)
         {
-            if (playbackStatusText != null) playbackStatusText.text = s;
+            if (playbackStatusText) playbackStatusText.text = s;
         }
 
         private void UpdateSpeedText(float v)
         {
-            if (speedValueText != null) speedValueText.text = $"{v:0.00}x";
+            if (speedValueText) speedValueText.text = $"{v:0.00}x";
         }
     }
 }
