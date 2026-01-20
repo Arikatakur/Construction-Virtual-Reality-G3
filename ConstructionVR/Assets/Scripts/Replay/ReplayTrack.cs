@@ -12,6 +12,10 @@ namespace Replay
 
     public class ReplayTrack : MonoBehaviour
     {
+
+        public bool recordable = true;
+
+        
         [Header("Identity")]
         public string participantId = "P0";   // set at runtime per player
         public ReplayTrackType trackType = ReplayTrackType.Head;

@@ -123,6 +123,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7784919235243739335}
   - component: {fileID: 7950800726555858119}
+  - component: {fileID: 447157814227162213}
   m_Layer: 0
   m_Name: Head
   m_TagString: Untagged
@@ -193,6 +194,21 @@ MonoBehaviour:
   Interpolate: 1
   SlerpPosition: 0
   isServerAuthoritative: 0
+--- !u!114 &447157814227162213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4257447556974277867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  participantId: P0
+  trackType: 0
+  trackId: Head
 --- !u!1 &5018554818948276343
 GameObject:
   m_ObjectHideFlags: 0
@@ -203,6 +219,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1523342480417178809}
   - component: {fileID: 2500278077575834349}
+  - component: {fileID: 7805553216572227644}
   m_Layer: 0
   m_Name: Left Hand
   m_TagString: Untagged
@@ -274,6 +291,21 @@ MonoBehaviour:
   Interpolate: 1
   SlerpPosition: 0
   isServerAuthoritative: 0
+--- !u!114 &7805553216572227644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5018554818948276343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  participantId: P0
+  trackType: 1
+  trackId: LeftHand
 --- !u!1 &5358844088564582620
 GameObject:
   m_ObjectHideFlags: 0
@@ -289,6 +321,7 @@ GameObject:
   - component: {fileID: 4588994832583027022}
   - component: {fileID: 8435302620866516779}
   - component: {fileID: 2722608077457501448}
+  - component: {fileID: 7249648124270609461}
   m_Layer: 0
   m_Name: XRI_Network_Player_Avatar
   m_TagString: Untagged
@@ -535,6 +568,19 @@ MonoBehaviour:
   m_QuestColor: {r: 0.101960786, g: 0.101960786, b: 0.49803922, a: 1}
   m_AndroidColor: {r: 0.101960786, g: 0.34117648, b: 0.101960786, a: 1}
   m_OtherColor: {r: 0.53333336, g: 0.101960786, b: 0.101960786, a: 1}
+--- !u!114 &7249648124270609461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5358844088564582620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38bb755bf816fa24f8cf829c597c31f5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayNetcodeParticipantBinder
+  ShowTopMostFoldoutHeaderGroup: 1
 --- !u!1 &5908336471056132768
 GameObject:
   m_ObjectHideFlags: 0
@@ -598,6 +644,7 @@ GameObject:
   m_Component:
   - component: {fileID: 908897919254213233}
   - component: {fileID: 6705587341286213788}
+  - component: {fileID: 6944670567733339379}
   m_Layer: 0
   m_Name: Right Hand
   m_TagString: Untagged
@@ -669,6 +716,21 @@ MonoBehaviour:
   Interpolate: 1
   SlerpPosition: 0
   isServerAuthoritative: 0
+--- !u!114 &6944670567733339379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6207178478933732955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  participantId: P0
+  trackType: 2
+  trackId: RightHand
 --- !u!1001 &862694468525581513
 PrefabInstance:
   m_ObjectHideFlags: 0
