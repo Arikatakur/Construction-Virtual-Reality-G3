@@ -206,6 +206,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  recordable: 1
   participantId: P0
   trackType: 0
   trackId: Head
@@ -303,6 +304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  recordable: 1
   participantId: P0
   trackType: 1
   trackId: LeftHand
@@ -728,6 +730,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: beb654bc5adb9e940a082d9df7aaadd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayTrack
+  recordable: 1
   participantId: P0
   trackType: 2
   trackId: RightHand
