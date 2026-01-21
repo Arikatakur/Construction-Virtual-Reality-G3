@@ -4,6 +4,14 @@ using UnityEngine;
 
 namespace Replay
 {
+
+    [Serializable]
+    public class ReplayParticipantInfo
+    {
+        public string participantId;
+        public string displayName;
+    }
+
     [Serializable]
     public class ReplaySessionHeader
     {
@@ -11,6 +19,7 @@ namespace Replay
         public string createdUtc;
         public float sampleInterval;
         public List<string> trackFullIds = new();
+        public List<ReplayParticipantInfo> participants = new();
     }
 
     [System.Serializable]

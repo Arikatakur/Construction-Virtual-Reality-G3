@@ -75,7 +75,17 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: -1645784664197497440}
+    - targetCorrespondingSourceObject: {fileID: 7501788059647666026, guid: bcc8c8f342f71a7439ac0579aa86f030,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4337581710803993166}
   m_SourcePrefab: {fileID: 100100000, guid: bcc8c8f342f71a7439ac0579aa86f030, type: 3}
+--- !u!4 &220208592491435413 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6565749606380668228, guid: bcc8c8f342f71a7439ac0579aa86f030,
+    type: 3}
+  m_PrefabInstance: {fileID: 6345691681996394705}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &3462098820481628091 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7501788059647666026, guid: bcc8c8f342f71a7439ac0579aa86f030,
@@ -120,6 +130,22 @@ MonoBehaviour:
   smooth: 12
   walkThreshold: 0.1
   maxSpeed: 2
+--- !u!114 &4337581710803993166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3462098820481628091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 667f0c2073cdb7a43b4c08bd91ebf763, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GhostNameTag
+  head: {fileID: 220208592491435413}
+  targetCamera: {fileID: 0}
+  offset: {x: 0, y: 0.25, z: 0}
+  fontSize: 0.12
 --- !u!95 &7899354363306882939 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3868671272202102698, guid: bcc8c8f342f71a7439ac0579aa86f030,

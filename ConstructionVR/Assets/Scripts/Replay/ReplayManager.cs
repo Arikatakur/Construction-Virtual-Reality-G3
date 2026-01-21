@@ -13,6 +13,13 @@ namespace Replay
         public ReplayRecorder recorder;
         public ReplayVoiceRecorder voiceRecorder;
 
+        [System.Serializable]
+        public class ReplayParticipantInfo
+        {
+            public string participantId;
+            public string displayName;
+        }
+
         private void Awake()
         {
             if (Instance != null && Instance != this)
