@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using XRMultiplayer;
+
 
 namespace Replay
 {
@@ -74,6 +76,47 @@ namespace Replay
                 sampleInterval = sampleInterval,
                 trackFullIds = new List<string>(_tracks.Keys)
             };
+
+            // Build participant list from track IDs: "participantId:trackId"
+            var uniqueParticipants = new HashSet<string>();
+            foreach (var full in _header.trackFullIds)
+            {
+                int idx = full.IndexOf(':');
+                string pid = idx < 0 ? "0" : full.Substring(0, idx);
+                uniqueParticipants.Add(pid);
+            }
+
+            // Build a lookup from Netcode clientId -> XRMultiplayer playerName
+            var nameLookup = new Dictionary<string, string>();
+
+            var netPlayers = GameObject.FindObjectsOfType<XRINetworkPlayer>(true);
+            Debug.Log($"[ReplayRecorder] XRINetworkPlayer found: {netPlayers.Length}");
+            foreach (var p in netPlayers)
+            {
+                    Debug.Log($"[ReplayRecorder] Player OwnerClientId={p.OwnerClientId} playerName='{p.playerName}'");
+                var pid = p.OwnerClientId.ToString();
+                if (!nameLookup.ContainsKey(pid) && !string.IsNullOrWhiteSpace(p.playerName))
+                    nameLookup[pid] = p.playerName;
+            }
+            Debug.Log("[ReplayRecorder] uniqueParticipants=" + string.Join(",", uniqueParticipants));
+
+
+            // Save into header.json
+            _header.participants.Clear();
+            foreach (var pid in uniqueParticipants)
+            {
+                string displayName = nameLookup.TryGetValue(pid, out var n) && !string.IsNullOrWhiteSpace(n)
+                    ? n
+                    : $"Player {pid}";
+
+                _header.participants.Add(new ReplayParticipantInfo
+                {
+                    participantId = pid,
+                    displayName = displayName
+                });
+            }
+
+
 
             _startTime = Time.time;
             _nextSampleTime = Time.time;

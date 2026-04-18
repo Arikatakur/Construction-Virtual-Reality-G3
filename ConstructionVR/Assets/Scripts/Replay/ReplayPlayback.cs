@@ -43,7 +43,7 @@ namespace Replay
 
         public void LoadAndPlay(string sessionId)
         {
-            // 🔒 HARD RESET — CRITICAL
+            // HARD RESET — CRITICAL
             playbackSpeed = DEFAULT_SPEED;
 
             Load(sessionId);
@@ -215,6 +215,13 @@ namespace Replay
                 var go = Instantiate(ghostPrefab);
                 go.name = $"Ghost_{participantId}";
 
+                var tag = go.GetComponentInChildren<GhostNameTag>(true);
+                if (tag != null)
+                {
+                    tag.SetName(GetDisplayName(participantId));
+                }
+
+
                 var applier = go.GetComponentInChildren<IReplayPoseApplier>();
                 if (applier == null)
                 {
@@ -227,6 +234,16 @@ namespace Replay
             }
         }
 
+        private string GetDisplayName(string participantId)
+        {
+            if (_header?.participants != null)
+            {
+                var p = _header.participants.FirstOrDefault(x => x.participantId == participantId);
+                if (p != null && !string.IsNullOrWhiteSpace(p.displayName))
+                    return p.displayName;
+            }
+            return $"Player {participantId}";
+        }
         public void ClearGhosts()
         {
             foreach (var g in _spawnedGhosts)
