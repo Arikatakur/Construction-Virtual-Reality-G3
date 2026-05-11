@@ -30,15 +30,15 @@ static Il2CppMethodPointer s_methodPointers[9] =
 };
 static const int32_t s_InvokerIndices[9] = 
 {
-	34785,
-	20882,
-	34610,
-	34715,
-	29775,
-	34715,
-	34715,
-	34715,
-	34715,
+	35441,
+	21275,
+	35264,
+	35369,
+	30370,
+	35369,
+	35369,
+	35369,
+	35369,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Multiplayer_Tools_Initialization_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_Multiplayer_Tools_Initialization_CodeGenModule = 

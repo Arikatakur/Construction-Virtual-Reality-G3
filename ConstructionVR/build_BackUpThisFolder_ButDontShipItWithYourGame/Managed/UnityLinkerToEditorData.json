@@ -49,6 +49,14 @@
             "icon": null
           },
           {
+            "name": "Avatar",
+            "scenes": [
+              "Assets/Scenes/SampleScene.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "Motion",
             "scenes": [],
             "dependencyType": 1,
@@ -140,6 +148,12 @@
             "scenes": [],
             "dependencyType": 1,
             "icon": null
+          },
+          {
+            "name": "Required by UnityWebRequestAudio Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.unitywebrequestaudio"
           },
           {
             "name": "Required by Video Module",
@@ -767,6 +781,12 @@
             "icon": "package/com.unity.modules.unitywebrequest"
           },
           {
+            "name": "Required by UnityWebRequestAudio Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.unitywebrequestaudio"
+          },
+          {
             "name": "Required by VFX Module",
             "scenes": [],
             "dependencyType": 2,
@@ -1375,6 +1395,12 @@
             "icon": "package/com.unity.modules.unitywebrequest"
           },
           {
+            "name": "Required by UnityWebRequestAudio Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.unitywebrequestaudio"
+          },
+          {
             "name": "Required by VFX Module",
             "scenes": [],
             "dependencyType": 2,
@@ -1721,12 +1747,22 @@
             "icon": "package/com.unity.modules.unityanalytics"
           },
           {
+            "name": "Required by UnityWebRequestAudio Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.unitywebrequestaudio"
+          },
+          {
             "name": "Required by Video Module",
             "scenes": [],
             "dependencyType": 2,
             "icon": "package/com.unity.modules.video"
           }
         ]
+      },
+      {
+        "name": "UnityWebRequestAudio",
+        "dependencies": []
       },
       {
         "name": "VFX",

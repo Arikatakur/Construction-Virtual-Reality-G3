@@ -17,3 +17,12 @@
 3	1205	1765372499220839870	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9af7d9dacdd28bd8
 2	1254	1765372499270322855	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f52812e873684cbd
 1255	1463	1765372499480684292	/Users/ronaisa/Documents/G3/ConstructionVR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/22m6u627/obj/arm64-v8a/libgame.so	2b44ad389113a86e
+5	1524	1778495756471890468	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	373c02dd674f502f
+5	1526	1778495756470455388	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ff787b43a9c1b231
+5	1527	1778495756468498309	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	4bb62d254ac7beb8
+6	1535	1778495756484260857	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	37d87b495794afdf
+5	1544	1778495756492910878	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	40e43a56c82c15d3
+6	1564	1778495756512898624	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	80c4f858ff34a405
+5	1684	1778495756633932554	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9af7d9dacdd28bd8
+4	1741	1778495756689844509	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f52812e873684cbd
+1741	1956	1778495756906552511	/Users/ronaisa/Documents/G3/ConstructionVR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/22m6u627/obj/arm64-v8a/libgame.so	2b44ad389113a86e
