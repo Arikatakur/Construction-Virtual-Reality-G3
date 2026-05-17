@@ -63,6 +63,7 @@ namespace Replay
                     break;
 
                 case "Left":
+                case "LeftHand":
                     if (leftHandTarget != null)
                     {
                         leftHandTarget.position = pos;
@@ -71,6 +72,7 @@ namespace Replay
                     break;
 
                 case "Right":
+                case "RightHand":
                     if (rightHandTarget != null)
                     {
                         rightHandTarget.position = pos;

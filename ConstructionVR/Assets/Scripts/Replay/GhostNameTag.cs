@@ -14,6 +14,11 @@ public class GhostNameTag : MonoBehaviour
     
     TextMeshPro text;
 
+    void OnValidate()
+    {
+        if (!head) head = FindHeadFallback();
+    }
+
     void Awake()
     {
         if (!head) head = FindHeadFallback();
@@ -54,6 +59,13 @@ public class GhostNameTag : MonoBehaviour
 
     Transform FindHeadFallback()
     {
+        var animator = GetComponentInChildren<Animator>(true);
+        if (animator != null && animator.isHuman)
+        {
+            var humanoidHead = animator.GetBoneTransform(HumanBodyBones.Head);
+            if (humanoidHead != null) return humanoidHead;
+        }
+
         // Try common names: "Head", "head", "HMD", etc.
         foreach (var t in GetComponentsInChildren<Transform>(true))
         {
