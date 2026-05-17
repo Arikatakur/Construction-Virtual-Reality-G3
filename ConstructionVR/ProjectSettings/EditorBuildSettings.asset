@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Synty/PolygonConstruction/Scenes/Construction_City_Online.unity
+    guid: 4a2f7b5afc2f4f64a91ffb6f2c6fd03f
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 13f6f87036926f94ab0417ca1b31725c
   - enabled: 0
