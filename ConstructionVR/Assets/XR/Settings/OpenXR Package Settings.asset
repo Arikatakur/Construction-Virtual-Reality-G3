@@ -927,18 +927,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   features:
   - {fileID: 425186511433352638}
-  - {fileID: -8401383307349734774}
-  - {fileID: 7874766184138807533}
   - {fileID: 7980506158005384218}
-  - {fileID: -7682252146513031922}
-  - {fileID: -7730140098108668856}
-  - {fileID: -3154238002129857909}
   - {fileID: 3554587174236891861}
-  - {fileID: -4348536539528398055}
-  - {fileID: -1784014264490297039}
-  - {fileID: -4427101248996241327}
-  - {fileID: -8211203070322583052}
-  - {fileID: 6247291652029307428}
   - {fileID: -8955307678263527592}
   - {fileID: 2123424781130391193}
   - {fileID: -8901900931313660571}
@@ -1313,7 +1303,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6096094d69d82cc40947df806f66ab34, type: 3}
   m_Name: OpenXRCompositionLayersFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.CompositionLayers.OpenXRCompositionLayersFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Composition Layers Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.compositionlayers
@@ -1858,7 +1848,7 @@ MonoBehaviour:
   nameUi: 'Android XR: AR Anchor'
   version: 0.1.0
   featureIdInternal: com.unity.openxr.feature.arfoundation-androidxr-anchor
-  openxrExtensionStrings: XR_ANDROID_trackables
+  openxrExtensionStrings: XR_ANDROID_trackables XR_ANDROID_device_anchor_persistence
   company: Unity Technologies
   priority: 0
   targetOpenXRApiVersion: 
@@ -1971,7 +1961,7 @@ MonoBehaviour:
   nameUi: 'Android XR: AR Anchor'
   version: 0.1.0
   featureIdInternal: com.unity.openxr.feature.arfoundation-androidxr-anchor
-  openxrExtensionStrings: XR_ANDROID_trackables
+  openxrExtensionStrings: XR_ANDROID_trackables XR_ANDROID_device_anchor_persistence
   company: Unity Technologies
   priority: 0
   targetOpenXRApiVersion: 

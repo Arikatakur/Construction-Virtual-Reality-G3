@@ -20,7 +20,7 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____E7F6C341F28CA0ADA45A1D135E0C9EBF3DBF26563248F824F6F75ED0DCB7CAD3_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____F78686EE56C577A89F647832B0782191414443E519C7772D98F7525B2A94DDB6_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____FA9D368566D217316CFC666C4E0F128D9A3472D4E3A2FA1E00BE4827D8319A12_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral2002312CF479BAD5AF3088049F9D6113A608267D;
 IL2CPP_EXTERN_C String_t* _stringLiteral703BB7C08401893D487D9093BBA3939D5BE8F00F;
 IL2CPP_EXTERN_C String_t* _stringLiteral84570E14F5CB57CA92CBBE945CEA229B6709C395;
@@ -219,7 +219,7 @@ struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public Sys
 struct U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7_StaticFields
 {
 	__StaticArrayInitTypeSizeU3D67_t0204E087C82C9E63D09222EE79019A0A3881CC6E ___E7F6C341F28CA0ADA45A1D135E0C9EBF3DBF26563248F824F6F75ED0DCB7CAD3;
-	__StaticArrayInitTypeSizeU3D120_t1241C835482E7F80725E25A2F2AAA983942496B2 ___F78686EE56C577A89F647832B0782191414443E519C7772D98F7525B2A94DDB6;
+	__StaticArrayInitTypeSizeU3D120_t1241C835482E7F80725E25A2F2AAA983942496B2 ___FA9D368566D217316CFC666C4E0F128D9A3472D4E3A2FA1E00BE4827D8319A12;
 };
 struct String_t_StaticFields
 {
@@ -286,7 +286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141982
+// Method Definition Index: 145209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC2625E1E8C8114D2BE10A827A3748BD5FA27299F UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m340D2D37AAB0BEB020FC69126EAEA4E4C963BD28 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -294,7 +294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC2625E1E8C8114D2BE10A827A3748
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____E7F6C341F28CA0ADA45A1D135E0C9EBF3DBF26563248F824F6F75ED0DCB7CAD3_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____F78686EE56C577A89F647832B0782191414443E519C7772D98F7525B2A94DDB6_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____FA9D368566D217316CFC666C4E0F128D9A3472D4E3A2FA1E00BE4827D8319A12_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_tC2625E1E8C8114D2BE10A827A3748BD5FA27299F V_0;
@@ -303,7 +303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC2625E1E8C8114D2BE10A827A3748
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tC2625E1E8C8114D2BE10A827A3748BD5FA27299F));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)120));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____F78686EE56C577A89F647832B0782191414443E519C7772D98F7525B2A94DDB6_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t1F041646C9601FA5763F0AFDA75075427636C1B7____FA9D368566D217316CFC666C4E0F128D9A3472D4E3A2FA1E00BE4827D8319A12_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -320,7 +320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC2625E1E8C8114D2BE10A827A3748
 		return L_6;
 	}
 }
-// Method Definition Index: 141983
+// Method Definition Index: 145210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mB9F83635FC8EB41D9493DB8981028B8223A77C2F (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t5F6D9541414B8240613234D5B0E1EFE9A8B0A0B0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -406,7 +406,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tC2625E1E8C8114D2BE10A827A3748BD5FA27299F_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141984
+// Method Definition Index: 145211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* EnvironmentsOptionsExtensions_SetEnvironmentName_m1C764119160C1912CC49ECD80B3ED86DAC6240A8 (InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* ___0_self, String_t* ___1_environmentName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -416,7 +416,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Environments/EnvironmentsOptionsExtensions.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Environments/EnvironmentsOptionsExtensions.cs:26>
 		String_t* L_0 = ___1_environmentName;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -426,7 +426,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Environments/EnvironmentsOptionsExtensions.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Environments/EnvironmentsOptionsExtensions.cs:27>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2002312CF479BAD5AF3088049F9D6113A608267D)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral703BB7C08401893D487D9093BBA3939D5BE8F00F)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EnvironmentsOptionsExtensions_SetEnvironmentName_m1C764119160C1912CC49ECD80B3ED86DAC6240A8_RuntimeMethod_var)));
@@ -434,13 +434,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Environments/EnvironmentsOptionsExtensions.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Environments/EnvironmentsOptionsExtensions.cs:33>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_3 = ___0_self;
 		String_t* L_4 = ___1_environmentName;
 		NullCheck(L_3);
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_5;
 		L_5 = InitializationOptions_SetOption_mAD845F1EA85DA4F46EA10313BE9632127D0D5BC1(L_3, _stringLiteral84570E14F5CB57CA92CBBE945CEA229B6709C395, L_4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Environments/EnvironmentsOptionsExtensions.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Environments/EnvironmentsOptionsExtensions.cs:34>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_6 = ___0_self;
 		return L_6;
 	}

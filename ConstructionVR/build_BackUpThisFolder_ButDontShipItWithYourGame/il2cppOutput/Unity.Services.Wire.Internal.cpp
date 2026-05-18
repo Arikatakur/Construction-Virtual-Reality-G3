@@ -448,7 +448,7 @@ IL2CPP_EXTERN_C RuntimeClass* WebSocketUnexpectedException_t0A56CF3C1A14934D3649
 IL2CPP_EXTERN_C RuntimeClass* WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____1BE0D82541D77F362A9E25E984C53BD06F0305AFBE2E514C2DB7A11EB3F2DFCD_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____AAC3F698A3EE0C4196F68E88021B09B59D8F294D8F057E7193E2392D29C7D789_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____E8628D5E3E9AEEB6ABC6E1729272F7C8BAA204E2C2F60F1FF58C575A8449BC55_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral04761D2E56C9F64447DF634C07D2D5E737A71735;
 IL2CPP_EXTERN_C String_t* _stringLiteral06434ECFE1331A26B97FE8A79040CAB275A3A522;
@@ -2061,7 +2061,7 @@ struct EmptyArray_1_tDF0DD7256B115243AA6BD5558417387A734240EE_StaticFields
 };
 struct U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D3230_t06BEC80A394B80EA5B53EF9E589A49AD1F170F39 ___1BE0D82541D77F362A9E25E984C53BD06F0305AFBE2E514C2DB7A11EB3F2DFCD;
+	__StaticArrayInitTypeSizeU3D3230_t06BEC80A394B80EA5B53EF9E589A49AD1F170F39 ___AAC3F698A3EE0C4196F68E88021B09B59D8F294D8F057E7193E2392D29C7D789;
 	__StaticArrayInitTypeSizeU3D2689_t524180DF0C2265DBA20FDE12ECFD3A9C5C526ED1 ___E8628D5E3E9AEEB6ABC6E1729272F7C8BAA204E2C2F60F1FF58C575A8449BC55;
 };
 struct CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_StaticFields
@@ -3377,14 +3377,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_SetStateMa
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135548
+// Method Definition Index: 138704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7E09E4D2F5A82A9896E7451AFC2CD67D40F31617 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m7B71D3A0DD4E5D7B19091C187E1940262EC82A2A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____1BE0D82541D77F362A9E25E984C53BD06F0305AFBE2E514C2DB7A11EB3F2DFCD_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____AAC3F698A3EE0C4196F68E88021B09B59D8F294D8F057E7193E2392D29C7D789_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____E8628D5E3E9AEEB6ABC6E1729272F7C8BAA204E2C2F60F1FF58C575A8449BC55_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -3394,7 +3394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7E09E4D2F5A82A9896E7451AFC2CD
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t7E09E4D2F5A82A9896E7451AFC2CD67D40F31617));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)3230));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____1BE0D82541D77F362A9E25E984C53BD06F0305AFBE2E514C2DB7A11EB3F2DFCD_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t35972BC59DFA9FCBF715206AD278669150EB30F8____AAC3F698A3EE0C4196F68E88021B09B59D8F294D8F057E7193E2392D29C7D789_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -3411,7 +3411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7E09E4D2F5A82A9896E7451AFC2CD
 		return L_6;
 	}
 }
-// Method Definition Index: 135549
+// Method Definition Index: 138705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m2DFEF1E0E73BA769876FA26DD8A8C329B2F6CF96 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t00714662078BA672F39C314125D83E98BAF9AF2F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3505,13 +3505,13 @@ IL2CPP_EXTERN_C void MonoScriptData_t7E09E4D2F5A82A9896E7451AFC2CD67D40F31617_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135550
+// Method Definition Index: 138706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientInfo__ctor_mCA57DC9A3634E18F359CC708A97AB5E1F1CECABC (ClientInfo_t45BF7157C0A68CB6555C1C3DDDA9B7A8F6EAFC20* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ClientInfo.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ClientInfo.cs:15>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ClientInfo.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ClientInfo.cs:15>
 		return;
 	}
 }
@@ -3523,89 +3523,89 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientInfo__ctor_mCA57DC9A3634E18F359CC7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135551
+// Method Definition Index: 138707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command__ctor_m228BD4088F16C77400226719DFD4CA7740117784 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:20>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:20>
 		return;
 	}
 }
-// Method Definition Index: 135552
+// Method Definition Index: 138708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command__ctor_m8FCBA9B8CD4EAE424E7AB2347939BE56A2640CCA (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4* ___0_request, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:23>
 		uint32_t L_0;
 		L_0 = CommandID_GenerateNewId_mC62D3E05B4AB36BBC79D5AB5C771509FAD886FCD(NULL);
 		__this->___id = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:24>
 		PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4* L_1 = ___0_request;
 		__this->___ping = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___ping), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 135553
+// Method Definition Index: 138709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command__ctor_m9C2083C5DF154E1E970F1ACEDC7C6987FC360C1D (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* ___0_request, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:27>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:29>
 		uint32_t L_0;
 		L_0 = CommandID_GenerateNewId_mC62D3E05B4AB36BBC79D5AB5C771509FAD886FCD(NULL);
 		__this->___id = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:30>
 		ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* L_1 = ___0_request;
 		__this->___connect = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___connect), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 135554
+// Method Definition Index: 138710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command__ctor_mF1BED75A2D1799879258EFA63C8AD0F2B75BC1F3 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* ___0_request, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:33>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:35>
 		uint32_t L_0;
 		L_0 = CommandID_GenerateNewId_mC62D3E05B4AB36BBC79D5AB5C771509FAD886FCD(NULL);
 		__this->___id = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:36>
 		SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* L_1 = ___0_request;
 		__this->___subscribe = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subscribe), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 135555
+// Method Definition Index: 138711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command__ctor_m73D07E9A6DAF6F8D274FF7F7DBB77D6D84420BD2 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* ___0_request, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:39>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:41>
 		uint32_t L_0;
 		L_0 = CommandID_GenerateNewId_mC62D3E05B4AB36BBC79D5AB5C771509FAD886FCD(NULL);
 		__this->___id = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:42>
 		UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* L_1 = ___0_request;
 		__this->___unsubscribe = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___unsubscribe), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 135556
+// Method Definition Index: 138712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* Command_FromJSON_mEBB8722BB4BAB5F4F4BA717C2A7C1BC4C50088E0 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3616,7 +3616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Command_tFC6207D243269172C0E75EAF25DF4020AFEF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:47>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
 		L_0 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_data;
@@ -3629,7 +3629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Command_tFC6207D243269172C0E75EAF25DF4020AFEF
 		return L_3;
 	}
 }
-// Method Definition Index: 135557
+// Method Definition Index: 138713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Command_GetBytes_m6E3F76B92C90B3A431A6C1D17A63E530D64858F3 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3639,7 +3639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:52>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
 		L_0 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		il2cpp_codegen_runtime_class_init_inline(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_il2cpp_TypeInfo_var);
@@ -3651,7 +3651,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_2;
 	}
 }
-// Method Definition Index: 135558
+// Method Definition Index: 138714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Command_ToString_mC91713412A2DD32FC6FCC5500DE8211DBB2EADD5 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3661,23 +3661,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Command_ToString_mC91713412A2DD32FC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:57>
 		il2cpp_codegen_runtime_class_init_inline(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_il2cpp_TypeInfo_var);
 		String_t* L_0;
 		L_0 = JsonConvert_SerializeObject_m2AB5818117B98B4B91A9362D8F222763D390F414(__this, 0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 135559
+// Method Definition Index: 138715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Command_IsPing_m5735AC5CF02E1DD162C5FD6E6C6348020C183556 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:62>
 		PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4* L_0 = __this->___ping;
 		return (bool)((!(((RuntimeObject*)(PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 135560
+// Method Definition Index: 138716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Command_GetMethod_m7ED15E81CF4417DF7A8A921CF47FBC89D0CB7FA9 (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3691,7 +3691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Command_GetMethod_m7ED15E81CF4417DF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:67>
 		ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* L_0 = __this->___connect;
 		if (!L_0)
 		{
@@ -3699,13 +3699,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Command_GetMethod_m7ED15E81CF4417DF
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:69>
 		return _stringLiteral4C69A5ABD36AE74665BC61E90B89CFBA61C28AF8;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:72>
 		SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* L_1 = __this->___subscribe;
 		if (!L_1)
 		{
@@ -3713,13 +3713,13 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:74>
 		return _stringLiteralC9ABEA54E864150EDBDE3863FA7913E6586073BC;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:77>
 		UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* L_2 = __this->___unsubscribe;
 		if (!L_2)
 		{
@@ -3727,13 +3727,13 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:79>
 		return _stringLiteral74FB4E4B01F7AE144E63083EC53D9222473FB16B;
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:82>
 		PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4* L_3 = __this->___ping;
 		if (!L_3)
 		{
@@ -3741,13 +3741,13 @@ IL_002a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:84>
 		return _stringLiteralF0A195B25EEA7F29A81912B903F55D2DBC51A82B;
 	}
 
 IL_0038:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Command.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Command.cs:87>
 		return _stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098;
 	}
 }
@@ -3759,7 +3759,7 @@ IL_0038:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135561
+// Method Definition Index: 138717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandID_set_currentId_m29934AD8AA763FF6BA6B5580B44B599BA46BFF00 (uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3769,13 +3769,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandID_set_currentId_m29934AD8AA763FF
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:8>
 		uint32_t L_0 = ___0_value;
 		((CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_StaticFields*)il2cpp_codegen_static_fields_for(CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_il2cpp_TypeInfo_var))->___U3CcurrentIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 135562
+// Method Definition Index: 138718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t CommandID_get_currentId_mA18787D8B94987FB903EF90CBA58FC828FDC2089 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3785,21 +3785,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t CommandID_get_currentId_mA18787D8B94
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:8>
 		uint32_t L_0 = ((CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_StaticFields*)il2cpp_codegen_static_fields_for(CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_il2cpp_TypeInfo_var))->___U3CcurrentIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 135563
+// Method Definition Index: 138719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t CommandID_GenerateNewId_mC62D3E05B4AB36BBC79D5AB5C771509FAD886FCD (const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:12>
 		uint32_t L_0;
 		L_0 = CommandID_get_currentId_mA18787D8B94987FB903EF90CBA58FC828FDC2089_inline(NULL);
 		int32_t L_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_0, 1));
 		CommandID_set_currentId_m29934AD8AA763FF6BA6B5580B44B599BA46BFF00_inline(L_1, NULL);
 		return L_1;
+	}
+}
+// Method Definition Index: 138720
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandID_ResetStaticsOnLoad_mB91B280D03CA5743F27D39E458B4F579C2740F74 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:18>
+		CommandID_set_currentId_m29934AD8AA763FF6BA6B5580B44B599BA46BFF00_inline(0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:19>
+		return;
 	}
 }
 #ifdef __clang__
@@ -3810,7 +3820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t CommandID_GenerateNewId_mC62D3E05B4A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135564
+// Method Definition Index: 138721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectRequest__ctor_m0A3418042692B9358552B6C1D96548B4143DD0A9 (ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3821,46 +3831,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectRequest__ctor_m0A3418042692B93585
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:15>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:17>
 		Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_0 = (Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8*)il2cpp_codegen_object_new(Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mADDAD8DFEE6D62F17AED462A7EE4D297F3645839(L_0, Dictionary_2__ctor_mADDAD8DFEE6D62F17AED462A7EE4D297F3645839_RuntimeMethod_var);
 		__this->___subs = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subs), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:18>
 		return;
 	}
 }
-// Method Definition Index: 135565
+// Method Definition Index: 138722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectRequest__ctor_m45A136503BD614B8E6894AEFD8F9B8346726EE21 (ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* __this, String_t* ___0_token, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:20>
 		ConnectRequest__ctor_m0A3418042692B9358552B6C1D96548B4143DD0A9(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:22>
 		String_t* L_0 = ___0_token;
 		__this->___token = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___token), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 135566
+// Method Definition Index: 138723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectRequest__ctor_mD3A83672C8216A172E86133DF952787BD6AF9022 (ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* __this, String_t* ___0_token, Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* ___1_subscriptionRequests, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:25>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:27>
 		Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_0 = ___1_subscriptionRequests;
 		__this->___subs = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subs), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:28>
 		String_t* L_1 = ___0_token;
 		__this->___token = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___token), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectRequest.cs:29>
 		return;
 	}
 }
@@ -3872,7 +3882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectRequest__ctor_mD3A83672C8216A172E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135567
+// Method Definition Index: 138724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectResult__ctor_mD3B693614529955821AD591E7C530C5EB83A68BE (ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3883,14 +3893,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectResult__ctor_mD3B693614529955821A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:23>
 		Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21* L_0 = (Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21*)il2cpp_codegen_object_new(Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mF18F7FB64FFEC9F03E386541C75A386F8871A821(L_0, Dictionary_2__ctor_mF18F7FB64FFEC9F03E386541C75A386F8871A821_RuntimeMethod_var);
 		__this->___subs = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subs), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/ConnectResult.cs:24>
 		return;
 	}
 }
@@ -3902,13 +3912,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectResult__ctor_mD3B693614529955821A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135568
+// Method Definition Index: 138725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error__ctor_m517B44BFD153A78D051C794714E2F4175E08438E (Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Error.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Error.cs:13>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Error.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Error.cs:13>
 		return;
 	}
 }
@@ -3920,13 +3930,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error__ctor_m517B44BFD153A78D051C794714E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135569
+// Method Definition Index: 138726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingRequest__ctor_mBD655AAC8C7DC332A491D91B5869E84182ADE42D (PingRequest_t322A45310C6BB8E42DFFA9B38DB2E0712627CCD4* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/PingRequest.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/PingRequest.cs:8>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/PingRequest.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/PingRequest.cs:8>
 		return;
 	}
 }
@@ -3938,13 +3948,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingRequest__ctor_mBD655AAC8C7DC332A491D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135570
+// Method Definition Index: 138727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingResult__ctor_mD0B35B8F3303C8991FD15391C7143ABBDDC552BD (PingResult_t5FDC94812D30262CF46E1F607D7B0CA6541E78BC* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/PingResult.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/PingResult.cs:8>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/PingResult.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/PingResult.cs:8>
 		return;
 	}
 }
@@ -3956,13 +3966,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingResult__ctor_mD0B35B8F3303C8991FD153
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135571
+// Method Definition Index: 138728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Publication__ctor_mD1CE1D0BEA2CB2E7E35ECB5C4F5AD4F2D8EF7975 (Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Publication.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Publication.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Publication.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Publication.cs:18>
 		return;
 	}
 }
@@ -3974,17 +3984,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Publication__ctor_mD1CE1D0BEA2CB2E7E35EC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135572
+// Method Definition Index: 138729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Push__ctor_m7910617DBCCC31188334A7EB757A0E35B88F8D50 (Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:18>
 		return;
 	}
 }
-// Method Definition Index: 135573
+// Method Definition Index: 138730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Push_GetPushType_m85EDF47D79C07F2825124297D6A8BA04337B348B (Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3996,7 +4006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Push_GetPushType_m85EDF47D79C07F282
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:22>
 		bool L_0;
 		L_0 = Push_IsPub_m3CDA6BA73314478FBAE9D52BF56A2D9FCD15FDEF(__this, NULL);
 		if (!L_0)
@@ -4005,13 +4015,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Push_GetPushType_m85EDF47D79C07F282
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:24>
 		return _stringLiteralD62A5F71BE63E991A26E3717B2B08604A34D5431;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:27>
 		bool L_1;
 		L_1 = Push_IsUnsub_m6078C477B2E2FDCBA0CAA5265F70F0B5A65EC4F6(__this, NULL);
 		if (!L_1)
@@ -4020,30 +4030,30 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:29>
 		return _stringLiteral49D3478D723BF00C8010B3F30F27980E131556D4;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:32>
 		return _stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098;
 	}
 }
-// Method Definition Index: 135574
+// Method Definition Index: 138731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Push_IsUnsub_m6078C477B2E2FDCBA0CAA5265F70F0B5A65EC4F6 (Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:37>
 		Unsubscribe_t13A77426E0F5D1EE8B173410F1D7491E4B588E8A* L_0 = __this->___unsubscribe;
 		return (bool)((!(((RuntimeObject*)(Unsubscribe_t13A77426E0F5D1EE8B173410F1D7491E4B588E8A*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 135575
+// Method Definition Index: 138732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Push_IsPub_m3CDA6BA73314478FBAE9D52BF56A2D9FCD15FDEF (Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Push.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Push.cs:42>
 		Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* L_0 = __this->___pub;
 		return (bool)((!(((RuntimeObject*)(Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
@@ -4056,7 +4066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Push_IsPub_m3CDA6BA73314478FBAE9D52BF56A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135576
+// Method Definition Index: 138733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2 (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4066,16 +4076,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:23>
 		__this->___originalString = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___originalString), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:26>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:26>
 		return;
 	}
 }
-// Method Definition Index: 135577
+// Method Definition Index: 138734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_PingReply_m603168D63CC60FA159CEE5EE6FAC2DCC427C6176 (uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4086,26 +4096,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:30>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:31>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		uint32_t L_2 = ___0_id;
 		NullCheck(L_1);
 		L_1->___id = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:32>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_3 = L_1;
 		PingResult_t5FDC94812D30262CF46E1F607D7B0CA6541E78BC* L_4 = (PingResult_t5FDC94812D30262CF46E1F607D7B0CA6541E78BC*)il2cpp_codegen_object_new(PingResult_t5FDC94812D30262CF46E1F607D7B0CA6541E78BC_il2cpp_TypeInfo_var);
 		PingResult__ctor_mD0B35B8F3303C8991FD15391C7143ABBDDC552BD(L_4, NULL);
 		NullCheck(L_3);
 		L_3->___ping = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___ping), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:33>
 		return L_3;
 	}
 }
-// Method Definition Index: 135578
+// Method Definition Index: 138735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_ErrorReply_mB25AE94C417FA4896EB848648ED4197CF488884C (uint32_t ___0_id, Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* ___1_error, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4115,25 +4125,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:38>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:39>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		uint32_t L_2 = ___0_id;
 		NullCheck(L_1);
 		L_1->___id = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:40>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_3 = L_1;
 		Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* L_4 = ___1_error;
 		NullCheck(L_3);
 		L_3->___error = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___error), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:41>
 		return L_3;
 	}
 }
-// Method Definition Index: 135579
+// Method Definition Index: 138736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_SubscribeReply_m49103708592F6F68CDBDB94901F5C5CC76E95EB1 (uint32_t ___0_id, SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4143,25 +4153,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:46>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:47>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		uint32_t L_2 = ___0_id;
 		NullCheck(L_1);
 		L_1->___id = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:48>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_3 = L_1;
 		SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_4 = ___1_result;
 		NullCheck(L_3);
 		L_3->___subscribe = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___subscribe), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:49>
 		return L_3;
 	}
 }
-// Method Definition Index: 135580
+// Method Definition Index: 138737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_UnsubscribeReply_m16F0F869C195693BBD44891B594FA16CE14CAF10 (uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4172,26 +4182,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:54>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:55>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		uint32_t L_2 = ___0_id;
 		NullCheck(L_1);
 		L_1->___id = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:56>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_3 = L_1;
 		UnsubscribeResult_t229D7D6755A80208C05E4308DA7310EF91BF6587* L_4 = (UnsubscribeResult_t229D7D6755A80208C05E4308DA7310EF91BF6587*)il2cpp_codegen_object_new(UnsubscribeResult_t229D7D6755A80208C05E4308DA7310EF91BF6587_il2cpp_TypeInfo_var);
 		UnsubscribeResult__ctor_mEF64879DB260FA21F1AFC793B34D92636660998D(L_4, NULL);
 		NullCheck(L_3);
 		L_3->___unsubscribe = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___unsubscribe), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:57>
 		return L_3;
 	}
 }
-// Method Definition Index: 135581
+// Method Definition Index: 138738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_ConnectReply_mF3EA663E799FBED45A0E3EAE80906D6CAA579F7C (uint32_t ___0_id, ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4201,25 +4211,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:62>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:63>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		uint32_t L_2 = ___0_id;
 		NullCheck(L_1);
 		L_1->___id = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:64>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_3 = L_1;
 		ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* L_4 = ___1_result;
 		NullCheck(L_3);
 		L_3->___connect = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___connect), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:65>
 		return L_3;
 	}
 }
-// Method Definition Index: 135582
+// Method Definition Index: 138739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_PushReply_mA1441791F0E655E8F898EB4A7950258D0102600F (Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* ___0_push, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4229,24 +4239,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:70>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:70>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)il2cpp_codegen_object_new(Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_il2cpp_TypeInfo_var);
 		Reply__ctor_mC3C4BD0A88788B8C6F3E7D3E29BD0DA61C03CFD2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:71>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = L_0;
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_2 = ___0_push;
 		NullCheck(L_1);
 		L_1->___push = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___push), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:72>
 		return L_1;
 	}
 }
-// Method Definition Index: 135583
+// Method Definition Index: 138740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_FromJson_m597D060467875A73097CAA8BBD66B953FBC3573F (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_jsonData, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:77>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
 		L_0 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_jsonData;
@@ -4258,7 +4268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		return L_3;
 	}
 }
-// Method Definition Index: 135584
+// Method Definition Index: 138741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* Reply_FromJson_mAC46459BEAF4180FB760FEDFCCDF252850EED808 (String_t* ___0_jsonData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4269,22 +4279,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:82>
 		String_t* L_0 = ___0_jsonData;
 		il2cpp_codegen_runtime_class_init_inline(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_il2cpp_TypeInfo_var);
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1;
 		L_1 = JsonConvert_DeserializeObject_TisReply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_mFCCA7BCB2EFDF7CC03522AC730E62820A67C1EE8(L_0, JsonConvert_DeserializeObject_TisReply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E_mFCCA7BCB2EFDF7CC03522AC730E62820A67C1EE8_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:83>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_2 = L_1;
 		String_t* L_3 = ___0_jsonData;
 		NullCheck(L_2);
 		L_2->___originalString = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___originalString), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:84>
 		return L_2;
 	}
 }
-// Method Definition Index: 135585
+// Method Definition Index: 138742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Reply_ToJson_mC17D1F16EC73D5130226073088F73AA9A9A2FF11 (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4294,7 +4304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:89>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
 		L_0 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		il2cpp_codegen_runtime_class_init_inline(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_il2cpp_TypeInfo_var);
@@ -4306,11 +4316,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_2;
 	}
 }
-// Method Definition Index: 135586
+// Method Definition Index: 138743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Reply_HasError_m809FAACC7916386D526BC3316A926F51AEEA1422 (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Reply.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Reply.cs:94>
 		Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* L_0 = __this->___error;
 		if (!L_0)
 		{
@@ -4337,17 +4347,17 @@ IL_0017:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135587
+// Method Definition Index: 138744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubscribeRequest__ctor_mAAE14F6D002A6FECD2C3E1F8596C60DFA6A5DF46 (SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:24>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:24>
 		return;
 	}
 }
-// Method Definition Index: 135588
+// Method Definition Index: 138745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF02F9E56B77D6E511772A63EBF1FF62DFDCE2C24* SubscribeRequest_getRequestFromRepo_m0C780E065E655219F63AF65A35A288B308ACA116 (RuntimeObject* ___0_repository, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4393,7 +4403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF02F9E56B77D6E511772A63EBF1FF62DFDCE2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135589
+// Method Definition Index: 138746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CgetRequestFromRepoU3Ed__6_MoveNext_mCB938C775B546A666F898417C1AEB4626A47C8C8 (U3CgetRequestFromRepoU3Ed__6_t8197C5D4BFBCBFAB2E25AB65031CF07128FAC37C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4440,12 +4450,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CgetRequestFromRepoU3Ed__6_MoveNext_mC
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:28>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:28>
 			Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_2 = (Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8*)il2cpp_codegen_object_new(Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8_il2cpp_TypeInfo_var);
 			Dictionary_2__ctor_mADDAD8DFEE6D62F17AED462A7EE4D297F3645839(L_2, Dictionary_2__ctor_mADDAD8DFEE6D62F17AED462A7EE4D297F3645839_RuntimeMethod_var);
 			__this->___U3CsubscriptionRequestsU3E5__2 = L_2;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsubscriptionRequestsU3E5__2), (void*)L_2);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
 			RuntimeObject* L_3 = __this->___repository;
 			NullCheck(L_3);
 			RuntimeObject* L_4;
@@ -4507,7 +4517,7 @@ IL_0149_1:
 
 IL_0034_2:
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
 					RuntimeObject* L_10 = __this->___U3CU3E7__wrap2;
 					NullCheck(L_10);
 					KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F L_11;
@@ -4532,7 +4542,7 @@ IL_0045_2:
 						}
 					}
 					{
-						//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:34>
+						//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:34>
 						KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F* L_13 = (KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F*)(&__this->___U3CsubIteratorU3E5__4);
 						Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_14;
 						L_14 = KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_inline(L_13, KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_RuntimeMethod_var);
@@ -4579,7 +4589,7 @@ IL_00a7_3:
 						String_t* L_24;
 						L_24 = TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9((&V_3), TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9_RuntimeMethod_var);
 						V_2 = L_24;
-						//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:35>
+						//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:35>
 						goto IL_00d6_2;
 					}
 				}
@@ -4596,9 +4606,9 @@ IL_00a7_3:
 CATCH_00b1_2:
 				{
 					Exception_t* L_25 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:36>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:36>
 					V_4 = L_25;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:38>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:38>
 					KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F* L_26 = (KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F*)(&__this->___U3CsubIteratorU3E5__4);
 					Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_27;
 					L_27 = KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_inline(L_26, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_RuntimeMethod_var)));
@@ -4610,18 +4620,18 @@ CATCH_00b1_2:
 					L_30 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA160EEC4F288CE702995D3C3C864F62B8B22E4A2)), L_29, NULL);
 					NullCheck(L_27);
 					Subscription_OnError_m75A19987A3E9832A0504649A0D437E1B7BBD0CC4(L_27, L_30, NULL);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:39>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:39>
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_0120_2;
 				}
 
 IL_00d6_2:
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:41>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:42>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:43>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:44>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:45>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:41>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:42>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:43>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:44>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:45>
 					Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_31 = __this->___U3CsubscriptionRequestsU3E5__2;
 					KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F* L_32 = (KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F*)(&__this->___U3CsubIteratorU3E5__4);
 					String_t* L_33;
@@ -4645,14 +4655,14 @@ IL_00d6_2:
 					Il2CppCodeGenWriteBarrier((void**)(&L_40->___token), (void*)L_41);
 					NullCheck(L_31);
 					Dictionary_2_Add_mEBCFA457DFFE5A25C49EF0E6D1807D0937976201(L_31, L_33, L_40, Dictionary_2_Add_mEBCFA457DFFE5A25C49EF0E6D1807D0937976201_RuntimeMethod_var);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:46>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:46>
 					KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F* L_42 = (KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F*)(&__this->___U3CsubIteratorU3E5__4);
 					il2cpp_codegen_initobj(L_42, sizeof(KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F));
 				}
 
 IL_0120_2:
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:29>
 					RuntimeObject* L_43 = __this->___U3CU3E7__wrap2;
 					NullCheck(L_43);
 					bool L_44;
@@ -4676,7 +4686,7 @@ IL_014a_1:
 		{
 			__this->___U3CU3E7__wrap2 = (RuntimeObject*)NULL;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)(RuntimeObject*)NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:48>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:48>
 			Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_45 = __this->___U3CsubscriptionRequestsU3E5__2;
 			V_1 = L_45;
 			goto IL_017a;
@@ -4709,7 +4719,7 @@ CATCH_015a:
 
 IL_017a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeRequest.cs:49>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		__this->___U3CsubscriptionRequestsU3E5__2 = (Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsubscriptionRequestsU3E5__2), (void*)(Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8*)NULL);
@@ -4731,7 +4741,7 @@ IL2CPP_EXTERN_C  void U3CgetRequestFromRepoU3Ed__6_MoveNext_mCB938C775B546A666F8
 	_thisAdjusted = reinterpret_cast<U3CgetRequestFromRepoU3Ed__6_t8197C5D4BFBCBFAB2E25AB65031CF07128FAC37C*>(__this + _offset);
 	U3CgetRequestFromRepoU3Ed__6_MoveNext_mCB938C775B546A666F898417C1AEB4626A47C8C8(_thisAdjusted, method);
 }
-// Method Definition Index: 135590
+// Method Definition Index: 138747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CgetRequestFromRepoU3Ed__6_SetStateMachine_m534D48AD86324F539239CBF64F977161A0D4F1B5 (U3CgetRequestFromRepoU3Ed__6_t8197C5D4BFBCBFAB2E25AB65031CF07128FAC37C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4764,7 +4774,7 @@ IL2CPP_EXTERN_C  void U3CgetRequestFromRepoU3Ed__6_SetStateMachine_m534D48AD8632
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135591
+// Method Definition Index: 138748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubscribeResult__ctor_mC2459EA6C363B7AA9CD399D1D157E563630E394C (SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4774,13 +4784,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubscribeResult__ctor_mC2459EA6C363B7AA9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:21>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:23>
 		PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024* L_0 = (PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024*)(PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024*)SZArrayNew(PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024_il2cpp_TypeInfo_var, (uint32_t)0);
 		__this->___publications = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___publications), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/SubscribeResult.cs:24>
 		return;
 	}
 }
@@ -4792,13 +4802,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubscribeResult__ctor_mC2459EA6C363B7AA9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135592
+// Method Definition Index: 138749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Unsubscribe__ctor_mD973C6987EAF49E0DB2111AC8307C174D9E18DAF (Unsubscribe_t13A77426E0F5D1EE8B173410F1D7491E4B588E8A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Unsubscribe.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Unsubscribe.cs:14>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/Unsubscribe.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/Unsubscribe.cs:14>
 		return;
 	}
 }
@@ -4810,13 +4820,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Unsubscribe__ctor_mD973C6987EAF49E0DB211
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135593
+// Method Definition Index: 138750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsubscribeRequest__ctor_m05EB5894BF48326C4AD698B25CFD841EE34598CA (UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/UnsubscribeRequest.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/UnsubscribeRequest.cs:13>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/UnsubscribeRequest.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/UnsubscribeRequest.cs:13>
 		return;
 	}
 }
@@ -4828,13 +4838,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsubscribeRequest__ctor_m05EB5894BF4832
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135594
+// Method Definition Index: 138751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsubscribeResult__ctor_mEF64879DB260FA21F1AFC793B34D92636660998D (UnsubscribeResult_t229D7D6755A80208C05E4308DA7310EF91BF6587* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/UnsubscribeResult.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/UnsubscribeResult.cs:8>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/UnsubscribeResult.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/UnsubscribeResult.cs:8>
 		return;
 	}
 }
@@ -4846,7 +4856,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsubscribeResult__ctor_mEF64879DB260FA2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135595
+// Method Definition Index: 138752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessages_m4343B9EF6B5E2EA1683474A94F57C96E277206FC (String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4858,7 +4868,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessage
 	}
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:13>
 		String_t* L_0 = ___0_message;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)1);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = L_1;
@@ -4868,7 +4878,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessage
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3;
 		L_3 = String_Split_m03F46561E2DF46D1E3AE749A77706EFC2F6488F4(L_0, L_2, 0, NULL);
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:15>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = V_0;
 		NullCheck(L_4);
 		if ((((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))) <= ((int32_t)1)))
@@ -4877,22 +4887,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessage
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:18>
 		BatchMessagesUtil_FixJsonSplit_m5E88367DC7A34191EDA7B70A06278B56B61049C5((&V_0), NULL);
 	}
 
 IL_0023:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:21>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = V_0;
 		return (RuntimeObject*)L_5;
 	}
 }
-// Method Definition Index: 135596
+// Method Definition Index: 138753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessages_mD90859C09C198BF0AF81780F7F9FE37646D4C5DE (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_byteMessage, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:31>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
 		L_0 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_byteMessage;
@@ -4904,7 +4914,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BatchMessagesUtil_SplitMessage
 		return L_3;
 	}
 }
-// Method Definition Index: 135597
+// Method Definition Index: 138754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchMessagesUtil_FixJsonSplit_m5E88367DC7A34191EDA7B70A06278B56B61049C5 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248** ___0_pubs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4916,14 +4926,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BatchMessagesUtil_FixJsonSplit_m5E88367D
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
 		V_0 = 0;
 		goto IL_003c;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:47>
 		int32_t L_0 = V_0;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -4931,7 +4941,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:49>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248** L_1 = ___0_pubs;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = *((StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248**)L_1);
 		int32_t L_3 = V_0;
@@ -4949,7 +4959,7 @@ IL_0004:
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:52>
 		int32_t L_10 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248** L_11 = ___0_pubs;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = *((StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248**)L_11);
@@ -4960,7 +4970,7 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:54>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248** L_13 = ___0_pubs;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = *((StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248**)L_13);
 		int32_t L_15 = V_0;
@@ -4969,20 +4979,20 @@ IL_001a:
 		String_t* L_17 = *((String_t**)L_16);
 		String_t* L_18;
 		L_18 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_17, _stringLiteral4D8D9C94AC5DA5FCED2EC8A64E10E714A2515C30, NULL);
-		*((RuntimeObject**)L_16) = (RuntimeObject*)L_18;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_16, (void*)(RuntimeObject*)L_18);
+		*((String_t**)L_16) = (String_t*)L_18;
+		Il2CppCodeGenWriteBarrier((void**)(String_t**)L_16, (void*)(String_t*)L_18);
 	}
 
 IL_0038:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
 		int32_t L_19 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_003c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:45>
 		int32_t L_20 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248** L_21 = ___0_pubs;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = *((StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248**)L_21);
@@ -4993,7 +5003,7 @@ IL_003c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/BatchMessagesUtil.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/BatchMessagesUtil.cs:57>
 		return;
 	}
 }
@@ -5013,7 +5023,7 @@ IL_003c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135598
+// Method Definition Index: 138755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_add_m_OnConnected_mDC549EB3E1882E0178DB5E864B17E39D8EEA0D82 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5056,7 +5066,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135599
+// Method Definition Index: 138756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_remove_m_OnConnected_m3C657F4C6113811FD0F258C9A18AE26FC873C31E (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5099,7 +5109,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135600
+// Method Definition Index: 138757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client__ctor_m9630C9BA1DC5803621779B30973565863656D3AC (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* ___0_config, RuntimeObject* ___1_actionScheduler, RuntimeObject* ___2_metrics, RuntimeObject* ___3_threadUtils, RuntimeObject* ___4_websocketFactory, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5116,15 +5126,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client__ctor_m9630C9BA1DC5803621779B3097
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:48>
 		il2cpp_codegen_runtime_class_init_inline(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_0;
 		L_0 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F((5.0), NULL);
 		__this->___m_NetworkCheckInterval = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:53>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:54>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:56>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
 		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		NullCheck(L_1);
@@ -5132,60 +5142,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client__ctor_m9630C9BA1DC5803621779B3097
 		L_2 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_1, _stringLiteral9ED931619E39F59A8520C1E3B03FEA2E9A56FB60);
 		__this->___k_PongMessage = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___k_PongMessage), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:57>
 		RuntimeObject* L_3 = ___3_threadUtils;
 		__this->___m_ThreadUtils = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ThreadUtils), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:58>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_4 = ___0_config;
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_5;
 		L_5 = Client_InitNetworkUtil_m51BC6EF51229181C9DDB84A37085F9AC08E2C8CD(__this, L_4, NULL);
 		__this->___m_Config = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Config), (void*)L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:59>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:59>
 		RuntimeObject* L_6 = ___2_metrics;
 		__this->___m_Metrics = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Metrics), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:60>
 		RuntimeObject* L_7 = ___1_actionScheduler;
 		__this->___m_ActionScheduler = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActionScheduler), (void*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:61>
 		RuntimeObject* L_8 = ___4_websocketFactory;
 		__this->___m_WebsocketFactory = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_WebsocketFactory), (void*)L_8);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:62>
 		ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* L_9 = (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415*)il2cpp_codegen_object_new(ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415_il2cpp_TypeInfo_var);
 		ConcurrentDictSubscriptionRepository__ctor_m81A300959E4AD7C198817A184B8460DF01C8C52F(L_9, NULL);
 		__this->___SubscriptionRepository = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___SubscriptionRepository), (void*)L_9);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:63>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:64>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:65>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:66>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:66>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:67>
 		RuntimeObject* L_10 = __this->___SubscriptionRepository;
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_11 = (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404*)il2cpp_codegen_object_new(Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404_il2cpp_TypeInfo_var);
 		Action_1__ctor_m1BA854F3F4319EA4A4294DDFDA21C395B8D0FF87(L_11, __this, (intptr_t)((void*)Client_U3C_ctorU3Eb__24_0_m48CDC15542258E5A55B8313E52DB524622FC521D_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		InterfaceActionInvoker1< Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* >::Invoke(0, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_10, L_11);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:68>
 		ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264* L_12 = (ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264*)il2cpp_codegen_object_new(ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264_il2cpp_TypeInfo_var);
 		ExponentialBackoffStrategy__ctor_m69A87D920C9C1E51AA1174CD850104D03B79C5AF(L_12, NULL);
 		__this->___m_Backoff = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Backoff), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:69>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_13 = ___0_config;
 		RuntimeObject* L_14 = ___1_actionScheduler;
 		CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_15 = (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324*)il2cpp_codegen_object_new(CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324_il2cpp_TypeInfo_var);
 		CommandManager__ctor_mB5DF43E86E43CB28D571F894721F79AE06175146(L_15, L_13, L_14, NULL);
 		__this->___m_CommandManager = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CommandManager), (void*)L_15);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 135601
+// Method Definition Index: 138758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* Client_InitNetworkUtil_m51BC6EF51229181C9DDB84A37085F9AC08E2C8CD (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* ___0_config, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5195,7 +5205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:78>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_0 = ___0_config;
 		NullCheck(L_0);
 		RuntimeObject* L_1 = L_0->___NetworkUtil;
@@ -5205,7 +5215,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE7
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:80>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_2 = ___0_config;
 		NetworkUtil_t34C3C3530463117ECAAE9E9EA8E8D21AAABC3965* L_3 = (NetworkUtil_t34C3C3530463117ECAAE9E9EA8E8D21AAABC3965*)il2cpp_codegen_object_new(NetworkUtil_t34C3C3530463117ECAAE9E9EA8E8D21AAABC3965_il2cpp_TypeInfo_var);
 		NetworkUtil__ctor_m681B4CBB639DB5C5B3A0A8A760CCE9C174E14D28(L_3, NULL);
@@ -5216,12 +5226,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE7
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:83>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_4 = ___0_config;
 		return L_4;
 	}
 }
-// Method Definition Index: 135602
+// Method Definition Index: 138759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tCB916F50C6C3BAA2105FB78A5185333E55C5320E* Client_SendCommandAsync_m2045FF9DABDEF9254E40E8C40D511A13A351BC57 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, uint32_t ___0_id, Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* ___1_command, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5263,7 +5273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tCB916F50C6C3BAA2105FB78A5185333E55C53
 		return L_5;
 	}
 }
-// Method Definition Index: 135603
+// Method Definition Index: 138760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnIdentityChanged_m2D2BBB74F829D9D6CA61496E20619093B0BD9B4D (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, String_t* ___0_playerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5275,7 +5285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnIdentityChanged_m2D2BBB74F829D9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:155>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:155>
 		bool L_0 = __this->___m_Disabled;
 		if (!L_0)
 		{
@@ -5283,37 +5293,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnIdentityChanged_m2D2BBB74F829D9
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:157>
 		return;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:160>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:161>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:162>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:163>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:164>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:165>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:166>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:167>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:168>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:169>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:170>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:171>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:172>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:160>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:161>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:162>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:163>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:164>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:165>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:166>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:167>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:168>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:169>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:170>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:173>
 		RuntimeObject* L_1 = __this->___m_ThreadUtils;
 		Func_1_t60B0B212E646FAA748170ABB47E557CC31788685* L_2 = (Func_1_t60B0B212E646FAA748170ABB47E557CC31788685*)il2cpp_codegen_object_new(Func_1_t60B0B212E646FAA748170ABB47E557CC31788685_il2cpp_TypeInfo_var);
 		Func_1__ctor_m6980BCC56FF4CA762C712085B3CCD3CE13C5C67E(L_2, __this, (intptr_t)((void*)Client_U3COnIdentityChangedU3Eb__27_0_mD3A16FD6E7CB2DEAE3887BCEDFD4E4EF5F9AFB11_RuntimeMethod_var), NULL);
 		NullCheck(L_1);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_3;
 		L_3 = GenericInterfaceFuncInvoker1< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572*, Func_1_t60B0B212E646FAA748170ABB47E557CC31788685* >::Invoke(IUnityThreadUtils_Send_TisTask_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_m797363C6C5E1A202DAE5817CB14C072416429E53_RuntimeMethod_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:174>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:174>
 		return;
 	}
 }
-// Method Definition Index: 135604
+// Method Definition Index: 138761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_DisconnectAsync_m76FE0282B0566742FE908AE70AF687444B6B480F (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5328,7 +5338,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:178>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:178>
 		int64_t L_0 = __this->___m_ReconnectionActionId;
 		if ((((int64_t)L_0) <= ((int64_t)((int64_t)0))))
 		{
@@ -5336,7 +5346,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:180>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:180>
 		RuntimeObject* L_1 = __this->___m_ActionScheduler;
 		int64_t L_2 = __this->___m_ReconnectionActionId;
 		NullCheck(L_1);
@@ -5345,7 +5355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:183>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:183>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_3 = __this->___m_DisconnectionCompletionSource;
 		if (!L_3)
 		{
@@ -5353,7 +5363,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:185>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:185>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_4 = __this->___m_DisconnectionCompletionSource;
 		NullCheck(L_4);
 		Task_1_tE73F00EEC29EE445172E700CA9CDFFA100E5B79C* L_5;
@@ -5363,9 +5373,9 @@ IL_001b:
 
 IL_002f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:188>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:188>
 		__this->___m_WantConnected = (bool)0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:189>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:189>
 		RuntimeObject* L_6 = __this->___m_WebsocketClient;
 		if (L_6)
 		{
@@ -5373,9 +5383,9 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:191>
 		Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6(__this, 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:192>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:192>
 		il2cpp_codegen_runtime_class_init_inline(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_7;
 		L_7 = Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline(NULL);
@@ -5384,21 +5394,21 @@ IL_002f:
 
 IL_004b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:195>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:195>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_8 = (TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)il2cpp_codegen_object_new(TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_m957629DF0C9A66BE7513B55E52961CD77ABAC758(L_8, TaskCompletionSource_1__ctor_m957629DF0C9A66BE7513B55E52961CD77ABAC758_RuntimeMethod_var);
 		__this->___m_DisconnectionCompletionSource = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisconnectionCompletionSource), (void*)L_8);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:196>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:196>
 		Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6(__this, 3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:197>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:197>
 		RuntimeObject* L_9 = __this->___m_WebsocketClient;
 		NullCheck(L_9);
 		InterfaceActionInvoker2< int32_t, String_t* >::Invoke(1, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_9, ((int32_t)1000), (String_t*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:198>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:198>
 		__this->___m_WebsocketClient = (RuntimeObject*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_WebsocketClient), (void*)(RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:199>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:199>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_10 = __this->___m_DisconnectionCompletionSource;
 		NullCheck(L_10);
 		Task_1_tE73F00EEC29EE445172E700CA9CDFFA100E5B79C* L_11;
@@ -5406,7 +5416,7 @@ IL_004b:
 		return L_11;
 	}
 }
-// Method Definition Index: 135605
+// Method Definition Index: 138762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_ResetAsync_m76D588A8CAE27B3C4AC5A68EDAA976D87BE1AA91 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, bool ___0_reconnect, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5443,7 +5453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 135606
+// Method Definition Index: 138763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_ConnectAsync_m348257A0D3C6465A427631323705459B5C1514C9 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5478,7 +5488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 135607
+// Method Definition Index: 138764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketOpen_m4F06D0550BA0ABF6FAA7DDBD5FA5CADA72E4DC10 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5511,7 +5521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketOpen_m4F06D0550BA0ABF6
 		return;
 	}
 }
-// Method Definition Index: 135608
+// Method Definition Index: 138765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_SetupPingDeadline_m30C16A42E160883A451E8C3F3BD9B2302035D831 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5523,7 +5533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_SetupPingDeadline_m30C16A42E16088
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:305>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:305>
 		uint32_t L_0 = __this->___m_ServerPingIntervalS;
 		if (!L_0)
 		{
@@ -5531,7 +5541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_SetupPingDeadline_m30C16A42E16088
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:307>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:307>
 		RuntimeObject* L_1 = __this->___m_ActionScheduler;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)Client_PingDeadline_m95651EED9991E7D61CE9816AC844596FFEDA0363_RuntimeMethod_var), NULL);
@@ -5547,11 +5557,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_SetupPingDeadline_m30C16A42E16088
 
 IL_003a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:309>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:309>
 		return;
 	}
 }
-// Method Definition Index: 135609
+// Method Definition Index: 138766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_CancelPingDeadline_mFC9575BC8F47A51E16CE24E293175CEA553D97AB (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5561,7 +5571,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_CancelPingDeadline_mFC9575BC8F47A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:313>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:313>
 		int64_t L_0 = __this->___m_PingDeadlineScheduledId;
 		if (!L_0)
 		{
@@ -5569,22 +5579,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_CancelPingDeadline_mFC9575BC8F47A
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:315>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:315>
 		RuntimeObject* L_1 = __this->___m_ActionScheduler;
 		int64_t L_2 = __this->___m_PingDeadlineScheduledId;
 		NullCheck(L_1);
 		InterfaceActionInvoker1< int64_t >::Invoke(1, IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:316>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:316>
 		__this->___m_PingDeadlineScheduledId = ((int64_t)0);
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:318>
 		return;
 	}
 }
-// Method Definition Index: 135610
+// Method Definition Index: 138767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_PingDeadline_m95651EED9991E7D61CE9816AC844596FFEDA0363 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5594,9 +5604,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_PingDeadline_m95651EED9991E7D61CE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:322>
 		__this->___m_PingDeadlineScheduledId = ((int64_t)0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:323>
 		int32_t L_0 = __this->___m_ConnectionState;
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
@@ -5604,21 +5614,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_PingDeadline_m95651EED9991E7D61CE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:325>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:325>
 		return;
 	}
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:329>
 		RuntimeObject* L_1 = __this->___m_WebsocketClient;
 		NullCheck(L_1);
 		InterfaceActionInvoker2< int32_t, String_t* >::Invoke(1, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_1, ((int32_t)1000), (String_t*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:330>
 		return;
 	}
 }
-// Method Definition Index: 135611
+// Method Definition Index: 138768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketMessage_m9CC15D00E79B580A5E0D1CAE52732B051F695E21 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_payload, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5638,20 +5648,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketMessage_m9CC15D00E79B5
 	Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* V_2 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:335>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:336>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:336>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_payload;
 		RuntimeObject* L_1;
 		L_1 = BatchMessagesUtil_SplitMessages_mD90859C09C198BF0AF81780F7F9FE37646D4C5DE(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:337>
 		RuntimeObject* L_2 = __this->___m_Metrics;
 		RuntimeObject* L_3 = V_0;
 		int32_t L_4;
 		L_4 = Enumerable_Count_TisString_t_m498656AA08CF7218D7153CF70BC5E1110D19B7F0(L_3, Enumerable_Count_TisString_t_m498656AA08CF7218D7153CF70BC5E1110D19B7F0_RuntimeMethod_var);
 		NullCheck(L_2);
 		InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(2, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_2, _stringLiteral438D70CF1AB7FEC617413CDD61EC8A6B286FE561, ((double)L_4), (RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:339>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:339>
 		RuntimeObject* L_5 = V_0;
 		NullCheck(L_5);
 		RuntimeObject* L_6;
@@ -5691,16 +5701,16 @@ IL_007b:
 
 IL_0028_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:339>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:339>
 				RuntimeObject* L_9 = V_1;
 				NullCheck(L_9);
 				String_t* L_10;
 				L_10 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IEnumerator_1_t73FD060C436E3C4264A734C8F8DCC01DFF6046B8_il2cpp_TypeInfo_var, L_9);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:341>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:341>
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_11;
 				L_11 = Reply_FromJson_mAC46459BEAF4180FB760FEDFCCDF252850EED808(L_10, NULL);
 				V_2 = L_11;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:342>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:342>
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_12 = V_2;
 				NullCheck(L_12);
 				uint32_t L_13 = L_12->___id;
@@ -5710,7 +5720,7 @@ IL_0028_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:344>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:344>
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_14 = V_2;
 				Client_HandleCommandReply_mEF5B370962FA9D0C1E121CBAA4A14B4CEEF82749(__this, L_14, NULL);
 				goto IL_0068_1;
@@ -5718,7 +5728,7 @@ IL_0028_1:
 
 IL_0046_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:346>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:346>
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_15 = V_2;
 				NullCheck(L_15);
 				Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_16 = L_15->___push;
@@ -5729,12 +5739,12 @@ IL_0046_1:
 			}
 			try
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:350>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:350>
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_17 = V_2;
 				NullCheck(L_17);
 				Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_18 = L_17->___push;
 				Client_HandlePushMessage_m92A2C635323157C2B2E0998A9B0C1F41B042B41E(__this, L_18, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:351>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:351>
 				goto IL_0068_1;
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -5755,8 +5765,8 @@ IL_0046_1:
 CATCH_005c_1:
 			{
 				NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_19 = ((NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)IL2CPP_GET_ACTIVE_EXCEPTION(NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*));;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:352>
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:355>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:352>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:355>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0068_1;
 			}
@@ -5764,21 +5774,21 @@ CATCH_005c_1:
 CATCH_005f_1:
 			{
 				Exception_t* L_20 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:356>
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:359>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:356>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:359>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0068_1;
 			}
 
 IL_0062_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:367>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:367>
 				Client_HandleServerPing_m0D0DA5B2A8A506AA5229A9BB8D3F892F81215C00(__this, NULL);
 			}
 
 IL_0068_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:339>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:339>
 				RuntimeObject* L_21 = V_1;
 				NullCheck(L_21);
 				bool L_22;
@@ -5800,11 +5810,11 @@ IL_0068_1:
 
 IL_007c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:370>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:370>
 		return;
 	}
 }
-// Method Definition Index: 135612
+// Method Definition Index: 138769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandleServerPing_m0D0DA5B2A8A506AA5229A9BB8D3F892F81215C00 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5815,9 +5825,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandleServerPing_m0D0DA5B2A8A506A
 	}
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:374>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:374>
 		Client_CancelPingDeadline_mFC9575BC8F47A51E16CE24E293175CEA553D97AB(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:375>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:375>
 		bool L_0 = __this->___m_Pong;
 		if (!L_0)
 		{
@@ -5826,12 +5836,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandleServerPing_m0D0DA5B2A8A506A
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:380>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:380>
 		RuntimeObject* L_1 = __this->___m_WebsocketClient;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___k_PongMessage;
 		NullCheck(L_1);
 		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(2, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:381>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:381>
 		goto IL_0024;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -5847,25 +5857,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandleServerPing_m0D0DA5B2A8A506A
 CATCH_0021:
 	{
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_3 = ((WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)IL2CPP_GET_ACTIVE_EXCEPTION(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:382>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:387>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:382>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:387>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002a;
 	}
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:391>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:391>
 		Client_SetupPingDeadline_m30C16A42E160883A451E8C3F3BD9B2302035D831(__this, NULL);
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:392>
 		return;
 	}
 }
-// Method Definition Index: 135613
+// Method Definition Index: 138770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketError_m1BCFC9D8F5E559F88F117209560874436AFFEDFE (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, String_t* ___0_msg, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5876,15 +5886,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketError_m1BCFC9D8F5E559F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:396>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:396>
 		RuntimeObject* L_0 = __this->___m_Metrics;
 		NullCheck(L_0);
 		InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(2, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_0, _stringLiteralF0DBB5B53BADA8F05CF6F035A30C414F10DDB104, (1.0), (RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:398>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:398>
 		return;
 	}
 }
-// Method Definition Index: 135614
+// Method Definition Index: 138771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketClose_m67D0935D9DE085BA228F9730CB7FB40C958661AC (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, int32_t ___0_originalCode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5910,15 +5920,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketClose_m67D0935D9DE085B
 	try
 	{
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:404>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:404>
 			Client_CancelPingDeadline_mFC9575BC8F47A51E16CE24E293175CEA553D97AB(__this, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:405>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:405>
 			int32_t L_0 = ___0_originalCode;
 			V_0 = L_0;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:407>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:407>
 			Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6(__this, 0, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:408>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:409>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:408>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:409>
 			CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_1 = __this->___m_CommandManager;
 			int32_t L_2 = V_0;
 			int32_t L_3 = L_2;
@@ -5930,7 +5940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketClose_m67D0935D9DE085B
 			CommandInterruptedException__ctor_m22902A8369ADCBB02BFF1AEDF8092E446E16F937(L_7, L_5, L_6, NULL);
 			NullCheck(L_1);
 			CommandManager_OnDisconnect_mD35303DBFAD0AF1A1FD2D8817AECF620B76D08A4(L_1, L_7, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:410>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:410>
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_8 = __this->___m_DisconnectionCompletionSource;
 			if (!L_8)
 			{
@@ -5938,18 +5948,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_OnWebsocketClose_m67D0935D9DE085B
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:412>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:412>
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_9 = __this->___m_DisconnectionCompletionSource;
 			NullCheck(L_9);
 			TaskCompletionSource_1_SetResult_mE7218E182F9754740BE60E79B2A35E8C8EC6A526(L_9, 0, TaskCompletionSource_1_SetResult_mE7218E182F9754740BE60E79B2A35E8C8EC6A526_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:413>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:413>
 			__this->___m_DisconnectionCompletionSource = (TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)NULL;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisconnectionCompletionSource), (void*)(TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)NULL);
 		}
 
 IL_004b_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:416>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:416>
 			bool L_10 = __this->___m_WantConnected;
 			if (!L_10)
 			{
@@ -5966,7 +5976,7 @@ IL_004b_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:418>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:418>
 			Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_13 = __this->___m_Config;
 			NullCheck(L_13);
 			RuntimeObject* L_14 = L_13->___NetworkUtil;
@@ -5979,9 +5989,9 @@ IL_004b_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:421>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:421>
 			__this->___m_WantConnected = (bool)0;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:422>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:422>
 			RuntimeObject* L_16 = __this->___m_ActionScheduler;
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_17 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 			Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_17, __this, (intptr_t)((void*)Client_U3COnWebsocketCloseU3Eb__38_0_m4FF55594CA9B8F93EBA420CF10A6FAF6E37616F2_RuntimeMethod_var), NULL);
@@ -5993,13 +6003,13 @@ IL_004b_1:
 			int64_t L_20;
 			L_20 = InterfaceFuncInvoker2< int64_t, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*, double >::Invoke(0, IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_il2cpp_TypeInfo_var, L_16, L_17, L_19);
 			__this->___m_ReconnectionActionId = L_20;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:423>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:423>
 			goto IL_00dc;
 		}
 
 IL_00a2_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:428>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:428>
 			int32_t L_21 = ___0_originalCode;
 			if ((((int32_t)L_21) == ((int32_t)((int32_t)4333))))
 			{
@@ -6023,7 +6033,7 @@ IL_00b7_1:
 IL_00bc_1:
 		{
 			V_1 = G_B9_0;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:430>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:430>
 			RuntimeObject* L_24 = __this->___m_ActionScheduler;
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_25 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 			Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_25, __this, (intptr_t)((void*)Client_U3COnWebsocketCloseU3Eb__38_1_m15F80EE2981E6DC0B1ADA8DF67E3E2AFCDFA48BC_RuntimeMethod_var), NULL);
@@ -6035,7 +6045,7 @@ IL_00bc_1:
 
 IL_00d7_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:432>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:432>
 			goto IL_00dc;
 		}
 	}
@@ -6052,19 +6062,19 @@ IL_00d7_1:
 CATCH_00d9:
 	{
 		Exception_t* L_28 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:433>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:436>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:433>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:436>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00dc;
 	}
 
 IL_00dc:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:437>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:437>
 		return;
 	}
 }
-// Method Definition Index: 135615
+// Method Definition Index: 138772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Client_CheckNetworkState_mF2AE428D872C83B5DCFE8E08D1AD61DEF76F91ED (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___0_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6093,12 +6103,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Client_CheckNetworkState_mF2AE428D872
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_3 = ___0_duration;
 		NullCheck(L_2);
 		L_2->___duration = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:441>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:441>
 		il2cpp_codegen_runtime_class_init_inline(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_4;
 		L_4 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F((1.0), NULL);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:442>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:442>
 		U3CU3Ec__DisplayClass39_0_tEBFEE97F49EEE3E331CE3696D042543B708F0DCB* L_5 = V_0;
 		NullCheck(L_5);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_6 = L_5->___duration;
@@ -6111,7 +6121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Client_CheckNetworkState_mF2AE428D872
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:444>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:444>
 		U3CU3Ec__DisplayClass39_0_tEBFEE97F49EEE3E331CE3696D042543B708F0DCB* L_9 = V_0;
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_10 = V_1;
 		NullCheck(L_9);
@@ -6120,7 +6130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Client_CheckNetworkState_mF2AE428D872
 
 IL_0038:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:447>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:447>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_11 = __this->___m_Config;
 		NullCheck(L_11);
 		RuntimeObject* L_12 = L_11->___NetworkUtil;
@@ -6133,7 +6143,7 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:450>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:450>
 		int64_t L_14 = __this->___m_ReconnectionActionId;
 		if ((((int64_t)L_14) <= ((int64_t)((int64_t)0))))
 		{
@@ -6141,7 +6151,7 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:452>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:452>
 		RuntimeObject* L_15 = __this->___m_ActionScheduler;
 		int64_t L_16 = __this->___m_ReconnectionActionId;
 		NullCheck(L_15);
@@ -6150,19 +6160,19 @@ IL_0038:
 
 IL_0065:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:455>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:455>
 		__this->___m_ReconnectionActionId = ((int64_t)0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:456>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:456>
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_17;
 		L_17 = Client_ConnectAsync_m348257A0D3C6465A427631323705459B5C1514C9(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:457>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:457>
 		int64_t L_18 = __this->___m_ReconnectionActionId;
 		return L_18;
 	}
 
 IL_007b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:463>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:463>
 		RuntimeObject* L_19 = __this->___m_ActionScheduler;
 		U3CU3Ec__DisplayClass39_0_tEBFEE97F49EEE3E331CE3696D042543B708F0DCB* L_20 = V_0;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_21 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -6179,7 +6189,7 @@ IL_007b:
 		return L_25;
 	}
 }
-// Method Definition Index: 135616
+// Method Definition Index: 138773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_InitWebsocket_m99E3A0EBF427929C62444DB42B7D772B9720378F (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6198,7 +6208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_InitWebsocket_m99E3A0EBF427929C62
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:470>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:470>
 		RuntimeObject* L_0 = __this->___m_WebsocketClient;
 		if (!L_0)
 		{
@@ -6206,25 +6216,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_InitWebsocket_m99E3A0EBF427929C62
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:473>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:473>
 		RuntimeObject* L_1 = __this->___m_WebsocketClient;
 		WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* L_2 = (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071*)il2cpp_codegen_object_new(WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071_il2cpp_TypeInfo_var);
 		WebSocketOpenEventHandler__ctor_m8969A00E676CCE59454DC8694C1EA4F7C9607D6E(L_2, __this, (intptr_t)((void*)Client_WebsocketOpenListener_m64EBA7B1CF421E5C006309D49F65FC1E90DFD5CE_RuntimeMethod_var), NULL);
 		NullCheck(L_1);
 		InterfaceActionInvoker1< WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* >::Invoke(5, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:474>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:474>
 		RuntimeObject* L_3 = __this->___m_WebsocketClient;
 		WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* L_4 = (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356*)il2cpp_codegen_object_new(WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356_il2cpp_TypeInfo_var);
 		WebSocketMessageEventHandler__ctor_m1ABC10A932B9131629227AEB6A1291F626130897(L_4, __this, (intptr_t)((void*)Client_WebsocketMessageListener_mCF0F41AA9B2F4ED7C888E69FD6B1D73383F81979_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		InterfaceActionInvoker1< WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* >::Invoke(7, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_3, L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:475>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:475>
 		RuntimeObject* L_5 = __this->___m_WebsocketClient;
 		WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* L_6 = (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E*)il2cpp_codegen_object_new(WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E_il2cpp_TypeInfo_var);
 		WebSocketErrorEventHandler__ctor_m2E2E8EA59EB4EC852CED71F2301AC633638D3EB7(L_6, __this, (intptr_t)((void*)Client_WebsocketErrorListener_mF5CAF66AEE5C8F16AA54CF3C85586102726755B6_RuntimeMethod_var), NULL);
 		NullCheck(L_5);
 		InterfaceActionInvoker1< WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* >::Invoke(9, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_5, L_6);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:476>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:476>
 		RuntimeObject* L_7 = __this->___m_WebsocketClient;
 		WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* L_8 = (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938*)il2cpp_codegen_object_new(WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938_il2cpp_TypeInfo_var);
 		WebSocketCloseEventHandler__ctor_m7F2AB9FFD8AD49F25BAA35ECDD5B440C14106200(L_8, __this, (intptr_t)((void*)Client_WebsocketCloseListener_mF3C184AA3E7FD678919E9EA9A7DE590A58D5D17A_RuntimeMethod_var), NULL);
@@ -6234,7 +6244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_InitWebsocket_m99E3A0EBF427929C62
 
 IL_0064:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:480>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:480>
 		RuntimeObject* L_9 = __this->___m_WebsocketFactory;
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_10 = __this->___m_Config;
 		NullCheck(L_10);
@@ -6244,35 +6254,35 @@ IL_0064:
 		L_12 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(0, IWebsocketFactory_t39AD9186A8F31E56243580740A78C60C450C18F0_il2cpp_TypeInfo_var, L_9, L_11);
 		__this->___m_WebsocketClient = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_WebsocketClient), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:483>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:483>
 		RuntimeObject* L_13 = __this->___m_WebsocketClient;
 		WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* L_14 = (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071*)il2cpp_codegen_object_new(WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071_il2cpp_TypeInfo_var);
 		WebSocketOpenEventHandler__ctor_m8969A00E676CCE59454DC8694C1EA4F7C9607D6E(L_14, __this, (intptr_t)((void*)Client_WebsocketOpenListener_m64EBA7B1CF421E5C006309D49F65FC1E90DFD5CE_RuntimeMethod_var), NULL);
 		NullCheck(L_13);
 		InterfaceActionInvoker1< WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* >::Invoke(4, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_13, L_14);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:486>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:486>
 		RuntimeObject* L_15 = __this->___m_WebsocketClient;
 		WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* L_16 = (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356*)il2cpp_codegen_object_new(WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356_il2cpp_TypeInfo_var);
 		WebSocketMessageEventHandler__ctor_m1ABC10A932B9131629227AEB6A1291F626130897(L_16, __this, (intptr_t)((void*)Client_WebsocketMessageListener_mCF0F41AA9B2F4ED7C888E69FD6B1D73383F81979_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		InterfaceActionInvoker1< WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* >::Invoke(6, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_15, L_16);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:489>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:489>
 		RuntimeObject* L_17 = __this->___m_WebsocketClient;
 		WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* L_18 = (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E*)il2cpp_codegen_object_new(WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E_il2cpp_TypeInfo_var);
 		WebSocketErrorEventHandler__ctor_m2E2E8EA59EB4EC852CED71F2301AC633638D3EB7(L_18, __this, (intptr_t)((void*)Client_WebsocketErrorListener_mF5CAF66AEE5C8F16AA54CF3C85586102726755B6_RuntimeMethod_var), NULL);
 		NullCheck(L_17);
 		InterfaceActionInvoker1< WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* >::Invoke(8, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_17, L_18);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:492>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:492>
 		RuntimeObject* L_19 = __this->___m_WebsocketClient;
 		WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* L_20 = (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938*)il2cpp_codegen_object_new(WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938_il2cpp_TypeInfo_var);
 		WebSocketCloseEventHandler__ctor_m7F2AB9FFD8AD49F25BAA35ECDD5B440C14106200(L_20, __this, (intptr_t)((void*)Client_WebsocketCloseListener_mF3C184AA3E7FD678919E9EA9A7DE590A58D5D17A_RuntimeMethod_var), NULL);
 		NullCheck(L_19);
 		InterfaceActionInvoker1< WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* >::Invoke(10, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_19, L_20);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:493>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:493>
 		return;
 	}
 }
-// Method Definition Index: 135617
+// Method Definition Index: 138774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_ShouldReconnect_m809DD4AEE20246A006EA6F8668782FB0BFAF867C (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, int32_t ___0_code, const RuntimeMethod* method) 
 {
 	{
@@ -6424,17 +6434,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_ShouldReconnect_m809DD4AEE20246A0
 
 IL_009c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:504>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:504>
 		return (bool)0;
 	}
 
 IL_009e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:532>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:532>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 135618
+// Method Definition Index: 138775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, int32_t ___0_state, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6457,7 +6467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ChangeConnectionState_m4B3723D888
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B5_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:538>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:538>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_0, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_1 = L_0;
@@ -6467,12 +6477,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ChangeConnectionState_m4B3723D888
 		NullCheck(L_1);
 		Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13(L_1, _stringLiteralCA0AA89382EC9FBF76CB9BBEAB1872B5A701BEAA, L_3, Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:539>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:539>
 		RuntimeObject* L_4 = __this->___m_Metrics;
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_5 = V_0;
 		NullCheck(L_4);
 		InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(2, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_4, _stringLiteralFF7FA654D1ECB0D29D7365CDAF3AB3F1148DB3AF, (1.0), L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:540>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:540>
 		int32_t L_6 = ___0_state;
 		__this->___m_ConnectionState = L_6;
 		int32_t L_7 = ___0_state;
@@ -6502,24 +6512,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ChangeConnectionState_m4B3723D888
 
 IL_0057:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:545>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:545>
 		RuntimeObject* L_8 = __this->___SubscriptionRepository;
 		NullCheck(L_8);
 		InterfaceActionInvoker0::Invoke(9, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_8);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:546>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:546>
 		return;
 	}
 
 IL_0063:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:549>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:549>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_9 = __this->___m_ConnectionCompletionSource;
 		NullCheck(L_9);
 		TaskCompletionSource_1_SetResult_mE7218E182F9754740BE60E79B2A35E8C8EC6A526(L_9, 1, TaskCompletionSource_1_SetResult_mE7218E182F9754740BE60E79B2A35E8C8EC6A526_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:550>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:550>
 		__this->___m_ConnectionCompletionSource = (TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ConnectionCompletionSource), (void*)(TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:551>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = __this->___m_OnConnected;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_11 = L_10;
 		if (L_11)
@@ -6541,27 +6551,27 @@ IL_0082:
 
 IL_0087:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:552>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:552>
 		__this->___m_OnConnected = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnConnected), (void*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:553>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:553>
 		return;
 	}
 
 IL_008f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:556>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:556>
 		TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_12 = (TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E*)il2cpp_codegen_object_new(TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_m957629DF0C9A66BE7513B55E52961CD77ABAC758(L_12, TaskCompletionSource_1__ctor_m957629DF0C9A66BE7513B55E52961CD77ABAC758_RuntimeMethod_var);
 		__this->___m_ConnectionCompletionSource = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ConnectionCompletionSource), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:558>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:558>
 		return;
 	}
 
 IL_009b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:564>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:564>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_13 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_13, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_13, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6_RuntimeMethod_var)));
@@ -6569,11 +6579,11 @@ IL_009b:
 
 IL_00a1:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:566>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:566>
 		return;
 	}
 }
-// Method Definition Index: 135619
+// Method Definition Index: 138776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157C2B2E0998A9B0C1F41B042B41E (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* ___0_push, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6592,7 +6602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* V_1 = NULL;
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:571>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:571>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_0, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_1 = L_0;
@@ -6603,12 +6613,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 		NullCheck(L_1);
 		Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13(L_1, _stringLiteralABDB15C15E5008A78FD5738D60A6E36D9B99C651, L_3, Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13_RuntimeMethod_var);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:572>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:572>
 		RuntimeObject* L_4 = __this->___m_Metrics;
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_5 = V_0;
 		NullCheck(L_4);
 		InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(2, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_4, _stringLiteralEB464437EE440DC92EED8E448DAA49AC348A8445, (1.0), L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:574>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:574>
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_6 = ___0_push;
 		NullCheck(L_6);
 		bool L_7;
@@ -6619,7 +6629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:576>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:576>
 		RuntimeObject* L_8 = __this->___SubscriptionRepository;
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_9 = ___0_push;
 		NullCheck(L_9);
@@ -6628,7 +6638,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_11;
 		L_11 = InterfaceFuncInvoker1< Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*, String_t* >::Invoke(6, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_8, L_10);
 		V_1 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:577>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_12 = V_1;
 		if (!L_12)
 		{
@@ -6636,11 +6646,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:579>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:579>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_13 = V_1;
 		NullCheck(L_13);
 		Subscription_OnKickReceived_m8B3EFCB6E0C3E6CD69F1B387E93F21B61384D4B5(L_13, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:580>
 		RuntimeObject* L_14 = __this->___SubscriptionRepository;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_15 = V_1;
 		NullCheck(L_14);
@@ -6649,13 +6659,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandlePushMessage_m92A2C635323157
 
 IL_0060:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:586>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:586>
 		return;
 	}
 
 IL_0061:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:589>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:589>
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_16 = ___0_push;
 		NullCheck(L_16);
 		bool L_17;
@@ -6666,7 +6676,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:591>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:591>
 		RuntimeObject* L_18 = __this->___SubscriptionRepository;
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_19 = ___0_push;
 		NullCheck(L_19);
@@ -6675,7 +6685,7 @@ IL_0061:
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_21;
 		L_21 = InterfaceFuncInvoker1< Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*, String_t* >::Invoke(6, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_18, L_20);
 		V_2 = L_21;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:592>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:592>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_22 = V_2;
 		if (!L_22)
 		{
@@ -6683,7 +6693,7 @@ IL_0061:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:594>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:594>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_23 = V_2;
 		Push_tC3A91D3960448E4BEE9BB6950BF8C7150D3C5C69* L_24 = ___0_push;
 		NullCheck(L_24);
@@ -6694,32 +6704,32 @@ IL_0061:
 
 IL_008a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:601>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:601>
 		return;
 	}
 
 IL_008b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:604>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_26 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_26, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_26, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Client_HandlePushMessage_m92A2C635323157C2B2E0998A9B0C1F41B042B41E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 135620
+// Method Definition Index: 138777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_HandleCommandReply_mEF5B370962FA9D0C1E121CBAA4A14B4CEEF82749 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* ___0_reply, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:611>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:611>
 		CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_0 = __this->___m_CommandManager;
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = ___0_reply;
 		NullCheck(L_0);
 		CommandManager_OnCommandReplyReceived_mCBC50D9D3EF05BF8EBC96A2915EB063B72E5783E(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:612>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:612>
 		return;
 	}
 }
-// Method Definition Index: 135621
+// Method Definition Index: 138778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_SubscribeAsync_m84AC9B52F7C5D1D395F843CE57C577132F7A04BE (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_subscription, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6757,7 +6767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 135622
+// Method Definition Index: 138779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC8F2B9C794BDB9D2F756BAC2F185D6B36 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, RuntimeObject* ___0_tokenProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6782,7 +6792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:666>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:666>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_2 = V_0;
 		RuntimeObject* L_3 = ___0_tokenProvider;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_4 = (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*)il2cpp_codegen_object_new(Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93_il2cpp_TypeInfo_var);
@@ -6790,26 +6800,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		NullCheck(L_2);
 		L_2->___subscription = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___subscription), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:667>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:668>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:669>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:670>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:671>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:672>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:673>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:674>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:675>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:676>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:677>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:678>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:679>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:680>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:681>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:682>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:683>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:684>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:685>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:686>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:667>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:668>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:671>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:676>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:677>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:678>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:679>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:680>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:681>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:682>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:683>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:684>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:685>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:686>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_5 = V_0;
 		NullCheck(L_5);
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_6 = L_5->___subscription;
@@ -6818,18 +6828,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		Action_1__ctor_m6C7D9FFA1AB59D83A61F06D658243BCA98A5CB0E(L_8, L_7, (intptr_t)((void*)U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__0_m037B7650025001570999F576C7576C03E79D539C_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		Subscription_add_UnsubscribeReceived_m646FCA2327CF03EC57C697AB094401F6B36FF177(L_6, L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:687>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:688>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:689>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:690>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:691>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:692>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:693>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:694>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:695>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:696>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:697>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:698>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:687>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:688>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:689>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:690>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:691>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:692>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:693>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:694>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:695>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:696>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:697>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:698>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_9 = V_0;
 		NullCheck(L_9);
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_10 = L_9->___subscription;
@@ -6838,10 +6848,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		Action_1__ctor_m6C7D9FFA1AB59D83A61F06D658243BCA98A5CB0E(L_12, L_11, (intptr_t)((void*)U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__1_m98E5BD3D4426BC1980B755E64D64B624BE000DA4_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		Subscription_add_SubscribeReceived_m46C6B0D970C81975FDB8DA82DDDEEDAC3B025089(L_10, L_12, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:699>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:700>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:701>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:702>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:699>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:700>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:702>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_13 = V_0;
 		NullCheck(L_13);
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_14 = L_13->___subscription;
@@ -6850,10 +6860,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_16, L_15, (intptr_t)((void*)U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__2_m3EFFABF5E6006C5A895FDA1E5357B81903186ED1_RuntimeMethod_var), NULL);
 		NullCheck(L_14);
 		Subscription_add_KickReceived_m3A69EB6B862DDF5A7C39690EF4ED0AF2119700B7(L_14, L_16, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:703>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:704>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:705>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:706>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:703>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:704>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:705>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:706>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_17 = V_0;
 		NullCheck(L_17);
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_18 = L_17->___subscription;
@@ -6862,14 +6872,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Client_CreateChannel_m4A297FEC
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_20, L_19, (intptr_t)((void*)U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__3_m41964AE111E9E176E69B0CBC58ED601E8C651CED_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		Subscription_add_DisposeReceived_mDF7907C026A8CF303168DA9A0236EB07F19B7ABF(L_18, L_20, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:707>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:707>
 		U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_21 = V_0;
 		NullCheck(L_21);
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_22 = L_21->___subscription;
 		return L_22;
 	}
 }
-// Method Definition Index: 135623
+// Method Definition Index: 138780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_Disable_m42294A83F2948D304A10DBE0B77F31B4EA5B483D (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6881,20 +6891,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_Disable_m42294A83F2948D304A10DBE0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:713>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:713>
 		__this->___m_Disabled = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:714>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:714>
 		RuntimeObject* L_0 = __this->___m_ThreadUtils;
 		Func_1_t60B0B212E646FAA748170ABB47E557CC31788685* L_1 = (Func_1_t60B0B212E646FAA748170ABB47E557CC31788685*)il2cpp_codegen_object_new(Func_1_t60B0B212E646FAA748170ABB47E557CC31788685_il2cpp_TypeInfo_var);
 		Func_1__ctor_m6980BCC56FF4CA762C712085B3CCD3CE13C5C67E(L_1, __this, (intptr_t)((void*)Client_DisconnectAsync_m76FE0282B0566742FE908AE70AF687444B6B480F_RuntimeMethod_var), NULL);
 		NullCheck(L_0);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_2;
 		L_2 = GenericInterfaceFuncInvoker1< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572*, Func_1_t60B0B212E646FAA748170ABB47E557CC31788685* >::Invoke(IUnityThreadUtils_Send_TisTask_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_m797363C6C5E1A202DAE5817CB14C072416429E53_RuntimeMethod_var, L_0, L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:715>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:715>
 		return;
 	}
 }
-// Method Definition Index: 135624
+// Method Definition Index: 138781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_UnsubscribeAsync_m8F35EBF6C54D2564B7A4CCE1F75CAF40C384FB4D (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_subscription, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6932,7 +6942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 135625
+// Method Definition Index: 138782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketOpenListener_m64EBA7B1CF421E5C006309D49F65FC1E90DFD5CE (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6965,7 +6975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketOpenListener_m64EBA7B1CF
 		return;
 	}
 }
-// Method Definition Index: 135626
+// Method Definition Index: 138783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketCloseListener_mF3C184AA3E7FD678919E9EA9A7DE590A58D5D17A (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, int32_t ___0_code, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7000,7 +7010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketCloseListener_mF3C184AA3
 		return;
 	}
 }
-// Method Definition Index: 135627
+// Method Definition Index: 138784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketErrorListener_mF5CAF66AEE5C8F16AA54CF3C85586102726755B6 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, String_t* ___0_msg, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7036,7 +7046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketErrorListener_mF5CAF66AE
 		return;
 	}
 }
-// Method Definition Index: 135628
+// Method Definition Index: 138785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketMessageListener_mCF0F41AA9B2F4ED7C888E69FD6B1D73383F81979 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7072,7 +7082,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_WebsocketMessageListener_mCF0F41A
 		return;
 	}
 }
-// Method Definition Index: 135629
+// Method Definition Index: 138786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3C_ctorU3Eb__24_0_m48CDC15542258E5A55B8313E52DB524622FC521D (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, int32_t ___0_subscriptionCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7083,16 +7093,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3C_ctorU3Eb__24_0_m48CDC15542258
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:65>
 		RuntimeObject* L_0 = __this->___m_Metrics;
 		int32_t L_1 = ___0_subscriptionCount;
 		NullCheck(L_0);
 		InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(0, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_0, _stringLiteral06434ECFE1331A26B97FE8A79040CAB275A3A522, ((double)L_1), (RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 135630
+// Method Definition Index: 138787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Client_U3COnIdentityChangedU3Eb__27_0_mD3A16FD6E7CB2DEAE3887BCEDFD4E4EF5F9AFB11 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7127,22 +7137,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 135631
+// Method Definition Index: 138788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3COnWebsocketCloseU3Eb__38_0_m4FF55594CA9B8F93EBA420CF10A6FAF6E37616F2 (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:422>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:422>
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_0 = __this->___m_NetworkCheckInterval;
 		int64_t L_1;
 		L_1 = Client_CheckNetworkState_mF2AE428D872C83B5DCFE8E08D1AD61DEF76F91ED(__this, L_0, NULL);
 		return;
 	}
 }
-// Method Definition Index: 135632
+// Method Definition Index: 138789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3COnWebsocketCloseU3Eb__38_1_m15F80EE2981E6DC0B1ADA8DF67E3E2AFCDFA48BC (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:430>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:430>
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_0;
 		L_0 = Client_ConnectAsync_m348257A0D3C6465A427631323705459B5C1514C9(__this, NULL);
 		return;
@@ -7164,7 +7174,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3COnWebsocketCloseU3Eb__38_1_m15
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135633
+// Method Definition Index: 138790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_MoveNext_m6144DBE169C1EA53D279F9A8E9184127EE15B42D (U3CU3COnIdentityChangedU3Eb__27_0U3Ed_tB2C1903A65F368AE75D6DB7111B39AF3B0E765F5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7203,7 +7213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_Mo
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:164>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:164>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_4 = V_1;
 				NullCheck(L_4);
 				Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_5 = L_4->___m_Config;
@@ -7215,9 +7225,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_Mo
 				bool L_8;
 				L_8 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_7, NULL);
 				V_2 = (bool)((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:165>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:165>
 				bool L_9 = V_2;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:167>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:167>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_10 = V_1;
 				bool L_11 = V_2;
 				NullCheck(L_10);
@@ -7261,7 +7271,7 @@ IL_0065_2:
 IL_0081_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_3), NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:168>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:168>
 				goto IL_008d_1;
 			}
 		}
@@ -7278,8 +7288,8 @@ IL_0081_2:
 CATCH_008a_1:
 		{
 			Exception_t* L_21 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:169>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:172>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:169>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:172>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_008d_1;
 		}
@@ -7314,7 +7324,7 @@ CATCH_008f:
 
 IL_00a8:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:173>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_25 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -7333,7 +7343,7 @@ IL2CPP_EXTERN_C  void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_MoveNext_m6144DBE169
 	_thisAdjusted = reinterpret_cast<U3CU3COnIdentityChangedU3Eb__27_0U3Ed_tB2C1903A65F368AE75D6DB7111B39AF3B0E765F5*>(__this + _offset);
 	U3CU3COnIdentityChangedU3Eb__27_0U3Ed_MoveNext_m6144DBE169C1EA53D279F9A8E9184127EE15B42D(_thisAdjusted, method);
 }
-// Method Definition Index: 135634
+// Method Definition Index: 138791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_SetStateMachine_m6836C4ACCACB9CE2E9578E1D5E72DA77E85A065B (U3CU3COnIdentityChangedU3Eb__27_0U3Ed_tB2C1903A65F368AE75D6DB7111B39AF3B0E765F5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7365,7 +7375,7 @@ IL2CPP_EXTERN_C  void U3CU3COnIdentityChangedU3Eb__27_0U3Ed_SetStateMachine_m683
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135635
+// Method Definition Index: 138792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0__ctor_m93AE9655D76A516C56ED612931AD583D62CEA43C (U3CU3Ec__DisplayClass39_0_tEBFEE97F49EEE3E331CE3696D042543B708F0DCB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7373,11 +7383,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0__ctor_m93AE965
 		return;
 	}
 }
-// Method Definition Index: 135636
+// Method Definition Index: 138793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0_U3CCheckNetworkStateU3Eb__0_m60BC8A71100108C2407D618B9470F9B186C6421F (U3CU3Ec__DisplayClass39_0_tEBFEE97F49EEE3E331CE3696D042543B708F0DCB* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:463>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:463>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_1 = __this->___duration;
 		NullCheck(L_0);
@@ -7394,7 +7404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0_U3CCheckNetwor
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135637
+// Method Definition Index: 138794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0__ctor_mEDF40647D140B1EC80E6202CBDD671542980FDC8 (U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7402,7 +7412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0__ctor_mEDF4064
 		return;
 	}
 }
-// Method Definition Index: 135638
+// Method Definition Index: 138795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0_U3CSubscribeAsyncU3Eb__0_m9BE4F3729487C0BEDB1689F8D9B360625B8A12FE (U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7412,11 +7422,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0_U3CSubscribeAs
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:625>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:625>
 		TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_0 = __this->___tcs;
 		NullCheck(L_0);
 		TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448(L_0, (bool)1, TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:626>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:626>
 		return;
 	}
 }
@@ -7428,7 +7438,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass45_0_U3CSubscribeAs
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135639
+// Method Definition Index: 138796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0__ctor_m85EB0D6729226EDFB24BC50DB59330CFD9AD6A41 (U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7436,7 +7446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0__ctor_m85EB0D6
 		return;
 	}
 }
-// Method Definition Index: 135640
+// Method Definition Index: 138797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__0_m037B7650025001570999F576C7576C03E79D539C (U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* __this, TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* ___0_completionSource, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7472,7 +7482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChann
 		return;
 	}
 }
-// Method Definition Index: 135641
+// Method Definition Index: 138798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__1_m98E5BD3D4426BC1980B755E64D64B624BE000DA4 (U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* __this, TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* ___0_completionSource, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7508,7 +7518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChann
 		return;
 	}
 }
-// Method Definition Index: 135642
+// Method Definition Index: 138799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__2_m3EFFABF5E6006C5A895FDA1E5357B81903186ED1 (U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7518,18 +7528,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChann
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:701>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		RuntimeObject* L_1 = L_0->___SubscriptionRepository;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_2 = __this->___subscription;
 		NullCheck(L_1);
 		InterfaceActionInvoker1< Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* >::Invoke(8, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:702>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:702>
 		return;
 	}
 }
-// Method Definition Index: 135643
+// Method Definition Index: 138800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChannelU3Eb__3_m41964AE111E9E176E69B0CBC58ED601E8C651CED (U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7539,14 +7549,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChann
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:705>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:705>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		RuntimeObject* L_1 = L_0->___SubscriptionRepository;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_2 = __this->___subscription;
 		NullCheck(L_1);
 		InterfaceActionInvoker1< Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* >::Invoke(8, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:706>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:706>
 		return;
 	}
 }
@@ -7558,7 +7568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CCreateChann
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135644
+// Method Definition Index: 138801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__0U3Ed_MoveNext_mD680EB1476A3A046AF53FFB7F03B61CA1EC1C96F (U3CU3CCreateChannelU3Eb__0U3Ed_t0D65B99ABCB73B5C6C95BE86DE4AF4B4F7987BD0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7597,7 +7607,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__0U3Ed_MoveNext_
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:671>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:671>
 				U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_4 = V_1;
 				NullCheck(L_4);
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_5 = L_4->___U3CU3E4__this;
@@ -7615,7 +7625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__0U3Ed_MoveNext_
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:673>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:673>
 				U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_10 = V_1;
 				NullCheck(L_10);
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_11 = L_10->___U3CU3E4__this;
@@ -7667,7 +7677,7 @@ IL_008b_2:
 
 IL_0094_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:677>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:677>
 				U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_23 = V_1;
 				NullCheck(L_23);
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_24 = L_23->___U3CU3E4__this;
@@ -7682,11 +7692,11 @@ IL_0094_2:
 
 IL_00aa_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:680>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:680>
 				TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_28 = __this->___completionSource;
 				NullCheck(L_28);
 				TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448(L_28, (bool)1, TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448_RuntimeMethod_var);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:681>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:681>
 				goto IL_00c7_1;
 			}
 		}
@@ -7703,14 +7713,14 @@ IL_00aa_2:
 CATCH_00b8_1:
 		{
 			Exception_t* L_29 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:682>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:682>
 			V_3 = L_29;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:684>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:684>
 			TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_30 = __this->___completionSource;
 			Exception_t* L_31 = V_3;
 			NullCheck(L_30);
 			TaskCompletionSource_1_SetException_m0DE68CD123975A4FE4C64B8A538E832658FA96F4(L_30, L_31, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TaskCompletionSource_1_SetException_m0DE68CD123975A4FE4C64B8A538E832658FA96F4_RuntimeMethod_var)));
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:685>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:685>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00c7_1;
 		}
@@ -7744,7 +7754,7 @@ CATCH_00c9:
 
 IL_00e2:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:686>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:686>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_35 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_35, NULL);
@@ -7762,7 +7772,7 @@ IL2CPP_EXTERN_C  void U3CU3CCreateChannelU3Eb__0U3Ed_MoveNext_mD680EB1476A3A046A
 	_thisAdjusted = reinterpret_cast<U3CU3CCreateChannelU3Eb__0U3Ed_t0D65B99ABCB73B5C6C95BE86DE4AF4B4F7987BD0*>(__this + _offset);
 	U3CU3CCreateChannelU3Eb__0U3Ed_MoveNext_mD680EB1476A3A046AF53FFB7F03B61CA1EC1C96F(_thisAdjusted, method);
 }
-// Method Definition Index: 135645
+// Method Definition Index: 138802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__0U3Ed_SetStateMachine_m9F4E7C64A963C8C00710B39EB82E3C852BDC18B6 (U3CU3CCreateChannelU3Eb__0U3Ed_t0D65B99ABCB73B5C6C95BE86DE4AF4B4F7987BD0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -7787,7 +7797,7 @@ IL2CPP_EXTERN_C  void U3CU3CCreateChannelU3Eb__0U3Ed_SetStateMachine_m9F4E7C64A9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135646
+// Method Definition Index: 138803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__1U3Ed_MoveNext_m5043F0C91E7967F5204D360695D6970F7AE9F085 (U3CU3CCreateChannelU3Eb__1U3Ed_t71127D09BF13A715CDA05E8FBC140AEE8778B482* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7825,7 +7835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__1U3Ed_MoveNext_
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:691>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:691>
 				U3CU3Ec__DisplayClass46_0_tFAE4A1CB3B3BE4C43DC183A8EBA99CC59DDB07A3* L_4 = V_1;
 				NullCheck(L_4);
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_5 = L_4->___U3CU3E4__this;
@@ -7872,11 +7882,11 @@ IL_0054_2:
 IL_0070_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:692>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:692>
 				TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_17 = __this->___completionSource;
 				NullCheck(L_17);
 				TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448(L_17, (bool)1, TaskCompletionSource_1_SetResult_mA4C94A8605B8E4A2646C0C2B08A3D373E1174448_RuntimeMethod_var);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:693>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:693>
 				goto IL_0094_1;
 			}
 		}
@@ -7893,14 +7903,14 @@ IL_0070_2:
 CATCH_0085_1:
 		{
 			Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:694>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:694>
 			V_3 = L_18;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:696>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:696>
 			TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_19 = __this->___completionSource;
 			Exception_t* L_20 = V_3;
 			NullCheck(L_19);
 			TaskCompletionSource_1_SetException_m0DE68CD123975A4FE4C64B8A538E832658FA96F4(L_19, L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TaskCompletionSource_1_SetException_m0DE68CD123975A4FE4C64B8A538E832658FA96F4_RuntimeMethod_var)));
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:697>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:697>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_0094_1;
 		}
@@ -7934,7 +7944,7 @@ CATCH_0096:
 
 IL_00af:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:698>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:698>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_24, NULL);
@@ -7952,7 +7962,7 @@ IL2CPP_EXTERN_C  void U3CU3CCreateChannelU3Eb__1U3Ed_MoveNext_m5043F0C91E7967F52
 	_thisAdjusted = reinterpret_cast<U3CU3CCreateChannelU3Eb__1U3Ed_t71127D09BF13A715CDA05E8FBC140AEE8778B482*>(__this + _offset);
 	U3CU3CCreateChannelU3Eb__1U3Ed_MoveNext_m5043F0C91E7967F5204D360695D6970F7AE9F085(_thisAdjusted, method);
 }
-// Method Definition Index: 135647
+// Method Definition Index: 138804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3CCreateChannelU3Eb__1U3Ed_SetStateMachine_m48E66C90EECBD86CFA4E65C2977D42315AAA00E7 (U3CU3CCreateChannelU3Eb__1U3Ed_t71127D09BF13A715CDA05E8FBC140AEE8778B482* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -7977,7 +7987,7 @@ IL2CPP_EXTERN_C  void U3CU3CCreateChannelU3Eb__1U3Ed_SetStateMachine_m48E66C90EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135648
+// Method Definition Index: 138805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass50_0__ctor_m5E84AC22E07A9E0014120CE9BA1D2A76F4833D5C (U3CU3Ec__DisplayClass50_0_t9D637EAB44BA83D53B978167E5858B476920C5C8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7985,11 +7995,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass50_0__ctor_m5E84AC2
 		return;
 	}
 }
-// Method Definition Index: 135649
+// Method Definition Index: 138806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass50_0_U3CWebsocketCloseListenerU3Eb__0_m29EBE9D69155201F363F56BC9CD7F5A9C9A444BE (U3CU3Ec__DisplayClass50_0_t9D637EAB44BA83D53B978167E5858B476920C5C8* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:743>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		int32_t L_1 = __this->___code;
 		NullCheck(L_0);
@@ -8005,7 +8015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass50_0_U3CWebsocketCl
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135650
+// Method Definition Index: 138807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass51_0__ctor_m5FECC45A753C62824C911EF39FA16205D61752D8 (U3CU3Ec__DisplayClass51_0_tF73E2AB4FF3BB739D47E3D90BC19994512A42383* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8013,11 +8023,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass51_0__ctor_m5FECC45
 		return;
 	}
 }
-// Method Definition Index: 135651
+// Method Definition Index: 138808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass51_0_U3CWebsocketErrorListenerU3Eb__0_mC5B4AF1BA263224BFAD89EAC861C30F8FCA222CF (U3CU3Ec__DisplayClass51_0_tF73E2AB4FF3BB739D47E3D90BC19994512A42383* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:748>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:748>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		String_t* L_1 = __this->___msg;
 		NullCheck(L_0);
@@ -8033,7 +8043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass51_0_U3CWebsocketEr
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135652
+// Method Definition Index: 138809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass52_0__ctor_m2A26C31FBD237BF2482AE34565424F5F9FE9F9C4 (U3CU3Ec__DisplayClass52_0_tCE1D5BB088A465B6C8EA844ACB22CDE39FCAC2B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8041,11 +8051,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass52_0__ctor_m2A26C31
 		return;
 	}
 }
-// Method Definition Index: 135653
+// Method Definition Index: 138810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass52_0_U3CWebsocketMessageListenerU3Eb__0_m4C8A686A59E435067A936111B255A249716D04E8 (U3CU3Ec__DisplayClass52_0_tCE1D5BB088A465B6C8EA844ACB22CDE39FCAC2B2* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:753>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:753>
 		Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_0 = __this->___U3CU3E4__this;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___data;
 		NullCheck(L_0);
@@ -8061,7 +8071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass52_0_U3CWebsocketMe
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135654
+// Method Definition Index: 138811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F13E3C2DC8836E7A3979C1A2D05A3A2B2F5D (U3CConnectAsyncU3Ed__30_t71BBE7036D2623900EA65B226227DC1C91AB1FC5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8110,7 +8120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F1
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:215>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:215>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_3 = V_1;
 			NullCheck(L_3);
 			int64_t L_4 = L_3->___m_ReconnectionActionId;
@@ -8120,7 +8130,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F1
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:217>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:217>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_5 = V_1;
 			NullCheck(L_5);
 			RuntimeObject* L_6 = L_5->___m_ActionScheduler;
@@ -8129,7 +8139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F1
 			int64_t L_8 = L_7->___m_ReconnectionActionId;
 			NullCheck(L_6);
 			InterfaceActionInvoker1< int64_t >::Invoke(1, IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_il2cpp_TypeInfo_var, L_6, L_8);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:218>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:218>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_9 = V_1;
 			NullCheck(L_9);
 			L_9->___m_ReconnectionActionId = ((int64_t)0);
@@ -8137,7 +8147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F1
 
 IL_0043_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:221>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:221>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_10 = V_1;
 			NullCheck(L_10);
 			int32_t L_11 = L_10->___m_ConnectionState;
@@ -8147,13 +8157,13 @@ IL_0043_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:224>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:224>
 			goto IL_01c0;
 		}
 
 IL_0051_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:228>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:228>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_12 = V_1;
 			NullCheck(L_12);
 			int32_t L_13 = L_12->___m_ConnectionState;
@@ -8163,7 +8173,7 @@ IL_0051_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:232>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:232>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_14 = V_1;
 			NullCheck(L_14);
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_15 = L_14->___m_DisconnectionCompletionSource;
@@ -8213,7 +8223,7 @@ IL_00b3_1:
 
 IL_00bb_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:235>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:235>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_26 = V_1;
 			NullCheck(L_26);
 			int32_t L_27 = L_26->___m_ConnectionState;
@@ -8223,7 +8233,7 @@ IL_00bb_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:238>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:238>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_28 = V_1;
 			NullCheck(L_28);
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_29 = L_28->___m_ConnectionCompletionSource;
@@ -8269,31 +8279,31 @@ IL_011d_1:
 		{
 			int32_t L_39;
 			L_39 = TaskAwaiter_1_GetResult_m46D5C13FB10B42C8D1CD7CEFFB4D5B561D426F59((&V_2), TaskAwaiter_1_GetResult_m46D5C13FB10B42C8D1CD7CEFFB4D5B561D426F59_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:239>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:239>
 			goto IL_01c0;
 		}
 
 IL_012a_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:242>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:242>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_40 = V_1;
 			NullCheck(L_40);
 			Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6(L_40, 2, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:244>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:244>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_41 = V_1;
 			NullCheck(L_41);
 			L_41->___m_WantConnected = (bool)1;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:247>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:247>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_42 = V_1;
 			NullCheck(L_42);
 			Client_InitWebsocket_m99E3A0EBF427929C62444DB42B7D772B9720378F(L_42, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:251>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:251>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_43 = V_1;
 			NullCheck(L_43);
 			RuntimeObject* L_44 = L_43->___m_WebsocketClient;
 			NullCheck(L_44);
 			InterfaceActionInvoker0::Invoke(0, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_44);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:253>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:253>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_45 = V_1;
 			NullCheck(L_45);
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_46 = L_45->___m_ConnectionCompletionSource;
@@ -8367,7 +8377,7 @@ CATCH_01a9:
 
 IL_01c0:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:254>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:254>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_60 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -8386,7 +8396,7 @@ IL2CPP_EXTERN_C  void U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F13E3C2DC8836E7A3979
 	_thisAdjusted = reinterpret_cast<U3CConnectAsyncU3Ed__30_t71BBE7036D2623900EA65B226227DC1C91AB1FC5*>(__this + _offset);
 	U3CConnectAsyncU3Ed__30_MoveNext_m4FD9F13E3C2DC8836E7A3979C1A2D05A3A2B2F5D(_thisAdjusted, method);
 }
-// Method Definition Index: 135655
+// Method Definition Index: 138812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConnectAsyncU3Ed__30_SetStateMachine_mB611C8A16541860CC304C5ED0299CE35C5A44A33 (U3CConnectAsyncU3Ed__30_t71BBE7036D2623900EA65B226227DC1C91AB1FC5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8418,7 +8428,7 @@ IL2CPP_EXTERN_C  void U3CConnectAsyncU3Ed__30_SetStateMachine_mB611C8A16541860CC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135656
+// Method Definition Index: 138813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnWebsocketOpenU3Ed__31_MoveNext_m929C7707C8F6504BDD738F6005DEADCD98D966D7 (U3COnWebsocketOpenU3Ed__31_tB7E066A86DD2F226B7EA488EABA3A166B1E51680* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8484,7 +8494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnWebsocketOpenU3Ed__31_MoveNext_m929
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:261>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:261>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_5 = V_1;
 				NullCheck(L_5);
 				RuntimeObject* L_6 = L_5->___SubscriptionRepository;
@@ -8529,7 +8539,7 @@ IL_0079_2:
 				Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_16;
 				L_16 = TaskAwaiter_1_GetResult_m6F4424D539BF013D6769F660542BDA5C8BCCCF01((&V_5), TaskAwaiter_1_GetResult_m6F4424D539BF013D6769F660542BDA5C8BCCCF01_RuntimeMethod_var);
 				V_2 = L_16;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:262>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:262>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_17 = V_1;
 				NullCheck(L_17);
 				Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_18 = L_17->___m_Config;
@@ -8544,7 +8554,7 @@ IL_0079_2:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:264>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:264>
 				EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4* L_21 = (EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4_il2cpp_TypeInfo_var)));
 				EmptyTokenException__ctor_mBB07A5902E465B447C588E4A9E336BECE2E3EE6C(L_21, NULL);
 				IL2CPP_RAISE_MANAGED_EXCEPTION(L_21, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3COnWebsocketOpenU3Ed__31_MoveNext_m929C7707C8F6504BDD738F6005DEADCD98D966D7_RuntimeMethod_var)));
@@ -8552,7 +8562,7 @@ IL_0079_2:
 
 IL_0099_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:267>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:267>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_22 = V_1;
 				NullCheck(L_22);
 				Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_23 = L_22->___m_Config;
@@ -8564,7 +8574,7 @@ IL_0099_2:
 				Dictionary_2_t20F61031B8F966A06929EF840B972C594D9919A8* L_26 = V_2;
 				ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F* L_27 = (ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F*)il2cpp_codegen_object_new(ConnectRequest_t7C8E3CA36D3EF5C07242E74094C693B5A5EF931F_il2cpp_TypeInfo_var);
 				ConnectRequest__ctor_mD3A83672C8216A172E86133DF952787BD6AF9022(L_27, L_25, L_26, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:268>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:268>
 				Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_28 = (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC*)il2cpp_codegen_object_new(Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_il2cpp_TypeInfo_var);
 				Command__ctor_m9C2083C5DF154E1E970F1ACEDC7C6987FC360C1D(L_28, L_27, NULL);
 				V_3 = L_28;
@@ -8583,7 +8593,7 @@ IL_00b5_2:
 					}
 				}
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:272>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:272>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_30 = V_1;
 					Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_31 = V_3;
 					NullCheck(L_31);
@@ -8631,24 +8641,24 @@ IL_0118_3:
 					Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_43;
 					L_43 = TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82((&V_6), TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82_RuntimeMethod_var);
 					V_4 = L_43;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:273>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:273>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_44 = V_1;
 					NullCheck(L_44);
 					RuntimeObject* L_45 = L_44->___m_Backoff;
 					NullCheck(L_45);
 					InterfaceActionInvoker0::Invoke(1, IBackoffStrategy_t62CBD721ECE06598C0A73822DDC1067ED16FFE4A_il2cpp_TypeInfo_var, L_45);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:274>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:274>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_46 = V_1;
 					NullCheck(L_46);
 					RuntimeObject* L_47 = L_46->___SubscriptionRepository;
 					Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_48 = V_4;
 					NullCheck(L_47);
 					InterfaceActionInvoker1< Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* >::Invoke(10, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_47, L_48);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:275>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:275>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_49 = V_1;
 					NullCheck(L_49);
 					Client_ChangeConnectionState_m4B3723D8880D9C571D6692801B49226236DA36C6(L_49, 1, NULL);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:278>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:278>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_50 = V_1;
 					Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_51 = V_4;
 					NullCheck(L_51);
@@ -8657,7 +8667,7 @@ IL_0118_3:
 					bool L_53 = L_52->___pong;
 					NullCheck(L_50);
 					L_50->___m_Pong = L_53;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:279>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:279>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_54 = V_1;
 					Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_55 = V_4;
 					NullCheck(L_55);
@@ -8666,11 +8676,11 @@ IL_0118_3:
 					uint32_t L_57 = L_56->___ping;
 					NullCheck(L_54);
 					L_54->___m_ServerPingIntervalS = L_57;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:280>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:280>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_58 = V_1;
 					NullCheck(L_58);
 					Client_SetupPingDeadline_m30C16A42E160883A451E8C3F3BD9B2302035D831(L_58, NULL);
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:281>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:281>
 					goto IL_01d7_2;
 				}
 			}
@@ -8693,11 +8703,11 @@ CATCH_016c_2:
 			{
 				{
 					CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* L_59 = ((CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9*)IL2CPP_GET_ACTIVE_EXCEPTION(CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9*));;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:282>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:282>
 					V_7 = L_59;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:285>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:286>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:287>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:285>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:286>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:287>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_60 = V_1;
 					NullCheck(L_60);
 					TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_61 = L_60->___m_ConnectionCompletionSource;
@@ -8714,7 +8724,7 @@ CATCH_016c_2:
 					NullCheck(L_61);
 					bool L_68;
 					L_68 = TaskCompletionSource_1_TrySetException_m6936019394E925E3852AA15BED997AB401D8B587(L_61, L_67, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TaskCompletionSource_1_TrySetException_m6936019394E925E3852AA15BED997AB401D8B587_RuntimeMethod_var)));
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:288>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:288>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_69 = V_1;
 					NullCheck(L_69);
 					RuntimeObject* L_70 = L_69->___m_WebsocketClient;
@@ -8738,7 +8748,7 @@ IL_01a1_2:
 
 IL_01ac_2:
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:289>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:289>
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_01d7_2;
 				}
@@ -8748,9 +8758,9 @@ CATCH_01ae_2:
 			{
 				{
 					Exception_t* L_72 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:290>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:290>
 					V_8 = L_72;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:293>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:293>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_73 = V_1;
 					NullCheck(L_73);
 					TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_74 = L_73->___m_ConnectionCompletionSource;
@@ -8758,7 +8768,7 @@ CATCH_01ae_2:
 					NullCheck(L_74);
 					bool L_76;
 					L_76 = TaskCompletionSource_1_TrySetException_m6936019394E925E3852AA15BED997AB401D8B587(L_74, L_75, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TaskCompletionSource_1_TrySetException_m6936019394E925E3852AA15BED997AB401D8B587_RuntimeMethod_var)));
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:294>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:294>
 					Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_77 = V_1;
 					NullCheck(L_77);
 					RuntimeObject* L_78 = L_77->___m_WebsocketClient;
@@ -8782,7 +8792,7 @@ IL_01ca_2:
 
 IL_01d5_2:
 				{
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:295>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:295>
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_01d7_2;
 				}
@@ -8790,7 +8800,7 @@ IL_01d5_2:
 
 IL_01d7_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:296>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:296>
 				goto IL_01dc_1;
 			}
 		}
@@ -8807,8 +8817,8 @@ IL_01d7_2:
 CATCH_01d9_1:
 		{
 			Exception_t* L_80 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:297>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:300>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:297>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:300>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_01dc_1;
 		}
@@ -8842,7 +8852,7 @@ CATCH_01de:
 
 IL_01f7:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:301>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:301>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_84 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_84, NULL);
@@ -8860,7 +8870,7 @@ IL2CPP_EXTERN_C  void U3COnWebsocketOpenU3Ed__31_MoveNext_m929C7707C8F6504BDD738
 	_thisAdjusted = reinterpret_cast<U3COnWebsocketOpenU3Ed__31_tB7E066A86DD2F226B7EA488EABA3A166B1E51680*>(__this + _offset);
 	U3COnWebsocketOpenU3Ed__31_MoveNext_m929C7707C8F6504BDD738F6005DEADCD98D966D7(_thisAdjusted, method);
 }
-// Method Definition Index: 135657
+// Method Definition Index: 138814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnWebsocketOpenU3Ed__31_SetStateMachine_m4358825CE613056B5A03127540DAC1F4BDA5332C (U3COnWebsocketOpenU3Ed__31_tB7E066A86DD2F226B7EA488EABA3A166B1E51680* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -8885,7 +8895,7 @@ IL2CPP_EXTERN_C  void U3COnWebsocketOpenU3Ed__31_SetStateMachine_m4358825CE61305
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135658
+// Method Definition Index: 138815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetAsyncU3Ed__29_MoveNext_m65AC1FEB63884E0A30FB09090E82FF64F743E731 (U3CResetAsyncU3Ed__29_tD134A2D6CA52B728A03F584D1AB74A2CD12C3DA4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8925,7 +8935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetAsyncU3Ed__29_MoveNext_m65AC1FEB
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:204>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:204>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_4 = V_1;
 			NullCheck(L_4);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_5;
@@ -8968,19 +8978,19 @@ IL_0050_1:
 IL_006c_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:205>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:205>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_14 = V_1;
 			NullCheck(L_14);
 			CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_15 = L_14->___m_CommandManager;
 			NullCheck(L_15);
 			CommandManager_Clear_m92753AD9B99798AF95A3D0335158EC79398DE2A8(L_15, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:206>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:206>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_16 = V_1;
 			NullCheck(L_16);
 			RuntimeObject* L_17 = L_16->___SubscriptionRepository;
 			NullCheck(L_17);
 			InterfaceActionInvoker0::Invoke(12, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_17);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:207>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:207>
 			bool L_18 = __this->___reconnect;
 			if (!L_18)
 			{
@@ -8988,7 +8998,7 @@ IL_006c_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:209>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:209>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_19 = V_1;
 			NullCheck(L_19);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_20;
@@ -9063,7 +9073,7 @@ CATCH_00eb:
 
 IL_0102:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:211>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:211>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_32 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -9082,7 +9092,7 @@ IL2CPP_EXTERN_C  void U3CResetAsyncU3Ed__29_MoveNext_m65AC1FEB63884E0A30FB09090E
 	_thisAdjusted = reinterpret_cast<U3CResetAsyncU3Ed__29_tD134A2D6CA52B728A03F584D1AB74A2CD12C3DA4*>(__this + _offset);
 	U3CResetAsyncU3Ed__29_MoveNext_m65AC1FEB63884E0A30FB09090E82FF64F743E731(_thisAdjusted, method);
 }
-// Method Definition Index: 135659
+// Method Definition Index: 138816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetAsyncU3Ed__29_SetStateMachine_mFA6DC8A8D05E4703CEDC19503404788B33AD4F62 (U3CResetAsyncU3Ed__29_tD134A2D6CA52B728A03F584D1AB74A2CD12C3DA4* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9114,7 +9124,7 @@ IL2CPP_EXTERN_C  void U3CResetAsyncU3Ed__29_SetStateMachine_mFA6DC8A8D05E4703CED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135660
+// Method Definition Index: 138817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSendCommandAsyncU3Ed__26_MoveNext_mA1BF28BBB04538B0E2A905C0CD2C1F5044915460 (U3CSendCommandAsyncU3Ed__26_t4CF5C585D0A2EFCA6B6E8ABCE3F99A6368F66997* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9178,7 +9188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSendCommandAsyncU3Ed__26_MoveNext_mA1
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:115>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:115>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_4 = V_1;
 			NullCheck(L_4);
 			bool L_5 = L_4->___m_Disabled;
@@ -9199,19 +9209,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSendCommandAsyncU3Ed__26_MoveNext_mA1
 
 IL_002b_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:116>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:116>
 			V_2 = (Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E*)NULL;
 			goto IL_0218;
 		}
 
 IL_0032_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:118>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:118>
 			il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
 			DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_8;
 			L_8 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
 			__this->___U3CtimeU3E5__2 = L_8;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:119>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:119>
 			Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_9 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 			Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_9, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 			Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_10 = L_9;
@@ -9223,14 +9233,14 @@ IL_0032_1:
 			Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13(L_10, _stringLiteral82EA3C9AFC08F0CECEBC1B257606B3106346FCAF, L_12, Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13_RuntimeMethod_var);
 			__this->___U3CtagsU3E5__3 = L_10;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CtagsU3E5__3), (void*)L_10);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:120>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:120>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_13 = V_1;
 			NullCheck(L_13);
 			CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_14 = L_13->___m_CommandManager;
 			uint32_t L_15 = __this->___id;
 			NullCheck(L_14);
 			CommandManager_RegisterCommand_m526B4E750B3E40A9DDA213341D56554EFC2226C1(L_14, L_15, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:122>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:122>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_16 = V_1;
 			NullCheck(L_16);
 			RuntimeObject* L_17 = L_16->___m_WebsocketClient;
@@ -9243,7 +9253,7 @@ IL_0032_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:124>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:124>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_19 = V_1;
 			NullCheck(L_19);
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_20 = L_19->___m_ConnectionCompletionSource;
@@ -9253,7 +9263,7 @@ IL_0032_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:127>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:127>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_21 = V_1;
 			NullCheck(L_21);
 			TaskCompletionSource_1_tC8B0697C9A00C5A563373ADA6FD58CB7241BBB4E* L_22 = L_21->___m_ConnectionCompletionSource;
@@ -9314,7 +9324,7 @@ IL_00e6_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:139>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:139>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_34 = V_1;
 				NullCheck(L_34);
 				RuntimeObject* L_35 = L_34->___m_WebsocketClient;
@@ -9324,7 +9334,7 @@ IL_00e6_1:
 				L_37 = Command_GetBytes_m6E3F76B92C90B3A431A6C1D17A63E530D64858F3(L_36, NULL);
 				NullCheck(L_35);
 				InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(2, IWebSocket_tFE216786E2F555B263FBA7FC1030ADC7AEA9B256_il2cpp_TypeInfo_var, L_35, L_37);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:140>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:140>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_38 = V_1;
 				NullCheck(L_38);
 				CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_39 = L_38->___m_CommandManager;
@@ -9371,11 +9381,11 @@ IL_0163_2:
 			{
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_50;
 				L_50 = TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82((&V_4), TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82_RuntimeMethod_var);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:141>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:141>
 				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_51 = __this->___U3CtagsU3E5__3;
 				NullCheck(L_51);
 				Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13(L_51, _stringLiteral228835A6E22383C9BC1AAFD065E6D63FA30BF27B, _stringLiteral5D08F7C1B259530ED46D90B3F0BD1CA69B5791A4, Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13_RuntimeMethod_var);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:142>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:142>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_52 = V_1;
 				NullCheck(L_52);
 				RuntimeObject* L_53 = L_52->___m_Metrics;
@@ -9392,7 +9402,7 @@ IL_0163_2:
 				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_58 = __this->___U3CtagsU3E5__3;
 				NullCheck(L_53);
 				InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(1, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_53, _stringLiteralAB39DBCA6267BF7DA87B2FC8557CAF0680ADE7B3, L_57, L_58);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:143>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:143>
 				V_2 = L_50;
 				goto IL_0218;
 			}
@@ -9410,12 +9420,12 @@ IL_0163_2:
 CATCH_01b1_1:
 		{
 			Exception_t* L_59 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:145>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:147>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:145>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:147>
 			Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_60 = __this->___U3CtagsU3E5__3;
 			NullCheck(L_60);
 			Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13(L_60, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral228835A6E22383C9BC1AAFD065E6D63FA30BF27B)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1E3DB61522C4E7AA1D5A216FFA2CA92BAFA2EBF1)), ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dictionary_2_Add_mC78C20D5901C87AAC38F37C906FAB6946BDE5F13_RuntimeMethod_var)));
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:148>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:148>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_61 = V_1;
 			NullCheck(L_61);
 			RuntimeObject* L_62 = L_61->___m_Metrics;
@@ -9432,7 +9442,7 @@ CATCH_01b1_1:
 			Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_67 = __this->___U3CtagsU3E5__3;
 			NullCheck(L_62);
 			InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(1, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var)), L_62, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAB39DBCA6267BF7DA87B2FC8557CAF0680ADE7B3)), L_66, L_67);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:149>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:149>
 			IL2CPP_RETHROW_MANAGED_EXCEPTION(IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*));
 		}
 	}
@@ -9463,7 +9473,7 @@ CATCH_01f8:
 
 IL_0218:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:151>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:151>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		__this->___U3CtagsU3E5__3 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CtagsU3E5__3), (void*)(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)NULL);
@@ -9485,7 +9495,7 @@ IL2CPP_EXTERN_C  void U3CSendCommandAsyncU3Ed__26_MoveNext_mA1BF28BBB04538B0E2A9
 	_thisAdjusted = reinterpret_cast<U3CSendCommandAsyncU3Ed__26_t4CF5C585D0A2EFCA6B6E8ABCE3F99A6368F66997*>(__this + _offset);
 	U3CSendCommandAsyncU3Ed__26_MoveNext_mA1BF28BBB04538B0E2A905C0CD2C1F5044915460(_thisAdjusted, method);
 }
-// Method Definition Index: 135661
+// Method Definition Index: 138818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSendCommandAsyncU3Ed__26_SetStateMachine_m67B0BFAACFFFC33078D858A99790BEB36B8C6290 (U3CSendCommandAsyncU3Ed__26_t4CF5C585D0A2EFCA6B6E8ABCE3F99A6368F66997* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9518,7 +9528,7 @@ IL2CPP_EXTERN_C  void U3CSendCommandAsyncU3Ed__26_SetStateMachine_m67B0BFAACFFFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135662
+// Method Definition Index: 138819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeAsyncU3Ed__45_MoveNext_m760B0C15F658648900A865F3630B35AB1F7C360D (U3CSubscribeAsyncU3Ed__45_t27F17D8574690A36AE86CD75DCFF33335BBFEB80* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9597,7 +9607,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeAsyncU3Ed__45_MoveNext_m760B
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:617>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:617>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_3 = V_1;
 			NullCheck(L_3);
 			bool L_4 = L_3->___m_Disabled;
@@ -9607,13 +9617,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeAsyncU3Ed__45_MoveNext_m760B
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:618>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:618>
 			goto IL_02fb;
 		}
 
 IL_0031_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:620>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:620>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_5 = V_1;
 			NullCheck(L_5);
 			int32_t L_6 = L_5->___m_ConnectionState;
@@ -9627,17 +9637,17 @@ IL_0031_1:
 			U3CU3Ec__DisplayClass45_0__ctor_mEDF40647D140B1EC80E6202CBDD671542980FDC8(L_7, NULL);
 			__this->___U3CU3E8__1 = L_7;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E8__1), (void*)L_7);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:622>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:622>
 			U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E* L_8 = __this->___U3CU3E8__1;
 			TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_9 = (TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14*)il2cpp_codegen_object_new(TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14_il2cpp_TypeInfo_var);
 			TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646(L_9, TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646_RuntimeMethod_var);
 			NullCheck(L_8);
 			L_8->___tcs = L_9;
 			Il2CppCodeGenWriteBarrier((void**)(&L_8->___tcs), (void*)L_9);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:623>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:624>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:625>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:626>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:623>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:624>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:625>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:626>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_10 = V_1;
 			U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E* L_11 = __this->___U3CU3E8__1;
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_12 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -9659,7 +9669,7 @@ IL_006f_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:629>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:629>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_14 = V_1;
 				NullCheck(L_14);
 				Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_15;
@@ -9702,7 +9712,7 @@ IL_00ab_2:
 IL_00c7_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:630>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:630>
 				goto IL_00d3_1;
 			}
 		}
@@ -9719,15 +9729,15 @@ IL_00c7_2:
 CATCH_00d0_1:
 		{
 			Exception_t* L_24 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:631>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:635>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:631>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:635>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00d3_1;
 		}
 
 IL_00d3_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:637>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:637>
 			U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E* L_25 = __this->___U3CU3E8__1;
 			NullCheck(L_25);
 			TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_26 = L_25->___tcs;
@@ -9773,7 +9783,7 @@ IL_0131_1:
 		{
 			bool L_36;
 			L_36 = TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B((&V_3), TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:638>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:638>
 			__this->___U3CU3E8__1 = (U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E*)NULL;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E8__1), (void*)(U3CU3Ec__DisplayClass45_0_t29F09E22CF8106CD2BDBE54F72A089E4314B678E*)NULL);
 		}
@@ -9798,7 +9808,7 @@ IL_0140_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:642>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:642>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_39 = __this->___subscription;
 				NullCheck(L_39);
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_40;
@@ -9843,7 +9853,7 @@ IL_01a8_2:
 				String_t* L_49;
 				L_49 = TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9((&V_8), TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9_RuntimeMethod_var);
 				V_4 = L_49;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:644>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:644>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_50 = V_1;
 				NullCheck(L_50);
 				RuntimeObject* L_51 = L_50->___SubscriptionRepository;
@@ -9857,7 +9867,7 @@ IL_01a8_2:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:646>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:646>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_54 = __this->___subscription;
 				NullCheck(L_54);
 				String_t* L_55 = L_54->___Channel;
@@ -9868,7 +9878,7 @@ IL_01a8_2:
 
 IL_01d5_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:649>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:649>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_57 = V_1;
 				NullCheck(L_57);
 				RuntimeObject* L_58 = L_57->___SubscriptionRepository;
@@ -9877,7 +9887,7 @@ IL_01d5_2:
 				bool L_60;
 				L_60 = InterfaceFuncInvoker1< bool, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* >::Invoke(3, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_58, L_59);
 				V_5 = L_60;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:650>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:650>
 				SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* L_61 = (SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA*)il2cpp_codegen_object_new(SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA_il2cpp_TypeInfo_var);
 				SubscribeRequest__ctor_mAAE14F6D002A6FECD2C3E1F8596C60DFA6A5DF46(L_61, NULL);
 				SubscribeRequest_tAF49BA710D8F0C8760707B7B3A2B84B3065354BA* L_62 = L_61;
@@ -9902,11 +9912,11 @@ IL_01d5_2:
 				uint64_t L_71 = L_70->___Offset;
 				NullCheck(L_69);
 				L_69->___offset = L_71;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:651>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:651>
 				Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_72 = (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC*)il2cpp_codegen_object_new(Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_il2cpp_TypeInfo_var);
 				Command__ctor_mF1BED75A2D1799879258EFA63C8AD0F2B75BC1F3(L_72, L_69, NULL);
 				V_6 = L_72;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:652>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:652>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_73 = V_1;
 				Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_74 = V_6;
 				NullCheck(L_74);
@@ -9955,7 +9965,7 @@ IL_0286_2:
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_86;
 				L_86 = TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82((&V_9), TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82_RuntimeMethod_var);
 				V_7 = L_86;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:654>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:654>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_87 = __this->___subscription;
 				Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_88 = V_7;
 				NullCheck(L_88);
@@ -9965,7 +9975,7 @@ IL_0286_2:
 				NullCheck(L_87);
 				L_87->___Epoch = L_90;
 				Il2CppCodeGenWriteBarrier((void**)(&L_87->___Epoch), (void*)L_90);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:655>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:655>
 				Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_91 = V_1;
 				NullCheck(L_91);
 				RuntimeObject* L_92 = L_91->___SubscriptionRepository;
@@ -9975,7 +9985,7 @@ IL_0286_2:
 				SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_95 = L_94->___subscribe;
 				NullCheck(L_92);
 				InterfaceActionInvoker2< Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*, SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* >::Invoke(4, ISubscriptionRepository_t78DD55E579E5644C584E499EA4B5F3B41F4E12FD_il2cpp_TypeInfo_var, L_92, L_93, L_95);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:656>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:656>
 				goto IL_02e0_1;
 			}
 		}
@@ -9992,9 +10002,9 @@ IL_0286_2:
 CATCH_02c0_1:
 		{
 			Exception_t* L_96 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:657>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:657>
 			V_10 = L_96;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:659>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:659>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_97 = __this->___subscription;
 			Exception_t* L_98 = V_10;
 			NullCheck(L_98);
@@ -10004,7 +10014,7 @@ CATCH_02c0_1:
 			L_100 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3654C60F551EE5E6C899D575DD8BFF3723A76B9E)), L_99, NULL);
 			NullCheck(L_97);
 			Subscription_OnError_m75A19987A3E9832A0504649A0D437E1B7BBD0CC4(L_97, L_100, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:660>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:660>
 			IL2CPP_RETHROW_MANAGED_EXCEPTION(IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*));
 		}
 
@@ -10038,7 +10048,7 @@ CATCH_02e2:
 
 IL_02fb:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:662>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_104 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -10057,7 +10067,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeAsyncU3Ed__45_MoveNext_m760B0C15F658648900A865
 	_thisAdjusted = reinterpret_cast<U3CSubscribeAsyncU3Ed__45_t27F17D8574690A36AE86CD75DCFF33335BBFEB80*>(__this + _offset);
 	U3CSubscribeAsyncU3Ed__45_MoveNext_m760B0C15F658648900A865F3630B35AB1F7C360D(_thisAdjusted, method);
 }
-// Method Definition Index: 135663
+// Method Definition Index: 138820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeAsyncU3Ed__45_SetStateMachine_m494A01F13109265BF168404C5155F5CBA5AB13D5 (U3CSubscribeAsyncU3Ed__45_t27F17D8574690A36AE86CD75DCFF33335BBFEB80* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10089,7 +10099,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeAsyncU3Ed__45_SetStateMachine_m494A01F13109265
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135664
+// Method Definition Index: 138821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUnsubscribeAsyncU3Ed__48_MoveNext_m04D3E167BACAB1709FF4437C840E2B2EC6813A32 (U3CUnsubscribeAsyncU3Ed__48_t27D56D89F3E5FEE8069ABBF3D84F5260B9D0E518* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10128,7 +10138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUnsubscribeAsyncU3Ed__48_MoveNext_m04
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:721>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:721>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_3 = V_1;
 			NullCheck(L_3);
 			bool L_4 = L_3->___m_WantConnected;
@@ -10149,13 +10159,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUnsubscribeAsyncU3Ed__48_MoveNext_m04
 
 IL_0024_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:722>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:722>
 			goto IL_00f5;
 		}
 
 IL_0029_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:724>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:724>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_7 = V_1;
 			NullCheck(L_7);
 			RuntimeObject* L_8 = L_7->___SubscriptionRepository;
@@ -10169,7 +10179,7 @@ IL_0029_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:726>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:726>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_11 = __this->___subscription;
 			NullCheck(L_11);
 			String_t* L_12 = L_11->___Channel;
@@ -10180,7 +10190,7 @@ IL_0029_1:
 
 IL_004d_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:729>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:729>
 			UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* L_14 = (UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437*)il2cpp_codegen_object_new(UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437_il2cpp_TypeInfo_var);
 			UnsubscribeRequest__ctor_m05EB5894BF48326C4AD698B25CFD841EE34598CA(L_14, NULL);
 			UnsubscribeRequest_tCB33A63AB29EEC85ECE6ABFCB3CCA9CCA9672437* L_15 = L_14;
@@ -10190,11 +10200,11 @@ IL_004d_1:
 			NullCheck(L_15);
 			L_15->___channel = L_17;
 			Il2CppCodeGenWriteBarrier((void**)(&L_15->___channel), (void*)L_17);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:731>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:731>
 			Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_18 = (Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC*)il2cpp_codegen_object_new(Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC_il2cpp_TypeInfo_var);
 			Command__ctor_m73D07E9A6DAF6F8D274FF7F7DBB77D6D84420BD2(L_18, L_15, NULL);
 			V_2 = L_18;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:732>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:732>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_19 = V_1;
 			Command_tFC6207D243269172C0E75EAF25DF4020AFEFF7FC* L_20 = V_2;
 			NullCheck(L_20);
@@ -10242,7 +10252,7 @@ IL_00c1_1:
 		{
 			Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_32;
 			L_32 = TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82((&V_3), TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:733>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:733>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_33 = V_1;
 			NullCheck(L_33);
 			RuntimeObject* L_34 = L_33->___SubscriptionRepository;
@@ -10277,7 +10287,7 @@ CATCH_00dc:
 
 IL_00f5:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:734>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:734>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_39 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -10296,7 +10306,7 @@ IL2CPP_EXTERN_C  void U3CUnsubscribeAsyncU3Ed__48_MoveNext_m04D3E167BACAB1709FF4
 	_thisAdjusted = reinterpret_cast<U3CUnsubscribeAsyncU3Ed__48_t27D56D89F3E5FEE8069ABBF3D84F5260B9D0E518*>(__this + _offset);
 	U3CUnsubscribeAsyncU3Ed__48_MoveNext_m04D3E167BACAB1709FF4437C840E2B2EC6813A32(_thisAdjusted, method);
 }
-// Method Definition Index: 135665
+// Method Definition Index: 138822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CUnsubscribeAsyncU3Ed__48_SetStateMachine_mE8A9A4BD18AFB25856FD32DD9A34669064C8289E (U3CUnsubscribeAsyncU3Ed__48_t27D56D89F3E5FEE8069ABBF3D84F5260B9D0E518* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10328,7 +10338,7 @@ IL2CPP_EXTERN_C  void U3CUnsubscribeAsyncU3Ed__48_SetStateMachine_mE8A9A4BD18AFB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135666
+// Method Definition Index: 138823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketCloseListenerU3Ed__50_MoveNext_m22311E7BC5FD849B23720D2A82D486F0728E3B00 (U3CWebsocketCloseListenerU3Ed__50_t969B043948CC2104BC7B13FE16BF91E6B3CBB112* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10376,7 +10386,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketCloseListenerU3Ed__50_MoveNe
 			int32_t L_7 = __this->___code;
 			NullCheck(L_6);
 			L_6->___code = L_7;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:743>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:743>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_8 = V_1;
 			NullCheck(L_8);
 			RuntimeObject* L_9 = L_8->___m_ThreadUtils;
@@ -10450,7 +10460,7 @@ CATCH_009a:
 
 IL_00b3:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:744>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:744>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_24, NULL);
@@ -10468,7 +10478,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketCloseListenerU3Ed__50_MoveNext_m22311E7BC5FD84
 	_thisAdjusted = reinterpret_cast<U3CWebsocketCloseListenerU3Ed__50_t969B043948CC2104BC7B13FE16BF91E6B3CBB112*>(__this + _offset);
 	U3CWebsocketCloseListenerU3Ed__50_MoveNext_m22311E7BC5FD849B23720D2A82D486F0728E3B00(_thisAdjusted, method);
 }
-// Method Definition Index: 135667
+// Method Definition Index: 138824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketCloseListenerU3Ed__50_SetStateMachine_mAB1F86BEFB4E51B332D786930C23CC8F858DD5D3 (U3CWebsocketCloseListenerU3Ed__50_t969B043948CC2104BC7B13FE16BF91E6B3CBB112* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10493,7 +10503,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketCloseListenerU3Ed__50_SetStateMachine_mAB1F86B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135668
+// Method Definition Index: 138825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketErrorListenerU3Ed__51_MoveNext_m5035928E6BA794D069F7E90B4BA02F675B93F251 (U3CWebsocketErrorListenerU3Ed__51_tF5917DF835D7F6D6B0FF727158084866DB40F6CB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10542,7 +10552,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketErrorListenerU3Ed__51_MoveNe
 			NullCheck(L_6);
 			L_6->___msg = L_7;
 			Il2CppCodeGenWriteBarrier((void**)(&L_6->___msg), (void*)L_7);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:748>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:748>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_8 = V_1;
 			NullCheck(L_8);
 			RuntimeObject* L_9 = L_8->___m_ThreadUtils;
@@ -10616,7 +10626,7 @@ CATCH_009a:
 
 IL_00b3:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:749>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:749>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_24, NULL);
@@ -10634,7 +10644,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketErrorListenerU3Ed__51_MoveNext_m5035928E6BA794
 	_thisAdjusted = reinterpret_cast<U3CWebsocketErrorListenerU3Ed__51_tF5917DF835D7F6D6B0FF727158084866DB40F6CB*>(__this + _offset);
 	U3CWebsocketErrorListenerU3Ed__51_MoveNext_m5035928E6BA794D069F7E90B4BA02F675B93F251(_thisAdjusted, method);
 }
-// Method Definition Index: 135669
+// Method Definition Index: 138826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketErrorListenerU3Ed__51_SetStateMachine_m2ECC9E99FEADC18EE7754C309717466B3AD574DB (U3CWebsocketErrorListenerU3Ed__51_tF5917DF835D7F6D6B0FF727158084866DB40F6CB* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10659,7 +10669,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketErrorListenerU3Ed__51_SetStateMachine_m2ECC9E9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135670
+// Method Definition Index: 138827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketMessageListenerU3Ed__52_MoveNext_mC8AF8696F762CA32818BA91EFCE1F765A48623AF (U3CWebsocketMessageListenerU3Ed__52_tADCD28DB554FF524A39FF1DC947750F06770E114* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10708,7 +10718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketMessageListenerU3Ed__52_Move
 			NullCheck(L_6);
 			L_6->___data = L_7;
 			Il2CppCodeGenWriteBarrier((void**)(&L_6->___data), (void*)L_7);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:753>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:753>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_8 = V_1;
 			NullCheck(L_8);
 			RuntimeObject* L_9 = L_8->___m_ThreadUtils;
@@ -10782,7 +10792,7 @@ CATCH_009a:
 
 IL_00b3:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:754>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:754>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_24, NULL);
@@ -10800,7 +10810,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketMessageListenerU3Ed__52_MoveNext_mC8AF8696F762
 	_thisAdjusted = reinterpret_cast<U3CWebsocketMessageListenerU3Ed__52_tADCD28DB554FF524A39FF1DC947750F06770E114*>(__this + _offset);
 	U3CWebsocketMessageListenerU3Ed__52_MoveNext_mC8AF8696F762CA32818BA91EFCE1F765A48623AF(_thisAdjusted, method);
 }
-// Method Definition Index: 135671
+// Method Definition Index: 138828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketMessageListenerU3Ed__52_SetStateMachine_m3020576510464A3DF34265C120EA2153C8532AD1 (U3CWebsocketMessageListenerU3Ed__52_tADCD28DB554FF524A39FF1DC947750F06770E114* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10825,7 +10835,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketMessageListenerU3Ed__52_SetStateMachine_m30205
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135672
+// Method Definition Index: 138829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketOpenListenerU3Ed__49_MoveNext_m98F8E87163EA0415308F7486859EDC26EC772E6E (U3CWebsocketOpenListenerU3Ed__49_t75F9D9F5294900270E81630E40347B7A5557D4B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10859,7 +10869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketOpenListenerU3Ed__49_MoveNex
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:738>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:738>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4 = L_3->___m_ThreadUtils;
@@ -10933,7 +10943,7 @@ CATCH_007c:
 
 IL_0093:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Client.cs:739>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Client.cs:739>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_19 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_19, NULL);
@@ -10951,7 +10961,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketOpenListenerU3Ed__49_MoveNext_m98F8E87163EA041
 	_thisAdjusted = reinterpret_cast<U3CWebsocketOpenListenerU3Ed__49_t75F9D9F5294900270E81630E40347B7A5557D4B2*>(__this + _offset);
 	U3CWebsocketOpenListenerU3Ed__49_MoveNext_m98F8E87163EA0415308F7486859EDC26EC772E6E(_thisAdjusted, method);
 }
-// Method Definition Index: 135673
+// Method Definition Index: 138830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWebsocketOpenListenerU3Ed__49_SetStateMachine_m82F25812EAF44841CEE38A269B039CAEC8F20159 (U3CWebsocketOpenListenerU3Ed__49_t75F9D9F5294900270E81630E40347B7A5557D4B2* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10976,7 +10986,7 @@ IL2CPP_EXTERN_C  void U3CWebsocketOpenListenerU3Ed__49_SetStateMachine_m82F25812
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135674
+// Method Definition Index: 138831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager__ctor_mB5DF43E86E43CB28D571F894721F79AE06175146 (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* ___0_configuration, RuntimeObject* ___1_actionScheduler, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10987,26 +10997,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager__ctor_mB5DF43E86E43CB28D5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:17>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:19>
 		ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_0 = (ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71*)il2cpp_codegen_object_new(ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71_il2cpp_TypeInfo_var);
 		ConcurrentDictionary_2__ctor_m6AE34A394099A0153DA29C94CCC04DD67DEA5692(L_0, ConcurrentDictionary_2__ctor_m6AE34A394099A0153DA29C94CCC04DD67DEA5692_RuntimeMethod_var);
 		__this->___m_Commands = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Commands), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:20>
 		RuntimeObject* L_1 = ___1_actionScheduler;
 		__this->___m_ActionScheduler = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActionScheduler), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:21>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_2 = ___0_configuration;
 		__this->___Config = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Config), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 135675
+// Method Definition Index: 138832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_Clear_m92753AD9B99798AF95A3D0335158EC79398DE2A8 (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11016,15 +11026,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_Clear_m92753AD9B99798AF95
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:26>
 		ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_0 = __this->___m_Commands;
 		NullCheck(L_0);
 		ConcurrentDictionary_2_Clear_mA7057B27EAF9EF17A92F3F738C9EF5C4180036BD(L_0, ConcurrentDictionary_2_Clear_mA7057B27EAF9EF17A92F3F738C9EF5C4180036BD_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 135676
+// Method Definition Index: 138833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_RegisterCommand_m526B4E750B3E40A9DDA213341D56554EFC2226C1 (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11044,17 +11054,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_RegisterCommand_m526B4E75
 		U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* L_0 = (U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass5_0__ctor_m1FDF95A4086F00B0F06149454992B2A70C1EBB61(L_0, NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:31>
 		U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* L_1 = V_0;
 		TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_2 = (TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4*)il2cpp_codegen_object_new(TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_m591C6FEEF2B4A49EBC6FE2AEB81CC2D98694BC03(L_2, TaskCompletionSource_1__ctor_m591C6FEEF2B4A49EBC6FE2AEB81CC2D98694BC03_RuntimeMethod_var);
 		NullCheck(L_1);
 		L_1->___commandTCS = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___commandTCS), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:34>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:35>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:36>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:37>
 		RuntimeObject* L_3 = __this->___m_ActionScheduler;
 		U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* L_4 = V_0;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -11065,7 +11075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_RegisterCommand_m526B4E75
 		NullCheck(L_3);
 		int64_t L_8;
 		L_8 = InterfaceFuncInvoker2< int64_t, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*, double >::Invoke(0, IActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_il2cpp_TypeInfo_var, L_3, L_5, L_7);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:39>
 		ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_9 = __this->___m_Commands;
 		uint32_t L_10 = ___0_id;
 		U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* L_11 = V_0;
@@ -11080,7 +11090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_RegisterCommand_m526B4E75
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:42>
 		uint32_t L_14 = ___0_id;
 		CommandAlreadyExists_tEBABB36F3DA8DC134B0562B19E5339632695D1F8* L_15 = (CommandAlreadyExists_tEBABB36F3DA8DC134B0562B19E5339632695D1F8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CommandAlreadyExists_tEBABB36F3DA8DC134B0562B19E5339632695D1F8_il2cpp_TypeInfo_var)));
 		CommandAlreadyExists__ctor_m1F5D8148A1AA5E1DC3A34D18B87FCA0DD9705FE7(L_15, L_14, NULL);
@@ -11089,11 +11099,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_RegisterCommand_m526B4E75
 
 IL_004f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 135677
+// Method Definition Index: 138834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tCB916F50C6C3BAA2105FB78A5185333E55C5320E* CommandManager_WaitForCommandAsync_mBE52D9B4CFAE253ABA51051565DC5173942209D6 (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11132,7 +11142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tCB916F50C6C3BAA2105FB78A5185333E55C53
 		return L_4;
 	}
 }
-// Method Definition Index: 135678
+// Method Definition Index: 138835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnDisconnect_mD35303DBFAD0AF1A1FD2D8817AECF620B76D08A4 (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, Exception_t* ___0_exceptionToThrow, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11150,7 +11160,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnDisconnect_mD35303DBFAD
 	KeyValuePair_2_t6B49EBA754E6FEAC46F0AD144FFD87E80381C581 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:71>
 		ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_0 = __this->___m_Commands;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -11190,13 +11200,13 @@ IL_0036:
 
 IL_000e_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:71>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:71>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				KeyValuePair_2_t6B49EBA754E6FEAC46F0AD144FFD87E80381C581 L_5;
 				L_5 = InterfaceFuncInvoker0< KeyValuePair_2_t6B49EBA754E6FEAC46F0AD144FFD87E80381C581 >::Invoke(0, IEnumerator_1_tC580550C795FD67C6326F117BB794E97957ECAB0_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:73>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:73>
 				TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_6;
 				L_6 = KeyValuePair_2_get_Value_m68D4F5202F170138C5939DFCF59BC1BA8101B79C_inline((&V_1), KeyValuePair_2_get_Value_m68D4F5202F170138C5939DFCF59BC1BA8101B79C_RuntimeMethod_var);
 				Exception_t* L_7 = ___0_exceptionToThrow;
@@ -11207,7 +11217,7 @@ IL_000e_1:
 
 IL_0023_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:71>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:71>
 				RuntimeObject* L_9 = V_0;
 				NullCheck(L_9);
 				bool L_10;
@@ -11229,11 +11239,11 @@ IL_0023_1:
 
 IL_0037:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:75>
 		return;
 	}
 }
-// Method Definition Index: 135679
+// Method Definition Index: 138836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnCommandReplyReceived_mCBC50D9D3EF05BF8EBC96A2915EB063B72E5783E (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* ___0_reply, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11246,7 +11256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnCommandReplyReceived_mC
 	}
 	TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:79>
 		ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_0 = __this->___m_Commands;
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_1 = ___0_reply;
 		NullCheck(L_1);
@@ -11260,7 +11270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnCommandReplyReceived_mC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:83>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_4 = ___0_reply;
 		NullCheck(L_4);
 		bool L_5;
@@ -11271,7 +11281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnCommandReplyReceived_mC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:86>
 		TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_6 = V_0;
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_7 = ___0_reply;
 		NullCheck(L_7);
@@ -11286,7 +11296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandManager_OnCommandReplyReceived_mC
 
 IL_0031:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:90>
 		TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_11 = V_0;
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_12 = ___0_reply;
 		NullCheck(L_11);
@@ -11297,7 +11307,7 @@ IL_0031:
 
 IL_003a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:95>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:95>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_14 = ___0_reply;
 		NullCheck(L_14);
 		uint32_t L_15 = L_14->___id;
@@ -11306,7 +11316,7 @@ IL_003a:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_16, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CommandManager_OnCommandReplyReceived_mCBC50D9D3EF05BF8EBC96A2915EB063B72E5783E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 135680
+// Method Definition Index: 138837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* CommandManager_CentrifugeErrorToException_m70E4683A4B97CFFC61CBB5369E89026B497904BF (CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* __this, Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* ___0_error, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11316,7 +11326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* CommandManager_CentrifugeErrorTo
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:101>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:101>
 		Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* L_0 = ___0_error;
 		NullCheck(L_0);
 		int32_t L_1 = L_0->___code;
@@ -11326,7 +11336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* CommandManager_CentrifugeErrorTo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:104>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:104>
 		Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* L_2 = ___0_error;
 		NullCheck(L_2);
 		String_t* L_3 = L_2->___message;
@@ -11337,7 +11347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* CommandManager_CentrifugeErrorTo
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:106>
 		Error_t2530D8523997C4ED2AA93A3D460343E0A91D0F69* L_5 = ___0_error;
 		NullCheck(L_5);
 		String_t* L_6 = L_5->___message;
@@ -11354,7 +11364,7 @@ IL_001b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135681
+// Method Definition Index: 138838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0__ctor_m1FDF95A4086F00B0F06149454992B2A70C1EBB61 (U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11362,7 +11372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0__ctor_m1FDF95A4
 		return;
 	}
 }
-// Method Definition Index: 135682
+// Method Definition Index: 138839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0_U3CRegisterCommandU3Eb__0_m7DB72DB8CAB59CBF0345A83ECEF177A18BEF1515 (U3CU3Ec__DisplayClass5_0_t1171D10F38EBC76B0EC63C52DD8EAC11CB9F21AA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11374,7 +11384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0_U3CRegisterComm
 	TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* G_B2_0 = NULL;
 	TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:36>
 		TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_0 = __this->___commandTCS;
 		TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_1 = L_0;
 		if (L_1)
@@ -11393,7 +11403,7 @@ IL_000b:
 		NullCheck(G_B2_0);
 		bool L_2;
 		L_2 = TaskCompletionSource_1_TrySetCanceled_mEE19201F6E1C9F1EE2DEC851B1B1E559A345AEFF(G_B2_0, TaskCompletionSource_1_TrySetCanceled_mEE19201F6E1C9F1EE2DEC851B1B1E559A345AEFF_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:37>
 		return;
 	}
 }
@@ -11405,7 +11415,7 @@ IL_000b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135683
+// Method Definition Index: 138840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCommandAsyncU3Ed__6_MoveNext_mCF1030A44356573C1FE0A5A9D6D7EE49C328329A (U3CWaitForCommandAsyncU3Ed__6_t5BFB35C79520583D66092652E16C7974B0151905* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11448,7 +11458,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCommandAsyncU3Ed__6_MoveNext_m
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:49>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:49>
 			CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_3 = V_1;
 			NullCheck(L_3);
 			ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_4 = L_3->___m_Commands;
@@ -11462,7 +11472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCommandAsyncU3Ed__6_MoveNext_m
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:51>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:51>
 			uint32_t L_7 = __this->___id;
 			CommandNotFoundException_tD058C74D477C41495D72832282DF723E3759849C* L_8 = (CommandNotFoundException_tD058C74D477C41495D72832282DF723E3759849C*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CommandNotFoundException_tD058C74D477C41495D72832282DF723E3759849C_il2cpp_TypeInfo_var)));
 			CommandNotFoundException__ctor_m43BE7A5C57F5B4F6B0D0F03A6014F1D676558D55(L_8, L_7, NULL);
@@ -11486,7 +11496,7 @@ FINALLY_00b6_1:
 						}
 					}
 					{
-						//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:63>
+						//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:63>
 						CommandManager_t999AF0D625C9C534B1A956402DCA78DE73410324* L_10 = V_1;
 						NullCheck(L_10);
 						ConcurrentDictionary_2_t112E35BD9A347B2244D8B1B1E008F9CFF2DE0A71* L_11 = L_10->___m_Commands;
@@ -11514,7 +11524,7 @@ IL_00ce_1:
 						}
 					}
 					{
-						//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:55>
+						//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:55>
 						TaskCompletionSource_1_tAFE459308F6608C794FF0B25C7AD663168A4B5B4* L_15 = V_4;
 						NullCheck(L_15);
 						Task_1_tCB916F50C6C3BAA2105FB78A5185333E55C5320E* L_16;
@@ -11559,7 +11569,7 @@ IL_008e_3:
 						Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_25;
 						L_25 = TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82((&V_5), TaskAwaiter_1_GetResult_m7998A3775FD29B93CB37123C97FEB22CF09A1F82_RuntimeMethod_var);
 						V_3 = L_25;
-						//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:56>
+						//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:56>
 						goto IL_00b4_2;
 					}
 				}
@@ -11576,8 +11586,8 @@ IL_008e_3:
 CATCH_0098_2:
 				{
 					TaskCanceledException_tDF877A81B2CD292CC0FBC2332962A8C07DE2A08E* L_26 = ((TaskCanceledException_tDF877A81B2CD292CC0FBC2332962A8C07DE2A08E*)IL2CPP_GET_ACTIVE_EXCEPTION(TaskCanceledException_tDF877A81B2CD292CC0FBC2332962A8C07DE2A08E*));;
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:57>
-					//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:59>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:57>
+					//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:59>
 					uint32_t L_27 = __this->___id;
 					uint32_t L_28 = L_27;
 					RuntimeObject* L_29 = Box(il2cpp_defaults.uint32_class, &L_28);
@@ -11602,7 +11612,7 @@ IL_00b4_2:
 
 IL_00cf_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:66>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:66>
 			Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_32 = V_3;
 			V_2 = L_32;
 			goto IL_00ec;
@@ -11633,7 +11643,7 @@ CATCH_00d3:
 
 IL_00ec:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/CommandManager.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/CommandManager.cs:67>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_tC6FB4CF70021F164DF09543154CD37FD954EFF9E* L_36 = (AsyncTaskMethodBuilder_1_tC6FB4CF70021F164DF09543154CD37FD954EFF9E*)(&__this->___U3CU3Et__builder);
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_37 = V_2;
@@ -11653,7 +11663,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCommandAsyncU3Ed__6_MoveNext_mCF1030A44356573C1F
 	_thisAdjusted = reinterpret_cast<U3CWaitForCommandAsyncU3Ed__6_t5BFB35C79520583D66092652E16C7974B0151905*>(__this + _offset);
 	U3CWaitForCommandAsyncU3Ed__6_MoveNext_mCF1030A44356573C1FE0A5A9D6D7EE49C328329A(_thisAdjusted, method);
 }
-// Method Definition Index: 135684
+// Method Definition Index: 138841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCommandAsyncU3Ed__6_SetStateMachine_m2589FE628FB05ABA0A5EE826516D89C558C20716 (U3CWaitForCommandAsyncU3Ed__6_t5BFB35C79520583D66092652E16C7974B0151905* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11686,7 +11696,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCommandAsyncU3Ed__6_SetStateMachine_m2589FE628FB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135698
+// Method Definition Index: 138855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_get_IsEmpty_m3585FDDB00E06D025DD6450C62B88EFC63D2E63C (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11696,7 +11706,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_get
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:32>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_0 = __this->___Subscriptions;
 		NullCheck(L_0);
 		bool L_1;
@@ -11704,7 +11714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_get
 		return L_1;
 	}
 }
-// Method Definition Index: 135699
+// Method Definition Index: 138856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_add_SubscriptionCountChanged_mDF6C17EF2080D0F30BF1635F85E6D45EE2493858 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11747,7 +11757,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135700
+// Method Definition Index: 138857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_remove_SubscriptionCountChanged_mC11344E25220B6213575FF56E226241B54C03A6F (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11790,7 +11800,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135701
+// Method Definition Index: 138858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository__ctor_m81A300959E4AD7C198817A184B8460DF01C8C52F (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11801,18 +11811,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository__ct
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:36>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:38>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_0 = (ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215*)il2cpp_codegen_object_new(ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215_il2cpp_TypeInfo_var);
 		ConcurrentDictionary_2__ctor_m8CA1030C2F8125AEF830B9351EFE4843A25A24A0(L_0, ConcurrentDictionary_2__ctor_m8CA1030C2F8125AEF830B9351EFE4843A25A24A0_RuntimeMethod_var);
 		__this->___Subscriptions = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Subscriptions), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 135702
+// Method Definition Index: 138859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_Clear_m36B2A6C4C27C8C089E0EAC4402C7B66BEBA51D92 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11822,21 +11832,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_Cle
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:43>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_0 = __this->___Subscriptions;
 		NullCheck(L_0);
 		ConcurrentDictionary_2_Clear_m31F50D1C1213A77FA96FA5EBFAB7A2458D3B1E86(L_0, ConcurrentDictionary_2_Clear_m31F50D1C1213A77FA96FA5EBFAB7A2458D3B1E86_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 135703
+// Method Definition Index: 138860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsAlreadySubscribed_m235F135CEAEDB50D0548B19779208B1DB3A1DFF8 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, String_t* ___0_alias, const RuntimeMethod* method) 
 {
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* G_B2_0 = NULL;
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:48>
 		String_t* L_0 = ___0_alias;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_1;
 		L_1 = ConcurrentDictSubscriptionRepository_GetSub_mE68514FA71D966AD6FC79F1DB87513B849470864(__this, L_0, NULL);
@@ -11860,11 +11870,11 @@ IL_000d:
 		return L_3;
 	}
 }
-// Method Definition Index: 135704
+// Method Definition Index: 138861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsAlreadySubscribed_m555675BC2DFE8A5A61BDF69A12920D7D4F69816F (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_sub, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:53>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_0 = ___0_sub;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___Channel;
@@ -11873,7 +11883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsA
 		return L_2;
 	}
 }
-// Method Definition Index: 135705
+// Method Definition Index: 138862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsRecovering_mB9B26918EB371583FBB4A35076BB45F864642C14 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_sub, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11883,7 +11893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsR
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:58>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_0 = ___0_sub;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___Channel;
@@ -11895,13 +11905,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentDictSubscriptionRepository_IsR
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:60>
 		return (bool)0;
 	}
 
 IL_000f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:62>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_3 = __this->___Subscriptions;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_4 = ___0_sub;
 		NullCheck(L_4);
@@ -11927,7 +11937,7 @@ IL_002c:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 135706
+// Method Definition Index: 138863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnSubscriptionComplete_mFBF4A15E0F87FC3CE28EEFBAFD614BFF1C62BD94 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_sub, SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* ___1_res, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11944,7 +11954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnS
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B9_0 = NULL;
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B8_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:67>
 		SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_0 = ___1_res;
 		NullCheck(L_0);
 		uint64_t L_1 = L_0->___offset;
@@ -11959,7 +11969,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnS
 	try
 	{
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
 			SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_4 = ___1_res;
 			NullCheck(L_4);
 			PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024* L_5 = L_4->___publications;
@@ -11970,14 +11980,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnS
 
 IL_0019_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
 			PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024* L_6 = V_0;
 			int32_t L_7 = V_1;
 			NullCheck(L_6);
 			int32_t L_8 = L_7;
 			Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
 			V_2 = L_9;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:73>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:73>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_10 = ___0_sub;
 			Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* L_11 = V_2;
 			NullCheck(L_10);
@@ -11988,7 +11998,7 @@ IL_0019_1:
 
 IL_0028_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:71>
 			int32_t L_13 = V_1;
 			PublicationU5BU5D_tE1641F63E32EAD83DA8BEB8CE6852C0B8208F024* L_14 = V_0;
 			NullCheck(L_14);
@@ -11998,14 +12008,14 @@ IL_0028_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:75>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:75>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_15 = ___0_sub;
 			SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_16 = ___1_res;
 			NullCheck(L_16);
 			uint64_t L_17 = L_16->___offset;
 			NullCheck(L_15);
 			L_15->___Offset = L_17;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:76>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:76>
 			goto IL_003f;
 		}
 	}
@@ -12022,30 +12032,30 @@ IL_0028_1:
 CATCH_003c:
 	{
 		Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:77>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:80>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003f;
 	}
 
 IL_003f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:83>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_19 = ___0_sub;
 		bool L_20;
 		L_20 = ConcurrentDictSubscriptionRepository_IsRecovering_mB9B26918EB371583FBB4A35076BB45F864642C14(__this, L_19, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:84>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_21 = ___0_sub;
 		NullCheck(L_21);
 		Subscription_OnConnectivityChangeReceived_m6EB90EFCBE86C23D4EE2C6105AF8D81A0ADDC344(L_21, (bool)1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:86>
 		if (L_20)
 		{
 			goto IL_007d;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:88>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_22 = __this->___Subscriptions;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_23 = ___0_sub;
 		NullCheck(L_23);
@@ -12054,7 +12064,7 @@ IL_003f:
 		NullCheck(L_22);
 		bool L_26;
 		L_26 = ConcurrentDictionary_2_TryAdd_mF4627BBC28CDBB0CD85B90DFE2FA9756AD0139C4(L_22, L_24, L_25, ConcurrentDictionary_2_TryAdd_mF4627BBC28CDBB0CD85B90DFE2FA9756AD0139C4_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:89>
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_27 = __this->___SubscriptionCountChanged;
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_28 = L_27;
 		if (L_28)
@@ -12080,11 +12090,11 @@ IL_006d:
 
 IL_007d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 135707
+// Method Definition Index: 138864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ConcurrentDictSubscriptionRepository_GetSub_mE68514FA71D966AD6FC79F1DB87513B849470864 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, String_t* ___0_channel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12096,7 +12106,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Subscription_t03CF1EC9A52B7CB77D5E9445EDC3234
 	}
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:95>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:95>
 		String_t* L_0 = ___0_channel;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -12106,13 +12116,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Subscription_t03CF1EC9A52B7CB77D5E9445EDC3234
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:97>
 		return (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*)NULL;
 	}
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:100>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:100>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_2 = __this->___Subscriptions;
 		String_t* L_3 = ___0_channel;
 		NullCheck(L_2);
@@ -12124,28 +12134,28 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:102>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:102>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_5 = __this->___Subscriptions;
 		String_t* L_6 = ___0_channel;
 		NullCheck(L_5);
 		bool L_7;
 		L_7 = ConcurrentDictionary_2_TryGetValue_mAAB85F9C79EC05FCC97910E7710AE76972CBA3A9(L_5, L_6, (&V_0), ConcurrentDictionary_2_TryGetValue_mAAB85F9C79EC05FCC97910E7710AE76972CBA3A9_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:103>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:103>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_8 = V_0;
 		return L_8;
 	}
 
 IL_0029:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:106>
 		return (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93*)NULL;
 	}
 }
-// Method Definition Index: 135708
+// Method Definition Index: 138865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ConcurrentDictSubscriptionRepository_GetSub_mEDF39B1EAFAE096BE9D9708821FDE8BFD5F73F88 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_sub, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:111>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:111>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_0 = ___0_sub;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___Channel;
@@ -12154,7 +12164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Subscription_t03CF1EC9A52B7CB77D5E9445EDC3234
 		return L_2;
 	}
 }
-// Method Definition Index: 135709
+// Method Definition Index: 138866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_RemoveSub_mA1CA8E327B3EDEEAA076A5C7C961841B50926B2F (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* ___0_sub, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12169,7 +12179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_Rem
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B5_0 = NULL;
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* G_B4_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:116>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_0 = ___0_sub;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___Channel;
@@ -12181,13 +12191,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_Rem
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:118>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:118>
 		return;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:120>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:120>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_3 = __this->___Subscriptions;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_4 = ___0_sub;
 		NullCheck(L_4);
@@ -12201,7 +12211,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:122>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:122>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_7 = __this->___Subscriptions;
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_8 = ___0_sub;
 		NullCheck(L_8);
@@ -12209,11 +12219,11 @@ IL_000e:
 		NullCheck(L_7);
 		bool L_10;
 		L_10 = ConcurrentDictionary_2_TryRemove_m219D8EA52C19ED61A10A59808387CDB17CCB4535(L_7, L_9, (&V_0), ConcurrentDictionary_2_TryRemove_m219D8EA52C19ED61A10A59808387CDB17CCB4535_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:123>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:123>
 		Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_11 = ___0_sub;
 		NullCheck(L_11);
 		Subscription_OnUnsubscriptionComplete_m0B2441BBA293FFD759533921640001F0A841B4BD(L_11, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:124>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:124>
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_12 = __this->___SubscriptionCountChanged;
 		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_13 = L_12;
 		if (L_13)
@@ -12239,11 +12249,11 @@ IL_0046:
 
 IL_0056:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:126>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 135710
+// Method Definition Index: 138867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnSocketClosed_mF2FA6F0334F41D002C0B1E9CDAFB8F313386F8A8 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12260,7 +12270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_OnS
 	KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_0 = __this->___Subscriptions;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -12300,13 +12310,13 @@ IL_0035:
 
 IL_000e_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F L_5;
 				L_5 = InterfaceFuncInvoker0< KeyValuePair_2_tE6F0B70C7FD39937CC9642238CC83F74932DF65F >::Invoke(0, IEnumerator_1_t5A6BAA842E8A66127811AA2A7D817353CFDC1AD7_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:132>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:132>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_6;
 				L_6 = KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_inline((&V_1), KeyValuePair_2_get_Value_mFD1735F6271A3F432849A44EFBE02CFA969BAFC3_RuntimeMethod_var);
 				NullCheck(L_6);
@@ -12315,7 +12325,7 @@ IL_000e_1:
 
 IL_0022_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:130>
 				RuntimeObject* L_7 = V_0;
 				NullCheck(L_7);
 				bool L_8;
@@ -12337,11 +12347,11 @@ IL_0022_1:
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:134>
 		return;
 	}
 }
-// Method Definition Index: 135711
+// Method Definition Index: 138868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_RecoverSubscriptions_m8FE12781CD66EE76D84A036F0AA3654F65CAA5C5 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* ___0_reply, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12366,12 +12376,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentDictSubscriptionRepository_Rec
 	Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21* G_B1_0 = NULL;
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:140>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:140>
 		Reply_tAEB8BDEAC98A927F53EE64A7899B8BE75547FB1E* L_0 = ___0_reply;
 		NullCheck(L_0);
 		ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* L_1 = L_0->___connect;
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:141>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:141>
 		ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* L_2 = V_0;
 		NullCheck(L_2);
 		Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21* L_3 = L_2->___subs;
@@ -12404,7 +12414,7 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
 		ConnectResult_t7ED8C887DC1FE59A923B656CDBE380DAD3F72108* L_6 = V_0;
 		NullCheck(L_6);
 		Dictionary_2_t40904C3AE5A6B96CBC249D6B740D6B29C591AA21* L_7 = L_6->___subs;
@@ -12431,17 +12441,17 @@ FINALLY_005e:
 
 IL_002c_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
 				KeyValuePair_2_tFE39295A38A82602494BA9145EA82A85A75469C2 L_9;
 				L_9 = Enumerator_get_Current_m0556FEC7CC4E45A6F27A97E6730A5CCB3A4386A0_inline((&V_1), Enumerator_get_Current_m0556FEC7CC4E45A6F27A97E6730A5CCB3A4386A0_RuntimeMethod_var);
 				V_2 = L_9;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:145>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:145>
 				String_t* L_10;
 				L_10 = KeyValuePair_2_get_Key_m9830C01415E1BD176C70440B6B5D371D7F14B6F3_inline((&V_2), KeyValuePair_2_get_Key_m9830C01415E1BD176C70440B6B5D371D7F14B6F3_RuntimeMethod_var);
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_11;
 				L_11 = ConcurrentDictSubscriptionRepository_GetSub_mE68514FA71D966AD6FC79F1DB87513B849470864(__this, L_10, NULL);
 				V_3 = L_11;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:146>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:146>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_12 = V_3;
 				if (!L_12)
 				{
@@ -12449,7 +12459,7 @@ IL_002c_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:151>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:151>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_13 = V_3;
 				SubscribeResult_tDD8CCC25D0F15B149C606B17CC0FC062C870A407* L_14;
 				L_14 = KeyValuePair_2_get_Value_mA53840DB911B81DE36B5E2A5827D2CB6FD942139_inline((&V_2), KeyValuePair_2_get_Value_mA53840DB911B81DE36B5E2A5827D2CB6FD942139_RuntimeMethod_var);
@@ -12458,7 +12468,7 @@ IL_002c_1:
 
 IL_0053_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:143>
 				bool L_15;
 				L_15 = Enumerator_MoveNext_m69DD0C738D53A72CBC87EEBC0DFC2990A7C4B334((&V_1), Enumerator_MoveNext_m69DD0C738D53A72CBC87EEBC0DFC2990A7C4B334_RuntimeMethod_var);
 				if (L_15)
@@ -12478,11 +12488,11 @@ IL_0053_1:
 
 IL_006c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 135712
+// Method Definition Index: 138869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ConcurrentDictSubscriptionRepository_GetAll_m1999A59262EBCB0B53CDEDDBAFD0B37C10EF21B9 (ConcurrentDictSubscriptionRepository_t55C3E42626B7DD1D723F579B70C2751311F98415* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12492,7 +12502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ConcurrentDictSubscriptionRepo
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:158>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ConcurrentDictSubscriptionRepository.cs:158>
 		ConcurrentDictionary_2_tC5AEB3D2CD6C3EB16A3C89F27F2237EDE48E1215* L_0 = __this->___Subscriptions;
 		NullCheck(L_0);
 		KeyValuePair_2U5BU5D_t861EF3B6804A02DA24A2197D6E7FD18D03A7102F* L_1;
@@ -12508,7 +12518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ConcurrentDictSubscriptionRepo
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135713
+// Method Definition Index: 138870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_MessageReceived_mC360B16F70B023D0377930DBD4E15E59DC11FC22 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12551,7 +12561,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135714
+// Method Definition Index: 138871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_MessageReceived_mCAB735C80CE56D7CBEB77ED55C0EFAF01AF23924 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12594,7 +12604,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135715
+// Method Definition Index: 138872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_BinaryMessageReceived_mD2DB53001C73A6E104D19A77C35DCFEE04023F9E (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12637,7 +12647,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135716
+// Method Definition Index: 138873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_BinaryMessageReceived_m8DB1C15FCCB0A989DDEC7AB97821D01AB8B5BC10 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12680,7 +12690,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135717
+// Method Definition Index: 138874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_KickReceived_m3A69EB6B862DDF5A7C39690EF4ED0AF2119700B7 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12723,7 +12733,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135718
+// Method Definition Index: 138875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_KickReceived_mDF2196DE2374189F649B87C70339EC73DA0C478E (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12766,7 +12776,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135719
+// Method Definition Index: 138876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_NewStateReceived_m7BAFEBEFD3F596B63ED0A54BD9E28225F870D9B3 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12809,7 +12819,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135720
+// Method Definition Index: 138877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_NewStateReceived_mFC63F05AA900BAA107BA258310EC61D50EA84536 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12852,7 +12862,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135721
+// Method Definition Index: 138878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_UnsubscribeReceived_m646FCA2327CF03EC57C697AB094401F6B36FF177 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12895,7 +12905,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135722
+// Method Definition Index: 138879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_UnsubscribeReceived_m29EFC06EB7AA95699C497C9883441982763767A8 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12938,7 +12948,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135723
+// Method Definition Index: 138880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_SubscribeReceived_m46C6B0D970C81975FDB8DA82DDDEEDAC3B025089 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12981,7 +12991,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135724
+// Method Definition Index: 138881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_SubscribeReceived_m30D16DB58AA8AF083A6ABFF26F7B8BEECFF024C9 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13024,7 +13034,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135725
+// Method Definition Index: 138882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_ErrorReceived_m00C04837203E44FDCA85C1F16284C514BDE5DA1B (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13067,7 +13077,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135726
+// Method Definition Index: 138883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_ErrorReceived_m2877446FFBF3731D7DE7E5AEF477C79FC4D9C2BB (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13110,7 +13120,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135727
+// Method Definition Index: 138884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_add_DisposeReceived_mDF7907C026A8CF303168DA9A0236EB07F19B7ABF (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13153,7 +13163,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135728
+// Method Definition Index: 138885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_remove_DisposeReceived_mCB4B9721C3AFD69AA6973C90CE2438846DE49FB9 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13196,36 +13206,36 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135729
+// Method Definition Index: 138886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Subscription_get_IsConnected_m2BD9CE3577F39D025184AC9975F70A5E63B0235E (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:27>
 		int32_t L_0;
 		L_0 = Subscription_get_SubscriptionState_m9BBB8B370AAF0A342E73A52844B0202C1ACEDD94_inline(__this, NULL);
 		return (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 135730
+// Method Definition Index: 138887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Subscription_get_SubscriptionState_m9BBB8B370AAF0A342E73A52844B0202C1ACEDD94 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:33>
 		int32_t L_0 = __this->___m_State;
 		return L_0;
 	}
 }
-// Method Definition Index: 135731
+// Method Definition Index: 138888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:33>
 		int32_t L_0 = ___0_value;
 		Subscription_SetState_m618F323FD0CE4153D8B41250E013AB1530379C58(__this, L_0, NULL);
 		return;
 	}
 }
-// Method Definition Index: 135732
+// Method Definition Index: 138889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Subscription_get_ChannelDisplay_m54BC646AB342FB6E65882AED50DB3D16B2038F10 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13235,7 +13245,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Subscription_get_ChannelDisplay_m54
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:39>
 		String_t* L_0 = __this->___Channel;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -13254,27 +13264,27 @@ IL_0014:
 		return _stringLiteral2C3323E6A37819D4C4AC310608DA4CF7FB13A968;
 	}
 }
-// Method Definition Index: 135733
+// Method Definition Index: 138890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription__ctor_m26C6CF0FD04C4607DE2363060CC35DB4EF68F725 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, RuntimeObject* ___0_tokenProvider, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:32>
 		__this->___m_State = 2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:41>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:43>
 		RuntimeObject* L_0 = ___0_tokenProvider;
 		__this->___m_TokenProvider = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TokenProvider), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:44>
 		__this->___Offset = ((int64_t)0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:45>
 		__this->___m_Disposed = (bool)0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 135734
+// Method Definition Index: 138891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* Subscription_RetrieveTokenAsync_mBE5C40AA1A33CBB091DDD107D197B020698BD7F3 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13311,13 +13321,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A
 		return L_3;
 	}
 }
-// Method Definition Index: 135735
+// Method Definition Index: 138892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_SetState_m618F323FD0CE4153D8B41250E013AB1530379C58 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, int32_t ___0_state, const RuntimeMethod* method) 
 {
 	Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* G_B3_0 = NULL;
 	Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* G_B2_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:68>
 		int32_t L_0 = __this->___m_State;
 		int32_t L_1 = ___0_state;
 		if ((((int32_t)L_0) == ((int32_t)L_1)))
@@ -13326,10 +13336,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_SetState_m618F323FD0CE4153D
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:70>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:70>
 		int32_t L_2 = ___0_state;
 		__this->___m_State = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:71>
 		Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* L_3 = __this->___NewStateReceived;
 		Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38* L_4 = L_3;
 		if (L_4)
@@ -13352,15 +13362,15 @@ IL_001b:
 
 IL_0026:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 135736
+// Method Definition Index: 138893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_ValidateTokenData_m0434DEC7F83797114AC4333C5C336857D475C104 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, String_t* ___0_channel, String_t* ___1_token, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:77>
 		String_t* L_0 = ___0_channel;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -13370,7 +13380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_ValidateTokenData_m0434DEC7
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:79>
 		EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB8* L_2 = (EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB8_il2cpp_TypeInfo_var)));
 		EmptyChannelException__ctor_mF04A3D03FC1A0B80358E9864D8259D842E0F69AA(L_2, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Subscription_ValidateTokenData_m0434DEC7F83797114AC4333C5C336857D475C104_RuntimeMethod_var)));
@@ -13378,7 +13388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_ValidateTokenData_m0434DEC7
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:82>
 		String_t* L_3 = ___1_token;
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -13388,7 +13398,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:84>
 		EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4* L_5 = (EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4_il2cpp_TypeInfo_var)));
 		EmptyTokenException__ctor_mBB07A5902E465B447C588E4A9E336BECE2E3EE6C(L_5, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Subscription_ValidateTokenData_m0434DEC7F83797114AC4333C5C336857D475C104_RuntimeMethod_var)));
@@ -13396,7 +13406,7 @@ IL_000e:
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:87>
 		String_t* L_6 = __this->___Channel;
 		bool L_7;
 		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
@@ -13416,7 +13426,7 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:89>
 		String_t* L_11 = ___0_channel;
 		String_t* L_12 = __this->___Channel;
 		ChannelChangedException_t4B7EAA3D72763295002F435E92812BABBA5C791F* L_13 = (ChannelChangedException_t4B7EAA3D72763295002F435E92812BABBA5C791F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ChannelChangedException_t4B7EAA3D72763295002F435E92812BABBA5C791F_il2cpp_TypeInfo_var)));
@@ -13426,11 +13436,11 @@ IL_001c:
 
 IL_0044:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 135737
+// Method Definition Index: 138894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_ProcessPublication_m4B600423BC89CF33059EB1A641B4CD317D2762AE (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* ___0_publication, const RuntimeMethod* method) 
 {
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
@@ -13443,19 +13453,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_ProcessPublication_m4B60042
 
 FINALLY_0044:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:102>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:102>
 				Publication_t63359E8BDDE00D403F37CE90331EC37D0C14036E* L_0 = ___0_publication;
 				NullCheck(L_0);
 				uint64_t L_1 = L_0->___offset;
 				__this->___Offset = L_1;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:103>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:103>
 				return;
 			}
 		});
 		try
 		{
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:97>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:97>
 				Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = __this->___MessageReceived;
 				Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = L_2;
 				if (L_3)
@@ -13482,7 +13492,7 @@ IL_000c_1:
 
 IL_001c_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:98>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:98>
 				Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8* L_7 = __this->___BinaryMessageReceived;
 				Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8* L_8 = L_7;
 				if (L_8)
@@ -13510,7 +13520,7 @@ IL_0028_1:
 				L_13 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_9, L_12);
 				NullCheck(G_B5_0);
 				Action_1_Invoke_m7B78C4449D43643629C94054D9354AA39696C0F8_inline(G_B5_0, L_13, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:99>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:99>
 				goto IL_0051;
 			}
 		}
@@ -13522,29 +13532,29 @@ IL_0028_1:
 
 IL_0051:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:104>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 135738
+// Method Definition Index: 138895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_OnUnsubscriptionComplete_m0B2441BBA293FFD759533921640001F0A841B4BD (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:108>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:108>
 		Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8(__this, 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:109>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 135739
+// Method Definition Index: 138896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_OnKickReceived_m8B3EFCB6E0C3E6CD69F1B387E93F21B61384D4B5 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:113>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:113>
 		Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8(__this, 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:114>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___KickReceived;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
 		if (L_1)
@@ -13562,11 +13572,11 @@ IL_0012:
 	{
 		NullCheck(G_B2_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:115>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 135740
+// Method Definition Index: 138897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_OnConnectivityChangeReceived_m6EB90EFCBE86C23D4EE2C6105AF8D81A0ADDC344 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, bool ___0_connected, const RuntimeMethod* method) 
 {
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* G_B2_0 = NULL;
@@ -13574,7 +13584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_OnConnectivityChangeReceive
 	int32_t G_B3_0 = 0;
 	Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* G_B3_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:119>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:119>
 		bool L_0 = ___0_connected;
 		if (L_0)
 		{
@@ -13599,11 +13609,11 @@ IL_0008:
 	{
 		NullCheck(G_B3_1);
 		Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8(G_B3_1, G_B3_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:120>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:120>
 		return;
 	}
 }
-// Method Definition Index: 135741
+// Method Definition Index: 138898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Finalize_m519BBD274D714E0520D1CD63420CCE3D7585169B (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13612,14 +13622,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Finalize_m519BBD274D714E052
 
 FINALLY_0002:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:125>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:125>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:123>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:123>
 			goto IL_0009;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -13630,21 +13640,21 @@ FINALLY_0002:
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:125>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 135742
+// Method Definition Index: 138899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Dispose_m717DE5B66CDEED4C30E132426957039F0300B2D0 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:129>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:129>
 		Subscription_Dispose_m50ED053320A72D945FA1123394FB465CAEE87E35(__this, (bool)1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:130>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:130>
 		return;
 	}
 }
-// Method Definition Index: 135743
+// Method Definition Index: 138900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Dispose_m50ED053320A72D945FA1123394FB465CAEE87E35 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13663,7 +13673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Dispose_m50ED053320A72D945F
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B13_0 = NULL;
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B12_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:136>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:136>
 		bool L_0 = __this->___m_Disposed;
 		if (!L_0)
 		{
@@ -13671,19 +13681,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_Dispose_m50ED053320A72D945F
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:138>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:138>
 		return;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:141>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:141>
 		__this->___m_Disposed = (bool)1;
 	}
 	try
 	{
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:146>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:146>
 			bool L_1 = ___0_disposing;
 			if (!L_1)
 			{
@@ -13691,7 +13701,7 @@ IL_0009:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:148>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:148>
 			Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_2 = __this->___UnsubscribeReceived;
 			Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_3 = L_2;
 			if (L_3)
@@ -13716,7 +13726,7 @@ IL_001f_1:
 
 IL_002b_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:153>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:153>
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = __this->___DisposeReceived;
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = L_5;
 			if (L_6)
@@ -13738,7 +13748,7 @@ IL_0037_1:
 
 IL_003c_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:155>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:155>
 			goto IL_005d;
 		}
 	}
@@ -13756,9 +13766,9 @@ CATCH_003e:
 	{
 		{
 			Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:156>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:156>
 			V_0 = L_7;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:158>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:158>
 			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8 = __this->___ErrorReceived;
 			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_9 = L_8;
 			if (L_9)
@@ -13783,7 +13793,7 @@ IL_004b:
 
 IL_005b:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:159>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:159>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_005d;
 		}
@@ -13791,38 +13801,38 @@ IL_005b:
 
 IL_005d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:161>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:161>
 		__this->___m_TokenProvider = (RuntimeObject*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TokenProvider), (void*)(RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:164>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:164>
 		__this->___DisposeReceived = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___DisposeReceived), (void*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:165>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:165>
 		__this->___UnsubscribeReceived = (Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___UnsubscribeReceived), (void*)(Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:166>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:166>
 		__this->___MessageReceived = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___MessageReceived), (void*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:167>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:167>
 		__this->___BinaryMessageReceived = (Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___BinaryMessageReceived), (void*)(Action_1_t300D9A559311CF7D2AE5D29B63E8C4DE0D49BCD8*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:168>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:168>
 		__this->___NewStateReceived = (Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___NewStateReceived), (void*)(Action_1_t8639792226374119A9F5C8A15DC24B26CF86CB38*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:169>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:169>
 		__this->___KickReceived = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___KickReceived), (void*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:170>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:170>
 		__this->___SubscribeReceived = (Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___SubscribeReceived), (void*)(Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:171>
 		__this->___ErrorReceived = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___ErrorReceived), (void*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:172>
 		return;
 	}
 }
-// Method Definition Index: 135744
+// Method Definition Index: 138901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Subscription_SubscribeAsync_mEA499E1B00D50FAC015070656714B0093E1560D3 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13837,7 +13847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 	Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* G_B4_0 = NULL;
 	Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:176>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:176>
 		bool L_0 = __this->___m_Disposed;
 		if (!L_0)
 		{
@@ -13845,7 +13855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:178>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:178>
 		String_t* L_1;
 		L_1 = Subscription_get_ChannelDisplay_m54BC646AB342FB6E65882AED50DB3D16B2038F10(__this, NULL);
 		ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB* L_2 = (ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB_il2cpp_TypeInfo_var)));
@@ -13855,13 +13865,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:181>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:181>
 		Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8(__this, 4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:182>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:182>
 		TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_3 = (TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14*)il2cpp_codegen_object_new(TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646(L_3, TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646_RuntimeMethod_var);
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:183>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:183>
 		Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_4 = __this->___SubscribeReceived;
 		Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_5 = L_4;
 		if (L_5)
@@ -13884,7 +13894,7 @@ IL_002d:
 
 IL_0033:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:184>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:184>
 		TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_7 = V_0;
 		NullCheck(L_7);
 		Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_8;
@@ -13892,7 +13902,7 @@ IL_0033:
 		return L_8;
 	}
 }
-// Method Definition Index: 135745
+// Method Definition Index: 138902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Subscription_UnsubscribeAsync_m4BDC1FE6EBEEDB5B5E31DF779E010741C80166CC (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13907,7 +13917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 	Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* G_B4_0 = NULL;
 	Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:189>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:189>
 		bool L_0 = __this->___m_Disposed;
 		if (!L_0)
 		{
@@ -13915,7 +13925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:191>
 		String_t* L_1;
 		L_1 = Subscription_get_ChannelDisplay_m54BC646AB342FB6E65882AED50DB3D16B2038F10(__this, NULL);
 		ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB* L_2 = (ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ObjectDisposedException_tC5FB29E8E980E2010A2F6A5B9B791089419F89EB_il2cpp_TypeInfo_var)));
@@ -13925,11 +13935,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:194>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:194>
 		TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_3 = (TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14*)il2cpp_codegen_object_new(TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646(L_3, TaskCompletionSource_1__ctor_mBAB8D6EFEAD1AA6482D19D7CE639528BE66AF646_RuntimeMethod_var);
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:195>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:195>
 		Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_4 = __this->___UnsubscribeReceived;
 		Action_1_tE004CB88AECAAF793EC05A684E1D53FA3841B4DF* L_5 = L_4;
 		if (L_5)
@@ -13952,7 +13962,7 @@ IL_0026:
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:196>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:196>
 		TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* L_7 = V_0;
 		NullCheck(L_7);
 		Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_8;
@@ -13960,15 +13970,15 @@ IL_002c:
 		return L_8;
 	}
 }
-// Method Definition Index: 135746
+// Method Definition Index: 138903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Subscription_OnError_m75A19987A3E9832A0504649A0D437E1B7BBD0CC4 (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, String_t* ___0_reason, const RuntimeMethod* method) 
 {
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:201>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:201>
 		Subscription_set_SubscriptionState_m34348221DB6E65AC638506D2500A2F2348FA92A8(__this, 3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:202>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:202>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___ErrorReceived;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
 		if (L_1)
@@ -13987,7 +13997,7 @@ IL_0012:
 		String_t* L_2 = ___0_reason;
 		NullCheck(G_B2_0);
 		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B2_0, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:203>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:203>
 		return;
 	}
 }
@@ -13999,7 +14009,7 @@ IL_0012:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135747
+// Method Definition Index: 138904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRetrieveTokenAsyncU3Ed__38_MoveNext_m5EE89DDA9B09D9E4F29391119ACD354542755277 (U3CRetrieveTokenAsyncU3Ed__38_t674831A6F8ADCC307002122396B0B8DA82B829E4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14045,7 +14055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRetrieveTokenAsyncU3Ed__38_MoveNext_m
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:53>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:53>
 				Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_4 = V_1;
 				NullCheck(L_4);
 				RuntimeObject* L_5 = L_4->___m_TokenProvider;
@@ -14092,7 +14102,7 @@ IL_0070_2:
 				ChannelToken_t65B05271650820AF814458D7AB1C06A16111EE5F L_15;
 				L_15 = TaskAwaiter_1_GetResult_m6AF6308AD90E247D72CF129E43E5C369A880CE55((&V_4), TaskAwaiter_1_GetResult_m6AF6308AD90E247D72CF129E43E5C369A880CE55_RuntimeMethod_var);
 				V_3 = L_15;
-				//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:54>
+				//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:54>
 				goto IL_008e_1;
 			}
 		}
@@ -14109,10 +14119,10 @@ IL_0070_2:
 CATCH_007a_1:
 		{
 			Exception_t* L_16 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:55>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:55>
 			V_5 = L_16;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:57>
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:58>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:57>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:58>
 			Exception_t* L_17 = V_5;
 			RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* L_18 = (RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00_il2cpp_TypeInfo_var)));
 			RequestFailedException__ctor_m5F2BC9B778764EF58CA947E789CAEEAD27341C7A(L_18, ((int32_t)23006), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4242483658F6FC9FD4CE75AC40196038956BE96A)), L_17, NULL);
@@ -14122,7 +14132,7 @@ CATCH_007a_1:
 
 IL_008e_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:61>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:61>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_19 = V_1;
 			ChannelToken_t65B05271650820AF814458D7AB1C06A16111EE5F L_20 = V_3;
 			String_t* L_21 = L_20.___ChannelName;
@@ -14130,14 +14140,14 @@ IL_008e_1:
 			String_t* L_23 = L_22.___Token;
 			NullCheck(L_19);
 			Subscription_ValidateTokenData_m0434DEC7F83797114AC4333C5C336857D475C104(L_19, L_21, L_23, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:62>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:62>
 			Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* L_24 = V_1;
 			ChannelToken_t65B05271650820AF814458D7AB1C06A16111EE5F L_25 = V_3;
 			String_t* L_26 = L_25.___ChannelName;
 			NullCheck(L_24);
 			L_24->___Channel = L_26;
 			Il2CppCodeGenWriteBarrier((void**)(&L_24->___Channel), (void*)L_26);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:63>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:63>
 			ChannelToken_t65B05271650820AF814458D7AB1C06A16111EE5F L_27 = V_3;
 			String_t* L_28 = L_27.___Token;
 			V_2 = L_28;
@@ -14169,7 +14179,7 @@ CATCH_00b5:
 
 IL_00ce:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:64>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_tA28B0962049DC249BEC0054E2394B1962E28E90E* L_32 = (AsyncTaskMethodBuilder_1_tA28B0962049DC249BEC0054E2394B1962E28E90E*)(&__this->___U3CU3Et__builder);
 		String_t* L_33 = V_2;
@@ -14189,7 +14199,7 @@ IL2CPP_EXTERN_C  void U3CRetrieveTokenAsyncU3Ed__38_MoveNext_m5EE89DDA9B09D9E4F2
 	_thisAdjusted = reinterpret_cast<U3CRetrieveTokenAsyncU3Ed__38_t674831A6F8ADCC307002122396B0B8DA82B829E4*>(__this + _offset);
 	U3CRetrieveTokenAsyncU3Ed__38_MoveNext_m5EE89DDA9B09D9E4F29391119ACD354542755277(_thisAdjusted, method);
 }
-// Method Definition Index: 135748
+// Method Definition Index: 138905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRetrieveTokenAsyncU3Ed__38_SetStateMachine_m9ABE8CEA7D3B3C52D36B25045EBCD99DB77D66D0 (U3CRetrieveTokenAsyncU3Ed__38_t674831A6F8ADCC307002122396B0B8DA82B829E4* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14222,13 +14232,13 @@ IL2CPP_EXTERN_C  void U3CRetrieveTokenAsyncU3Ed__38_SetStateMachine_m9ABE8CEA7D3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135749
+// Method Definition Index: 138906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireMessage__ctor_m2784A735465F3713C0D99D6C5CD15BEFE76B1380 (WireMessage_tCE9D5FA5018ABB71B8D0AB21DE60B33E3843A1AB* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/WireMessage.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/WireMessage.cs:9>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/WireMessage.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/WireMessage.cs:11>
 		return;
 	}
 }
@@ -14240,15 +14250,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireMessage__ctor_m2784A735465F3713C0D99
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135750
+// Method Definition Index: 138907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Configuration__ctor_m6CF05625E2D0F0AFAAED91CACBB1FA641AE6A01B (Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Configuration.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Configuration.cs:11>
 		__this->___CommandTimeoutInSeconds = (5.0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Configuration.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Configuration.cs:13>
 		__this->___RetrieveTokenTimeoutInSeconds = (5.0);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Configuration.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Configuration.cs:20>
 		__this->___MaxServerPingDelay = (10.0);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
@@ -14262,7 +14272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Configuration__ctor_m6CF05625E2D0F0AFAAE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135751
+// Method Definition Index: 138908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoChannelPublicationException__ctor_m14554E42A2780D4BCFD3DF5388CD427CE8486A3A (NoChannelPublicationException_t947CA6E42DA632F81BCEA29082A11C0EAFDC000A* __this, String_t* ___0_originalData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14273,13 +14283,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoChannelPublicationException__ctor_m145
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:9>
 		String_t* L_0 = ___0_originalData;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral7A7CEDA65657E29C18ADCAFAAD46CCE572A613FB, L_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:11>
 		return;
 	}
 }
@@ -14291,7 +14301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoChannelPublicationException__ctor_m145
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135752
+// Method Definition Index: 138909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadySubscribedException__ctor_m630046C650B47102BD5260B2DCFE5E5AE1F50173 (AlreadySubscribedException_t2873D09F555D35CD7ADD1107E1B3A08B0374E858* __this, String_t* ___0_alias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14302,12 +14312,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadySubscribedException__ctor_m630046
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:21>
 		String_t* L_0 = ___0_alias;
 		String_t* L_1;
 		L_1 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral4DC218226665CDB959CE5C442ABFCFA997FB3A4D, L_0, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, NULL);
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23008), L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:23>
 		return;
 	}
 }
@@ -14319,7 +14329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadySubscribedException__ctor_m630046
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135753
+// Method Definition Index: 138910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadyUnsubscribedException__ctor_mF867F38AA6B854C6BEBAC258045E04F39FCFF790 (AlreadyUnsubscribedException_t27ADABBED8FE8877C5A3AB67AF23195FA70C4C38* __this, String_t* ___0_alias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14329,12 +14339,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadyUnsubscribedException__ctor_mF867
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:33>
 		String_t* L_0 = ___0_alias;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral04761D2E56C9F64447DF634C07D2D5E737A71735, L_0, NULL);
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23009), L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:35>
 		return;
 	}
 }
@@ -14346,7 +14356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlreadyUnsubscribedException__ctor_mF867
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135754
+// Method Definition Index: 138911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnknownCommandReplyException__ctor_m46B76984D6DA14FF22D6AF597AE49163CC730B81 (UnknownCommandReplyException_tDD511952CF0B07BC62E96FABCA0B42ACC2EE569A* __this, uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14357,7 +14367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnknownCommandReplyException__ctor_m46B7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:41>
 		uint32_t L_0 = ___0_id;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(il2cpp_defaults.uint32_class, &L_1);
@@ -14365,7 +14375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnknownCommandReplyException__ctor_m46B7
 		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralD58335DAD924C82D7BAA49E507B44A76823C3F05, L_2, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:43>
 		return;
 	}
 }
@@ -14377,7 +14387,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnknownCommandReplyException__ctor_m46B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135755
+// Method Definition Index: 138912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandInterruptedException__ctor_m22902A8369ADCBB02BFF1AEDF8092E446E16F937 (CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* __this, String_t* ___0_reason, int32_t ___1_code, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14387,32 +14397,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandInterruptedException__ctor_m22902
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:52>
 		String_t* L_0 = ___0_reason;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral8A459D6D464158E469C8C0361B56C4AF880DDFF0, L_0, NULL);
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23002), L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:54>
 		int32_t L_2 = ___1_code;
 		CommandInterruptedException_set_m_Code_mCBA2DC5B4E78BFA8982A5940541AE598C47B5AD0_inline(__this, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 135756
+// Method Definition Index: 138913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CommandInterruptedException_get_m_Code_m0EA196BE37AC64AAC968D71AABB18AD86F82F6F1 (CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:61>
 		int32_t L_0 = __this->___U3Cm_CodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 135757
+// Method Definition Index: 138914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandInterruptedException_set_m_Code_mCBA2DC5B4E78BFA8982A5940541AE598C47B5AD0 (CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:61>
 		int32_t L_0 = ___0_value;
 		__this->___U3Cm_CodeU3Ek__BackingField = L_0;
 		return;
@@ -14426,7 +14436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandInterruptedException_set_m_Code_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135758
+// Method Definition Index: 138915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandNotFoundException__ctor_m43BE7A5C57F5B4F6B0D0F03A6014F1D676558D55 (CommandNotFoundException_tD058C74D477C41495D72832282DF723E3759849C* __this, uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14437,7 +14447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandNotFoundException__ctor_m43BE7A5C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:66>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:66>
 		uint32_t L_0 = ___0_id;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(il2cpp_defaults.uint32_class, &L_1);
@@ -14445,7 +14455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandNotFoundException__ctor_m43BE7A5C
 		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral88EF9120F40F6031F9FC712C5E7F1E8F5378DEC2, L_2, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:68>
 		return;
 	}
 }
@@ -14457,7 +14467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandNotFoundException__ctor_m43BE7A5C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135759
+// Method Definition Index: 138916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandAlreadyExists__ctor_m1F5D8148A1AA5E1DC3A34D18B87FCA0DD9705FE7 (CommandAlreadyExists_tEBABB36F3DA8DC134B0562B19E5339632695D1F8* __this, uint32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14468,7 +14478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandAlreadyExists__ctor_m1F5D8148A1AA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:73>
 		uint32_t L_0 = ___0_id;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(il2cpp_defaults.uint32_class, &L_1);
@@ -14476,7 +14486,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandAlreadyExists__ctor_m1F5D8148A1AA
 		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralF4C053860BB77FDC206F2532EC8F8D9CC728C4F0, L_2, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:75>
 		return;
 	}
 }
@@ -14488,7 +14498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CommandAlreadyExists__ctor_m1F5D8148A1AA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135760
+// Method Definition Index: 138917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyChannelException__ctor_mF04A3D03FC1A0B80358E9864D8259D842E0F69AA (EmptyChannelException_t5C7763C83A7D378E7E040DE6673AB30EC8C5DFB8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14498,9 +14508,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyChannelException__ctor_mF04A3D03FC1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:84>
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23005), _stringLiteralCDB6BBB159AC1BA65C5EFBADBE202F4E07D76AA4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:84>
 		return;
 	}
 }
@@ -14512,7 +14522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyChannelException__ctor_mF04A3D03FC1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135761
+// Method Definition Index: 138918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyTokenException__ctor_mBB07A5902E465B447C588E4A9E336BECE2E3EE6C (EmptyTokenException_t5351F84FF90CEDCA77624B8DC475AC8A4C61CAC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14522,9 +14532,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyTokenException__ctor_mBB07A5902E465
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:93>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:93>
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23004), _stringLiteralE285DCD7770D83A3B580F26A65D372A0A0F6D271, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:93>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:93>
 		return;
 	}
 }
@@ -14536,7 +14546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmptyTokenException__ctor_mBB07A5902E465
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135762
+// Method Definition Index: 138919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelChangedException__ctor_m57F8E66BBC4573DEF769035F93996EDFC7F74391 (ChannelChangedException_t4B7EAA3D72763295002F435E92812BABBA5C791F* __this, String_t* ___0_newAlias, String_t* ___1_oldAlias, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14549,7 +14559,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelChangedException__ctor_m57F8E66BB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:103>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:103>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		NullCheck(L_1);
@@ -14571,7 +14581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelChangedException__ctor_m57F8E66BB
 		String_t* L_8;
 		L_8 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_7, NULL);
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23005), L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:105>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:105>
 		return;
 	}
 }
@@ -14583,7 +14593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelChangedException__ctor_m57F8E66BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135763
+// Method Definition Index: 138920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectionFailedException__ctor_m12F40BB40977CE44AFFC53D80711C1BF5849AA46 (ConnectionFailedException_t05C9336F51AB622C4F8A77831FB5FF93A34DD228* __this, String_t* ___0_reason, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14594,12 +14604,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectionFailedException__ctor_m12F40BB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:114>
 		String_t* L_0 = ___0_reason;
 		String_t* L_1;
 		L_1 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralAEA82C0060F83C55B6D6A1DA3C19F27FCD695C35, L_0, _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D, NULL);
 		RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(__this, ((int32_t)23003), L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:114>
 		return;
 	}
 }
@@ -14611,21 +14621,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConnectionFailedException__ctor_m12F40BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135767
+// Method Definition Index: 138924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExponentialBackoffStrategy__ctor_m69A87D920C9C1E51AA1174CD850104D03B79C5AF (ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:24>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:26>
 		__this->___m_Attempt = 0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:27>
 		__this->___m_Factor = (2.0f);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 135768
+// Method Definition Index: 138925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExponentialBackoffStrategy_GetDuration_m476CC1FCFA6FD6D6699281E5506FF7E5C232CA2A (ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264* __this, int32_t ___0_attempt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14636,14 +14646,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExponentialBackoffStrategy_GetDuration_
 	}
 	float V_0 = 0.0f;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:33>
 		float L_0 = __this->___m_Factor;
 		int32_t L_1 = ___0_attempt;
 		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		double L_2;
 		L_2 = Math_Pow_mEAE651F0858203FBE12B72B6A53951BBD0FB5265(((double)L_0), ((double)L_1), NULL);
 		V_0 = ((float)il2cpp_codegen_multiply((0.100000001f), ((float)L_2)));
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:34>
 		float L_3 = V_0;
 		if ((((float)L_3) < ((float)(0.100000001f))))
 		{
@@ -14672,28 +14682,28 @@ IL_002e:
 		return (0.100000001f);
 	}
 }
-// Method Definition Index: 135769
+// Method Definition Index: 138926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExponentialBackoffStrategy_GetNext_m9662C46088F138B25D84EB2CB4F611DF6A038115 (ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:39>
 		int32_t L_0 = __this->___m_Attempt;
 		float L_1;
 		L_1 = ExponentialBackoffStrategy_GetDuration_m476CC1FCFA6FD6D6699281E5506FF7E5C232CA2A(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:40>
 		int32_t L_2 = __this->___m_Attempt;
 		__this->___m_Attempt = ((int32_t)il2cpp_codegen_add(L_2, 1));
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:41>
 		return L_1;
 	}
 }
-// Method Definition Index: 135770
+// Method Definition Index: 138927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExponentialBackoffStrategy_Reset_m6F94823C21B2EFD8D8A6E0DEC43DF30BEF0B33DD (ExponentialBackoffStrategy_t10F53DB78A84F88AA7189B64346B5632E1666264* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:46>
 		__this->___m_Attempt = 0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/BackoffStrategy.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/BackoffStrategy.cs:47>
 		return;
 	}
 }
@@ -14705,7 +14715,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExponentialBackoffStrategy_Reset_m6F9482
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135771
+// Method Definition Index: 138928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m76F0116F4851A948B594FE46B1C3E017875D977F (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14717,7 +14727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m76F0116F4851A948B594FE46B1C3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/Logger.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/Logger.cs:19>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -14727,7 +14737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m76F0116F4851A948B594FE46B1C3
 		return;
 	}
 }
-// Method Definition Index: 135772
+// Method Definition Index: 138929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_mA3CBE2EECABE3F0E25E5AE4BCA2B971532471D9B (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14739,7 +14749,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_mA3CBE2EECABE3F0E25E5A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/Logger.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/Logger.cs:23>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -14749,7 +14759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_mA3CBE2EECABE3F0E25E5A
 		return;
 	}
 }
-// Method Definition Index: 135773
+// Method Definition Index: 138930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_m4299AC3FF08B84F39083A1CC5FE039CDF78001DA (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14761,7 +14771,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_m4299AC3FF08B84F39083A1C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/Logger.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/Logger.cs:27>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -14771,7 +14781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_m4299AC3FF08B84F39083A1C
 		return;
 	}
 }
-// Method Definition Index: 135774
+// Method Definition Index: 138931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_mAA04C613BF411F7BDCE0156080071E43C41CB37C (Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14783,7 +14793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_mAA04C613BF411F7BDCE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/Logger.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/Logger.cs:31>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -14793,7 +14803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_mAA04C613BF411F7BDCE
 		return;
 	}
 }
-// Method Definition Index: 135775
+// Method Definition Index: 138932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_m87A2843D9091599DC3B00084DDF9FFA8F3BB031C (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14805,7 +14815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_m87A2843D9091599DC3B
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/Logger.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/Logger.cs:34>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -14815,7 +14825,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_m87A2843D9091599DC3B
 		return;
 	}
 }
-// Method Definition Index: 135776
+// Method Definition Index: 138933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger__ctor_m27EF0B3B7C087465D118BD5CE1A7DB47F0B0CBD6 (Logger_t8EA6F710D52880735DC076013AB8A86EAFCDFC52* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14831,7 +14841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger__ctor_m27EF0B3B7C087465D118BD5CE1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135778
+// Method Definition Index: 138935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkUtil_IsInternetReachable_m2495B8CCFE8B2935068C3A37E638999A5DE3E5EA (NetworkUtil_t34C3C3530463117ECAAE9E9EA8E8D21AAABC3965* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14841,14 +14851,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkUtil_IsInternetReachable_m2495B8C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Utils/NetworkUtility.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Utils/NetworkUtility.cs:17>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		int32_t L_0;
 		L_0 = Application_get_internetReachability_m3FECA8BA005340369BB952CE8CDF3E1A53F3BA0E(NULL);
 		return (bool)((!(((uint32_t)L_0) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 135779
+// Method Definition Index: 138936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkUtil__ctor_m681B4CBB639DB5C5B3A0A8A760CCE9C174E14D28 (NetworkUtil_t34C3C3530463117ECAAE9E9EA8E8D21AAABC3965* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14892,7 +14902,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_WebSocketOpenEventHandler_t5449FDB4
 	il2cppPInvokeFunc();
 
 }
-// Method Definition Index: 135780
+// Method Definition Index: 138937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketOpenEventHandler__ctor_m8969A00E676CCE59454DC8694C1EA4F7C9607D6E (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -14921,19 +14931,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketOpenEventHandler__ctor_m8969A00
 	}
 	__this->___extra_arg = (intptr_t)&WebSocketOpenEventHandler_Invoke_m6B3C104047DBE6E780310CDAEFED26F81E8B73C6_Multicast;
 }
-// Method Definition Index: 135781
+// Method Definition Index: 138938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketOpenEventHandler_Invoke_m6B3C104047DBE6E780310CDAEFED26F81E8B73C6 (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135782
+// Method Definition Index: 138939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketOpenEventHandler_BeginInvoke_mC189AB95A44B707C999314EDF12C5B8CEC6D0223 (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* __this, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___0_callback, RuntimeObject* ___1_object, const RuntimeMethod* method) 
 {
 	void *__d_args[1] = {0};
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___0_callback, (RuntimeObject*)___1_object);
 }
-// Method Definition Index: 135783
+// Method Definition Index: 138940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketOpenEventHandler_EndInvoke_m6C93E0EF4AF0A1BB4D87707810FDFA440A5ACD23 (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -14981,7 +14991,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_WebSocketMessageEventHandler_t0DA63
 	il2cppPInvokeFunc(____0_data_marshaled);
 
 }
-// Method Definition Index: 135784
+// Method Definition Index: 138941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketMessageEventHandler__ctor_m1ABC10A932B9131629227AEB6A1291F626130897 (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -15018,20 +15028,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketMessageEventHandler__ctor_m1ABC
 	}
 	__this->___extra_arg = (intptr_t)&WebSocketMessageEventHandler_Invoke_mF220C3DCBC9C58ED7D041F01089AF36E97DD7416_Multicast;
 }
-// Method Definition Index: 135785
+// Method Definition Index: 138942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketMessageEventHandler_Invoke_mF220C3DCBC9C58ED7D041F01089AF36E97DD7416 (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_data, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135786
+// Method Definition Index: 138943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketMessageEventHandler_BeginInvoke_m9924E548F0CCE47415256CE833DA6D638B2AD0DC (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_data;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 135787
+// Method Definition Index: 138944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketMessageEventHandler_EndInvoke_mD3998DE9477077BADF0247B97F436C9B32F8D05C (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -15079,7 +15089,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_WebSocketErrorEventHandler_tF6E0210
 	____0_errorMsg_marshaled = NULL;
 
 }
-// Method Definition Index: 135788
+// Method Definition Index: 138945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketErrorEventHandler__ctor_m2E2E8EA59EB4EC852CED71F2301AC633638D3EB7 (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -15116,20 +15126,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketErrorEventHandler__ctor_m2E2E8E
 	}
 	__this->___extra_arg = (intptr_t)&WebSocketErrorEventHandler_Invoke_m5AC81F2FEE0EBCD207998E91C98BCD5D80874AED_Multicast;
 }
-// Method Definition Index: 135789
+// Method Definition Index: 138946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketErrorEventHandler_Invoke_m5AC81F2FEE0EBCD207998E91C98BCD5D80874AED (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* __this, String_t* ___0_errorMsg, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_errorMsg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135790
+// Method Definition Index: 138947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketErrorEventHandler_BeginInvoke_m304FA8AC565E8488A33D1FCF0BC3A6A974450352 (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* __this, String_t* ___0_errorMsg, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_errorMsg;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 135791
+// Method Definition Index: 138948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketErrorEventHandler_EndInvoke_mE940BC51A2638A544FC6CA43163852AAC6F47194 (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -15170,7 +15180,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_WebSocketCloseEventHandler_tA692DF8
 	il2cppPInvokeFunc(___0_closeCode);
 
 }
-// Method Definition Index: 135792
+// Method Definition Index: 138949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler__ctor_m7F2AB9FFD8AD49F25BAA35ECDD5B440C14106200 (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -15199,13 +15209,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler__ctor_m7F2AB9
 	}
 	__this->___extra_arg = (intptr_t)&WebSocketCloseEventHandler_Invoke_m3B344FEB982C44B8F16A009EB6F808EF56303C07_Multicast;
 }
-// Method Definition Index: 135793
+// Method Definition Index: 138950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler_Invoke_m3B344FEB982C44B8F16A009EB6F808EF56303C07 (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* __this, int32_t ___0_closeCode, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_closeCode, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135794
+// Method Definition Index: 138951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketCloseEventHandler_BeginInvoke_m6DA6EA2B8B8741C6932CB262176B0BB8719E5F10 (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* __this, int32_t ___0_closeCode, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15218,7 +15228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketCloseEventHandler_Beg
 	__d_args[0] = Box(WebSocketCloseCode_t0D2BB49545E6C1B3E9D5C055EF02CB7B0941208D_il2cpp_TypeInfo_var, &___0_closeCode);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 135795
+// Method Definition Index: 138952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler_EndInvoke_m585CF20A7D2F23EFA87964591CDE30E98A94B7DC (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -15247,7 +15257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler_EndInvoke_m58
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135808
+// Method Definition Index: 138965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebSocketHelpers_ParseCloseCodeEnum_mCBB1CE3F8D542BD474E9CBB11FBE353E771176B0 (int32_t ___0_closeCode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15257,7 +15267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebSocketHelpers_ParseCloseCodeEnum_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:134>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (WebSocketCloseCode_t0D2BB49545E6C1B3E9D5C055EF02CB7B0941208D_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
 		Type_t* L_1;
@@ -15274,18 +15284,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebSocketHelpers_ParseCloseCodeEnum_m
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:136>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:136>
 		int32_t L_6 = ___0_closeCode;
 		return (int32_t)(L_6);
 	}
 
 IL_0019:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:140>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:140>
 		return (int32_t)(((int32_t)1004));
 	}
 }
-// Method Definition Index: 135809
+// Method Definition Index: 138966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebSocketException_t3B97B1A99BD6D81B6F00BEC07040B0CDCB6C4548* WebSocketHelpers_GetErrorMessageFromCode_m7249E83E2D6EBB02A466F702AC725348D8354A2C (int32_t ___0_errorCode, Exception_t* ___1_inner, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15344,7 +15354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebSocketException_t3B97B1A99BD6D81B6F00BEC07
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:198>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:198>
 		Exception_t* L_1 = ___1_inner;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_2 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var);
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_2, _stringLiteral1092566FAE22ADAF2E6C0CD48101A26FFB87370B, L_1, NULL);
@@ -15353,7 +15363,7 @@ IL_0027:
 
 IL_0033:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:200>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:200>
 		Exception_t* L_3 = ___1_inner;
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_4 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var);
 		WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B(L_4, _stringLiteralB84CE3C86E018FA7FB2A0310EDFEF321F5E2BC48, L_3, NULL);
@@ -15362,7 +15372,7 @@ IL_0033:
 
 IL_003f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:202>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:202>
 		Exception_t* L_5 = ___1_inner;
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_6 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var);
 		WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B(L_6, _stringLiteralA3CE916CA42882DCFA8FDD2A4BD122B2CCBB8612, L_5, NULL);
@@ -15371,7 +15381,7 @@ IL_003f:
 
 IL_004b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:204>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:204>
 		Exception_t* L_7 = ___1_inner;
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_8 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var);
 		WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B(L_8, _stringLiteral1742337439BBC66D76773857596C8E79F12FE929, L_7, NULL);
@@ -15380,7 +15390,7 @@ IL_004b:
 
 IL_0057:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:206>
 		Exception_t* L_9 = ___1_inner;
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_10 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var);
 		WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B(L_10, _stringLiteralD75065A3883D75C7E20825442A96EDBA6A07033C, L_9, NULL);
@@ -15389,7 +15399,7 @@ IL_0057:
 
 IL_0063:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:208>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:208>
 		Exception_t* L_11 = ___1_inner;
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_12 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var);
 		WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B(L_12, _stringLiteral482C4EF014C145C7E8B1E7898B254DE910B5A52A, L_11, NULL);
@@ -15398,7 +15408,7 @@ IL_0063:
 
 IL_006f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:210>
 		Exception_t* L_13 = ___1_inner;
 		WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B* L_14 = (WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B*)il2cpp_codegen_object_new(WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B_il2cpp_TypeInfo_var);
 		WebSocketInvalidArgumentException__ctor_mDD52E18BB9BB12551EB2960BFA14570F078A2712(L_14, _stringLiteral462D595BAC3CBFD090FDF07068A9535396E9CB69, L_13, NULL);
@@ -15407,7 +15417,7 @@ IL_006f:
 
 IL_007b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:212>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:212>
 		Exception_t* L_15 = ___1_inner;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_16 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var);
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_16, _stringLiteral6555D619DF10C3DFF9961F8B3B6FE159188B6C7D, L_15, NULL);
@@ -15430,7 +15440,7 @@ IL_007b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135810
+// Method Definition Index: 138967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_m5F9F4F0B3D5C35A847783F117E8838E71117B5F1 (WebSocketException_t3B97B1A99BD6D81B6F00BEC07040B0CDCB6C4548* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15440,14 +15450,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_m5F9F4F0B3D5C35
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:223>
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m203319D1EA1274689B380A947B4ADC8445662B8F(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:223>
 		return;
 	}
 }
-// Method Definition Index: 135811
+// Method Definition Index: 138968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_mF3D00402372D788228E2B20E3F6437D75488DA34 (WebSocketException_t3B97B1A99BD6D81B6F00BEC07040B0CDCB6C4548* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15457,15 +15467,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_mF3D00402372D78
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:227>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:227>
 		String_t* L_0 = ___0_message;
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:227>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:227>
 		return;
 	}
 }
-// Method Definition Index: 135812
+// Method Definition Index: 138969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_mD9C7D40BDDCDFC8E29CB8E7AAD8279B668049D09 (WebSocketException_t3B97B1A99BD6D81B6F00BEC07040B0CDCB6C4548* __this, String_t* ___0_message, Exception_t* ___1_inner, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15475,12 +15485,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_mD9C7D40BDDCDFC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:231>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:231>
 		String_t* L_0 = ___0_message;
 		Exception_t* L_1 = ___1_inner;
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9BC141AAB08F47C34B7ED40C1A6C0C1ADDEC5CB3(__this, L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:231>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:231>
 		return;
 	}
 }
@@ -15492,36 +15502,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketException__ctor_mD9C7D40BDDCDFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135813
+// Method Definition Index: 138970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketUnexpectedException__ctor_mEBC93828E9B5C39781773CF261009D33966AC2FD (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:239>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:239>
 		WebSocketException__ctor_m5F9F4F0B3D5C35A847783F117E8838E71117B5F1(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:239>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:239>
 		return;
 	}
 }
-// Method Definition Index: 135814
+// Method Definition Index: 138971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketUnexpectedException__ctor_m6829709146D0271A9AD79C97C4052B6DD3029108 (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:242>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:242>
 		String_t* L_0 = ___0_message;
 		WebSocketException__ctor_mF3D00402372D788228E2B20E3F6437D75488DA34(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:242>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:242>
 		return;
 	}
 }
-// Method Definition Index: 135815
+// Method Definition Index: 138972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* __this, String_t* ___0_message, Exception_t* ___1_inner, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:245>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:245>
 		String_t* L_0 = ___0_message;
 		Exception_t* L_1 = ___1_inner;
 		WebSocketException__ctor_mD9C7D40BDDCDFC8E29CB8E7AAD8279B668049D09(__this, L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:245>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:245>
 		return;
 	}
 }
@@ -15533,36 +15543,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketUnexpectedException__ctor_mBB60
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135816
+// Method Definition Index: 138973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidArgumentException__ctor_m935B2FBC84A2A4AF5EFDE7794CB067A82A313F38 (WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:253>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:253>
 		WebSocketException__ctor_m5F9F4F0B3D5C35A847783F117E8838E71117B5F1(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:253>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:253>
 		return;
 	}
 }
-// Method Definition Index: 135817
+// Method Definition Index: 138974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidArgumentException__ctor_mE8B72827C59326D2776DFF249D62B6BA9A0F2D20 (WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:256>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:256>
 		String_t* L_0 = ___0_message;
 		WebSocketException__ctor_mF3D00402372D788228E2B20E3F6437D75488DA34(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:256>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:256>
 		return;
 	}
 }
-// Method Definition Index: 135818
+// Method Definition Index: 138975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidArgumentException__ctor_mDD52E18BB9BB12551EB2960BFA14570F078A2712 (WebSocketInvalidArgumentException_tD554A754055B8CC0D766834171B336DED61E8D6B* __this, String_t* ___0_message, Exception_t* ___1_inner, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:259>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:259>
 		String_t* L_0 = ___0_message;
 		Exception_t* L_1 = ___1_inner;
 		WebSocketException__ctor_mD9C7D40BDDCDFC8E29CB8E7AAD8279B668049D09(__this, L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:259>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:259>
 		return;
 	}
 }
@@ -15574,36 +15584,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidArgumentException__ctor_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135819
+// Method Definition Index: 138976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidStateException__ctor_m6C8A5F1E50AD41953B37376A1C2A6008536A1051 (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:267>
 		WebSocketException__ctor_m5F9F4F0B3D5C35A847783F117E8838E71117B5F1(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:267>
 		return;
 	}
 }
-// Method Definition Index: 135820
+// Method Definition Index: 138977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidStateException__ctor_mAC177F3FCFA5EA8A916758811F4C2776977AFACC (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:270>
 		String_t* L_0 = ___0_message;
 		WebSocketException__ctor_mF3D00402372D788228E2B20E3F6437D75488DA34(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:270>
 		return;
 	}
 }
-// Method Definition Index: 135821
+// Method Definition Index: 138978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidStateException__ctor_mE7236AA19668B713B62C6314E13F9DE8E5F5BC2B (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* __this, String_t* ___0_message, Exception_t* ___1_inner, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:273>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:273>
 		String_t* L_0 = ___0_message;
 		Exception_t* L_1 = ___1_inner;
 		WebSocketException__ctor_mD9C7D40BDDCDFC8E29CB8E7AAD8279B668049D09(__this, L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:273>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:273>
 		return;
 	}
 }
@@ -15615,7 +15625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketInvalidStateException__ctor_mE7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135822
+// Method Definition Index: 138979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_add_OnOpen_m6FBE483190700C5C90829E5EB06E814340CF66FF (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15658,7 +15668,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135823
+// Method Definition Index: 138980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_remove_OnOpen_mD7504183C5AF9EA8EA55B93FABC234ED87EE7A9F (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15701,7 +15711,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135824
+// Method Definition Index: 138981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_add_OnMessage_mB840411C27B2E565978F3A27609962862069BD37 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15744,7 +15754,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135825
+// Method Definition Index: 138982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_remove_OnMessage_m9E6C19B4C37CDAC6DE31B046A66BFCCD1D5AD954 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15787,7 +15797,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135826
+// Method Definition Index: 138983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_add_OnError_m83AFE99AA549C9D95B27E374D89EA83FF6542629 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15830,7 +15840,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135827
+// Method Definition Index: 138984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_remove_OnError_m4A10DF9BE142374C3674A7B51BE4AF82DCA89AE4 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15873,7 +15883,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135828
+// Method Definition Index: 138985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_add_OnClose_m34DF39058D622E1C91929E7BB9A7EF1CF69E407D (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15916,7 +15926,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135829
+// Method Definition Index: 138986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_remove_OnClose_m6FA39C7D08C760C10B0BED10C8C5398CB0978FF5 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15959,7 +15969,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 135830
+// Method Definition Index: 138987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket__ctor_m82B543026CA9A29909AA887282C510E3F854C1DC (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15982,12 +15992,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket__ctor_m82B543026CA9A29909AA887
 	Exception_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:487>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:487>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:492>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:492>
 		String_t* L_0 = ___0_url;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1;
 		L_1 = Array_Empty_TisString_t_m9832B70DF2B936246FE60F75D3D12CB946C39D16_inline(Array_Empty_TisString_t_m9832B70DF2B936246FE60F75D3D12CB946C39D16_RuntimeMethod_var);
@@ -16000,49 +16010,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket__ctor_m82B543026CA9A29909AA887
 		WebSocket_set_GetNetworkStream_mDDD7F303536950688C8C36BC16BA6220A2D3F3F7_inline(L_3, L_4, NULL);
 		__this->___ws = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___ws), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:495>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:496>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:497>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:495>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:498>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_5 = __this->___ws;
 		EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_6 = (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82*)il2cpp_codegen_object_new(EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var);
 		EventHandler__ctor_m95444CE8D5A6F1AFC9793866C3FE884E732DCEB2(L_6, __this, (intptr_t)((void*)WebSocket_U3C_ctorU3Eb__14_0_mB985FB9A2C89C8CAFF52E7FE78843C69CCC5FFD4_RuntimeMethod_var), NULL);
 		NullCheck(L_5);
 		WebSocket_add_OnOpen_mB852EA7190E38705B470EC82F1B381F363D6F7BA(L_5, L_6, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:501>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:502>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:503>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:504>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:501>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:504>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:505>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_7 = __this->___ws;
 		EventHandler_1_t4B0AB87A41F4DCE29C9D656368E1FD8CE9E67A60* L_8 = (EventHandler_1_t4B0AB87A41F4DCE29C9D656368E1FD8CE9E67A60*)il2cpp_codegen_object_new(EventHandler_1_t4B0AB87A41F4DCE29C9D656368E1FD8CE9E67A60_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mE9BD5056782DE76882A44E2BBA1A49D3EB0F56EB(L_8, __this, (intptr_t)((void*)WebSocket_U3C_ctorU3Eb__14_1_m3ABC8EEB743D5EFD3D9906E00C89D00D8365AE44_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
 		WebSocket_add_OnMessage_mAA12E00D850BD9C94650D115D84FB82C7010D100(L_7, L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:508>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:509>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:510>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:511>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:511>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_9 = __this->___ws;
 		EventHandler_1_t2400EB2F8AEEFE030E764D32DF279528A07C870E* L_10 = (EventHandler_1_t2400EB2F8AEEFE030E764D32DF279528A07C870E*)il2cpp_codegen_object_new(EventHandler_1_t2400EB2F8AEEFE030E764D32DF279528A07C870E_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_m50F3AD120D6A2522B801E7A21935E7033878C52F(L_10, __this, (intptr_t)((void*)WebSocket_U3C_ctorU3Eb__14_2_mA4C6500591AE46C5601808070E414347755C8532_RuntimeMethod_var), NULL);
 		NullCheck(L_9);
 		WebSocket_add_OnError_mE4D189D06F7864CB9AA5A13200A106E3D81F15FB(L_9, L_10, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:514>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:515>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:516>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:517>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:518>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:519>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:520>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:521>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:522>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:514>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:516>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:517>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:518>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:519>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:520>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:521>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:522>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_11 = __this->___ws;
 		EventHandler_1_tA1F9FEC764BA9DAA8E14B3A2786EF1C6DF53EE16* L_12 = (EventHandler_1_tA1F9FEC764BA9DAA8E14B3A2786EF1C6DF53EE16*)il2cpp_codegen_object_new(EventHandler_1_tA1F9FEC764BA9DAA8E14B3A2786EF1C6DF53EE16_il2cpp_TypeInfo_var);
 		EventHandler_1__ctor_mA71CD03C586E7713B991DF0862DAF5F43CC66E07(L_12, __this, (intptr_t)((void*)WebSocket_U3C_ctorU3Eb__14_3_mF7DC1ED81738902B6A7A2827D42FB810FE6C8E1C_RuntimeMethod_var), NULL);
 		NullCheck(L_11);
 		WebSocket_add_OnClose_mE15C046EBF16792C9E3BE3D5C7A6C69D6339BE15(L_11, L_12, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:523>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:523>
 		goto IL_0094;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -16058,9 +16068,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket__ctor_m82B543026CA9A29909AA887
 CATCH_0087:
 	{
 		Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:524>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:524>
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:526>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:526>
 		Exception_t* L_14 = V_0;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_15 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var)));
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_15, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9F70737B59A5F71A0499740852702053F43AA973)), L_14, NULL);
@@ -16070,17 +16080,17 @@ CATCH_0087:
 
 IL_0094:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:528>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:528>
 		return;
 	}
 }
-// Method Definition Index: 135831
+// Method Definition Index: 138988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Connect_mF716CAE995063432C5DED120178956FE827A8C34 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:536>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:536>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_0 = __this->___ws;
 		NullCheck(L_0);
 		uint16_t L_1;
@@ -16103,7 +16113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Connect_mF716CAE995063432C5DED
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:537>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:537>
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_4 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var)));
 		WebSocketInvalidStateException__ctor_mAC177F3FCFA5EA8A916758811F4C2776977AFACC(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral75831BD4AE0EE6F788CE787324AF0F297E5DB277)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocket_Connect_mF716CAE995063432C5DED120178956FE827A8C34_RuntimeMethod_var)));
@@ -16115,7 +16125,7 @@ IL_0027:
 	try
 	{
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:542>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:542>
 			WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_5 = __this->___ws;
 			NullCheck(L_5);
 			bool L_6;
@@ -16126,7 +16136,7 @@ IL_0027:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:544>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:544>
 			WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_7 = __this->___ws;
 			NullCheck(L_7);
 			ClientSslConfiguration_tD275BDD71A4D3F915B164CDDFEC5DC12B1F210A0* L_8;
@@ -16137,11 +16147,11 @@ IL_0027:
 
 IL_004a_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:547>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:547>
 			WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_9 = __this->___ws;
 			NullCheck(L_9);
 			WebSocket_ConnectAsync_m3E67C024F0B8E1440B9227A307BB1DFA19F6AFE6(L_9, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:548>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:548>
 			goto IL_0064;
 		}
 	}
@@ -16158,9 +16168,9 @@ IL_004a_1:
 CATCH_0057:
 	{
 		Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:549>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:549>
 		V_0 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:551>
 		Exception_t* L_11 = V_0;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_12 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var)));
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_12, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC5940F81F0380F7D18ECEF19E00D0FBA8591A10F)), L_11, NULL);
@@ -16170,17 +16180,17 @@ CATCH_0057:
 
 IL_0064:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:553>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:553>
 		return;
 	}
 }
-// Method Definition Index: 135832
+// Method Definition Index: 138989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Close_mCB05A9AA2FB457031E094CA0DA406F19A5620B2E (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, int32_t ___0_code, String_t* ___1_reason, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:563>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:563>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_0 = __this->___ws;
 		NullCheck(L_0);
 		uint16_t L_1;
@@ -16191,7 +16201,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Close_mCB05A9AA2FB457031E094CA
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:564>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:564>
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_2 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var)));
 		WebSocketInvalidStateException__ctor_mAC177F3FCFA5EA8A916758811F4C2776977AFACC(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1742337439BBC66D76773857596C8E79F12FE929)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocket_Close_mCB05A9AA2FB457031E094CA0DA406F19A5620B2E_RuntimeMethod_var)));
@@ -16199,7 +16209,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Close_mCB05A9AA2FB457031E094CA
 
 IL_0019:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:566>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:566>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_3 = __this->___ws;
 		NullCheck(L_3);
 		uint16_t L_4;
@@ -16210,7 +16220,7 @@ IL_0019:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:567>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:567>
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_5 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var)));
 		WebSocketInvalidStateException__ctor_mAC177F3FCFA5EA8A916758811F4C2776977AFACC(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralD75065A3883D75C7E20825442A96EDBA6A07033C)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocket_Close_mCB05A9AA2FB457031E094CA0DA406F19A5620B2E_RuntimeMethod_var)));
@@ -16221,13 +16231,13 @@ IL_0032:
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:571>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:571>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_6 = __this->___ws;
 		int32_t L_7 = ___0_code;
 		String_t* L_8 = ___1_reason;
 		NullCheck(L_6);
 		WebSocket_CloseAsync_mD3553C1663D70D54383B209C6D1F9EEFAA76CF29(L_6, (uint16_t)((int32_t)(uint16_t)L_7), L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:572>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:572>
 		goto IL_0050;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -16243,9 +16253,9 @@ IL_0032:
 CATCH_0043:
 	{
 		Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:573>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:573>
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:575>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:575>
 		Exception_t* L_10 = V_0;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_11 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var)));
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_11, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral21E9F6DC1CF88E922E841F581E7F553E3BF33FED)), L_10, NULL);
@@ -16255,17 +16265,17 @@ CATCH_0043:
 
 IL_0050:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:577>
 		return;
 	}
 }
-// Method Definition Index: 135833
+// Method Definition Index: 138990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Send_mB4729A36C531733F580E9D1BC1D245B895348702 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:586>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:586>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_0 = __this->___ws;
 		NullCheck(L_0);
 		uint16_t L_1;
@@ -16276,7 +16286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_Send_mB4729A36C531733F580E9D1B
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:587>
 		WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA* L_2 = (WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketInvalidStateException_tB4F5A367F0A66F139B182950E02BDAD4A483A7AA_il2cpp_TypeInfo_var)));
 		WebSocketInvalidStateException__ctor_mAC177F3FCFA5EA8A916758811F4C2776977AFACC(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral482C4EF014C145C7E8B1E7898B254DE910B5A52A)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocket_Send_mB4729A36C531733F580E9D1BC1D245B895348702_RuntimeMethod_var)));
@@ -16287,12 +16297,12 @@ IL_0019:
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:591>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:591>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_3 = __this->___ws;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_data;
 		NullCheck(L_3);
 		WebSocket_Send_m6323F3DF1EB5099C0F23C10D5134D9CDEA4BBF62(L_3, L_4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:592>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:592>
 		goto IL_0035;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -16308,9 +16318,9 @@ IL_0019:
 CATCH_0028:
 	{
 		Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:593>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:593>
 		V_0 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:595>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:595>
 		Exception_t* L_6 = V_0;
 		WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B* L_7 = (WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocketUnexpectedException_t0A56CF3C1A14934D3649B7B130D613AD4EA3976B_il2cpp_TypeInfo_var)));
 		WebSocketUnexpectedException__ctor_mBB606FEBBBEDB22332F0ECF1B518EA91FD9879DA(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6B82DBE390FF22B38077D70AB29B82A88D37C294)), L_6, NULL);
@@ -16320,16 +16330,16 @@ CATCH_0028:
 
 IL_0035:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:597>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:597>
 		return;
 	}
 }
-// Method Definition Index: 135834
+// Method Definition Index: 138991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebSocket_GetState_mD8EF65108D9EC2B1B6B9EA954837789CE537FC23 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, const RuntimeMethod* method) 
 {
 	uint16_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:605>
 		WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* L_0 = __this->___ws;
 		NullCheck(L_0);
 		uint16_t L_1;
@@ -16362,35 +16372,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebSocket_GetState_mD8EF65108D9EC2B1B
 
 IL_0026:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:608>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:608>
 		return (int32_t)(0);
 	}
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:611>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:611>
 		return (int32_t)(1);
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:614>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:614>
 		return (int32_t)(2);
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:617>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:617>
 		return (int32_t)(3);
 	}
 
 IL_002e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:620>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:620>
 		return (int32_t)(3);
 	}
 }
-// Method Definition Index: 135835
+// Method Definition Index: 138992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* WebSocket_GetStream_m07B367D31D2825D0EAEFE84713C9327A36DFAB32 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, String_t* ___0_url, int32_t ___1_port, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16400,14 +16410,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:643>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:643>
 		String_t* L_0 = ___0_url;
 		int32_t L_1 = ___1_port;
 		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_2 = (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)il2cpp_codegen_object_new(TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58_il2cpp_TypeInfo_var);
 		TcpClient__ctor_m51F653BB31E296E37086AD7FDC8F34F2F827B57D(L_2, L_0, L_1, NULL);
 		__this->____tcpClient = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____tcpClient), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:645>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:645>
 		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_3 = __this->____tcpClient;
 		if (L_3)
 		{
@@ -16415,8 +16425,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:647>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:648>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:647>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:648>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2F9F3A50FDD4FDD41A2970ED267FB73B0C5DA17E)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebSocket_GetStream_m07B367D31D2825D0EAEFE84713C9327A36DFAB32_RuntimeMethod_var)));
@@ -16424,7 +16434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:652>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:652>
 		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_5 = __this->____tcpClient;
 		NullCheck(L_5);
 		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_6;
@@ -16432,13 +16442,13 @@ IL_0020:
 		return L_6;
 	}
 }
-// Method Definition Index: 135836
+// Method Definition Index: 138993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_0_mB985FB9A2C89C8CAFF52E7FE78843C69CCC5FFD4 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, RuntimeObject* ___0_sender, EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* ___1_ev, const RuntimeMethod* method) 
 {
 	WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* G_B2_0 = NULL;
 	WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:497>
 		WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* L_0 = __this->___OnOpen;
 		WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* L_1 = L_0;
 		if (L_1)
@@ -16456,17 +16466,17 @@ IL_000b:
 	{
 		NullCheck(G_B2_0);
 		WebSocketOpenEventHandler_Invoke_m6B3C104047DBE6E780310CDAEFED26F81E8B73C6_inline(G_B2_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:498>
 		return;
 	}
 }
-// Method Definition Index: 135837
+// Method Definition Index: 138994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_1_m3ABC8EEB743D5EFD3D9906E00C89D00D8365AE44 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, RuntimeObject* ___0_sender, MessageEventArgs_t850ED63BE704F856421B408F6F1B8C205EB592EB* ___1_ev, const RuntimeMethod* method) 
 {
 	WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* G_B3_0 = NULL;
 	WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* G_B2_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:503>
 		MessageEventArgs_t850ED63BE704F856421B408F6F1B8C205EB592EB* L_0 = ___1_ev;
 		NullCheck(L_0);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
@@ -16477,7 +16487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_1_m3ABC8EEB74
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:504>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:504>
 		WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* L_2 = __this->___OnMessage;
 		WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* L_3 = L_2;
 		if (L_3)
@@ -16503,17 +16513,17 @@ IL_0013:
 
 IL_001e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:505>
 		return;
 	}
 }
-// Method Definition Index: 135838
+// Method Definition Index: 138995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_2_mA4C6500591AE46C5601808070E414347755C8532 (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, RuntimeObject* ___0_sender, ErrorEventArgs_t65D9DD015894143A3DE059F143DDD677A5D734A9* ___1_ev, const RuntimeMethod* method) 
 {
 	WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* G_B2_0 = NULL;
 	WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:510>
 		WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* L_0 = __this->___OnError;
 		WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* L_1 = L_0;
 		if (L_1)
@@ -16535,11 +16545,11 @@ IL_000b:
 		L_3 = ErrorEventArgs_get_Message_m8A4BD8549B9BC6C127B5CCDBDDF46563B0C08531_inline(L_2, NULL);
 		NullCheck(G_B2_0);
 		WebSocketErrorEventHandler_Invoke_m5AC81F2FEE0EBCD207998E91C98BCD5D80874AED_inline(G_B2_0, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:511>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:511>
 		return;
 	}
 }
-// Method Definition Index: 135839
+// Method Definition Index: 138996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_3_mF7DC1ED81738902B6A7A2827D42FB810FE6C8E1C (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* __this, RuntimeObject* ___0_sender, CloseEventArgs_t6527C6CA796CAD1278238706E9C55185C4CA3CB6* ___1_ev, const RuntimeMethod* method) 
 {
 	TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* G_B2_0 = NULL;
@@ -16547,7 +16557,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocket_U3C_ctorU3Eb__14_3_mF7DC1ED817
 	WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* G_B5_0 = NULL;
 	WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* G_B4_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:516>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:516>
 		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = __this->____tcpClient;
 		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_1 = L_0;
 		if (L_1)
@@ -16569,12 +16579,12 @@ IL_000c:
 
 IL_0011:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:517>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:517>
 		__this->____tcpClient = (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____tcpClient), (void*)(TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:519>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:520>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:521>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:519>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:520>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:521>
 		WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* L_2 = __this->___OnClose;
 		WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* L_3 = L_2;
 		if (L_3)
@@ -16598,7 +16608,7 @@ IL_0023:
 		L_6 = WebSocketHelpers_ParseCloseCodeEnum_mCBB1CE3F8D542BD474E9CBB11FBE353E771176B0(L_5, NULL);
 		NullCheck(G_B5_0);
 		WebSocketCloseEventHandler_Invoke_m3B344FEB982C44B8F16A009EB6F808EF56303C07_inline(G_B5_0, L_6, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:522>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:522>
 		return;
 	}
 }
@@ -16610,7 +16620,7 @@ IL_0023:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135840
+// Method Definition Index: 138997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketFactory_CreateInstance_m1E751F9E423C16DB7B08FC429E1C6905998F17CE (WebSocketFactory_tB7649B829D29B58D84F257F4213273AC1DA76389* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16620,14 +16630,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebSocketFactory_CreateInstanc
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WebSocket.cs:785>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WebSocket.cs:785>
 		String_t* L_0 = ___0_url;
 		WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900* L_1 = (WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900*)il2cpp_codegen_object_new(WebSocket_t7F429232C50F51CE0F3FC402A6B0D7ABBAA2C900_il2cpp_TypeInfo_var);
 		WebSocket__ctor_m82B543026CA9A29909AA887282C510E3F854C1DC(L_1, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 135841
+// Method Definition Index: 138998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketFactory__ctor_m8FB176156050B9D955C1A8763D60820376A00C31 (WebSocketFactory_tB7649B829D29B58D84F257F4213273AC1DA76389* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16651,7 +16661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebSocketFactory__ctor_m8FB176156050B9D9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135842
+// Method Definition Index: 138999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider_InitializeOnLoad_mB9AB77585D8B6276527739266895DCA4AA2FA417 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16661,19 +16671,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider_InitializeOnLoad_mB9
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:23>
 		WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* L_0 = (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9*)il2cpp_codegen_object_new(WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9_il2cpp_TypeInfo_var);
 		WireServiceProvider__ctor_mD052E865B8A27909F51C221D59305DA7F30A1CB2(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:24>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_1;
 		L_1 = CorePackageRegistry_get_Instance_m9D9D57AF47C2D9C332C67F69AF4E0121E3352DE0_inline(NULL);
 		NullCheck(L_0);
 		WireServiceProvider_Register_m06230BE72B771C27B1E639865378155AA2F54736(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 135843
+// Method Definition Index: 139000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider_Register_m06230BE72B771C27B1E639865378155AA2F54736 (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16692,14 +16702,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider_Register_m06230BE72B
 	CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:29>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:30>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:31>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:32>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:33>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:34>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:35>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:36>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_0 = ___0_registry;
 		NullCheck(L_0);
 		CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 L_1;
@@ -16725,33 +16735,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider_Register_m06230BE72B
 		V_0 = L_7;
 		CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 L_8;
 		L_8 = CoreRegistration_ProvidesComponent_TisIWire_tC14D08545D3FCA819E9357B9F05BCFB036A0799D_mF38F632F974BC6E1FD2BD3BDE1EA7504F829F4F6((&V_0), CoreRegistration_ProvidesComponent_TisIWire_tC14D08545D3FCA819E9357B9F05BCFB036A0799D_mF38F632F974BC6E1FD2BD3BDE1EA7504F829F4F6_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 135844
+// Method Definition Index: 139001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* WireServiceProvider_Initialize_mACD9B211A9985E4DD0FABCE9345B0318EDAE5703 (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:41>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ___0_registry;
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_1;
 		L_1 = WireServiceProvider_InitializeComponent_m420BDA90CA8D752C73C780CD1CE05855E41A2D2A(__this, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 135845
+// Method Definition Index: 139002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* WireServiceProvider_InitializeInstanceAsync_m5BB824885A3CAF8CDF0D3D74FCAD7E171EB94D9B (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:46>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ___0_registry;
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_1;
 		L_1 = WireServiceProvider_InitializeComponent_m420BDA90CA8D752C73C780CD1CE05855E41A2D2A(__this, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 135846
+// Method Definition Index: 139003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* WireServiceProvider_InitializeComponent_m420BDA90CA8D752C73C780CD1CE05855E41A2D2A (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16789,7 +16799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 135847
+// Method Definition Index: 139004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* WireServiceProvider_GetConfiguration_m5874381D115E8B6682FB81D153A87B2F76CC7531 (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, RuntimeObject* ___0_token, RuntimeObject* ___1_projectCfg, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16806,9 +16816,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Configuration_t5579FF5358869164E2C457E9449CE7
 	String_t* V_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:106>
 		V_0 = _stringLiteral68C94E60E9F774A2F12924B35E64349646897B18;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:124>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:124>
 		RuntimeObject* L_0 = ___1_projectCfg;
 		if (L_0)
 		{
@@ -16831,7 +16841,7 @@ IL_000c:
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:125>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:125>
 		bool L_3;
 		L_3 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(G_B3_0, _stringLiteral6E9F41A081334E4B02281220D1D08BE13787C133, NULL);
 		if (!L_3)
@@ -16840,17 +16850,17 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:128>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:128>
 		V_0 = _stringLiteral7AAF23A3645E4C51A9BB6CB7A733ECF1379243FD;
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:133>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:134>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:135>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:136>
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:137>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:135>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:136>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:137>
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_4 = (Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83*)il2cpp_codegen_object_new(Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83_il2cpp_TypeInfo_var);
 		Configuration__ctor_m6CF05625E2D0F0AFAAED91CACBB1FA641AE6A01B(L_4, NULL);
 		Configuration_t5579FF5358869164E2C457E9449CE75D81EEBA83* L_5 = L_4;
@@ -16866,7 +16876,7 @@ IL_002a:
 		return L_7;
 	}
 }
-// Method Definition Index: 135848
+// Method Definition Index: 139005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider__ctor_mD052E865B8A27909F51C221D59305DA7F30A1CB2 (WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16882,7 +16892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WireServiceProvider__ctor_mD052E865B8A27
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 135849
+// Method Definition Index: 139006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7 (U3CInitializeComponentU3Ed__6_tB0BF35FB95D5B02F825BE85AD013E0C3041157FC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16940,13 +16950,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_MoveNext_m
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:52>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:52>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_3 = __this->___registry;
 			NullCheck(L_3);
 			RuntimeObject* L_4;
 			L_4 = CoreRegistry_GetServiceComponent_TisIActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_mECC41FF178AE8A222AB01DA1F1A412D237C5CB87(L_3, CoreRegistry_GetServiceComponent_TisIActionScheduler_t0D753016E15BF53FB30C138509CFC34FA0D395F1_mECC41FF178AE8A222AB01DA1F1A412D237C5CB87_RuntimeMethod_var);
 			V_2 = L_4;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:53>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:53>
 			RuntimeObject* L_5 = V_2;
 			if (L_5)
 			{
@@ -16954,7 +16964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_MoveNext_m
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:55>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:55>
 			MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E* L_6 = (MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E_il2cpp_TypeInfo_var)));
 			MissingComponentException__ctor_m51EF49C768D48FBCDFE9F639815A42F50C0259C8(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral728F92521B57E57AEBB7C5C4B3A5322768F63A06)), NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7_RuntimeMethod_var)));
@@ -16962,13 +16972,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_MoveNext_m
 
 IL_002e_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:57>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:57>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_7 = __this->___registry;
 			NullCheck(L_7);
 			RuntimeObject* L_8;
 			L_8 = CoreRegistry_GetServiceComponent_TisIUnityThreadUtils_t1444ED8C99392574932124D8F18FAC368710A542_m6A73F96362B7CE32399196619B8E66D9BD562616(L_7, CoreRegistry_GetServiceComponent_TisIUnityThreadUtils_t1444ED8C99392574932124D8F18FAC368710A542_m6A73F96362B7CE32399196619B8E66D9BD562616_RuntimeMethod_var);
 			V_3 = L_8;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:58>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:58>
 			RuntimeObject* L_9 = V_3;
 			if (L_9)
 			{
@@ -16976,7 +16986,7 @@ IL_002e_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:60>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:60>
 			MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E* L_10 = (MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E_il2cpp_TypeInfo_var)));
 			MissingComponentException__ctor_m51EF49C768D48FBCDFE9F639815A42F50C0259C8(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral40F3D49644007F1C282D3E4727D91783EBB6AAD0)), NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7_RuntimeMethod_var)));
@@ -16984,13 +16994,13 @@ IL_002e_1:
 
 IL_0048_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:64>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:64>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_11 = __this->___registry;
 			NullCheck(L_11);
 			RuntimeObject* L_12;
 			L_12 = CoreRegistry_GetServiceComponent_TisIAccessToken_t8A8955010FD3200218D16D50699C60F922877720_m4125AAF16E0C255FB3B1560FAEB5D04A1BFF1D66(L_11, CoreRegistry_GetServiceComponent_TisIAccessToken_t8A8955010FD3200218D16D50699C60F922877720_m4125AAF16E0C255FB3B1560FAEB5D04A1BFF1D66_RuntimeMethod_var);
 			V_4 = L_12;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:65>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:65>
 			RuntimeObject* L_13 = V_4;
 			if (L_13)
 			{
@@ -16998,7 +17008,7 @@ IL_0048_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:67>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:67>
 			MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E* L_14 = (MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E_il2cpp_TypeInfo_var)));
 			MissingComponentException__ctor_m51EF49C768D48FBCDFE9F639815A42F50C0259C8(L_14, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8E6AFC7C0A3BB72B83F5274A4B7AD32DF32B8BBE)), NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7_RuntimeMethod_var)));
@@ -17006,12 +17016,12 @@ IL_0048_1:
 
 IL_0064_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:69>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:69>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_15 = __this->___registry;
 			NullCheck(L_15);
 			RuntimeObject* L_16;
 			L_16 = CoreRegistry_GetServiceComponent_TisIPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_mAA43670CFBC53A1BB132782BB187BE8BF0D90BEC(L_15, CoreRegistry_GetServiceComponent_TisIPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_mAA43670CFBC53A1BB132782BB187BE8BF0D90BEC_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:70>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:70>
 			RuntimeObject* L_17 = L_16;
 			if (L_17)
 			{
@@ -17021,7 +17031,7 @@ IL_0064_1:
 			G_B9_0 = L_17;
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:72>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:72>
 			MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E* L_18 = (MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E_il2cpp_TypeInfo_var)));
 			MissingComponentException__ctor_m51EF49C768D48FBCDFE9F639815A42F50C0259C8(L_18, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5A56C17F82DE17D5392E4523C8A2E45FD1A0AA45)), NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7_RuntimeMethod_var)));
@@ -17029,27 +17039,27 @@ IL_0064_1:
 
 IL_007d_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:76>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:76>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_19 = __this->___registry;
 			NullCheck(L_19);
 			RuntimeObject* L_20;
 			L_20 = CoreRegistry_GetServiceComponent_TisIMetricsFactory_t28787E894D3913155A7403F74BD62B562E3F906F_m9825DA2F6B0AE6ECF9D7DBCA69BF1EFBADFFA5FB(L_19, CoreRegistry_GetServiceComponent_TisIMetricsFactory_t28787E894D3913155A7403F74BD62B562E3F906F_m9825DA2F6B0AE6ECF9D7DBCA69BF1EFBADFFA5FB_RuntimeMethod_var);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:77>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:77>
 			NullCheck(L_20);
 			RuntimeObject* L_21;
 			L_21 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(1, IMetricsFactory_t28787E894D3913155A7403F74BD62B562E3F906F_il2cpp_TypeInfo_var, L_20, _stringLiteralEB6AE2F070520C7CDA1E14E948BD6CB7C8F1A01F);
 			V_5 = L_21;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:78>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:78>
 			RuntimeObject* L_22 = V_5;
 			NullCheck(L_22);
 			InterfaceActionInvoker3< String_t*, double, RuntimeObject* >::Invoke(2, IMetrics_tA68E45B18912AD74792533F57895E50599D4A7D5_il2cpp_TypeInfo_var, L_22, _stringLiteral56024CBD0FA20B1AE7C1F6304E966ABDFA448E87, (1.0), (RuntimeObject*)NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:81>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:81>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_23 = __this->___registry;
 			NullCheck(L_23);
 			RuntimeObject* L_24;
 			L_24 = CoreRegistry_GetServiceComponent_TisIProjectConfiguration_tB5A7516DEB869AD005431EC83C6E02221D2B60D2_mF70AFB94326EDB167066B7836231B13A52150312(L_23, CoreRegistry_GetServiceComponent_TisIProjectConfiguration_tB5A7516DEB869AD005431EC83C6E02221D2B60D2_mF70AFB94326EDB167066B7836231B13A52150312_RuntimeMethod_var);
 			V_6 = L_24;
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:82>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:82>
 			RuntimeObject* L_25 = V_6;
 			if (L_25)
 			{
@@ -17059,7 +17069,7 @@ IL_007d_1:
 			G_B11_0 = G_B10_0;
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:84>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:84>
 			MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E* L_26 = (MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MissingComponentException_tFBBE11BC7F2A81EE2B3E19B2B7F6AA4131F84A0E_il2cpp_TypeInfo_var)));
 			MissingComponentException__ctor_m51EF49C768D48FBCDFE9F639815A42F50C0259C8(L_26, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral45702C14208A39EAA11302B6A8F8FF25540840E7)), NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_26, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7_RuntimeMethod_var)));
@@ -17067,7 +17077,7 @@ IL_007d_1:
 
 IL_00c6_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:87>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:87>
 			WireServiceProvider_tBDF0CC441A1B47A53F3B3AA5D0D2FA53F322EFB9* L_27 = V_1;
 			RuntimeObject* L_28 = V_4;
 			RuntimeObject* L_29 = V_6;
@@ -17083,13 +17093,13 @@ IL_00c6_1:
 			Client__ctor_m9630C9BA1DC5803621779B30973565863656D3AC(L_35, L_30, L_31, L_32, L_33, L_34, NULL);
 			__this->___U3CclientU3E5__2 = L_35;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CclientU3E5__2), (void*)L_35);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:89>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:89>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_36 = __this->___U3CclientU3E5__2;
 			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_37 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 			Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_37, L_36, (intptr_t)((void*)Client_OnIdentityChanged_m2D2BBB74F829D9D6CA61496E20619093B0BD9B4D_RuntimeMethod_var), NULL);
 			NullCheck(G_B12_0);
 			InterfaceActionInvoker1< Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* >::Invoke(1, IPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_il2cpp_TypeInfo_var, G_B12_0, L_37);
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:91>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:91>
 			RuntimeObject* L_38 = V_4;
 			NullCheck(L_38);
 			String_t* L_39;
@@ -17102,7 +17112,7 @@ IL_00c6_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:93>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:93>
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_41 = __this->___U3CclientU3E5__2;
 			NullCheck(L_41);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_42;
@@ -17149,7 +17159,7 @@ IL_0162_1:
 
 IL_0169_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:96>
+			//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:96>
 			CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_51 = __this->___registry;
 			Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF* L_52 = __this->___U3CclientU3E5__2;
 			NullCheck(L_51);
@@ -17184,7 +17194,7 @@ CATCH_017c:
 
 IL_019c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/WireServiceProvider.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/WireServiceProvider.cs:97>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		__this->___U3CclientU3E5__2 = (Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CclientU3E5__2), (void*)(Client_t9DE39379F5A467BAFD97E37AEB5E103341EC3FAF*)NULL);
@@ -17205,7 +17215,7 @@ IL2CPP_EXTERN_C  void U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B62976900
 	_thisAdjusted = reinterpret_cast<U3CInitializeComponentU3Ed__6_tB0BF35FB95D5B02F825BE85AD013E0C3041157FC*>(__this + _offset);
 	U3CInitializeComponentU3Ed__6_MoveNext_m5CDBAD741B629769001AAFCA264FC150E790EAE7(_thisAdjusted, method);
 }
-// Method Definition Index: 135850
+// Method Definition Index: 139007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeComponentU3Ed__6_SetStateMachine_m070FE5C8CBC8060367D56279C5DC732AAE311423 (U3CInitializeComponentU3Ed__6_tB0BF35FB95D5B02F825BE85AD013E0C3041157FC* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17256,7 +17266,7 @@ IL2CPP_EXTERN_C  void U3CInitializeComponentU3Ed__6_SetStateMachine_m070FE5C8CBC
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 135562
+// Method Definition Index: 138718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t CommandID_get_currentId_mA18787D8B94987FB903EF90CBA58FC828FDC2089_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17266,12 +17276,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t CommandID_get_currentId_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:8>
 		uint32_t L_0 = ((CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_StaticFields*)il2cpp_codegen_static_fields_for(CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_il2cpp_TypeInfo_var))->___U3CcurrentIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 135561
+// Method Definition Index: 138717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandID_set_currentId_m29934AD8AA763FF6BA6B5580B44B599BA46BFF00_inline (uint32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17281,13 +17291,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandID_set_currentId_m299
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/ProtocolSchema/CommandID.cs:8>
 		uint32_t L_0 = ___0_value;
 		((CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_StaticFields*)il2cpp_codegen_static_fields_for(CommandID_t79031AF2A2036D9651C13F2318C65A0D19A56913_il2cpp_TypeInfo_var))->___U3CcurrentIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 5143
+// Method Definition Index: 5167
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17302,41 +17312,41 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DF
 		return L_0;
 	}
 }
-// Method Definition Index: 883
+// Method Definition Index: 886
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135756
+// Method Definition Index: 138913
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CommandInterruptedException_get_m_Code_m0EA196BE37AC64AAC968D71AABB18AD86F82F6F1_inline (CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:61>
 		int32_t L_0 = __this->___U3Cm_CodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 135730
+// Method Definition Index: 138887
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Subscription_get_SubscriptionState_m9BBB8B370AAF0A342E73A52844B0202C1ACEDD94_inline (Subscription_t03CF1EC9A52B7CB77D5E9445EDC32349017E8D93* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Centrifuge/Subscription.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Centrifuge/Subscription.cs:33>
 		int32_t L_0 = __this->___m_State;
 		return L_0;
 	}
 }
-// Method Definition Index: 135757
+// Method Definition Index: 138914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CommandInterruptedException_set_m_Code_mCBA2DC5B4E78BFA8982A5940541AE598C47B5AD0_inline (CommandInterruptedException_t02CC8D1390C1AE16A197352CDDF37B72526BEDB9* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/Exceptions/WireExceptions.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/Exceptions/WireExceptions.cs:61>
 		int32_t L_0 = ___0_value;
 		__this->___U3Cm_CodeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 68592
+// Method Definition Index: 69676
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17351,71 +17361,71 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_unityLog
 		return L_0;
 	}
 }
-// Method Definition Index: 126263
+// Method Definition Index: 128218
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocket_set_GetNetworkStream_mDDD7F303536950688C8C36BC16BA6220A2D3F3F7_inline (WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* __this, Func_3_t10121063BAE652A5B51B2FC7E514243A73B74FC3* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/websocket-sharp/WebSocket.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/websocket-sharp/WebSocket.cs:320>
 		Func_3_t10121063BAE652A5B51B2FC7E514243A73B74FC3* L_0 = ___0_value;
 		__this->___U3CGetNetworkStreamU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CGetNetworkStreamU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 126276
+// Method Definition Index: 128231
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WebSocket_get_IsSecure_m25F51B0D78C8E940E0D531303242CAB77FF387D9_inline (WebSocket_t40B06375B1C3402559EA417F28BCE04683ED03FD* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/websocket-sharp/WebSocket.cs:550>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/websocket-sharp/WebSocket.cs:550>
 		bool L_0 = __this->____secure;
 		return L_0;
 	}
 }
-// Method Definition Index: 126877
+// Method Definition Index: 128832
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientSslConfiguration_set_EnabledSslProtocols_m9D9BE631B7F7566731D68907B5A30E620759DA30_inline (ClientSslConfiguration_tD275BDD71A4D3F915B164CDDFEC5DC12B1F210A0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/websocket-sharp/Net/ClientSslConfiguration.cs:233>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/websocket-sharp/Net/ClientSslConfiguration.cs:233>
 		int32_t L_0 = ___0_value;
 		__this->____enabledSslProtocols = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/websocket-sharp/Net/ClientSslConfiguration.cs:234>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/websocket-sharp/Net/ClientSslConfiguration.cs:234>
 		return;
 	}
 }
-// Method Definition Index: 135781
+// Method Definition Index: 138938
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketOpenEventHandler_Invoke_m6B3C104047DBE6E780310CDAEFED26F81E8B73C6_inline (WebSocketOpenEventHandler_t5449FDB471C00B4A3CC49DB9E3CEA92BF6CD3071* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135785
+// Method Definition Index: 138942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketMessageEventHandler_Invoke_mF220C3DCBC9C58ED7D041F01089AF36E97DD7416_inline (WebSocketMessageEventHandler_t0DA639315DEC7CFBE84906D4E5AD0BC8B2DCB356* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_data, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 126018
+// Method Definition Index: 127973
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ErrorEventArgs_get_Message_m8A4BD8549B9BC6C127B5CCDBDDF46563B0C08531_inline (ErrorEventArgs_t65D9DD015894143A3DE059F143DDD677A5D734A9* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.wire@2d36cce58c62/Runtime/websocket-sharp/ErrorEventArgs.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.services.wire@3619c710c17e/Runtime/websocket-sharp/ErrorEventArgs.cs:116>
 		String_t* L_0 = __this->____message;
 		return L_0;
 	}
 }
-// Method Definition Index: 135789
+// Method Definition Index: 138946
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketErrorEventHandler_Invoke_m5AC81F2FEE0EBCD207998E91C98BCD5D80874AED_inline (WebSocketErrorEventHandler_tF6E02100AA706D97281A095D851B5EE19819202E* __this, String_t* ___0_errorMsg, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_errorMsg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 135793
+// Method Definition Index: 138950
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketCloseEventHandler_Invoke_m3B344FEB982C44B8F16A009EB6F808EF56303C07_inline (WebSocketCloseEventHandler_tA692DF8585B74650CA079838FB4834FD57765938* __this, int32_t ___0_closeCode, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_closeCode, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 134732
+// Method Definition Index: 137746
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* CorePackageRegistry_get_Instance_m9D9D57AF47C2D9C332C67F69AF4E0121E3352DE0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17425,12 +17435,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CorePackageRegistry_t8A84619B4312
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Core.Internal/Registry/CorePackageRegistry.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Core.Internal/Registry/CorePackageRegistry.cs:15>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_0 = ((CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_StaticFields*)il2cpp_codegen_static_fields_for(CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 11430
+// Method Definition Index: 11465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17438,7 +17448,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 11429
+// Method Definition Index: 11464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17446,7 +17456,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 4961
+// Method Definition Index: 4985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t8DED34447688BFCF5112B0D05D5A80CED94E4BFB* TaskCompletionSource_1_get_Task_mB4A2FF75AC28BB6E3B7A55129E9CD347E5F06FDC_gshared_inline (TaskCompletionSource_1_tF8DA32849B904AE4F51ECAF6C6D7FA080481A35A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17454,7 +17464,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t8DED34447688BFCF5112B0D05
 		return L_0;
 	}
 }
-// Method Definition Index: 4961
+// Method Definition Index: 4985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* TaskCompletionSource_1_get_Task_m068E06095F165AE266E15C328CBDA1543429EC66_gshared_inline (TaskCompletionSource_1_t486CD8AD64929E5C47B9FE9AD7AE2CB00B5BAB14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17462,7 +17472,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F73005
 		return L_0;
 	}
 }
-// Method Definition Index: 11430
+// Method Definition Index: 11465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mB90CBD7B74DBF864C2727E0B04302F988F5FABF8_gshared_inline (KeyValuePair_2_tAC06C9E6230AA7E6BDA2F07D910C3CBE2F36399B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17470,7 +17480,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 4961
+// Method Definition Index: 4985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17478,13 +17488,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218
 		return L_0;
 	}
 }
-// Method Definition Index: 885
+// Method Definition Index: 888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mAC3C34BA1905AB5B79E483CD9BB082B7D667F703_gshared_inline (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, int32_t ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11344
+// Method Definition Index: 11379
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_gshared_inline (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17492,19 +17502,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D250721629385
 		return L_0;
 	}
 }
-// Method Definition Index: 885
+// Method Definition Index: 888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mBF7DDBCD230E9D28EDF45D3E65F907DE1AE0CCBC_gshared_inline (Action_1_tC926860F20D428DA3E93D6FBA36420E904DD903B* __this, int32_t ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 885
+// Method Definition Index: 888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 3337
+// Method Definition Index: 3353
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_gshared_inline (const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);

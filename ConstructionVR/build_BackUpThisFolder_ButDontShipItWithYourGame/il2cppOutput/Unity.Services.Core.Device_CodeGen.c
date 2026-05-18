@@ -28,7 +28,10 @@ extern void UnityAdsIdentifier__ctor_mFD5085EB0AD902D689B820D13D697CE640E2E7B8 (
 extern void UnityAnalyticsIdentifier_get_UserId_m15964ABDB88E2D752C471143ED9C5A32017989CE (void);
 extern void UnityAnalyticsIdentifier_set_UserId_m2751FA3CB0A777DAC8AA56ECBE8945EED55CAC3C (void);
 extern void UnityAnalyticsIdentifier__ctor_mE19B73CB1414B5AC0619E8EF1366C0164B06D14B (void);
-static Il2CppMethodPointer s_methodPointers[23] = 
+extern void UnityEngineIdentifier_get_UserId_m34135DB2F190D05C1B89D8BA6BC2344C8F18C796 (void);
+extern void UnityEngineIdentifier_set_UserId_mCA38EC3A0364B91D605849C3390177F6006B0E99 (void);
+extern void UnityEngineIdentifier__ctor_m805AEF091D20B8DEFC5CDA619D586C380B1C00CA (void);
+static Il2CppMethodPointer s_methodPointers[26] = 
 {
 	InstallationId__ctor_mD8E8D5B7A72C54F2517D33F9F2C89FA708CC6BF7,
 	InstallationId_GetOrCreateIdentifier_mB808E735A25CB3357E33337F9A4B737DDAB6B40F,
@@ -53,38 +56,44 @@ static Il2CppMethodPointer s_methodPointers[23] =
 	UnityAnalyticsIdentifier_get_UserId_m15964ABDB88E2D752C471143ED9C5A32017989CE,
 	UnityAnalyticsIdentifier_set_UserId_m2751FA3CB0A777DAC8AA56ECBE8945EED55CAC3C,
 	UnityAnalyticsIdentifier__ctor_mE19B73CB1414B5AC0619E8EF1366C0164B06D14B,
+	UnityEngineIdentifier_get_UserId_m34135DB2F190D05C1B89D8BA6BC2344C8F18C796,
+	UnityEngineIdentifier_set_UserId_mCA38EC3A0364B91D605849C3390177F6006B0E99,
+	UnityEngineIdentifier__ctor_m805AEF091D20B8DEFC5CDA619D586C380B1C00CA,
 };
-static const int32_t s_InvokerIndices[23] = 
+static const int32_t s_InvokerIndices[26] = 
 {
-	21275,
-	21018,
-	21275,
-	35264,
-	33921,
-	35264,
-	35264,
-	26150,
-	29102,
-	26151,
-	26151,
-	27343,
-	27343,
+	23123,
+	22846,
+	23123,
+	38454,
+	37039,
+	38454,
+	38454,
+	28302,
+	31750,
+	28303,
+	28303,
+	29612,
+	29612,
 	-1,
 	-1,
-	21018,
-	16149,
-	35264,
-	33921,
-	21275,
-	21018,
-	16149,
-	21275,
+	22846,
+	17503,
+	38454,
+	37039,
+	23123,
+	22846,
+	17503,
+	23123,
+	22846,
+	17503,
+	23123,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Services_Core_Device_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_Services_Core_Device_CodeGenModule = 
 {
 	"Unity.Services.Core.Device.dll",
-	23,
+	26,
 	s_methodPointers,
 	0,
 	NULL,

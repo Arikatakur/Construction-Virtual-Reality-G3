@@ -23,11 +23,10 @@ extern void SceneObjectGuidManager_Contains_m286B9C5085707CA3F2C6B5BF8457B05A372
 extern void SceneObjectGuidManager_Unregister_m213FE7F478C8DA046F22173A19216E4CFD3A7510 (void);
 extern void SceneObjectGuidManager_GetComponent_m0602089F333A64EE0E33586EBA6FBC6E611793B7 (void);
 extern void SceneObjectGuidManager__ctor_m3D0C439BE44E1FF73D7DC360E7C7326DB49E922B (void);
-static Il2CppMethodPointer s_methodPointers[18] = 
+static Il2CppMethodPointer s_methodPointers[17] = 
 {
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mB04F1BF164657C2C4CFB696FB162E59620C4AD96,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m3CA17956292AE244C67CC75E4F04B2685AFA6AF6,
-	NULL,
 	NULL,
 	SceneObjectGuid_get_Id_m983979D51117AA15F637BEFF4845975368A9D464,
 	SceneObjectGuid_Awake_mF27E8C274B060EECC5081321A7DAC1593E68F0F5,
@@ -44,57 +43,51 @@ static Il2CppMethodPointer s_methodPointers[18] =
 	SceneObjectGuidManager_GetComponent_m0602089F333A64EE0E33586EBA6FBC6E611793B7,
 	SceneObjectGuidManager__ctor_m3D0C439BE44E1FF73D7DC360E7C7326DB49E922B,
 };
-static const int32_t s_InvokerIndices[18] = 
+static const int32_t s_InvokerIndices[17] = 
 {
-	35467,
-	21275,
+	38681,
+	23123,
 	-1,
-	-1,
-	21018,
-	21275,
-	21275,
-	21275,
-	21275,
-	21275,
-	11558,
-	35264,
-	33921,
-	16149,
-	11558,
-	11558,
-	13878,
-	21275,
+	22846,
+	23123,
+	23123,
+	23123,
+	23123,
+	23123,
+	12491,
+	38454,
+	37039,
+	17503,
+	12491,
+	12491,
+	15041,
+	23123,
 };
-static const Il2CppTokenRangePair s_rgctxIndices[2] = 
+static const Il2CppTokenRangePair s_rgctxIndices[1] = 
 {
 	{ 0x06000003, { 0, 2 } },
-	{ 0x06000004, { 2, 2 } },
 };
-extern const uint32_t g_rgctx_Object_FindObjectsByType_TisT_t279292DA173C13A59670BAE5EAF2F3ECB5205976_mC6B065B14B0DC0AD97ED972D6452467F0B21EC4C;
-extern const uint32_t g_rgctx_TU5BU5D_tF386BF15F8513CEEF31812AD74D83EB95036D275;
-extern const uint32_t g_rgctx_Object_FindObjectsByType_TisT_t153C7E84CCB5CF2BC7F099F1FF768622B896E0CB_mAB8A57BEDD3721590BC6E6909C26D5C349A74030;
-extern const uint32_t g_rgctx_TU5BU5D_tDF7EEC817FDBE8762A6D89CF9D843F4501ACBD62;
-static const Il2CppRGCTXDefinition s_rgctxValues[4] = 
+extern const uint32_t g_rgctx_Object_FindObjectsByType_TisT_tDCA0C3944B700E6482925C585367A7DA91E535CE_m2AE9B25E303CEB4E3859586BB8BAA778729655CD;
+extern const uint32_t g_rgctx_TU5BU5D_t9A737289DCF80B6CC2C2F15F17A608F36DD8712C;
+static const Il2CppRGCTXDefinition s_rgctxValues[2] = 
 {
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Object_FindObjectsByType_TisT_t279292DA173C13A59670BAE5EAF2F3ECB5205976_mC6B065B14B0DC0AD97ED972D6452467F0B21EC4C },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_tF386BF15F8513CEEF31812AD74D83EB95036D275 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Object_FindObjectsByType_TisT_t153C7E84CCB5CF2BC7F099F1FF768622B896E0CB_mAB8A57BEDD3721590BC6E6909C26D5C349A74030 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_tDF7EEC817FDBE8762A6D89CF9D843F4501ACBD62 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Object_FindObjectsByType_TisT_tDCA0C3944B700E6482925C585367A7DA91E535CE_m2AE9B25E303CEB4E3859586BB8BAA778729655CD },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t9A737289DCF80B6CC2C2F15F17A608F36DD8712C },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Tutorials_Core_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_Tutorials_Core_CodeGenModule = 
 {
 	"Unity.Tutorials.Core.dll",
-	18,
+	17,
 	s_methodPointers,
 	0,
 	NULL,
 	s_InvokerIndices,
 	0,
 	NULL,
-	2,
+	1,
 	s_rgctxIndices,
-	4,
+	2,
 	s_rgctxValues,
 	NULL,
 	NULL,

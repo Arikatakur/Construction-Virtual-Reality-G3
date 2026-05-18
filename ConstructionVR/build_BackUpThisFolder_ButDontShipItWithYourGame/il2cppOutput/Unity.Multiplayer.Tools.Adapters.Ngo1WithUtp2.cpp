@@ -38,15 +38,15 @@ struct InterfaceFuncInvoker2
 	}
 };
 
-struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404;
-struct Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603;
-struct Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907;
-struct Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C;
+struct Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2;
+struct Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06;
+struct Dictionary_2_t542C67B4AC91BEDE22F1EC02A352D14F5BE1FC77;
+struct Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E;
 struct HashMapHelper_1_t9CB6B25EDA71DB75518C8E491E2F6935C93F7259;
 struct HashMapHelper_1_t51F726D16732CD16EFBBB3DE324B481A05388D2B;
-struct IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29;
-struct IEqualityComparer_1_tDBFC8496F14612776AF930DBF84AFE7D06D1F0E9;
-struct KeyCollection_tFE5FBA5E830CEC8CCF69FFCC2A0F7E398DC69DD4;
+struct IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A;
+struct IEqualityComparer_1_t0FD77626ECC867C51E80375D213A11E13F49043A;
+struct KeyCollection_t242E7262E38E70BC8719BB5DBA537D03C5523149;
 struct UnsafeList_1_t55586768F03058580560E9EBABE9F23F7E00EAE1;
 struct UnsafeList_1_t5C65DCA6782B7C9860C859C2F0C07A2C497E822D;
 struct UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718;
@@ -61,8 +61,8 @@ struct UnsafeQueue_1_t0323897433D8F18174111DB978F6D9EB951CB258;
 struct UnsafeQueue_1_t8131D7A089A7E34FF4B5572E5F0D6C419ADD433E;
 struct UnsafeQueue_1_t369255B1A1AFDBCC4B50BCC7BDB9CD1F2681A3CC;
 struct UnsafeQueue_1_t36E4B63727861C2FA069DAD6116E331F81312378;
-struct ValueCollection_t1BC017A4606D628FD831524F3D0D25B115E8C902;
-struct EntryU5BU5D_tFA629ADBFE833B08B4110D3A1A44A94E9DB19D44;
+struct ValueCollection_tD5E193F8BF41E63D0532C4A12D48CA35E4378E32;
+struct EntryU5BU5D_t609C549ECEEB697FD40762BD19F0886C946F1C48;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
 struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
 struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
@@ -80,20 +80,20 @@ struct UnsafeParallelHashMapData_t43CAB3170FBB624A9CCB6F30C0EC1BB820D57926;
 struct Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3;
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 
-IL2CPP_EXTERN_C RuntimeClass* Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____76EADA4FF2C0D1985B64E19CF523BB91513FBAFAD081DBA7C3626ECD3BE03E5F_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D5E88694DA883193B28962754A2E0BEB37AD5092412EDBB2AB704776A9B9E671_FieldInfo_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Ngo1WithUtp2AdapterInitializer_AddAdapter_m849F2BBC8F9F51DCD4F024740DC481F0D6D21451_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m6FFBD3CFAB90BC16AED1C77EEB79EB13998C5A99_RuntimeMethod_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D8CE6B5D6E217A4D90C925CDC48D17991A4F747E57960CE6B0942519AE677521_FieldInfo_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Ngo1WithUtp2AdapterInitializer_AddAdapter_mE2173ADD84361F91766E57CF58FCDB6506941B80_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m3ADAC1D18F14724B3A10E50530E2D8DA4DD1D27E_RuntimeMethod_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
 
@@ -110,17 +110,17 @@ IL2CPP_EXTERN_C_END
 struct U3CModuleU3E_tA13C67B298E964EEB1E62C23522FD3F28EC0775A 
 {
 };
-struct Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C  : public RuntimeObject
+struct Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E  : public RuntimeObject
 {
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
-	EntryU5BU5D_tFA629ADBFE833B08B4110D3A1A44A94E9DB19D44* ____entries;
+	EntryU5BU5D_t609C549ECEEB697FD40762BD19F0886C946F1C48* ____entries;
 	int32_t ____count;
 	int32_t ____freeList;
 	int32_t ____freeCount;
 	int32_t ____version;
 	RuntimeObject* ____comparer;
-	KeyCollection_tFE5FBA5E830CEC8CCF69FFCC2A0F7E398DC69DD4* ____keys;
-	ValueCollection_t1BC017A4606D628FD831524F3D0D25B115E8C902* ____values;
+	KeyCollection_t242E7262E38E70BC8719BB5DBA537D03C5523149* ____keys;
+	ValueCollection_tD5E193F8BF41E63D0532C4A12D48CA35E4378E32* ____values;
 	RuntimeObject* ____syncRoot;
 };
 struct U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B  : public RuntimeObject
@@ -215,6 +215,17 @@ struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22
 struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
 {
 	uint8_t ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			int32_t ___m_Data;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[4];
+	};
 };
 struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
 {
@@ -932,7 +943,7 @@ struct NetworkInterfaceFunctions_tD1922C997FAE69FDB3ADA4101DA6EF9109687250
 	ManagedCallWrapper_t3B4797EF1A8280564B8EE82F05363C6A1CEA4C8E ___m_NetworkInterface_Listen_FPtr;
 	ManagedCallWrapper_t3B4797EF1A8280564B8EE82F05363C6A1CEA4C8E ___m_NetworkInterface_GetLocalEndpoint_FPtr;
 };
-struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404  : public MulticastDelegate_t
+struct Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2  : public MulticastDelegate_t
 {
 };
 struct NativeParallelHashSet_1_t4EBD9E0A4D7B16720B9C15E9A3806469E3747A93 
@@ -946,7 +957,6 @@ struct ConnectionList_t44A2E822FB7BF1857B165A02353B85C6A293FA42
 	NativeQueue_1_t3B6663BC737C12019AED0B7FCF2648A051FED840 ___m_IncomingDisconnections;
 	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_FinishedConnections;
 	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_IncomingConnections;
-	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_FreeList;
 };
 struct NetworkSettings_tF4E51C6335E296671D0F783AF9497052A3D903E0 
 {
@@ -1022,7 +1032,7 @@ struct NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036
 	NativeHashMap_2_t531A8C9D6E02B13A97DD089372B536809AF092E8 ___m_ConnectionPayloads;
 	NativeList_1_tCFEA7428111C7EC0E35D8A73935C63873810271B ___m_HostnameLookups;
 };
-struct Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603  : public MulticastDelegate_t
+struct Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06  : public MulticastDelegate_t
 {
 };
 struct Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3  : public RuntimeObject
@@ -1035,7 +1045,7 @@ struct Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3  : public RuntimeOb
 struct U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B_StaticFields
 {
 	__StaticArrayInitTypeSizeU3D81_t93F87133693A52071041CFAC1F76A3BC7EBE4249 ___76EADA4FF2C0D1985B64E19CF523BB91513FBAFAD081DBA7C3626ECD3BE03E5F;
-	__StaticArrayInitTypeSizeU3D126_t1C3554486072D1EA0B6C217431C67142E71D3993 ___D5E88694DA883193B28962754A2E0BEB37AD5092412EDBB2AB704776A9B9E671;
+	__StaticArrayInitTypeSizeU3D126_t1C3554486072D1EA0B6C217431C67142E71D3993 ___D8CE6B5D6E217A4D90C925CDC48D17991A4F747E57960CE6B0942519AE677521;
 };
 struct Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields
 {
@@ -1050,6 +1060,10 @@ struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 struct IntPtr_t_StaticFields
 {
 	intptr_t ___Zero;
+};
+struct NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_StaticFields
+{
+	bool ___OverrideLocalhostLookup;
 };
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -1088,28 +1102,28 @@ struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArr
 };
 
 
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_2__ctor_m0CBCD6E8AF222E913F4F6948DD06E3FAA22298E3_gshared (Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m1BA854F3F4319EA4A4294DDFDA21C395B8D0FF87_gshared (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m92E9AB321FBD7147CA109C822D99C8B0610C27B7_gshared (Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_2__ctor_m8BB4834EEAB50DF6DDD3D64B30729871F9D24197_gshared (Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m5DD79ED97F26D4331B6CF9E5AC78A566922030D8_gshared (Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m410CCCDA4CC18DBC42AF7B0934BF02836613CA04_gshared (Dictionary_2_t542C67B4AC91BEDE22F1EC02A352D14F5BE1FC77* __this, const RuntimeMethod* method) ;
 
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
-inline void Action_2__ctor_m0CBCD6E8AF222E913F4F6948DD06E3FAA22298E3 (Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+inline void Action_2__ctor_m8BB4834EEAB50DF6DDD3D64B30729871F9D24197 (Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
-	((  void (*) (Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_2__ctor_m0CBCD6E8AF222E913F4F6948DD06E3FAA22298E3_gshared)(__this, ___0_object, ___1_method, method);
+	((  void (*) (Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_2__ctor_m8BB4834EEAB50DF6DDD3D64B30729871F9D24197_gshared)(__this, ___0_object, ___1_method, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityTransport_add_TransportInitialized_m1D6A6DC9236B0F12093B10F3A044D4CCFE41C808 (Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603* ___0_value, const RuntimeMethod* method) ;
-inline void Action_1__ctor_m1BA854F3F4319EA4A4294DDFDA21C395B8D0FF87 (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityTransport_add_OnDriverInitialized_mC8EE0E7D34F3E916ACF7317D9F2EC3DD081E4037 (Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m5DD79ED97F26D4331B6CF9E5AC78A566922030D8 (Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
-	((  void (*) (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m1BA854F3F4319EA4A4294DDFDA21C395B8D0FF87_gshared)(__this, ___0_object, ___1_method, method);
+	((  void (*) (Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m5DD79ED97F26D4331B6CF9E5AC78A566922030D8_gshared)(__this, ___0_object, ___1_method, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityTransport_add_TransportDisposed_mFAC9F26B8F671544A590A518D103D17D6198668A (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityTransport_add_OnDisposingDriver_m90CAA8955598479474A101F26179ABC1780BF39D (Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FADEE890B26BD670CD772 (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___0_networkDriver, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkAdapters_AddAdapter_mD1DE5DF18EADF73490E08E7F7D2CE4FFED70D67B (RuntimeObject* ___0_adapter, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkAdapters_RemoveAdapter_mBB995B157121B8E5602D0D2B577DB5C6084F2E06 (RuntimeObject* ___0_adapter, const RuntimeMethod* method) ;
-inline void Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F (Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C* __this, const RuntimeMethod* method)
+inline void Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133 (Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E* __this, const RuntimeMethod* method)
 {
-	((  void (*) (Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C*, const RuntimeMethod*))Dictionary_2__ctor_m92E9AB321FBD7147CA109C822D99C8B0610C27B7_gshared)(__this, method);
+	((  void (*) (Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E*, const RuntimeMethod*))Dictionary_2__ctor_m410CCCDA4CC18DBC42AF7B0934BF02836613CA04_gshared)(__this, method);
 }
 #ifdef __clang__
 #pragma clang diagnostic push
@@ -1124,7 +1138,7 @@ inline void Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F (Dictio
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141915
+// Method Definition Index: 145139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1FB5F235B53D UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m8F90A7D0B8F6AB264D44C786618260E4BCB87E8F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1132,7 +1146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____76EADA4FF2C0D1985B64E19CF523BB91513FBAFAD081DBA7C3626ECD3BE03E5F_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D5E88694DA883193B28962754A2E0BEB37AD5092412EDBB2AB704776A9B9E671_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D8CE6B5D6E217A4D90C925CDC48D17991A4F747E57960CE6B0942519AE677521_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1FB5F235B53D V_0;
@@ -1141,7 +1155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1FB5F235B53D));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)126));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D5E88694DA883193B28962754A2E0BEB37AD5092412EDBB2AB704776A9B9E671_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t78C25ADA982A36EE40EDA6978308526E59D4766B____D8CE6B5D6E217A4D90C925CDC48D17991A4F747E57960CE6B0942519AE677521_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -1158,7 +1172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1
 		return L_6;
 	}
 }
-// Method Definition Index: 141916
+// Method Definition Index: 145140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m7560F2CD1193DF4360C694C3FF33F181890DF8F0 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t1794764021050D517532CA73793D0077CAE69FE4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1244,22 +1258,22 @@ IL2CPP_EXTERN_C void MonoScriptData_tFB81524A513E4C8C4DA93392DDAF1FB5F235B53D_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141917
+// Method Definition Index: 145141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_InitializeAdapter_m4B60A4320F9BC257F98480406B58D8B167184EF6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_AddAdapter_m849F2BBC8F9F51DCD4F024740DC481F0D6D21451_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m6FFBD3CFAB90BC16AED1C77EEB79EB13998C5A99_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_AddAdapter_mE2173ADD84361F91766E57CF58FCDB6506941B80_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m3ADAC1D18F14724B3A10E50530E2D8DA4DD1D27E_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:26>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		bool L_0 = ((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Initialized;
 		if (L_0)
@@ -1268,33 +1282,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_Initializ
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:28>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Initialized = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:23>
-		Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603* L_1 = (Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603*)il2cpp_codegen_object_new(Action_2_tAE8A107BF234FA7C2417606ABD3072F6728F8603_il2cpp_TypeInfo_var);
-		Action_2__ctor_m0CBCD6E8AF222E913F4F6948DD06E3FAA22298E3(L_1, NULL, (intptr_t)((void*)Ngo1WithUtp2AdapterInitializer_AddAdapter_m849F2BBC8F9F51DCD4F024740DC481F0D6D21451_RuntimeMethod_var), NULL);
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:32>
+		Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06* L_1 = (Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06*)il2cpp_codegen_object_new(Action_2_t1AD830CCCB223BA2066BD568239F3622CAA89E06_il2cpp_TypeInfo_var);
+		Action_2__ctor_m8BB4834EEAB50DF6DDD3D64B30729871F9D24197(L_1, NULL, (intptr_t)((void*)Ngo1WithUtp2AdapterInitializer_AddAdapter_mE2173ADD84361F91766E57CF58FCDB6506941B80_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(UnityTransport_tF042DD8CD61B26480CA826D0164BD595A87249A4_il2cpp_TypeInfo_var);
-		UnityTransport_add_TransportInitialized_m1D6A6DC9236B0F12093B10F3A044D4CCFE41C808(L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:24>
-		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_2 = (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404*)il2cpp_codegen_object_new(Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404_il2cpp_TypeInfo_var);
-		Action_1__ctor_m1BA854F3F4319EA4A4294DDFDA21C395B8D0FF87(L_2, NULL, (intptr_t)((void*)Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m6FFBD3CFAB90BC16AED1C77EEB79EB13998C5A99_RuntimeMethod_var), NULL);
-		UnityTransport_add_TransportDisposed_mFAC9F26B8F671544A590A518D103D17D6198668A(L_2, NULL);
+		UnityTransport_add_OnDriverInitialized_mC8EE0E7D34F3E916ACF7317D9F2EC3DD081E4037(L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:33>
+		Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2* L_2 = (Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2*)il2cpp_codegen_object_new(Action_1_tE9C2D9B0A48358F0A17B8A64102DB2347BC38AB2_il2cpp_TypeInfo_var);
+		Action_1__ctor_m5DD79ED97F26D4331B6CF9E5AC78A566922030D8(L_2, NULL, (intptr_t)((void*)Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m3ADAC1D18F14724B3A10E50530E2D8DA4DD1D27E_RuntimeMethod_var), NULL);
+		UnityTransport_add_OnDisposingDriver_m90CAA8955598479474A101F26179ABC1780BF39D(L_2, NULL);
 	}
 
 IL_002f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 141918
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_AddAdapter_m849F2BBC8F9F51DCD4F024740DC481F0D6D21451 (int32_t ___0_instanceId, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___1_networkDriver, const RuntimeMethod* method) 
+// Method Definition Index: 145142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_AddAdapter_mE2173ADD84361F91766E57CF58FCDB6506941B80 (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_entityId, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___1_networkDriver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_il2cpp_TypeInfo_var);
@@ -1302,105 +1316,105 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_AddAdapte
 	}
 	Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:45>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0 = ((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters;
-		int32_t L_1 = ___0_instanceId;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___0_entityId;
 		NullCheck(L_0);
 		bool L_2;
-		L_2 = InterfaceFuncInvoker1< bool, int32_t >::Invoke(4, IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var, L_0, L_1);
+		L_2 = InterfaceFuncInvoker1< bool, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 >::Invoke(4, IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var, L_0, L_1);
 		if (!L_2)
 		{
 			goto IL_000e;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:47>
 		return;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:50>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_3 = ___1_networkDriver;
 		Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* L_4 = (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3*)il2cpp_codegen_object_new(Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3_il2cpp_TypeInfo_var);
 		Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FADEE890B26BD670CD772(L_4, L_3, NULL);
 		V_0 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:51>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		RuntimeObject* L_5 = ((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters;
-		int32_t L_6 = ___0_instanceId;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___0_entityId;
 		Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* L_7 = V_0;
 		NullCheck(L_5);
-		InterfaceActionInvoker2< int32_t, Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* >::Invoke(1, IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var, L_5, L_6, L_7);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:37>
+		InterfaceActionInvoker2< EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* >::Invoke(1, IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var, L_5, L_6, L_7);
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:52>
 		Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* L_8 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_il2cpp_TypeInfo_var);
 		NetworkAdapters_AddAdapter_mD1DE5DF18EADF73490E08E7F7D2CE4FFED70D67B(L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 141919
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m6FFBD3CFAB90BC16AED1C77EEB79EB13998C5A99 (int32_t ___0_instanceId, const RuntimeMethod* method) 
+// Method Definition Index: 145143
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer_RemoveAdapter_m3ADAC1D18F14724B3A10E50530E2D8DA4DD1D27E (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_entityId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:72>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0 = ((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters;
-		int32_t L_1 = ___0_instanceId;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___0_entityId;
 		NullCheck(L_0);
 		bool L_2;
-		L_2 = InterfaceFuncInvoker2< bool, int32_t, Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3** >::Invoke(7, IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var, L_0, L_1, (&V_0));
+		L_2 = InterfaceFuncInvoker2< bool, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3** >::Invoke(7, IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var, L_0, L_1, (&V_0));
 		if (!L_2)
 		{
 			goto IL_0021;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:74>
 		Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* L_3 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D51C9D1E2_il2cpp_TypeInfo_var);
 		NetworkAdapters_RemoveAdapter_mBB995B157121B8E5602D0D2B577DB5C6084F2E06(L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:75>
 		il2cpp_codegen_runtime_class_init_inline(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		RuntimeObject* L_4 = ((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters;
-		int32_t L_5 = ___0_instanceId;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_5 = ___0_entityId;
 		NullCheck(L_4);
 		bool L_6;
-		L_6 = InterfaceFuncInvoker1< bool, int32_t >::Invoke(6, IDictionary_2_tE34A4CEF2AA90B8CB9DA5A40456D56EEF29A7B29_il2cpp_TypeInfo_var, L_4, L_5);
+		L_6 = InterfaceFuncInvoker1< bool, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 >::Invoke(6, IDictionary_2_t85B18EC71BC673133CB707E064F53C0AB0CA175A_il2cpp_TypeInfo_var, L_4, L_5);
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 141920
+// Method Definition Index: 145144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer__cctor_m6A17980B8B43AB8D97292B2A0425BCD956EE3C56 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:15>
-		Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C* L_0 = (Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C*)il2cpp_codegen_object_new(Dictionary_2_t0526AECE934424D76FE3AB711BC33997A7DF331C_il2cpp_TypeInfo_var);
-		Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F(L_0, Dictionary_2__ctor_m589C94E97696C099BE38138F8958B53D37E0187F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Ngo1WithUtp2/Ngo1WithUtp2AdapterInitializer.cs:17>
+		Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E* L_0 = (Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E*)il2cpp_codegen_object_new(Dictionary_2_t262354A559D666E56560657EF5A5179BBAF5708E_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133(L_0, Dictionary_2__ctor_m3EF9127828AC92FFFB2899320BDA01ED6F1EC133_RuntimeMethod_var);
 		((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_StaticFields*)il2cpp_codegen_static_fields_for(Ngo1WithUtp2AdapterInitializer_tC61A120B516D0404775AB98A8647D250493EDB79_il2cpp_TypeInfo_var))->___s_Adapters), (void*)L_0);
 		return;
@@ -1438,7 +1452,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ngo1WithUtp2AdapterInitializer__cctor_m6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141921
+// Method Definition Index: 145145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkVariableSerializationHelper_InitializeSerialization_mE85497859622E01EF6B7CD79D1E18ABBEE218864 (const RuntimeMethod* method) 
 {
 	{

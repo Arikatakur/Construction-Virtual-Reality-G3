@@ -32,8 +32,9 @@ struct Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3;
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 
 IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____AC8027F282AC50F6D6114A0D8C9DC1C0053B0BD5C29000D881F50720837392B3_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____9EBDDC9975B09AE1A17C86C915012760DD2CB5B48D08A9969CB73D217F64F7A7_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____DF98AA4C8494D2568A51C042FB43F2E99B7F741B42FB5CBF2E4E9E54B9FD99A9_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 IL2CPP_EXTERN_C String_t* _stringLiteralF1124D617989F10C46BFACDE9932412286820E4B;
@@ -850,7 +851,6 @@ struct ConnectionList_t44A2E822FB7BF1857B165A02353B85C6A293FA42
 	NativeQueue_1_t3B6663BC737C12019AED0B7FCF2648A051FED840 ___m_IncomingDisconnections;
 	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_FinishedConnections;
 	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_IncomingConnections;
-	NativeQueue_1_tD78F66B9A9F512EC093C54291395C63278EE6337 ___m_FreeList;
 };
 struct NetworkSettings_tF4E51C6335E296671D0F783AF9497052A3D903E0 
 {
@@ -935,7 +935,7 @@ struct Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3  : public RuntimeOb
 };
 struct U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D99_t2DB325649AF8B78A1233E6F05939B1811C6C9D28 ___AC8027F282AC50F6D6114A0D8C9DC1C0053B0BD5C29000D881F50720837392B3;
+	__StaticArrayInitTypeSizeU3D99_t2DB325649AF8B78A1233E6F05939B1811C6C9D28 ___9EBDDC9975B09AE1A17C86C915012760DD2CB5B48D08A9969CB73D217F64F7A7;
 	__StaticArrayInitTypeSizeU3D54_tFFDA9F83101FAE464F7DD1E0A8F342F8A990702F ___DF98AA4C8494D2568A51C042FB43F2E99B7F741B42FB5CBF2E4E9E54B9FD99A9;
 };
 struct String_t_StaticFields
@@ -946,6 +946,10 @@ struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 {
 	String_t* ___TrueString;
 	String_t* ___FalseString;
+};
+struct NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_StaticFields
+{
+	bool ___OverrideLocalhostLookup;
 };
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -1025,14 +1029,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSimulatorParameterExtensions_Modi
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141839
+// Method Definition Index: 145061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tE3F299901ECADED25E499757B7E0107886B1A25A UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m21E82420C46A1018E2798F7329F274D83B921061 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____AC8027F282AC50F6D6114A0D8C9DC1C0053B0BD5C29000D881F50720837392B3_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____9EBDDC9975B09AE1A17C86C915012760DD2CB5B48D08A9969CB73D217F64F7A7_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____DF98AA4C8494D2568A51C042FB43F2E99B7F741B42FB5CBF2E4E9E54B9FD99A9_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -1042,7 +1046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tE3F299901ECADED25E499757B7E01
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tE3F299901ECADED25E499757B7E0107886B1A25A));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)99));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____AC8027F282AC50F6D6114A0D8C9DC1C0053B0BD5C29000D881F50720837392B3_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t9B6368228A77BCCDB9A912280E8AD2F02D84BF11____9EBDDC9975B09AE1A17C86C915012760DD2CB5B48D08A9969CB73D217F64F7A7_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -1059,7 +1063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tE3F299901ECADED25E499757B7E01
 		return L_6;
 	}
 }
-// Method Definition Index: 141840
+// Method Definition Index: 145062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mEE7E78D5935192CFA820D5D14075E3DE51F66ACD (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tD6C8FE6D78ABDB0380F704124CE71ED8445BD2ED* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1145,7 +1149,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tE3F299901ECADED25E499757B7E0107886B1A25A_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141841
+// Method Definition Index: 145063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FADEE890B26BD670CD772 (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 ___0_networkDriver, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1163,20 +1167,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FA
 	PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:24>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:25>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:26>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:27>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:28>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:29>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:30>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:31>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:32>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:33>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:34>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:35>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:36>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:37>
 		il2cpp_codegen_initobj((&V_0), sizeof(AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C));
 		il2cpp_codegen_initobj((&V_1), sizeof(PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16));
 		PackageInfo_set_PackageName_m4C3C99A67E7207816E29753EA8BF6929A7BDFFBC_inline((&V_1), _stringLiteralF1124D617989F10C46BFACDE9932412286820E4B, NULL);
@@ -1195,38 +1199,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter__ctor_m1C1F1DE480ACF4649C0FA
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&((&((&(((&__this->___U3CMetadataU3Ek__BackingField))->___U3CPackageInfoU3Ek__BackingField))->___U3CVersionU3Ek__BackingField))->___U3CPreReleaseU3Ek__BackingField), (void*)NULL);
 		#endif
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:17>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:19>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_3 = ___0_networkDriver;
 		__this->___m_NetworkDriver = L_3;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:21>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_4 = (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6*)il2cpp_codegen_object_new(NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_il2cpp_TypeInfo_var);
 		NetworkParameters__ctor_m3A9BD700B19BBA6B28AFEC472247B5A95EB1BE87(L_4, NULL);
 		__this->___m_CurrentNetworkParameters = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentNetworkParameters), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 141842
+// Method Definition Index: 145064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C Utp2Adapter_get_Metadata_m4DBF4F5FC37CF951E5E38F247D8985B71EF0E759 (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:24>
 		AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C L_0 = __this->___U3CMetadataU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141844
+// Method Definition Index: 145066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Utp2Adapter_get_IsConnected_mE183BB7050C86F0B02EF48F27C173CCA90D89B1F (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
 	NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:44>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_0 = __this->___m_NetworkDriver;
 		V_0 = L_0;
+		il2cpp_codegen_runtime_class_init_inline(NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = NetworkDriver_get_IsCreated_m006F28C4A90B06A10CD0A09865C6F66C95B6142D((&V_0), NULL);
 		if (!L_1)
@@ -1244,12 +1255,13 @@ IL_001a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 141845
+// Method Definition Index: 145067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* Utp2Adapter_get_NetworkParameters_m0465C89E24532BB72CDAD43895E499BFD53D66BA (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkSettings_TryGet_TisParameters_tA3860843BBE2D4923FE6901E43ABC3E1697F99F0_m25BF9D875AB182834BBE5DD10FB021D046288E5E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
@@ -1262,9 +1274,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006E
 	memset((&V_2), 0, sizeof(V_2));
 	NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* V_3 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:50>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:50>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_0 = __this->___m_NetworkDriver;
 		V_1 = L_0;
+		il2cpp_codegen_runtime_class_init_inline(NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
 		NetworkSettings_tF4E51C6335E296671D0F783AF9497052A3D903E0 L_1;
 		L_1 = NetworkDriver_get_CurrentSettings_m7D0EE651596CCB03B8BDEDC6C26BDD87991AFEC8((&V_1), NULL);
 		V_2 = L_1;
@@ -1276,13 +1289,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006E
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:52>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:53>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:54>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:55>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:56>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:57>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:58>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_3 = (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6*)il2cpp_codegen_object_new(NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6_il2cpp_TypeInfo_var);
 		NetworkParameters__ctor_m3A9BD700B19BBA6B28AFEC472247B5A95EB1BE87(L_3, NULL);
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_4 = L_3;
@@ -1306,7 +1319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006E
 		NullCheck(L_13);
 		NetworkParameters_set_PacketLossPercent_m09624851096F61A539AFE43802276E9E3384D556_inline(L_13, L_15, NULL);
 		V_3 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:60>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_16 = V_3;
 		__this->___m_CurrentNetworkParameters = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentNetworkParameters), (void*)L_16);
@@ -1314,17 +1327,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkParameters_t74DF001237BCC5DA09040C006E
 
 IL_0057:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:63>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_17 = __this->___m_CurrentNetworkParameters;
 		return L_17;
 	}
 }
-// Method Definition Index: 141846
+// Method Definition Index: 145068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_set_NetworkParameters_mD9E0A1DAD299E48A65B2D7D876D42822315FA3AC (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NetworkSettings_TryGet_TisParameters_tA3860843BBE2D4923FE6901E43ABC3E1697F99F0_m25BF9D875AB182834BBE5DD10FB021D046288E5E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -1335,9 +1349,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_set_NetworkParameters_mD9E0A
 	NetworkSettings_tF4E51C6335E296671D0F783AF9497052A3D903E0 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:67>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:67>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_0 = __this->___m_NetworkDriver;
 		V_1 = L_0;
+		il2cpp_codegen_runtime_class_init_inline(NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036_il2cpp_TypeInfo_var);
 		NetworkSettings_tF4E51C6335E296671D0F783AF9497052A3D903E0 L_1;
 		L_1 = NetworkDriver_get_CurrentSettings_m7D0EE651596CCB03B8BDEDC6C26BDD87991AFEC8((&V_1), NULL);
 		V_2 = L_1;
@@ -1349,35 +1364,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_set_NetworkParameters_mD9E0A
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:69>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_3 = ___0_value;
 		__this->___m_CurrentNetworkParameters = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentNetworkParameters), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:71>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_4 = __this->___m_CurrentNetworkParameters;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = NetworkParameters_get_PacketDelayMilliseconds_m7FE0A35FEA6F3B163CD481247C04C6119F5693F0_inline(L_4, NULL);
 		(&V_0)->___PacketDelayMs = L_5;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:72>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_6 = __this->___m_CurrentNetworkParameters;
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = NetworkParameters_get_PacketDelayRangeMilliseconds_mC7196D7DE9EB2D874EFEE453A6BDCBDDE25FEC5D_inline(L_6, NULL);
 		(&V_0)->___PacketJitterMs = L_7;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:73>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_8 = __this->___m_CurrentNetworkParameters;
 		NullCheck(L_8);
 		int32_t L_9;
 		L_9 = NetworkParameters_get_PacketLossIntervalMilliseconds_mEB4CF9275B609EDC051CFCB0A6A2F3F2F7E07E86_inline(L_8, NULL);
 		(&V_0)->___PacketDropInterval = L_9;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:74>
 		NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* L_10 = __this->___m_CurrentNetworkParameters;
 		NullCheck(L_10);
 		int32_t L_11;
 		L_11 = NetworkParameters_get_PacketLossPercent_m495F614D7E3759E7E3AD1E5E16F04840C91F3920_inline(L_10, NULL);
 		(&V_0)->___PacketDropPercentage = L_11;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:76>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_12 = __this->___m_NetworkDriver;
 		Parameters_tA3860843BBE2D4923FE6901E43ABC3E1697F99F0 L_13 = V_0;
 		SimulatorStageParameterExtensions_ModifySimulatorStageParameters_m23B9D258369D86F2DFBD408DB1777450208754FB(L_12, L_13, NULL);
@@ -1385,53 +1400,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_set_NetworkParameters_mD9E0A
 
 IL_0075:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 141847
+// Method Definition Index: 145069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateDisconnect_m31E4D17BCC1FB2D06FEAC201710EB3F25FC15B7D (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:83>
 		__this->___m_IsDisabled = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:85>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:86>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:87>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:88>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:89>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_0 = __this->___m_NetworkDriver;
 		il2cpp_codegen_initobj((&V_0), sizeof(NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE));
 		(&V_0)->___ReceivePacketLossPercent = (100.0f);
 		(&V_0)->___SendPacketLossPercent = (100.0f);
 		NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE L_1 = V_0;
 		NetworkSimulatorParameterExtensions_ModifyNetworkSimulatorParameters_m5C7A328D26D0DB5D1B743D7C1C308D347E0282E5(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 141848
+// Method Definition Index: 145070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateReconnect_mC99A90DBBFE21253AD6E48AA83DA1C41B187E6DC (Utp2Adapter_tE7AF7AF31B712BBB2434B23DA101D856E120F3B3* __this, const RuntimeMethod* method) 
 {
 	NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:94>
 		__this->___m_IsDisabled = (bool)0;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:96>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:97>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:98>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:99>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:100>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:96>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:98>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:99>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:100>
 		NetworkDriver_t3E4A5DD4686388B9F25135C01E4DB57E79449036 L_0 = __this->___m_NetworkDriver;
 		il2cpp_codegen_initobj((&V_0), sizeof(NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE));
 		(&V_0)->___ReceivePacketLossPercent = (0.0f);
 		(&V_0)->___SendPacketLossPercent = (0.0f);
 		NetworkSimulatorParameter_t36F2ACC856661423066A384C6A889E78330686EE L_1 = V_0;
 		NetworkSimulatorParameterExtensions_ModifyNetworkSimulatorParameters_m5C7A328D26D0DB5D1B743D7C1C308D347E0282E5(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Utp2/Utp2Adapter.cs:101>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Utp2/Utp2Adapter.cs:101>
 		return;
 	}
 }
@@ -1462,74 +1477,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utp2Adapter_SimulateReconnect_mC99A90DBB
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 141304
+// Method Definition Index: 144389
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_PackageName_m4C3C99A67E7207816E29753EA8BF6929A7BDFFBC_inline (PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageInfo.cs:5>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageInfo.cs:5>
 		String_t* L_0 = ___0_value;
 		__this->___U3CPackageNameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPackageNameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 141308
+// Method Definition Index: 144393
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Major_m33BBAB043C0941D6322AD836155277E89E446C39_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageVersion.cs:5>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageVersion.cs:5>
 		int32_t L_0 = ___0_value;
 		__this->___U3CMajorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141310
+// Method Definition Index: 144395
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Minor_mCD9F86C1313356CF15011DC546A740670F8C9F2E_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageVersion.cs:6>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageVersion.cs:6>
 		int32_t L_0 = ___0_value;
 		__this->___U3CMinorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141312
+// Method Definition Index: 144397
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_Patch_mED2C68A9692D6F70E03492607EC261FE73D5032F_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageVersion.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageVersion.cs:7>
 		int32_t L_0 = ___0_value;
 		__this->___U3CPatchU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141314
+// Method Definition Index: 144399
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageVersion_set_PreRelease_m6582E1D99BC222292ADEF9E0E7334CF11E25B204_inline (PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageVersion.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageVersion.cs:8>
 		String_t* L_0 = ___0_value;
 		__this->___U3CPreReleaseU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPreReleaseU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 141306
+// Method Definition Index: 144391
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PackageInfo_set_Version_m1B2F5AD4FB93053657CF44643BB7A9B7278CBCF5_inline (PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16* __this, PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/PackageInfo.cs:6>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/PackageInfo.cs:6>
 		PackageVersion_t0ADB97ECBBA837A08250974446CA165D2E332FCF L_0 = ___0_value;
 		__this->___U3CVersionU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CVersionU3Ek__BackingField))->___U3CPreReleaseU3Ek__BackingField), (void*)NULL);
 		return;
 	}
 }
-// Method Definition Index: 141302
+// Method Definition Index: 144387
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdapterMetadata_set_PackageInfo_m22DC288563D80DABBABD14A6F2CEAB9D9551A6C6_inline (AdapterMetadata_tCF2F37B504C3149319E71A8ECBDA8F3212C8D74C* __this, PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16 ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Metadata/AdapterMetadata.cs:5>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Metadata/AdapterMetadata.cs:5>
 		PackageInfo_tECE2B2F6199EEC57D06ACA6C40E070DEF1C17A16 L_0 = ___0_value;
 		__this->___U3CPackageInfoU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CPackageInfoU3Ek__BackingField))->___U3CPackageNameU3Ek__BackingField), (void*)NULL);
@@ -1539,78 +1554,78 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdapterMetadata_set_PackageI
 		return;
 	}
 }
-// Method Definition Index: 141261
+// Method Definition Index: 144346
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketDelayMilliseconds_mB138341BA0927679437A9D19CA8F73B44DFE0B35_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:10>
 		int32_t L_0 = ___0_value;
 		__this->___U3CPacketDelayMillisecondsU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141263
+// Method Definition Index: 144348
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketDelayRangeMilliseconds_m3241EE3EC4531A1D1D5A426F269ECE40FBCCAC33_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:12>
 		int32_t L_0 = ___0_value;
 		__this->___U3CPacketDelayRangeMillisecondsU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141265
+// Method Definition Index: 144350
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketLossIntervalMilliseconds_m441C6473074F34E448ACE19C9ACE7FF874F60791_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:14>
 		int32_t L_0 = ___0_value;
 		__this->___U3CPacketLossIntervalMillisecondsU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141267
+// Method Definition Index: 144352
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NetworkParameters_set_PacketLossPercent_m09624851096F61A539AFE43802276E9E3384D556_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:16>
 		int32_t L_0 = ___0_value;
 		__this->___U3CPacketLossPercentU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141260
+// Method Definition Index: 144345
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketDelayMilliseconds_m7FE0A35FEA6F3B163CD481247C04C6119F5693F0_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:10>
 		int32_t L_0 = __this->___U3CPacketDelayMillisecondsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141262
+// Method Definition Index: 144347
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketDelayRangeMilliseconds_mC7196D7DE9EB2D874EFEE453A6BDCBDDE25FEC5D_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:12>
 		int32_t L_0 = __this->___U3CPacketDelayRangeMillisecondsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141264
+// Method Definition Index: 144349
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketLossIntervalMilliseconds_mEB4CF9275B609EDC051CFCB0A6A2F3F2F7E07E86_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:14>
 		int32_t L_0 = __this->___U3CPacketLossIntervalMillisecondsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141266
+// Method Definition Index: 144351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NetworkParameters_get_PacketLossPercent_m495F614D7E3759E7E3AD1E5E16F04840C91F3920_inline (NetworkParameters_t74DF001237BCC5DA09040C006EB2CE7ED7F1B8A6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Adapters/Components/Actions/IHandleNetworkParameters.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Adapters/Components/Actions/IHandleNetworkParameters.cs:16>
 		int32_t L_0 = __this->___U3CPacketLossPercentU3Ek__BackingField;
 		return L_0;
 	}

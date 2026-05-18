@@ -80,7 +80,7 @@ struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
 struct Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1;
 struct Action_1_tAE1F26E5BF27231BF2A7054A9696A991235BE5E2;
 struct Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8;
-struct Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180;
+struct Dictionary_2_t105D472D44D47824865F70DA14E6FF232779B17C;
 struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
 struct Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548;
 struct Func_1_tC374819CBC84A359893C9F7CB030FBD11015AC27;
@@ -320,8 +320,8 @@ IL2CPP_EXTERN_C RuntimeClass* UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F47519
 IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857____key_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70____m_LayoutRoot_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____B72B2493D86108884AC347AC3487CF2325518077AF726B0A58E154D986349671_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____E9B2E7EFF31DD2B44CD4124E6EF75B742C91CCCCA3027A12AB57319F192F4F7F_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____96B5E6D06C937A7871EEA4ACE7E8C8FB255A0059F92075F3DB04F85B3B140DAF_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____A66ABBEFD70AD23F76C28C7E7A3D08411BA9A9C513FF4B5485095592E00E319D_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral00B28FF06B788B9B67C6B259800F404F9F3761FD;
 IL2CPP_EXTERN_C String_t* _stringLiteral10A234B816865941D14AEB9F2AD562DCC322339A;
 IL2CPP_EXTERN_C String_t* _stringLiteral1A82671F2C34BEA09C35354DDB899812746CBCF9;
@@ -2152,7 +2152,7 @@ struct TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F  : public Select
 	bool ___m_IsStringPositionDirty;
 	bool ___m_IsCaretPositionDirty;
 	bool ___m_forceRectTransformAdjustment;
-	bool ___m_IsKeyboardBeingClosedInHoloLens;
+	bool ___m_IsKeyboardBeingClosedInTouchscreen;
 	Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB* ___m_ProcessingEvent;
 };
 struct HorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA  : public HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E
@@ -2244,6 +2244,7 @@ struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9  : public MaskableGrap
 	float ___m_cSpacing;
 	float ___m_monoSpacing;
 	bool ___m_duoSpace;
+	float ___m_characterHorizontalScale;
 	float ___m_wordSpacing;
 	float ___m_lineSpacing;
 	float ___m_lineSpacingDelta;
@@ -2434,8 +2435,8 @@ struct List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A_StaticFields
 };
 struct U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D1508_tF11AAA325F266F2AE660B88F0F03D9B6EED645B6 ___B72B2493D86108884AC347AC3487CF2325518077AF726B0A58E154D986349671;
-	__StaticArrayInitTypeSizeU3D2445_t00056AA3A51AD338150CD418589591BC1933CD31 ___E9B2E7EFF31DD2B44CD4124E6EF75B742C91CCCCA3027A12AB57319F192F4F7F;
+	__StaticArrayInitTypeSizeU3D1508_tF11AAA325F266F2AE660B88F0F03D9B6EED645B6 ___96B5E6D06C937A7871EEA4ACE7E8C8FB255A0059F92075F3DB04F85B3B140DAF;
+	__StaticArrayInitTypeSizeU3D2445_t00056AA3A51AD338150CD418589591BC1933CD31 ___A66ABBEFD70AD23F76C28C7E7A3D08411BA9A9C513FF4B5485095592E00E319D;
 };
 struct String_t_StaticFields
 {
@@ -2538,7 +2539,7 @@ struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_StaticFields
 struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields
 {
 	MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* ___m_materialReferences;
-	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ___m_materialReferenceIndexLookup;
+	Dictionary_2_t105D472D44D47824865F70DA14E6FF232779B17C* ___m_materialReferenceIndexLookup;
 	TMP_TextProcessingStack_1_tB03E08F69415B281A5A81138F09E49EE58402DF9 ___m_materialReferenceStack;
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___s_colorWhite;
 	Func_3_tC721DF8CDD07ED66A4833A19A2ED2302608C906C* ___OnFontAssetRequest;
@@ -2885,6 +2886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstMathUtility_OrthogonalLookRotation_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_CheckReferences_m861AA5F953B948CAC383AA8384BF13CE987BF37E (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) ;
@@ -2924,7 +2926,7 @@ inline HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* Co
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_p, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E_inline (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformExtensions_SetLocalPose_m15B9FAC87B7B05C750A6D8FD77A0768818CFB7D4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___1_pose, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
@@ -2955,7 +2957,6 @@ inline void List_1__ctor_mF41ABE5024592225FFEEFA5FF2C32F8431EA6B23 (List_1_tA28A
 {
 	((  void (*) (List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62*, const RuntimeMethod*))List_1__ctor_mF41ABE5024592225FFEEFA5FF2C32F8431EA6B23_gshared)(__this, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
@@ -3355,8 +3356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_PostprocessKey_mD22FD227547E
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_RefreshKeyHighlight_m2D7E936DBC3634D6E56BEE1FAEC237965142AAB9 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_ProcessRefreshDisplay_m7CB91DE70F92D72DBD5C1FC96996235977A5A536 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3 (String_t* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
 inline void Math_ThrowMinMaxException_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mBC7732632C280D3AEE2B08C470A78B9C5C4CBD77 (int32_t ___0_min, int32_t ___1_max, const RuntimeMethod* method)
 {
 	((  void (*) (int32_t, int32_t, const RuntimeMethod*))Math_ThrowMinMaxException_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mBC7732632C280D3AEE2B08C470A78B9C5C4CBD77_gshared)(___0_min, ___1_max, method);
@@ -3369,9 +3369,7 @@ inline void List_1_AddWithResize_mB841D252E9A7BAFF83B7E3887DE89D09962E6471 (List
 {
 	((  void (*) (List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3*, SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70, const RuntimeMethod*))List_1_AddWithResize_mB841D252E9A7BAFF83B7E3887DE89D09962E6471_gshared)(__this, ___0_item, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Magnitude_m21652D951393A3D7CE92CE40049A0E7F76544D1B_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -3385,15 +3383,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137593
+// Method Definition Index: 140775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8575A7156B58723097D0283EB3C1DC8A983A2D71 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m47F2455392BEAFBD53E603C5355B1B9D75303E8C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____B72B2493D86108884AC347AC3487CF2325518077AF726B0A58E154D986349671_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____E9B2E7EFF31DD2B44CD4124E6EF75B742C91CCCCA3027A12AB57319F192F4F7F_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____96B5E6D06C937A7871EEA4ACE7E8C8FB255A0059F92075F3DB04F85B3B140DAF_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____A66ABBEFD70AD23F76C28C7E7A3D08411BA9A9C513FF4B5485095592E00E319D_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_t8575A7156B58723097D0283EB3C1DC8A983A2D71 V_0;
@@ -3402,13 +3400,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8575A7156B58723097D0283EB3C1D
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8575A7156B58723097D0283EB3C1DC8A983A2D71));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1508));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____B72B2493D86108884AC347AC3487CF2325518077AF726B0A58E154D986349671_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____96B5E6D06C937A7871EEA4ACE7E8C8FB255A0059F92075F3DB04F85B3B140DAF_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)2445));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____E9B2E7EFF31DD2B44CD4124E6EF75B742C91CCCCA3027A12AB57319F192F4F7F_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0AA664C396ED3DF5EDCAC62CA1C919CDA107FA6D____A66ABBEFD70AD23F76C28C7E7A3D08411BA9A9C513FF4B5485095592E00E319D_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
 		(&V_0)->___TypesData = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
@@ -3419,7 +3417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8575A7156B58723097D0283EB3C1D
 		return L_6;
 	}
 }
-// Method Definition Index: 137594
+// Method Definition Index: 140776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m2C8CC6E5C43FD0EA418122156BB0BAB1BDF9778D (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t991224C9A82FC8B9292A973D2348CA4A947E9200* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3505,7 +3503,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t8575A7156B58723097D0283EB3C1DC8A983A2D71_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137595
+// Method Definition Index: 140777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3515,11 +3513,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GlobalNonNativeKeyboard_tBA651BF7DC94CE605737
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:12>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_0 = ((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137596
+// Method Definition Index: 140778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_instance_m955CE26051781367B14977B2DEFCF99FC77B2771 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3529,136 +3528,151 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_instance_m95
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:12>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_0 = ___0_value;
 		((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137597
+// Method Definition Index: 140779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GlobalNonNativeKeyboard_get_keyboardPrefab_m2E254BCC7C9BF2350353349329D2B7885AF21A9E (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:22>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_KeyboardPrefab;
 		return L_0;
 	}
 }
-// Method Definition Index: 137598
+// Method Definition Index: 140780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_keyboardPrefab_mFE03E0B08680833F71711C4C45339EBD8B14F598 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:23>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_value;
 		__this->___m_KeyboardPrefab = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyboardPrefab), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137599
+// Method Definition Index: 140781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GlobalNonNativeKeyboard_get_playerRoot_mB50DF8D788F9246BE2B399DD35CC7CBA8F0416BC (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:34>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_PlayerRoot;
 		return L_0;
 	}
 }
-// Method Definition Index: 137600
+// Method Definition Index: 140782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_playerRoot_m2119FC87253BA9B8894B36914BF8C5BE1EF940C6 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:35>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_PlayerRoot = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlayerRoot), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137601
+// Method Definition Index: 140783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:47>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137602
+// Method Definition Index: 140784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_keyboard_m924862613733252FB002D6178685F4065F05F56E (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:48>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_value;
 		__this->___m_Keyboard = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Keyboard), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137603
+// Method Definition Index: 140785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GlobalNonNativeKeyboard_get_keyboardOffset_mB2CC0E334574DA1EED24175907B14CC9BD046C68 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:59>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_KeyboardOffset;
 		return L_0;
 	}
 }
-// Method Definition Index: 137604
+// Method Definition Index: 140786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_keyboardOffset_m93500BC60C56E846B07A06308E1783D4E8FDEA5A (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:60>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
 		__this->___m_KeyboardOffset = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137605
+// Method Definition Index: 140787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GlobalNonNativeKeyboard_get_cameraTransform_m9624D8A49DCCF08A3F4E82138E984EE206A116E5 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:71>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_CameraTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137606
+// Method Definition Index: 140788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_cameraTransform_mAE527288C15846CB66FFE93212C6109166895271 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:72>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_CameraTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CameraTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137607
+// Method Definition Index: 140789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GlobalNonNativeKeyboard_get_repositionOutOfViewKeyboardOnOpen_m40512B3C99CD39005772F4A9167BFD6A40EC6F91 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:83>
 		bool L_0 = __this->___m_RepositionOutOfViewKeyboardOnOpen;
 		return L_0;
 	}
 }
-// Method Definition Index: 137608
+// Method Definition Index: 140790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_repositionOutOfViewKeyboardOnOpen_mA517523FB761E84D3680D616933FDB5441497D41 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:84>
 		bool L_0 = ___0_value;
 		__this->___m_RepositionOutOfViewKeyboardOnOpen = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137609
+// Method Definition Index: 140791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float GlobalNonNativeKeyboard_get_facingKeyboardThreshold_m0D01631124F3C610C29CD2064AA90B025D237DE7 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:95>
 		float L_0 = __this->___m_FacingKeyboardThreshold;
 		return L_0;
 	}
 }
-// Method Definition Index: 137610
+// Method Definition Index: 140792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_facingKeyboardThreshold_m96DB8CAA2D213DC70A700933C1857500ADD00FC7 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:96>
 		float L_0 = ___0_value;
 		__this->___m_FacingKeyboardThreshold = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137611
+// Method Definition Index: 140793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_Awake_m6040531AC1688C91F742CA22B962F7DFA02B5AAA (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3673,6 +3687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_Awake_m6040531AC
 	}
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:104>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69_inline(NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -3695,14 +3710,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_Awake_m6040531AC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:106>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:107>
 		return;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:110>
 		GlobalNonNativeKeyboard_set_instance_m955CE26051781367B14977B2DEFCF99FC77B2771_inline(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:112>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_CameraTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
@@ -3713,9 +3732,11 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:114>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6;
 		L_6 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		V_0 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:115>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_8;
@@ -3726,6 +3747,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:116>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9 = V_0;
 		NullCheck(L_9);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
@@ -3737,12 +3759,14 @@ IL_0021:
 
 IL_0052:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:118>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteralD823785FEC529CC3817D3D128E82DF6632B856E0, __this, NULL);
 	}
 
 IL_005d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:121>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = __this->___m_KeyboardPrefab;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_12;
@@ -3753,6 +3777,7 @@ IL_005d:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:123>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = __this->___m_KeyboardPrefab;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___m_PlayerRoot;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -3762,6 +3787,7 @@ IL_005d:
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_16;
 		L_16 = GameObject_GetComponent_TisXRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3_m89C9A7CAA26666397965FF9677D99EB48FBE40D5(L_15, GameObject_GetComponent_TisXRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3_m89C9A7CAA26666397965FF9677D99EB48FBE40D5_RuntimeMethod_var);
 		GlobalNonNativeKeyboard_set_keyboard_m924862613733252FB002D6178685F4065F05F56E_inline(__this, L_16, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:124>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_17;
 		L_17 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_17);
@@ -3773,10 +3799,11 @@ IL_005d:
 
 IL_0098:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 137612
+// Method Definition Index: 140794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m27A1A04EC8C9DEB8364B3EE6C59E70D50ADB8442 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_inputField, bool ___1_observeCharacterLimit, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3787,6 +3814,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m27
 	}
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:138>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -3798,11 +3826,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m27
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:139>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:142>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2;
 		L_2 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_2);
@@ -3840,28 +3870,32 @@ IL_002f:
 
 IL_0030:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:145>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_6;
 		L_6 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_7 = ___0_inputField;
 		bool L_8 = ___1_observeCharacterLimit;
 		NullCheck(L_6);
 		VirtualActionInvoker2< TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F*, bool >::Invoke(16, L_6, L_7, L_8);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:148>
 		if (!G_B7_0)
 		{
 			goto IL_004b;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:149>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___m_CameraTransform;
 		GlobalNonNativeKeyboard_PositionKeyboard_m2DDB9C330E021B14FCEA29EC1404E8EF4F567952(__this, L_9, NULL);
 	}
 
 IL_004b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:150>
 		return;
 	}
 }
-// Method Definition Index: 137613
+// Method Definition Index: 140795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m4F206BB3E56F939CF210E5FFCCFF01739A7357F8 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3872,6 +3906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m4F
 	}
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:159>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -3883,11 +3918,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_m4F
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:160>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:163>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2;
 		L_2 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_2);
@@ -3925,27 +3962,31 @@ IL_002f:
 
 IL_0030:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:166>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_6;
 		L_6 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		String_t* L_7 = ___0_text;
 		NullCheck(L_6);
 		VirtualActionInvoker1< String_t* >::Invoke(17, L_6, L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:169>
 		if (!G_B7_0)
 		{
 			goto IL_004a;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:170>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_CameraTransform;
 		GlobalNonNativeKeyboard_PositionKeyboard_m2DDB9C330E021B14FCEA29EC1404E8EF4F567952(__this, L_8, NULL);
 	}
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:171>
 		return;
 	}
 }
-// Method Definition Index: 137614
+// Method Definition Index: 140796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_mEA79A0D63A2EC1C4968D80BD4E3E5481ED2803A7 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, bool ___0_clearKeyboardText, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3959,6 +4000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_mEA
 	String_t* G_B5_0 = NULL;
 	GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:180>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -3970,11 +4012,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_ShowKeyboard_mEA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:181>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:183>
 		bool L_2 = ___0_clearKeyboardText;
 		if (L_2)
 		{
@@ -4005,10 +4049,11 @@ IL_0025:
 	{
 		NullCheck(G_B5_1);
 		VirtualActionInvoker1< String_t* >::Invoke(5, G_B5_1, G_B5_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:184>
 		return;
 	}
 }
-// Method Definition Index: 137615
+// Method Definition Index: 140797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_HideKeyboard_mD052D73298947119891A88870155745C803D6990 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4018,6 +4063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_HideKeyboard_mD0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:191>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -4029,22 +4075,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_HideKeyboard_mD0
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:192>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:194>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2;
 		L_2 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_2);
 		VirtualActionInvoker0::Invoke(18, L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:195>
 		return;
 	}
 }
-// Method Definition Index: 137616
+// Method Definition Index: 140798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_RepositionKeyboardIfOutOfView_m4401C02935CB4ADFFA1A4CCF04246A5C37AC8173 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:206>
 		bool L_0;
 		L_0 = GlobalNonNativeKeyboard_IsKeyboardOutOfView_m5C24951E5FCD2FE8C562CF186C132D569667FD6B(__this, NULL);
 		if (!L_0)
@@ -4053,6 +4103,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_RepositionKeyboa
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:208>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_1;
 		L_1 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_1);
@@ -4064,21 +4115,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_RepositionKeyboa
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:209>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_CameraTransform;
 		GlobalNonNativeKeyboard_PositionKeyboard_m2DDB9C330E021B14FCEA29EC1404E8EF4F567952(__this, L_3, NULL);
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:211>
 		return;
 	}
 }
-// Method Definition Index: 137617
+// Method Definition Index: 140799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_PositionKeyboard_m2DDB9C330E021B14FCEA29EC1404E8EF4F567952 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_target, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:215>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:216>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:217>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:218>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_target;
 		NullCheck(L_0);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
@@ -4112,6 +4169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_PositionKeyboard
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
 		L_18 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_13, L_17, NULL);
 		V_0 = L_18;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:219>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_19;
 		L_19 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_19);
@@ -4120,12 +4178,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_PositionKeyboard
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_0;
 		NullCheck(L_20);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_20, L_21, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:220>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22 = __this->___m_CameraTransform;
 		GlobalNonNativeKeyboard_FaceKeyboardAtTarget_m1B7E0D56103024F6DA7974BF38E13F8A6432810B(__this, L_22, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:221>
 		return;
 	}
 }
-// Method Definition Index: 137618
+// Method Definition Index: 140800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_FaceKeyboardAtTarget_m1B7E0D56103024F6DA7974BF38E13F8A6432810B (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_target, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -4135,6 +4195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_FaceKeyboardAtTa
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:225>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0;
 		L_0 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_0);
@@ -4153,10 +4214,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_FaceKeyboardAtTa
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_2), NULL);
 		V_0 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:226>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
 		V_2 = L_7;
 		BurstMathUtility_OrthogonalLookRotation_m3CC93E1210A4ED5F09430B129A560F509E932A3F((&V_0), (&V_2), (&V_1), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:227>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8;
 		L_8 = GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline(__this, NULL);
 		NullCheck(L_8);
@@ -4165,10 +4228,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_FaceKeyboardAtTa
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10 = V_1;
 		NullCheck(L_9);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_9, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:228>
 		return;
 	}
 }
-// Method Definition Index: 137619
+// Method Definition Index: 140801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GlobalNonNativeKeyboard_IsKeyboardOutOfView_m5C24951E5FCD2FE8C562CF186C132D569667FD6B (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4182,6 +4246,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GlobalNonNativeKeyboard_IsKeyboardOutOfV
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:232>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_CameraTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -4205,13 +4270,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GlobalNonNativeKeyboard_IsKeyboardOutOfV
 
 IL_001c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:234>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteral2BB354F673FCCFADC9446429217818EC48A4614A, __this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:235>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:238>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_CameraTransform;
 		NullCheck(L_4);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
@@ -4235,15 +4303,18 @@ IL_0029:
 		L_12 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
 		float L_13;
 		L_13 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_5, L_12, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:239>
 		float L_14 = __this->___m_FacingKeyboardThreshold;
 		return (bool)((((float)L_13) < ((float)L_14))? 1 : 0);
 	}
 }
-// Method Definition Index: 137620
+// Method Definition Index: 140802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard__ctor_mF04147F9AF9FD520E9B0E2A1B6FD09CB5495EC02 (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:76>
 		__this->___m_RepositionOutOfViewKeyboardOnOpen = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:88>
 		__this->___m_FacingKeyboardThreshold = (0.150000006f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -4257,49 +4328,162 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard__ctor_mF04147F9A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137621
+// Method Definition Index: 140803
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_PreprocessKey_m9AAED24AEF92C93649BA090C90D5CD415C083969 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:17>
+		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:18>
+		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
+		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
+		NullCheck(L_2);
+		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(6, L_2, L_3);
+	}
+
+IL_0010:
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 140805
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_PostprocessKey_mD22FD227547E9C1050727522AC89F44D3D08DAF4 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:36>
+		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:37>
+		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
+		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
+		NullCheck(L_2);
+		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(7, L_2, L_3);
+	}
+
+IL_0010:
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 140806
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyFunction_OverrideDisplayIcon_mFC71EABF6EA7F3D8EC49A6FEA30F5BFC14277078 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:48>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 140807
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyFunction_GetDisplayIcon_m6834332B45059B864B6A5BB16FFBBDB0021F162E (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:59>
+		return (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
+	}
+}
+// Method Definition Index: 140808
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_ProcessRefreshDisplay_m7CB91DE70F92D72DBD5C1FC96996235977A5A536 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunction.cs:69>
+		return;
+	}
+}
+// Method Definition Index: 140809
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction__ctor_mFAC81D77350BE03C629FF9E5B766CA4AED90C4FE (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, const RuntimeMethod* method) 
+{
+	{
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 140810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardBatchFollow_get_followTransform_mA3FFD5F1856F79CEDF05DD87DBA3A2FD72673A03 (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:18>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_FollowTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137622
+// Method Definition Index: 140811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_set_followTransform_m12AC3D6BC5DE241EEBB343C9555DF39B660FD834 (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:19>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_FollowTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FollowTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137623
+// Method Definition Index: 140812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* KeyboardBatchFollow_get_followerTransforms_mB5E12D2388F8DE8325D1EF6AC62BEC61C616AD8D (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:31>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_0 = __this->___m_FollowerTransforms;
 		return L_0;
 	}
 }
-// Method Definition Index: 137624
+// Method Definition Index: 140813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_set_followerTransforms_mC7B93B2E4101D85A8FB442B28BB6AB30C9BF4D62 (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:32>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_0 = ___0_value;
 		__this->___m_FollowerTransforms = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FollowerTransforms), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137625
+// Method Definition Index: 140814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_OnDisable_mBFDA4984EC97C38419AEE2AB68CF28DFB69DAF3A (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:40>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_0 = __this->___m_FollowerTransforms;
 		if (!L_0)
 		{
@@ -4317,37 +4501,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_OnDisable_mBFDA4984E
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:41>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:43>
 		V_0 = 0;
 		goto IL_003b;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:45>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_2 = __this->___m_FollowerTransforms;
 		int32_t L_3 = V_0;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:46>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = L_5;
 		NullCheck(L_6);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_6, NULL);
 		V_1 = L_7;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:47>
 		(&V_1)->___z = (0.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:48>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_1;
 		NullCheck(L_6);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_6, L_8, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:43>
 		int32_t L_9 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_003b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:43>
 		int32_t L_10 = V_0;
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_11 = __this->___m_FollowerTransforms;
 		NullCheck(L_11);
@@ -4357,10 +4549,11 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 137626
+// Method Definition Index: 140815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_LateUpdate_m71101132CA940F576569CFDCFCEB12F8E6CF997C (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4374,6 +4567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_LateUpdate_m71101132
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:57>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_FollowTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -4401,44 +4595,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow_LateUpdate_m71101132
 
 IL_001f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:58>
 		return;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:60>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_FollowTransform;
 		NullCheck(L_4);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
 		L_5 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_4, NULL);
 		float L_6 = L_5.___z;
 		V_0 = L_6;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:62>
 		V_1 = 0;
 		goto IL_0056;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:64>
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_7 = __this->___m_FollowerTransforms;
 		int32_t L_8 = V_1;
 		NullCheck(L_7);
 		int32_t L_9 = L_8;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:65>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = L_10;
 		NullCheck(L_11);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		L_12 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_11, NULL);
 		V_2 = L_12;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:66>
 		float L_13 = V_0;
 		(&V_2)->___z = L_13;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:67>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_2;
 		NullCheck(L_11);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_11, L_14, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:62>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0056:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:62>
 		int32_t L_16 = V_1;
 		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_17 = __this->___m_FollowerTransforms;
 		NullCheck(L_17);
@@ -4448,10 +4651,11 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardBatchFollow.cs:69>
 		return;
 	}
 }
-// Method Definition Index: 137627
+// Method Definition Index: 140816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow__ctor_m0EF6A2FB57B1CB48276107093C4A43949CF21AEF (KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4467,145 +4671,163 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBatchFollow__ctor_m0EF6A2FB57B1C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137628
+// Method Definition Index: 140817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_get_optimizeOnStart_m509B1D48184500F63909508E1B063FCF054906A7 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:22>
 		bool L_0 = __this->___m_OptimizeOnStart;
 		return L_0;
 	}
 }
-// Method Definition Index: 137629
+// Method Definition Index: 140818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_optimizeOnStart_mCA5FBE6D449911DF8B9C8C45C95D2238B4B824B3 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:23>
 		bool L_0 = ___0_value;
 		__this->___m_OptimizeOnStart = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137630
+// Method Definition Index: 140819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_batchGroupParentTransform_m2E62CF47F0935F1E819F0D83E6B77DA7DA3858C0 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:34>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_BatchGroupParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137631
+// Method Definition Index: 140820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_batchGroupParentTransform_mBECD16CF1B9FB92FCF28CE51F80AFEA1B8469BED (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:35>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_BatchGroupParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BatchGroupParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137632
+// Method Definition Index: 140821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_buttonParentTransform_mE2EE3E48371D71970B0A16E5F6FA0B11B445F137 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:46>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_ButtonParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137633
+// Method Definition Index: 140822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_buttonParentTransform_m21E9A797713D4A30426293546C13CCF8143030C8 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:47>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_ButtonParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ButtonParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137634
+// Method Definition Index: 140823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_imageParentTransform_m1C762D3122F04BC673B1E00BA19159C2E9BF9121 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:58>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_ImageParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137635
+// Method Definition Index: 140824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_imageParentTransform_m4BD041C3575E77A708935C35A1965E1FEF3D73DF (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:59>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_ImageParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ImageParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137636
+// Method Definition Index: 140825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_textParentTransform_mC72F2CC863F41B26A71486461AB22296EFDDCB7E (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:70>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_TextParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137637
+// Method Definition Index: 140826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_textParentTransform_m817C65C0F18C64605E83330873AB86CD2DA7D6DF (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:71>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_TextParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TextParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137638
+// Method Definition Index: 140827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_iconParentTransform_m566AADEE9F580DD83584A0FD439D3FBBC5FFC7D8 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:82>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_IconParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137639
+// Method Definition Index: 140828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_iconParentTransform_mFCC0E46F25644F0A5F8DEC20762160325A2D383F (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:83>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_IconParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_IconParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137640
+// Method Definition Index: 140829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_get_highlightParentTransform_mDE60559FEDEB81440F6D02635E55861FDBB6BE0C (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:94>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_HighlightParentTransform;
 		return L_0;
 	}
 }
-// Method Definition Index: 137641
+// Method Definition Index: 140830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_set_highlightParentTransform_mFE1EF2D37D06E9106EA29F8481C540619D6E1724 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:95>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
 		__this->___m_HighlightParentTransform = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HighlightParentTransform), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137642
+// Method Definition Index: 140831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_get_isCurrentlyOptimized_m175732CA2F14A1A99D0131579B7D8B5755A41A09 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:103>
 		bool L_0 = __this->___m_IsCurrentlyOptimized;
 		return L_0;
 	}
 }
-// Method Definition Index: 137643
+// Method Definition Index: 140832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Start_m6F64CFC6A4A07BCC9F0FA7E8C1B6560A772A4D78 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:122>
 		KeyboardOptimizer_CheckReferences_m861AA5F953B948CAC383AA8384BF13CE987BF37E(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:123>
 		Canvas_ForceUpdateCanvases_m6ECDBC5E85ADA3301BB20611753C45769F15EB51(NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:125>
 		bool L_0 = __this->___m_OptimizeOnStart;
 		if (!L_0)
 		{
@@ -4613,15 +4835,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Start_m6F64CFC6A4A07BC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:126>
 		KeyboardOptimizer_Optimize_mC5A3C8D586652608F5661C061793B7D49F69FCBD(__this, NULL);
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:127>
 		return;
 	}
 }
-// Method Definition Index: 137644
+// Method Definition Index: 140833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_CheckReferences_m861AA5F953B948CAC383AA8384BF13CE987BF37E (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4633,6 +4857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_CheckReferences_m861AA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:134>
 		bool L_0;
 		L_0 = KeyboardOptimizer_TryGetOrCreateTransformReferences_mE2BBFAE5FE146236B42DAA383FBB5D423F8C19AD(__this, NULL);
 		if (L_0)
@@ -4641,13 +4866,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_CheckReferences_m861AA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:136>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteralBC5D37C12D4A3FD3B600807CC0021679ADFD662E, __this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:137>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:140>
 		List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* L_1 = __this->___m_KeyData;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -4658,11 +4886,13 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:141>
 		KeyboardOptimizer_GetKeys_mAD22DD6E905C8ED721D49C96EB77D5D7D74112B2(__this, NULL);
 	}
 
 IL_0027:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:143>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_3 = __this->___m_LayoutGroups;
 		if (!L_3)
 		{
@@ -4680,15 +4910,17 @@ IL_0027:
 
 IL_0038:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:144>
 		KeyboardOptimizer_GetLayoutGroups_m5CB6EA1DEF0C3602976A6148ACF224EF23AF174A(__this, NULL);
 	}
 
 IL_003e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 137645
+// Method Definition Index: 140834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_TryGetOrCreateTransformReferences_mE2BBFAE5FE146236B42DAA383FBB5D423F8C19AD (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4708,6 +4940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_TryGetOrCreateTransfor
 	}
 	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:149>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_BatchGroupParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -4718,9 +4951,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_TryGetOrCreateTransfor
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:151>
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_2;
 		L_2 = Component_GetComponentInChildren_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_mCFB2A899DBF5FCC648749C2A967EA55F5E595AA5(__this, (bool)1, Component_GetComponentInChildren_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_mCFB2A899DBF5FCC648749C2A967EA55F5E595AA5_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:152>
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_3 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
@@ -4731,13 +4966,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardOptimizer_TryGetOrCreateTransfor
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:154>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteral3B8F4BAB1F1F741666A5E7B2D981C65BF63B09C6, __this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:155>
 		return (bool)0;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:158>
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_5 = V_0;
 		NullCheck(L_5);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
@@ -4750,6 +4988,7 @@ IL_002c:
 
 IL_0042:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:161>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_ButtonParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -4760,6 +4999,7 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:162>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___m_BatchGroupParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
 		L_11 = KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83(_stringLiteralA61F7BBA8E501038575C34BED7A2D6FD990C6410, L_10, NULL);
@@ -4769,6 +5009,7 @@ IL_0042:
 
 IL_0066:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:164>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_ImageParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_13;
@@ -4779,6 +5020,7 @@ IL_0066:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:165>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___m_BatchGroupParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
 		L_15 = KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83(_stringLiteral39DFF85305F023402FD13A2DCFCCD58578EC2FE6, L_14, NULL);
@@ -4788,6 +5030,7 @@ IL_0066:
 
 IL_008a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:167>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___m_TextParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_17;
@@ -4798,6 +5041,7 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:168>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___m_BatchGroupParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
 		L_19 = KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83(_stringLiteral1A82671F2C34BEA09C35354DDB899812746CBCF9, L_18, NULL);
@@ -4807,6 +5051,7 @@ IL_008a:
 
 IL_00ae:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:170>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = __this->___m_IconParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_21;
@@ -4817,6 +5062,7 @@ IL_00ae:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:171>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22 = __this->___m_BatchGroupParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
 		L_23 = KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83(_stringLiteralA61676AC072E8A8A37534D2234CEB6D2EB200141, L_22, NULL);
@@ -4826,6 +5072,7 @@ IL_00ae:
 
 IL_00d2:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:173>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24 = __this->___m_HighlightParentTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_25;
@@ -4836,6 +5083,7 @@ IL_00d2:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:174>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26 = __this->___m_BatchGroupParentTransform;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27;
 		L_27 = KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83(_stringLiteralEA48ACA1BFFB62D114D1A9F8483951B48118DAD6, L_26, NULL);
@@ -4845,10 +5093,11 @@ IL_00d2:
 
 IL_00f6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:176>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 137646
+// Method Definition Index: 140835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_GetKeys_mAD22DD6E905C8ED721D49C96EB77D5D7D74112B2 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4865,8 +5114,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_GetKeys_mAD22DD6E905C8
 	KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:182>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_0;
 		L_0 = Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000(__this, Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:183>
 		V_0 = L_0;
 		V_1 = 0;
 		goto IL_0060;
@@ -4874,12 +5125,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_GetKeys_mAD22DD6E905C8
 
 IL_000b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:183>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_2 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:185>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:186>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:187>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:188>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:189>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:190>
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:191>
 		List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* L_5 = __this->___m_KeyData;
 		il2cpp_codegen_initobj((&V_3), sizeof(KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857));
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_6 = V_2;
@@ -4917,6 +5176,7 @@ IL_000b:
 
 IL_0060:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:183>
 		int32_t L_17 = V_1;
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_18 = V_0;
 		NullCheck(L_18);
@@ -4926,10 +5186,11 @@ IL_0060:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:194>
 		return;
 	}
 }
-// Method Definition Index: 137647
+// Method Definition Index: 140836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_GetLayoutGroups_m5CB6EA1DEF0C3602976A6148ACF224EF23AF174A (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4939,14 +5200,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_GetLayoutGroups_m5CB6E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:198>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_0;
 		L_0 = Component_GetComponentsInChildren_TisHorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA_m8B41788ABBE1E08F2444C52D19646DB33486FCDA(__this, Component_GetComponentsInChildren_TisHorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA_m8B41788ABBE1E08F2444C52D19646DB33486FCDA_RuntimeMethod_var);
 		__this->___m_LayoutGroups = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LayoutGroups), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:199>
 		return;
 	}
 }
-// Method Definition Index: 137648
+// Method Definition Index: 140837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyboardOptimizer_CreateTransformAndSetParent_m9A4CB497BD007926BC971D1B3EB0CC8347306A83 (String_t* ___0_name, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4957,30 +5220,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:203>
 		String_t* L_0 = ___0_name;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_1, L_0, NULL);
 		NullCheck(L_1);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
 		L_2 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:204>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = L_2;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___1_parent;
 		NullCheck(L_3);
 		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_3, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:205>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = L_3;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6;
-		L_6 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
+		L_6 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E_inline(NULL);
 		TransformExtensions_SetLocalPose_m15B9FAC87B7B05C750A6D8FD77A0768818CFB7D4(L_5, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:206>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = L_5;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
 		L_8 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		NullCheck(L_7);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_7, L_8, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:208>
 		return L_7;
 	}
 }
-// Method Definition Index: 137649
+// Method Definition Index: 140838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Optimize_mC5A3C8D586652608F5661C061793B7D49F69FCBD (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5001,7 +5269,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Optimize_mC5A3C8D58665
 	memset((&V_3), 0, sizeof(V_3));
 	XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* V_4 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:216>
 		__this->___m_IsCurrentlyOptimized = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:217>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_0 = __this->___m_LayoutGroups;
 		V_0 = L_0;
 		V_1 = 0;
@@ -5010,11 +5280,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Optimize_mC5A3C8D58665
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:217>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		HorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:219>
 		NullCheck(L_4);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_4, (bool)0, NULL);
 		int32_t L_5 = V_1;
@@ -5023,6 +5295,7 @@ IL_0012:
 
 IL_001f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:217>
 		int32_t L_6 = V_1;
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_7 = V_0;
 		NullCheck(L_7);
@@ -5032,6 +5305,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:223>
 		List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* L_8 = __this->___m_KeyData;
 		NullCheck(L_8);
 		Enumerator_t969AC5618A4C39F51191F4FAE161358435624599 L_9;
@@ -5056,12 +5330,15 @@ FINALLY_0125:
 
 IL_0036_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:223>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_10;
 				L_10 = Enumerator_get_Current_m203838A7B4B9433CA3ABFA1517CD73D26C9E9C2F_inline((&V_2), Enumerator_get_Current_m203838A7B4B9433CA3ABFA1517CD73D26C9E9C2F_RuntimeMethod_var);
 				V_3 = L_10;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:225>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_11 = V_3;
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_12 = L_11.___key;
 				V_4 = L_12;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:226>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_13 = V_4;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_14;
@@ -5072,6 +5349,7 @@ IL_0036_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:229>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_15 = V_4;
 				NullCheck(L_15);
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
@@ -5079,6 +5357,7 @@ IL_0036_1:
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_ButtonParentTransform;
 				NullCheck(L_16);
 				Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_16, L_17, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:231>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_18 = V_4;
 				NullCheck(L_18);
 				Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_19;
@@ -5092,6 +5371,7 @@ IL_0036_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:232>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_21 = V_4;
 				NullCheck(L_21);
 				Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_22;
@@ -5106,6 +5386,7 @@ IL_0036_1:
 
 IL_008b_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:234>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_25 = V_4;
 				NullCheck(L_25);
 				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_26;
@@ -5119,6 +5400,7 @@ IL_008b_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:235>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_28 = V_4;
 				NullCheck(L_28);
 				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_29;
@@ -5133,6 +5415,7 @@ IL_008b_1:
 
 IL_00b1_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:237>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_32 = V_4;
 				NullCheck(L_32);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_33;
@@ -5146,6 +5429,7 @@ IL_00b1_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:238>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_35 = V_4;
 				NullCheck(L_35);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_36;
@@ -5160,6 +5444,7 @@ IL_00b1_1:
 
 IL_00d7_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:240>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_39 = V_4;
 				NullCheck(L_39);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_40;
@@ -5173,6 +5458,7 @@ IL_00d7_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:241>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_42 = V_4;
 				NullCheck(L_42);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_43;
@@ -5187,6 +5473,7 @@ IL_00d7_1:
 
 IL_00fd_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:243>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_46 = V_3;
 				KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* L_47 = L_46.___batchFollow;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -5198,6 +5485,7 @@ IL_00fd_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:244>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_49 = V_3;
 				KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* L_50 = L_49.___batchFollow;
 				NullCheck(L_50);
@@ -5206,6 +5494,7 @@ IL_00fd_1:
 
 IL_0117_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:223>
 				bool L_51;
 				L_51 = Enumerator_MoveNext_m1082757D18F0B6F36BB488A410EAB5C43B6C40AB((&V_2), Enumerator_MoveNext_m1082757D18F0B6F36BB488A410EAB5C43B6C40AB_RuntimeMethod_var);
 				if (L_51)
@@ -5225,10 +5514,11 @@ IL_0117_1:
 
 IL_0133:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:247>
 		return;
 	}
 }
-// Method Definition Index: 137650
+// Method Definition Index: 140839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Unoptimize_m2E85536E69E5D152218AD195F90913346A20799D (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5250,7 +5540,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Unoptimize_m2E85536E69
 	memset((&V_3), 0, sizeof(V_3));
 	XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* V_4 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:254>
 		__this->___m_IsCurrentlyOptimized = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:255>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_0;
 		L_0 = Component_GetComponentsInChildren_TisHorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA_m8B41788ABBE1E08F2444C52D19646DB33486FCDA(__this, Component_GetComponentsInChildren_TisHorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA_m8B41788ABBE1E08F2444C52D19646DB33486FCDA_RuntimeMethod_var);
 		V_0 = L_0;
@@ -5260,11 +5552,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer_Unoptimize_m2E85536E69
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:255>
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		HorizontalLayoutGroup_t615DFEC1382E2E207BC9CBAA9A511F7ED93965BA* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:257>
 		NullCheck(L_4);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_4, (bool)1, NULL);
 		int32_t L_5 = V_1;
@@ -5273,6 +5567,7 @@ IL_0012:
 
 IL_001f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:255>
 		int32_t L_6 = V_1;
 		HorizontalLayoutGroupU5BU5D_t88CC3ACCDAA9D380029657D1292958B33C85B9F9* L_7 = V_0;
 		NullCheck(L_7);
@@ -5282,6 +5577,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:261>
 		List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* L_8 = __this->___m_KeyData;
 		NullCheck(L_8);
 		Enumerator_t969AC5618A4C39F51191F4FAE161358435624599 L_9;
@@ -5306,12 +5602,15 @@ FINALLY_014a:
 
 IL_0036_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:261>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_10;
 				L_10 = Enumerator_get_Current_m203838A7B4B9433CA3ABFA1517CD73D26C9E9C2F_inline((&V_2), Enumerator_get_Current_m203838A7B4B9433CA3ABFA1517CD73D26C9E9C2F_RuntimeMethod_var);
 				V_3 = L_10;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:263>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_11 = V_3;
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_12 = L_11.___key;
 				V_4 = L_12;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:264>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_13 = V_4;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_14;
@@ -5322,6 +5621,7 @@ IL_0036_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:268>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_15 = V_4;
 				NullCheck(L_15);
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
@@ -5330,6 +5630,7 @@ IL_0036_1:
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = L_17.___parent;
 				NullCheck(L_16);
 				Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_16, L_18, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:269>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_19 = V_4;
 				NullCheck(L_19);
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
@@ -5338,6 +5639,7 @@ IL_0036_1:
 				int32_t L_22 = L_21.___childPosition;
 				NullCheck(L_20);
 				Transform_SetSiblingIndex_m8A3B81F08B93991C05BFA89ADA2146836C4FC4B2(L_20, L_22, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:271>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_23 = V_4;
 				NullCheck(L_23);
 				Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_24;
@@ -5351,6 +5653,7 @@ IL_0036_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:272>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_26 = V_4;
 				NullCheck(L_26);
 				Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_27;
@@ -5368,6 +5671,7 @@ IL_0036_1:
 
 IL_009e_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:274>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_31 = V_4;
 				NullCheck(L_31);
 				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_32;
@@ -5381,6 +5685,7 @@ IL_009e_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:275>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_34 = V_4;
 				NullCheck(L_34);
 				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_35;
@@ -5401,6 +5706,7 @@ IL_009e_1:
 
 IL_00ca_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:277>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_40 = V_4;
 				NullCheck(L_40);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_41;
@@ -5414,6 +5720,7 @@ IL_00ca_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:278>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_43 = V_4;
 				NullCheck(L_43);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_44;
@@ -5434,6 +5741,7 @@ IL_00ca_1:
 
 IL_00f6_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:280>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_49 = V_4;
 				NullCheck(L_49);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_50;
@@ -5447,6 +5755,7 @@ IL_00f6_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:281>
 				XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_52 = V_4;
 				NullCheck(L_52);
 				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_53;
@@ -5467,6 +5776,7 @@ IL_00f6_1:
 
 IL_0122_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:283>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_58 = V_3;
 				KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* L_59 = L_58.___batchFollow;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -5478,6 +5788,7 @@ IL_0122_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:284>
 				KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 L_61 = V_3;
 				KeyboardBatchFollow_t9B0AD1539DE2E0C4D807D446A91CC697F141212E* L_62 = L_61.___batchFollow;
 				NullCheck(L_62);
@@ -5486,6 +5797,7 @@ IL_0122_1:
 
 IL_013c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:261>
 				bool L_63;
 				L_63 = Enumerator_MoveNext_m1082757D18F0B6F36BB488A410EAB5C43B6C40AB((&V_2), Enumerator_MoveNext_m1082757D18F0B6F36BB488A410EAB5C43B6C40AB_RuntimeMethod_var);
 				if (L_63)
@@ -5505,10 +5817,11 @@ IL_013c_1:
 
 IL_0158:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:287>
 		return;
 	}
 }
-// Method Definition Index: 137651
+// Method Definition Index: 140840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer__ctor_m421F16FF15F8A046C320F0728502885CC71226D5 (KeyboardOptimizer_t93441461463FEA466BAB832A28B3FFE7D3A7A4B7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5519,7 +5832,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardOptimizer__ctor_m421F16FF15F8A04
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:15>
 		__this->___m_OptimizeOnStart = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyboardOptimizer.cs:115>
 		List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* L_0 = (List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62*)il2cpp_codegen_object_new(List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62_il2cpp_TypeInfo_var);
 		List_1__ctor_mF41ABE5024592225FFEEFA5FF2C32F8431EA6B23(L_0, List_1__ctor_mF41ABE5024592225FFEEFA5FF2C32F8431EA6B23_RuntimeMethod_var);
 		__this->___m_KeyData = L_0;
@@ -5598,114 +5913,16 @@ IL2CPP_EXTERN_C void KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857_marshal_c
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137652
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_PreprocessKey_m9AAED24AEF92C93649BA090C90D5CD415C083969 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_1;
-		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
-		{
-			goto IL_0010;
-		}
-	}
-	{
-		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
-		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
-		NullCheck(L_2);
-		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(6, L_2, L_3);
-	}
-
-IL_0010:
-	{
-		return;
-	}
-}
-// Method Definition Index: 137654
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_PostprocessKey_mD22FD227547E9C1050727522AC89F44D3D08DAF4 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_1;
-		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
-		{
-			goto IL_0010;
-		}
-	}
-	{
-		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
-		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
-		NullCheck(L_2);
-		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(7, L_2, L_3);
-	}
-
-IL_0010:
-	{
-		return;
-	}
-}
-// Method Definition Index: 137655
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyFunction_OverrideDisplayIcon_mFC71EABF6EA7F3D8EC49A6FEA30F5BFC14277078 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
-{
-	{
-		return (bool)0;
-	}
-}
-// Method Definition Index: 137656
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyFunction_GetDisplayIcon_m6834332B45059B864B6A5BB16FFBBDB0021F162E (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
-{
-	{
-		return (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
-	}
-}
-// Method Definition Index: 137657
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction_ProcessRefreshDisplay_m7CB91DE70F92D72DBD5C1FC96996235977A5A536 (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
-{
-	{
-		return;
-	}
-}
-// Method Definition Index: 137658
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyFunction__ctor_mFAC81D77350BE03C629FF9E5B766CA4AED90C4FE (KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* __this, const RuntimeMethod* method) 
-{
-	{
-		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 137659
+// Method Definition Index: 140841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:78>
 		String_t* L_0 = __this->___m_Text;
 		return L_0;
 	}
 }
-// Method Definition Index: 137660
+// Method Definition Index: 140842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5723,6 +5940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_text_mD6DDF9C175093584040
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B4_0 = NULL;
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:81>
 		String_t* L_0 = __this->___m_Text;
 		String_t* L_1 = ___0_value;
 		bool L_2;
@@ -5733,9 +5951,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_text_mD6DDF9C175093584040
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:83>
 		String_t* L_3 = ___0_value;
 		__this->___m_Text = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Text), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:84>
 		int32_t L_4;
 		L_4 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
 		String_t* L_5 = __this->___m_Text;
@@ -5746,6 +5966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_text_mD6DDF9C175093584040
 		int32_t L_7;
 		L_7 = Math_Clamp_mAB687477D3AAC0E7243D724F45626026980CE2FF_inline(L_4, 0, L_6, NULL);
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:85>
 		LinkedPool_1_tD8C64AC42089BBFE87490C2FF66A649BDB1ACC6E* L_8 = __this->___m_KeyboardTextEventArgs;
 		NullCheck(L_8);
 		PooledObject_1_t13FCF1B2075256FBB0BBE3702626416B91E85920 L_9;
@@ -5765,14 +5986,17 @@ FINALLY_0067:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:87>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_10 = V_0;
 				NullCheck(L_10);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_10, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:88>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_11 = V_0;
 				String_t* L_12;
 				L_12 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 				NullCheck(L_11);
 				KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline(L_11, L_12, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:89>
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_13;
 				L_13 = XRKeyboard_get_onTextUpdated_mD40DAD40D8F99815281AD6B5A8C0D1F50A445E74_inline(__this, NULL);
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_14 = L_13;
@@ -5792,6 +6016,7 @@ IL_005f_1:
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_15 = V_0;
 				NullCheck(G_B4_0);
 				UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76(G_B4_0, L_15, UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:90>
 				goto IL_0075;
 			}
 		}
@@ -5803,18 +6028,20 @@ IL_005f_1:
 
 IL_0075:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:92>
 		return;
 	}
 }
-// Method Definition Index: 137661
+// Method Definition Index: 140843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* XRKeyboard_get_currentInputField_mB6F15AA860B4134B155C9F1AE98F3DFAB9B4959D (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:103>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_CurrentInputField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137662
+// Method Definition Index: 140844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_currentInputField_m04F27D1442C0D6528BA46C4723780F8B6677595E (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5832,6 +6059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_currentInputField_m04F27D
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B5_0 = NULL;
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B4_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:106>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_CurrentInputField;
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_1 = ___0_value;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -5843,18 +6071,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_currentInputField_m04F27D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:107>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:109>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_3 = __this->___m_CurrentInputField;
 		VirtualActionInvoker1< TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* >::Invoke(20, __this, L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:110>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_4 = ___0_value;
 		__this->___m_CurrentInputField = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurrentInputField), (void*)L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:111>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_5 = __this->___m_CurrentInputField;
 		VirtualActionInvoker1< TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* >::Invoke(21, __this, L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:113>
 		LinkedPool_1_tD8C64AC42089BBFE87490C2FF66A649BDB1ACC6E* L_6 = __this->___m_KeyboardTextEventArgs;
 		NullCheck(L_6);
 		PooledObject_1_t13FCF1B2075256FBB0BBE3702626416B91E85920 L_7;
@@ -5874,14 +6107,17 @@ FINALLY_0063:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:115>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_8 = V_0;
 				NullCheck(L_8);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_8, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:116>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_9 = V_0;
 				String_t* L_10;
 				L_10 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 				NullCheck(L_9);
 				KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline(L_9, L_10, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:117>
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_11;
 				L_11 = XRKeyboard_get_onFocusChanged_m074E2608B7E207D37F38B9827201DD5DB57A19BA_inline(__this, NULL);
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_12 = L_11;
@@ -5901,6 +6137,7 @@ IL_005b_1:
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_13 = V_0;
 				NullCheck(G_B5_0);
 				UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76(G_B5_0, L_13, UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:118>
 				goto IL_0071;
 			}
 		}
@@ -5912,295 +6149,329 @@ IL_005b_1:
 
 IL_0071:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 137663
+// Method Definition Index: 140845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onTextSubmitted_m80397073FCFA7F8A3DC8DF5CDD856F3BAE372835 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:130>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnTextSubmitted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137664
+// Method Definition Index: 140846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onTextSubmitted_m574FF1E674018A700BF487F329FF8D7602C87E56 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:131>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = ___0_value;
 		__this->___m_OnTextSubmitted = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextSubmitted), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137665
+// Method Definition Index: 140847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onTextUpdated_mD40DAD40D8F99815281AD6B5A8C0D1F50A445E74 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:142>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnTextUpdated;
 		return L_0;
 	}
 }
-// Method Definition Index: 137666
+// Method Definition Index: 140848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onTextUpdated_m00D439FE3F237FD360C775CAB54F1B4C7690055C (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:143>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = ___0_value;
 		__this->___m_OnTextUpdated = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextUpdated), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137667
+// Method Definition Index: 140849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* XRKeyboard_get_onKeyPressed_mE17A4E64160E51AFA071F30E19B22C256035018D (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:154>
 		KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_0 = __this->___m_OnKeyPressed;
 		return L_0;
 	}
 }
-// Method Definition Index: 137668
+// Method Definition Index: 140850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onKeyPressed_m9EDCF92817CEA368D383A60BCE973B26DE56DCAE (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:155>
 		KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_0 = ___0_value;
 		__this->___m_OnKeyPressed = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyPressed), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137669
+// Method Definition Index: 140851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* XRKeyboard_get_onShifted_m0DCB0C37679F5F448C5434123BF3BFFE91BE59F2 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:166>
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_0 = __this->___m_OnShifted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137670
+// Method Definition Index: 140852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onShifted_mAC0476EA9D8CB146C1CC7EEC1AE30C20701041E7 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:167>
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_0 = ___0_value;
 		__this->___m_OnShifted = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnShifted), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137671
+// Method Definition Index: 140853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* XRKeyboard_get_onLayoutChanged_mF24E1E2D159BFB0E5163DBE9FFEEEE6B9D3BA3F4 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:178>
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_0 = __this->___m_OnLayoutChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137672
+// Method Definition Index: 140854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onLayoutChanged_mACE2632AF1C4BD949944DBD95649EA240748D28E (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:179>
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_0 = ___0_value;
 		__this->___m_OnLayoutChanged = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnLayoutChanged), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137673
+// Method Definition Index: 140855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onOpened_m7FC7C13C82FC4CCAF84F04A19CF8ADAF0165AA5C (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:190>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnOpened;
 		return L_0;
 	}
 }
-// Method Definition Index: 137674
+// Method Definition Index: 140856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onOpened_m238B0AE141EF550E59AC892EE6DC5496CB014CF5 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:191>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = ___0_value;
 		__this->___m_OnOpened = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnOpened), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137675
+// Method Definition Index: 140857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onClosed_m546D7F12CF990CE18095DE173401F257980840B5 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:202>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnClosed;
 		return L_0;
 	}
 }
-// Method Definition Index: 137676
+// Method Definition Index: 140858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onClosed_m746CAB163D072AD4BD3E649B3F5547D0E5552DD1 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:203>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = ___0_value;
 		__this->___m_OnClosed = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnClosed), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137677
+// Method Definition Index: 140859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onFocusChanged_m074E2608B7E207D37F38B9827201DD5DB57A19BA (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:214>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnFocusChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137678
+// Method Definition Index: 140860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onFocusChanged_m4CFFBC0F3B1F0B521F5373C5E64626E0D82BF108 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:215>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = ___0_value;
 		__this->___m_OnFocusChanged = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnFocusChanged), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137679
+// Method Definition Index: 140861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* XRKeyboard_get_onCharacterLimitReached_mBD79A435D915627C1C0437435DD7382C6A5F3014 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:226>
 		KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_0 = __this->___m_OnCharacterLimitReached;
 		return L_0;
 	}
 }
-// Method Definition Index: 137680
+// Method Definition Index: 140862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_onCharacterLimitReached_mB480B32FF1CC45D21332E7E2CC420AAEC7C64EB6 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:227>
 		KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_0 = ___0_value;
 		__this->___m_OnCharacterLimitReached = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnCharacterLimitReached), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137681
+// Method Definition Index: 140863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_get_submitOnEnter_m33B5EC6E87786017D7258A09FB3076D9773DD3DF (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:239>
 		bool L_0 = __this->___m_SubmitOnEnter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137682
+// Method Definition Index: 140864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_submitOnEnter_m6B50192B90E513E88B96BC6FCB77ED13714426A0 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:240>
 		bool L_0 = ___0_value;
 		__this->___m_SubmitOnEnter = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137683
+// Method Definition Index: 140865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_get_closeOnSubmit_m9EFE14D736F6055A6E40B31318B750A9333A94E5 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:251>
 		bool L_0 = __this->___m_CloseOnSubmit;
 		return L_0;
 	}
 }
-// Method Definition Index: 137684
+// Method Definition Index: 140866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_closeOnSubmit_mC482BF08491BEE260EE16AA338715C25A2BE4232 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:252>
 		bool L_0 = ___0_value;
 		__this->___m_CloseOnSubmit = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137685
+// Method Definition Index: 140867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRKeyboard_get_doubleClickInterval_m091175889EB4A1EF31299C21C2EEFB2A7084368E (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:263>
 		float L_0 = __this->___m_DoubleClickInterval;
 		return L_0;
 	}
 }
-// Method Definition Index: 137686
+// Method Definition Index: 140868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_doubleClickInterval_mB03C2B205B389F344636ED67AD8399EC6F8DBF86 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:264>
 		float L_0 = ___0_value;
 		__this->___m_DoubleClickInterval = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137687
+// Method Definition Index: 140869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* XRKeyboard_get_subsetLayout_mA5A2341B8098CD611556D3D1E8B1CABF23300A48 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:276>
 		List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* L_0 = __this->___m_SubsetLayout;
 		return L_0;
 	}
 }
-// Method Definition Index: 137688
+// Method Definition Index: 140870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_subsetLayout_m87488CA9B3B768111A5770541CEFEC12C99D9F6D (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:277>
 		List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* L_0 = ___0_value;
 		__this->___m_SubsetLayout = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SubsetLayout), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137689
+// Method Definition Index: 140871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* XRKeyboard_get_keys_mB07D00C48CA1CAFFD5602445C25DB580A215A65B (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:283>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_0 = __this->___U3CkeysU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137690
+// Method Definition Index: 140872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_keys_m5E166CECC3FA0F177947E231C94ECDBE38429BBD (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:283>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_0 = ___0_value;
 		__this->___U3CkeysU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeysU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137691
+// Method Definition Index: 140873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:292>
 		int32_t L_0 = __this->___m_CaretPosition;
 		return L_0;
 	}
 }
-// Method Definition Index: 137692
+// Method Definition Index: 140874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:293>
 		int32_t L_0 = ___0_value;
 		__this->___m_CaretPosition = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137693
+// Method Definition Index: 140875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_get_shifted_mE0A4970B5C018F414A3D5FEEBDE360CB28B8EA51 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:301>
 		bool L_0 = __this->___m_Shifted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137694
+// Method Definition Index: 140876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_get_capsLocked_m720EDF80CCDE80E1973AC99A8D87CE291FBC7F1F (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:308>
 		bool L_0 = __this->___m_CapsLocked;
 		return L_0;
 	}
 }
-// Method Definition Index: 137695
+// Method Definition Index: 140877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_get_isOpen_m32CE50816C623D95B54A021692FB338DAC8885A0 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:315>
 		bool L_0 = __this->___m_IsOpen;
 		if (!L_0)
 		{
@@ -6218,7 +6489,7 @@ IL_000f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 137696
+// Method Definition Index: 140878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Awake_m78EC20F381F8D787F55E7AB1C97325A57FDF912A (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6252,14 +6523,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Awake_m78EC20F381F8D787F55E7A
 	memset((&V_1), 0, sizeof(V_1));
 	List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* V_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:335>
 		Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548* L_0 = (Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548*)il2cpp_codegen_object_new(Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4BE1C5396C0B0D5BCF0B7429409A3D82ED7FA9E(L_0, Dictionary_2__ctor_mC4BE1C5396C0B0D5BCF0B7429409A3D82ED7FA9E_RuntimeMethod_var);
 		__this->___m_SubsetLayoutMap = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SubsetLayoutMap), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:336>
 		HashSet_1_tDF5E37F93B8280D114384E17B2949F23A8D1E6AB* L_1 = (HashSet_1_tDF5E37F93B8280D114384E17B2949F23A8D1E6AB*)il2cpp_codegen_object_new(HashSet_1_tDF5E37F93B8280D114384E17B2949F23A8D1E6AB_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m23407A3016435E9AEB2C054A89FDE6AB08A88E0A(L_1, HashSet_1__ctor_m23407A3016435E9AEB2C054A89FDE6AB08A88E0A_RuntimeMethod_var);
 		__this->___m_KeyboardLayouts = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyboardLayouts), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:338>
 		List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* L_2 = __this->___m_SubsetLayout;
 		NullCheck(L_2);
 		Enumerator_t89AC72C0561A9541A9BD22F6EA10F582ED519F85 L_3;
@@ -6284,9 +6558,11 @@ FINALLY_0087:
 
 IL_0024_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:338>
 				SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70 L_4;
 				L_4 = Enumerator_get_Current_mE6083020F1E64267411AB32EB4C21907548E3E2E_inline((&V_0), Enumerator_get_Current_mE6083020F1E64267411AB32EB4C21907548E3E2E_RuntimeMethod_var);
 				V_1 = L_4;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:340>
 				Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548* L_5 = __this->___m_SubsetLayoutMap;
 				String_t* L_6;
 				L_6 = SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA74ED5B798A1B905F5F0_inline((&V_1), NULL);
@@ -6299,6 +6575,7 @@ IL_0024_1:
 				}
 			}
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:341>
 				List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* L_8 = V_2;
 				SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70 L_9 = V_1;
 				NullCheck(L_8);
@@ -6308,6 +6585,7 @@ IL_0024_1:
 
 IL_004b_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:343>
 				Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548* L_10 = __this->___m_SubsetLayoutMap;
 				String_t* L_11;
 				L_11 = SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA74ED5B798A1B905F5F0_inline((&V_1), NULL);
@@ -6323,6 +6601,7 @@ IL_004b_1:
 
 IL_0069_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:345>
 				HashSet_1_tDF5E37F93B8280D114384E17B2949F23A8D1E6AB* L_15 = __this->___m_KeyboardLayouts;
 				XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_16;
 				L_16 = SubsetMapping_get_layoutRoot_m9702F9968E15EAF96B1DC9EF41EDB9C9229E6328_inline((&V_1), NULL);
@@ -6333,6 +6612,7 @@ IL_0069_1:
 
 IL_007c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:338>
 				bool L_18;
 				L_18 = Enumerator_MoveNext_mEECD1A2331087F284D6A3AE21689EED06FFFD8A2((&V_0), Enumerator_MoveNext_mEECD1A2331087F284D6A3AE21689EED06FFFD8A2_RuntimeMethod_var);
 				if (L_18)
@@ -6352,30 +6632,36 @@ IL_007c_1:
 
 IL_0095:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:348>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_19 = (List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF*)il2cpp_codegen_object_new(List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF_il2cpp_TypeInfo_var);
 		List_1__ctor_m2DFF783583C01446CB387A05C209B76B07E95AED(L_19, List_1__ctor_m2DFF783583C01446CB387A05C209B76B07E95AED_RuntimeMethod_var);
 		XRKeyboard_set_keys_m5E166CECC3FA0F177947E231C94ECDBE38429BBD_inline(__this, L_19, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:349>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_20;
 		L_20 = XRKeyboard_get_keys_mB07D00C48CA1CAFFD5602445C25DB580A215A65B_inline(__this, NULL);
 		Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m73C19BA5D4FCDECB9E106E156CBFF417A92E5804(__this, (bool)1, L_20, Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m73C19BA5D4FCDECB9E106E156CBFF417A92E5804_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:350>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_21;
 		L_21 = XRKeyboard_get_keys_mB07D00C48CA1CAFFD5602445C25DB580A215A65B_inline(__this, NULL);
 		Action_1_tAE1F26E5BF27231BF2A7054A9696A991235BE5E2* L_22 = (Action_1_tAE1F26E5BF27231BF2A7054A9696A991235BE5E2*)il2cpp_codegen_object_new(Action_1_tAE1F26E5BF27231BF2A7054A9696A991235BE5E2_il2cpp_TypeInfo_var);
 		Action_1__ctor_m021E0627AE4926C91CE258F5092907E740007B86(L_22, __this, (intptr_t)((void*)XRKeyboard_U3CAwakeU3Eb__87_0_mE8CF2D98E233DC16045900561C89723F5317F57A_RuntimeMethod_var), NULL);
 		NullCheck(L_21);
 		List_1_ForEach_m35AB84FDA7FD79732ABA12BD8EB592C124799D73(L_21, L_22, List_1_ForEach_m35AB84FDA7FD79732ABA12BD8EB592C124799D73_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:351>
 		return;
 	}
 }
-// Method Definition Index: 137697
+// Method Definition Index: 140879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_OnDisable_m4E2EF8A711122926E72E3ABF7CCE6BB23ED1CFC6 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:359>
 		__this->___m_IsOpen = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:360>
 		return;
 	}
 }
-// Method Definition Index: 137698
+// Method Definition Index: 140880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_ProcessKeyCode_mEA7C3F249AA368D883B95DE21A5DC04E2A6E4668 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, int32_t ___0_keyCode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6387,6 +6673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_ProcessKeyCode_mEA7C3F249AA36
 	}
 	bool V_0 = false;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:372>
 		V_0 = (bool)1;
 		int32_t L_0 = ___0_keyCode;
 		if ((((int32_t)L_0) > ((int32_t)((int32_t)32))))
@@ -6480,44 +6767,57 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:377>
 		bool L_11 = __this->___m_Shifted;
 		VirtualActionInvoker1< bool >::Invoke(9, __this, (bool)((((int32_t)L_11) == ((int32_t)0))? 1 : 0));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:378>
 		goto IL_00b8;
 	}
 
 IL_0063:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:380>
 		bool L_12 = __this->___m_CapsLocked;
 		VirtualActionInvoker1< bool >::Invoke(10, __this, (bool)((((int32_t)L_12) == ((int32_t)0))? 1 : 0));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:381>
 		goto IL_00b8;
 	}
 
 IL_0074:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:383>
 		VirtualActionInvoker0::Invoke(11, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:384>
 		goto IL_00b8;
 	}
 
 IL_007c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:386>
 		VirtualActionInvoker0::Invoke(12, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:387>
 		goto IL_00b8;
 	}
 
 IL_0084:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:389>
 		VirtualActionInvoker0::Invoke(14, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:390>
 		goto IL_00b8;
 	}
 
 IL_008c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:392>
 		VirtualActionInvoker1< String_t* >::Invoke(8, __this, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:393>
 		goto IL_00b8;
 	}
 
 IL_0099:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:396>
 		bool L_13;
 		L_13 = XRKeyboard_get_submitOnEnter_m33B5EC6E87786017D7258A09FB3076D9773DD3DF_inline(__this, NULL);
 		if (!L_13)
@@ -6526,28 +6826,33 @@ IL_0099:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:398>
 		VirtualActionInvoker0::Invoke(13, __this);
 		goto IL_00b8;
 	}
 
 IL_00a9:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:402>
 		VirtualActionInvoker1< String_t* >::Invoke(8, __this, _stringLiteral00B28FF06B788B9B67C6B259800F404F9F3761FD);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:405>
 		goto IL_00b8;
 	}
 
 IL_00b6:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:407>
 		V_0 = (bool)0;
 	}
 
 IL_00b8:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:411>
 		bool L_14 = V_0;
 		return L_14;
 	}
 }
-// Method Definition Index: 137699
+// Method Definition Index: 140881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_TryProcessKeyPress_m2F0A7ACD65076A58E84E0B69537B51C7642126C4 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6567,6 +6872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_TryProcessKeyPress_m2F0A7ACD6
 	String_t* V_1 = NULL;
 	uint32_t V_2 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:421>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_0 = ___0_key;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -6589,11 +6895,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_TryProcessKeyPress_m2F0A7ACD6
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:422>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:425>
 		KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_4;
 		L_4 = XRKeyboard_get_onKeyPressed_mE17A4E64160E51AFA071F30E19B22C256035018D_inline(__this, NULL);
 		if (!L_4)
@@ -6602,6 +6910,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:428>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_5 = ___0_key;
 		NullCheck(L_5);
 		int32_t L_6;
@@ -6614,16 +6923,19 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:429>
 		return;
 	}
 
 IL_002d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:431>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_8 = ___0_key;
 		NullCheck(L_8);
 		String_t* L_9;
 		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(49, L_8);
 		V_0 = L_9;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:434>
 		String_t* L_10 = V_0;
 		bool L_11;
 		L_11 = VirtualFuncInvoker1< bool, String_t* >::Invoke(15, __this, L_10);
@@ -6633,11 +6945,13 @@ IL_002d:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:435>
 		return;
 	}
 
 IL_003e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:437>
 		String_t* L_12 = V_0;
 		V_1 = L_12;
 		String_t* L_13 = V_1;
@@ -6820,26 +7134,33 @@ IL_0107:
 
 IL_0116:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:441>
 		bool L_38 = __this->___m_Shifted;
 		VirtualActionInvoker1< bool >::Invoke(9, __this, (bool)((((int32_t)L_38) == ((int32_t)0))? 1 : 0));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:442>
 		return;
 	}
 
 IL_0126:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:444>
 		bool L_39 = __this->___m_CapsLocked;
 		VirtualActionInvoker1< bool >::Invoke(10, __this, (bool)((((int32_t)L_39) == ((int32_t)0))? 1 : 0));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:445>
 		return;
 	}
 
 IL_0136:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:448>
 		VirtualActionInvoker0::Invoke(11, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:449>
 		return;
 	}
 
 IL_013d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:453>
 		bool L_40;
 		L_40 = XRKeyboard_get_submitOnEnter_m33B5EC6E87786017D7258A09FB3076D9773DD3DF_inline(__this, NULL);
 		if (!L_40)
@@ -6848,41 +7169,50 @@ IL_013d:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:455>
 		VirtualActionInvoker0::Invoke(13, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:456>
 		return;
 	}
 
 IL_014c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:460>
 		VirtualActionInvoker0::Invoke(14, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:461>
 		return;
 	}
 
 IL_0153:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:464>
 		VirtualActionInvoker0::Invoke(18, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:465>
 		return;
 	}
 
 IL_015a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:468>
 		String_t* L_41 = V_0;
 		VirtualActionInvoker1< String_t* >::Invoke(8, __this, L_41);
 	}
 
 IL_0161:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:473>
 		return;
 	}
 }
-// Method Definition Index: 137700
+// Method Definition Index: 140882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_PreprocessKeyPress_m1077BF742562A503E248A45E4CC7C88705ABE778 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:481>
 		return;
 	}
 }
-// Method Definition Index: 137701
+// Method Definition Index: 140883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_PostprocessKeyPress_mEE2EF72496C39B7812B214ACC2CB2902487B2FE9 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6897,6 +7227,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_PostprocessKeyPress_mEE2EF724
 	PooledObject_1_t5A7ECFB4FE62071739ED64BF732B23EC1B5EBE7F V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:489>
 		LinkedPool_1_tBBA1E0DB58F0045A78DC45972D3051E21DF7F47B* L_0 = __this->___m_KeyboardKeyEventArgs;
 		NullCheck(L_0);
 		PooledObject_1_t5A7ECFB4FE62071739ED64BF732B23EC1B5EBE7F L_1;
@@ -6915,18 +7246,22 @@ FINALLY_002a:
 		});
 		try
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:491>
 			KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* L_2 = V_0;
 			NullCheck(L_2);
 			KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_2, __this, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:492>
 			KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* L_3 = V_0;
 			XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_4 = ___0_key;
 			NullCheck(L_3);
 			KeyboardKeyEventArgs_set_key_m3C7CAC3489D33334140E94E29B8448F83F0DA2A0_inline(L_3, L_4, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:493>
 			KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_5;
 			L_5 = XRKeyboard_get_onKeyPressed_mE17A4E64160E51AFA071F30E19B22C256035018D_inline(__this, NULL);
 			KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* L_6 = V_0;
 			NullCheck(L_5);
 			UnityEvent_1_Invoke_mBA61BF524EBC0870D562A31BE783DDA7CDA06F40(L_5, L_6, UnityEvent_1_Invoke_mBA61BF524EBC0870D562A31BE783DDA7CDA06F40_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:494>
 			goto IL_0038;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -6937,10 +7272,11 @@ FINALLY_002a:
 
 IL_0038:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:495>
 		return;
 	}
 }
-// Method Definition Index: 137702
+// Method Definition Index: 140884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_UpdateText_m125B88E82BF1B638680255AC34325321F874CF33 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, String_t* ___0_newText, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6959,9 +7295,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_UpdateText_m125B88E82BF1B6386
 	KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* G_B8_0 = NULL;
 	KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:508>
 		String_t* L_0;
 		L_0 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:510>
 		String_t* L_1 = V_0;
 		int32_t L_2;
 		L_2 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
@@ -6970,6 +7308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_UpdateText_m125B88E82BF1B6386
 		String_t* L_4;
 		L_4 = String_Insert_mA279E748F06514A6D0B9B680D651D6A6C6BB561A(L_1, L_2, L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:512>
 		bool L_5 = __this->___m_MonitorCharacterLimit;
 		if (!L_5)
 		{
@@ -6993,12 +7332,14 @@ IL_0030:
 
 IL_0031:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:513>
 		if (!G_B3_0)
 		{
 			goto IL_004f;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:515>
 		int32_t L_9;
 		L_9 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
 		String_t* L_10 = ___0_newText;
@@ -7006,6 +7347,7 @@ IL_0031:
 		int32_t L_11;
 		L_11 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_10, NULL);
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, ((int32_t)il2cpp_codegen_add(L_9, L_11)), NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:516>
 		String_t* L_12 = V_0;
 		XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9(__this, L_12, NULL);
 		goto IL_0086;
@@ -7013,6 +7355,7 @@ IL_0031:
 
 IL_004f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:520>
 		LinkedPool_1_tE6F7B0C45BB0D078E76EF46A60912CC4F4BD2FDF* L_13 = __this->___m_KeyboardBaseEventArgs;
 		NullCheck(L_13);
 		PooledObject_1_tF7566B5D75FA0ECA458A74728D7AF8DAAF0A7D79 L_14;
@@ -7032,9 +7375,11 @@ FINALLY_0078:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:522>
 				KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* L_15 = V_1;
 				NullCheck(L_15);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_15, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:523>
 				KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_16;
 				L_16 = XRKeyboard_get_onCharacterLimitReached_mBD79A435D915627C1C0437435DD7382C6A5F3014_inline(__this, NULL);
 				KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_17 = L_16;
@@ -7054,6 +7399,7 @@ IL_0070_1:
 				KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* L_18 = V_1;
 				NullCheck(G_B8_0);
 				UnityEvent_1_Invoke_m1B9DB2BC231DCB7979774339E88D079731BC8E8D(G_B8_0, L_18, UnityEvent_1_Invoke_m1B9DB2BC231DCB7979774339E88D079731BC8E8D_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:524>
 				goto IL_0086;
 			}
 		}
@@ -7065,6 +7411,7 @@ IL_0070_1:
 
 IL_0086:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:528>
 		bool L_19 = __this->___m_Shifted;
 		if (!L_19)
 		{
@@ -7079,16 +7426,18 @@ IL_0086:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:529>
 		bool L_21 = __this->___m_Shifted;
 		VirtualActionInvoker1< bool >::Invoke(9, __this, (bool)((((int32_t)L_21) == ((int32_t)0))? 1 : 0));
 	}
 
 IL_00a5:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:530>
 		return;
 	}
 }
-// Method Definition Index: 137703
+// Method Definition Index: 140885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Shift_m3BF81103A6B253A2B979AA82015921A1343CF504 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, bool ___0_shiftValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7103,8 +7452,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Shift_m3BF81103A6B253A2B979AA
 	PooledObject_1_tBC6D09ACE610828D62F3FD0BAB42D96A11787769 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:537>
 		bool L_0 = ___0_shiftValue;
 		__this->___m_Shifted = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:538>
 		LinkedPool_1_t9EAAE23A70DB0364D9BBCCF40122FBCFB6799FA5* L_1 = __this->___m_KeyboardModifiersEventArgs;
 		NullCheck(L_1);
 		PooledObject_1_tBC6D09ACE610828D62F3FD0BAB42D96A11787769 L_2;
@@ -7123,22 +7474,27 @@ FINALLY_0042:
 		});
 		try
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:540>
 			KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_3 = V_0;
 			NullCheck(L_3);
 			KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_3, __this, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:541>
 			KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_4 = V_0;
 			bool L_5 = __this->___m_Shifted;
 			NullCheck(L_4);
 			KeyboardModifiersEventArgs_set_shiftValue_mD0A5CB3DEE67374D0641100408352E22508FB8C9_inline(L_4, L_5, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:542>
 			KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_6 = V_0;
 			bool L_7 = __this->___m_CapsLocked;
 			NullCheck(L_6);
 			KeyboardModifiersEventArgs_set_capsLockValue_m49DE42E1A275D9950946F78AE72C6A1640450A0E_inline(L_6, L_7, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:543>
 			KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_8;
 			L_8 = XRKeyboard_get_onShifted_m0DCB0C37679F5F448C5434123BF3BFFE91BE59F2_inline(__this, NULL);
 			KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_9 = V_0;
 			NullCheck(L_8);
 			UnityEvent_1_Invoke_mE7D7E0D3B18AB93508B556652258C6DD32609266(L_8, L_9, UnityEvent_1_Invoke_mE7D7E0D3B18AB93508B556652258C6DD32609266_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:544>
 			goto IL_0050;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7149,25 +7505,30 @@ FINALLY_0042:
 
 IL_0050:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:545>
 		return;
 	}
 }
-// Method Definition Index: 137704
+// Method Definition Index: 140886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_CapsLock_mA77985140EB0BB647144851B162478CFDB16F9F2 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, bool ___0_capsLockValue, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:552>
 		bool L_0 = ___0_capsLockValue;
 		__this->___m_CapsLocked = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:553>
 		bool L_1 = ___0_capsLockValue;
 		VirtualActionInvoker1< bool >::Invoke(9, __this, L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:554>
 		return;
 	}
 }
-// Method Definition Index: 137705
+// Method Definition Index: 140887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Backspace_mB1CC5F76D8E9126E336607651777142D29831D8C (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:561>
 		int32_t L_0;
 		L_0 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
 		if ((((int32_t)L_0) <= ((int32_t)0)))
@@ -7176,11 +7537,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Backspace_mB1CC5F76D8E9126E33
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:563>
 		int32_t L_1;
 		L_1 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
 		int32_t L_2 = V_0;
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:564>
 		String_t* L_3;
 		L_3 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 		int32_t L_4;
@@ -7193,13 +7556,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Backspace_mB1CC5F76D8E9126E33
 
 IL_0031:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:566>
 		return;
 	}
 }
-// Method Definition Index: 137706
+// Method Definition Index: 140888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Delete_m62C0C7FE05F1EEF43537154B46CA178E07373176 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:573>
 		int32_t L_0;
 		L_0 = XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline(__this, NULL);
 		String_t* L_1;
@@ -7213,6 +7578,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Delete_m62C0C7FE05F1EEF435371
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:575>
 		String_t* L_3;
 		L_3 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 		int32_t L_4;
@@ -7225,10 +7591,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Delete_m62C0C7FE05F1EEF435371
 
 IL_002b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:577>
 		return;
 	}
 }
-// Method Definition Index: 137707
+// Method Definition Index: 140889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Submit_mD2CBD918E3EA0E08EC40499634C84B3B9E86E139 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7245,6 +7612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Submit_mD2CBD918E3EA0E08EC404
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B3_0 = NULL;
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B2_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:584>
 		LinkedPool_1_tD8C64AC42089BBFE87490C2FF66A649BDB1ACC6E* L_0 = __this->___m_KeyboardTextEventArgs;
 		NullCheck(L_0);
 		PooledObject_1_t13FCF1B2075256FBB0BBE3702626416B91E85920 L_1;
@@ -7264,14 +7632,17 @@ FINALLY_0035:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:586>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_2 = V_0;
 				NullCheck(L_2);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_2, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:587>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_3 = V_0;
 				String_t* L_4;
 				L_4 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 				NullCheck(L_3);
 				KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline(L_3, L_4, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:588>
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_5;
 				L_5 = XRKeyboard_get_onTextSubmitted_m80397073FCFA7F8A3DC8DF5CDD856F3BAE372835_inline(__this, NULL);
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_6 = L_5;
@@ -7291,6 +7662,7 @@ IL_002d_1:
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_7 = V_0;
 				NullCheck(G_B3_0);
 				UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76(G_B3_0, L_7, UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:589>
 				goto IL_0043;
 			}
 		}
@@ -7302,6 +7674,7 @@ IL_002d_1:
 
 IL_0043:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:591>
 		bool L_8;
 		L_8 = XRKeyboard_get_closeOnSubmit_m9EFE14D736F6055A6E40B31318B750A9333A94E5_inline(__this, NULL);
 		if (!L_8)
@@ -7310,30 +7683,35 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:592>
 		VirtualActionInvoker2< bool, bool >::Invoke(19, __this, (bool)0, (bool)1);
 	}
 
 IL_0053:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:593>
 		return;
 	}
 }
-// Method Definition Index: 137708
+// Method Definition Index: 140890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Clear_mCF09FC022C859D89AFE2054E4ADF11458D09355F (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:600>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:601>
 		String_t* L_1;
 		L_1 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_1, NULL);
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:602>
 		return;
 	}
 }
-// Method Definition Index: 137709
+// Method Definition Index: 140891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_UpdateLayout_m7C3BC9A0EF98514D3A14482A7F380F624253F326 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, String_t* ___0_layoutKey, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7363,6 +7741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_UpdateLayout_m7C3BC9A0EF98514
 	XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* G_B6_0 = NULL;
 	XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* G_B6_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:615>
 		Dictionary_2_tA687E2635313F3C53466219D3FB987FDAAFE9548* L_0 = __this->___m_SubsetLayoutMap;
 		String_t* L_1 = ___0_layoutKey;
 		NullCheck(L_0);
@@ -7374,6 +7753,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboard_UpdateLayout_m7C3BC9A0EF98514
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:617>
 		List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* L_3 = V_0;
 		NullCheck(L_3);
 		Enumerator_t89AC72C0561A9541A9BD22F6EA10F582ED519F85 L_4;
@@ -7398,11 +7778,14 @@ FINALLY_005f:
 
 IL_001c_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:617>
 				SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70 L_5;
 				L_5 = Enumerator_get_Current_mE6083020F1E64267411AB32EB4C21907548E3E2E_inline((&V_1), Enumerator_get_Current_mE6083020F1E64267411AB32EB4C21907548E3E2E_RuntimeMethod_var);
 				V_2 = L_5;
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:619>
 				XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_6;
 				L_6 = SubsetMapping_get_layoutRoot_m9702F9968E15EAF96B1DC9EF41EDB9C9229E6328_inline((&V_2), NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:620>
 				XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_7 = L_6;
 				NullCheck(L_7);
 				XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_8;
@@ -7443,6 +7826,7 @@ IL_004f_1:
 
 IL_0054_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:617>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_mEECD1A2331087F284D6A3AE21689EED06FFFD8A2((&V_1), Enumerator_MoveNext_mEECD1A2331087F284D6A3AE21689EED06FFFD8A2_RuntimeMethod_var);
 				if (L_13)
@@ -7462,6 +7846,7 @@ IL_0054_1:
 
 IL_006d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:623>
 		bool L_14 = __this->___m_Shifted;
 		if (L_14)
 		{
@@ -7478,11 +7863,13 @@ IL_006d:
 
 IL_007d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:624>
 		VirtualActionInvoker1< bool >::Invoke(10, __this, (bool)0);
 	}
 
 IL_0084:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:626>
 		LinkedPool_1_t2F0FB4465C67F6031B53AC575EBD5E051E566FE4* L_16 = __this->___m_KeyboardLayoutEventArgs;
 		NullCheck(L_16);
 		PooledObject_1_tF0FD8742E417E006EB1769CF7308C72D9EB5E04D L_17;
@@ -7501,18 +7888,22 @@ FINALLY_00af:
 		});
 		try
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:628>
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_18 = V_3;
 			NullCheck(L_18);
 			KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_18, __this, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:629>
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_19 = V_3;
 			String_t* L_20 = ___0_layoutKey;
 			NullCheck(L_19);
 			KeyboardLayoutEventArgs_set_layout_m288E0C549EB829D1546B1F66903606E8888541E2_inline(L_19, L_20, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:630>
 			KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_21;
 			L_21 = XRKeyboard_get_onLayoutChanged_mF24E1E2D159BFB0E5163DBE9FFEEEE6B9D3BA3F4_inline(__this, NULL);
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_22 = V_3;
 			NullCheck(L_21);
 			UnityEvent_1_Invoke_m3D988084FC89FC95C6EAC202C5F20FD44217127C(L_21, L_22, UnityEvent_1_Invoke_m3D988084FC89FC95C6EAC202C5F20FD44217127C_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:631>
 			goto IL_00bd;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7523,15 +7914,17 @@ FINALLY_00af:
 
 IL_00bd:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:633>
 		return (bool)1;
 	}
 
 IL_00bf:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:636>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 137710
+// Method Definition Index: 140892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m44747EDCABA86C48569AD1C267C13F591274862A (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_inputField, bool ___1_observeCharacterLimit, const RuntimeMethod* method) 
 {
 	XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* G_B2_0 = NULL;
@@ -7539,10 +7932,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m44747EDCABA86C48569AD1C
 	int32_t G_B3_0 = 0;
 	XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:650>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = ___0_inputField;
 		XRKeyboard_set_currentInputField_m04F27D1442C0D6528BA46C4723780F8B6677595E(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:651>
 		bool L_1 = ___1_observeCharacterLimit;
 		__this->___m_MonitorCharacterLimit = L_1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:652>
 		bool L_2 = ___1_observeCharacterLimit;
 		if (L_2)
 		{
@@ -7572,35 +7968,39 @@ IL_0020:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_CharacterLimit = G_B3_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:654>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_5;
 		L_5 = XRKeyboard_get_currentInputField_mB6F15AA860B4134B155C9F1AE98F3DFAB9B4959D_inline(__this, NULL);
 		NullCheck(L_5);
 		String_t* L_6;
 		L_6 = TMP_InputField_get_text_mA4ACBF52435893D9DFD822A492454301740B3C6A_inline(L_5, NULL);
 		VirtualActionInvoker1< String_t* >::Invoke(17, __this, L_6);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:655>
 		return;
 	}
 }
-// Method Definition Index: 137711
+// Method Definition Index: 140893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m39692C83303DD49002B94B58627C1B86E2AF9ADA (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:663>
 		String_t* L_0;
 		L_0 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 		VirtualActionInvoker1< String_t* >::Invoke(17, __this, L_0);
 		return;
 	}
 }
-// Method Definition Index: 137712
+// Method Definition Index: 140894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_OpenCleared_m10A4BB4DEF13EC302E9F19BD5147EDEACDA37ECB (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:671>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		VirtualActionInvoker1< String_t* >::Invoke(17, __this, L_0);
 		return;
 	}
 }
-// Method Definition Index: 137713
+// Method Definition Index: 140895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m6F8F20E22D8D91FBEFFAF5A174A9977878D09DC4 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, String_t* ___0_newText, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7617,6 +8017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m6F8F20E22D8D91FBEFFAF5A
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B4_0 = NULL;
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:682>
 		bool L_0;
 		L_0 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
 		if (L_0)
@@ -7625,6 +8026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Open_m6F8F20E22D8D91FBEFFAF5A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:686>
 		LinkedPool_1_tD8C64AC42089BBFE87490C2FF66A649BDB1ACC6E* L_1 = __this->___m_KeyboardTextEventArgs;
 		NullCheck(L_1);
 		PooledObject_1_t13FCF1B2075256FBB0BBE3702626416B91E85920 L_2;
@@ -7644,14 +8046,17 @@ FINALLY_003d:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:688>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_3 = V_0;
 				NullCheck(L_3);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_3, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:689>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_4 = V_0;
 				String_t* L_5;
 				L_5 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 				NullCheck(L_4);
 				KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline(L_4, L_5, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:690>
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_6;
 				L_6 = XRKeyboard_get_onOpened_m7FC7C13C82FC4CCAF84F04A19CF8ADAF0165AA5C_inline(__this, NULL);
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_7 = L_6;
@@ -7671,6 +8076,7 @@ IL_0035_1:
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_8 = V_0;
 				NullCheck(G_B4_0);
 				UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76(G_B4_0, L_8, UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:691>
 				goto IL_004b;
 			}
 		}
@@ -7682,22 +8088,27 @@ IL_0035_1:
 
 IL_004b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:694>
 		String_t* L_9 = ___0_newText;
 		NullCheck(L_9);
 		int32_t L_10;
 		L_10 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_9, NULL);
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, L_10, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:695>
 		String_t* L_11 = ___0_newText;
 		XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9(__this, L_11, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:696>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12;
 		L_12 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_12);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_12, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:697>
 		__this->___m_IsOpen = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:698>
 		return;
 	}
 }
-// Method Definition Index: 137714
+// Method Definition Index: 140896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_m6A9F0297CF6E60B1BA7376FABD6C69677D87AE67 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7714,9 +8125,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_m6A9F0297CF6E60B1BA7376
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B6_0 = NULL;
 	KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:711>
 		XRKeyboard_set_currentInputField_m04F27D1442C0D6528BA46C4723780F8B6677595E(__this, (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F*)NULL, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:713>
 		__this->___m_MonitorCharacterLimit = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:714>
 		__this->___m_CharacterLimit = (-1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:716>
 		bool L_0 = __this->___m_Shifted;
 		if (L_0)
 		{
@@ -7733,11 +8148,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_m6A9F0297CF6E60B1BA7376
 
 IL_0025:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:717>
 		VirtualActionInvoker1< bool >::Invoke(10, __this, (bool)0);
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:719>
 		LinkedPool_1_tD8C64AC42089BBFE87490C2FF66A649BDB1ACC6E* L_2 = __this->___m_KeyboardTextEventArgs;
 		NullCheck(L_2);
 		PooledObject_1_t13FCF1B2075256FBB0BBE3702626416B91E85920 L_3;
@@ -7757,14 +8174,17 @@ FINALLY_0061:
 		try
 		{
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:721>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_4 = V_0;
 				NullCheck(L_4);
 				KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_4, __this, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:722>
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_5 = V_0;
 				String_t* L_6;
 				L_6 = XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline(__this, NULL);
 				NullCheck(L_5);
 				KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline(L_5, L_6, NULL);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:723>
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_7;
 				L_7 = XRKeyboard_get_onClosed_m546D7F12CF990CE18095DE173401F257980840B5_inline(__this, NULL);
 				KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_8 = L_7;
@@ -7784,6 +8204,7 @@ IL_0059_1:
 				KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_9 = V_0;
 				NullCheck(G_B6_0);
 				UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76(G_B6_0, L_9, UnityEvent_1_Invoke_mBE617926F2FF5FE2E21FDA1EC3323FA5602B3A76_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:724>
 				goto IL_006f;
 			}
 		}
@@ -7795,15 +8216,18 @@ IL_0059_1:
 
 IL_006f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:726>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
 		L_10 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_10);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_10, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:727>
 		__this->___m_IsOpen = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:728>
 		return;
 	}
 }
-// Method Definition Index: 137715
+// Method Definition Index: 140897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_mF490FBC5C4594FD39BF1E28DB8BB7D1D0825F4D8 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, bool ___0_clearText, bool ___1_resetLayout, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7825,7 +8249,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_mF490FBC5C4594FD39BF1E2
 	PooledObject_1_tF0FD8742E417E006EB1769CF7308C72D9EB5E04D V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:741>
 		VirtualActionInvoker0::Invoke(18, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:743>
 		bool L_0 = ___0_clearText;
 		if (!L_0)
 		{
@@ -7833,12 +8259,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_Close_mF490FBC5C4594FD39BF1E2
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:744>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9(__this, L_1, NULL);
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:747>
 		bool L_2 = ___1_resetLayout;
 		if (!L_2)
 		{
@@ -7846,6 +8274,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:750>
 		HashSet_1_tDF5E37F93B8280D114384E17B2949F23A8D1E6AB* L_3 = __this->___m_KeyboardLayouts;
 		NullCheck(L_3);
 		Enumerator_t11916985AF9C7F94576811B4E1CE85EB5882CF4C L_4;
@@ -7870,14 +8299,17 @@ FINALLY_003c:
 
 IL_0025_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:750>
 				XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_5;
 				L_5 = Enumerator_get_Current_m219B7394A2097D89196B9A46FDC4A97349C15070_inline((&V_0), Enumerator_get_Current_m219B7394A2097D89196B9A46FDC4A97349C15070_RuntimeMethod_var);
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:752>
 				NullCheck(L_5);
 				XRKeyboardLayout_SetDefaultLayout_m8391A99032B76BA1EC4A07BAE6CB69342F84FB4B(L_5, NULL);
 			}
 
 IL_0031_1:
 			{
+				//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:750>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_m6347CF46C143E4F6A5A2D1DFA1BF244326ECDAD3((&V_0), Enumerator_MoveNext_m6347CF46C143E4F6A5A2D1DFA1BF244326ECDAD3_RuntimeMethod_var);
 				if (L_6)
@@ -7897,6 +8329,7 @@ IL_0031_1:
 
 IL_004a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:756>
 		LinkedPool_1_t2F0FB4465C67F6031B53AC575EBD5E051E566FE4* L_7 = __this->___m_KeyboardLayoutEventArgs;
 		NullCheck(L_7);
 		PooledObject_1_tF0FD8742E417E006EB1769CF7308C72D9EB5E04D L_8;
@@ -7915,17 +8348,21 @@ FINALLY_0078:
 		});
 		try
 		{
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:758>
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_9 = V_1;
 			NullCheck(L_9);
 			KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline(L_9, __this, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:759>
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_10 = V_1;
 			NullCheck(L_10);
 			KeyboardLayoutEventArgs_set_layout_m288E0C549EB829D1546B1F66903606E8888541E2_inline(L_10, _stringLiteral6F5EC7239B41C242FCB23B64D91DA0070FC1C044, NULL);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:760>
 			KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_11;
 			L_11 = XRKeyboard_get_onLayoutChanged_mF24E1E2D159BFB0E5163DBE9FFEEEE6B9D3BA3F4_inline(__this, NULL);
 			KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_12 = V_1;
 			NullCheck(L_11);
 			UnityEvent_1_Invoke_m3D988084FC89FC95C6EAC202C5F20FD44217127C(L_11, L_12, UnityEvent_1_Invoke_m3D988084FC89FC95C6EAC202C5F20FD44217127C_RuntimeMethod_var);
+			//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:761>
 			goto IL_0086;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7936,10 +8373,11 @@ FINALLY_0078:
 
 IL_0086:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:763>
 		return;
 	}
 }
-// Method Definition Index: 137716
+// Method Definition Index: 140898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StopObservingInputField_mED9781D9B68F9A545240DBB716F4737065A06EB7 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_inputField, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7951,6 +8389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StopObservingInputField_mED97
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:771>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = ___0_inputField;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -7961,11 +8400,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StopObservingInputField_mED97
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:772>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:774>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_2;
 		L_2 = XRKeyboard_get_currentInputField_mB6F15AA860B4134B155C9F1AE98F3DFAB9B4959D_inline(__this, NULL);
 		NullCheck(L_2);
@@ -7975,10 +8416,11 @@ IL_000a:
 		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 22)), NULL);
 		NullCheck(L_3);
 		UnityEvent_1_RemoveListener_m580353A1B030A82D1205B9BA94CF3484866C027F(L_3, L_4, UnityEvent_1_RemoveListener_m580353A1B030A82D1205B9BA94CF3484866C027F_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:775>
 		return;
 	}
 }
-// Method Definition Index: 137717
+// Method Definition Index: 140899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StartObservingInputField_m7A166D7E55915A1A435C9F9E6199869C9B745041 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_inputField, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7990,6 +8432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StartObservingInputField_m7A1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:779>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = ___0_inputField;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -8000,11 +8443,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_StartObservingInputField_m7A1
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:780>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:782>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_2;
 		L_2 = XRKeyboard_get_currentInputField_mB6F15AA860B4134B155C9F1AE98F3DFAB9B4959D_inline(__this, NULL);
 		NullCheck(L_2);
@@ -8014,24 +8459,28 @@ IL_000a:
 		UnityAction_1__ctor_mE6251CCFD943EB114960F556A546E2777B18AC71(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 22)), NULL);
 		NullCheck(L_3);
 		UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F(L_3, L_4, UnityEvent_1_AddListener_mEC384A8CFC5D4D41B62B08248A738CF61B82172F_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:783>
 		return;
 	}
 }
-// Method Definition Index: 137718
+// Method Definition Index: 140900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_OnInputFieldValueChange_m9CD96AF10B7741FF0092B4A622178905454F56E2 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, String_t* ___0_updatedText, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:791>
 		String_t* L_0 = ___0_updatedText;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_0, NULL);
 		XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:792>
 		String_t* L_2 = ___0_updatedText;
 		XRKeyboard_set_text_mD6DDF9C1750935840404159CF6641A51B943E7E9(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:793>
 		return;
 	}
 }
-// Method Definition Index: 137719
+// Method Definition Index: 140901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard__ctor_mEC5CCED9DE4F15B974D70C44C9A8C6EDB4BFCF82 (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8086,43 +8535,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard__ctor_mEC5CCED9DE4F15B974D70C
 	Func_1_tC374819CBC84A359893C9F7CB030FBD11015AC27* G_B9_0 = NULL;
 	XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* G_B9_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:71>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		__this->___m_Text = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Text), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:123>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_1 = (KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2*)il2cpp_codegen_object_new(KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2_il2cpp_TypeInfo_var);
 		KeyboardTextEvent__ctor_m471C74AD38605094DE63161E095517043E1177F8(L_1, NULL);
 		__this->___m_OnTextSubmitted = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextSubmitted), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:135>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_2 = (KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2*)il2cpp_codegen_object_new(KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2_il2cpp_TypeInfo_var);
 		KeyboardTextEvent__ctor_m471C74AD38605094DE63161E095517043E1177F8(L_2, NULL);
 		__this->___m_OnTextUpdated = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextUpdated), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:147>
 		KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_3 = (KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687*)il2cpp_codegen_object_new(KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687_il2cpp_TypeInfo_var);
 		KeyboardKeyEvent__ctor_mA7F4C7C00522F6A6223F945612B282F9DB443A0D(L_3, NULL);
 		__this->___m_OnKeyPressed = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyPressed), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:159>
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_4 = (KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136*)il2cpp_codegen_object_new(KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136_il2cpp_TypeInfo_var);
 		KeyboardModifiersEvent__ctor_mB494AB435BC3869BDC664D86EBCDEBABDE0F1D03(L_4, NULL);
 		__this->___m_OnShifted = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnShifted), (void*)L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:171>
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_5 = (KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E*)il2cpp_codegen_object_new(KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E_il2cpp_TypeInfo_var);
 		KeyboardLayoutEvent__ctor_m46B4010B03BC53BC4330571779E519AE461CBFB7(L_5, NULL);
 		__this->___m_OnLayoutChanged = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnLayoutChanged), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:183>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_6 = (KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2*)il2cpp_codegen_object_new(KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2_il2cpp_TypeInfo_var);
 		KeyboardTextEvent__ctor_m471C74AD38605094DE63161E095517043E1177F8(L_6, NULL);
 		__this->___m_OnOpened = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnOpened), (void*)L_6);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:207>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_7 = (KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2*)il2cpp_codegen_object_new(KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2_il2cpp_TypeInfo_var);
 		KeyboardTextEvent__ctor_m471C74AD38605094DE63161E095517043E1177F8(L_7, NULL);
 		__this->___m_OnFocusChanged = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnFocusChanged), (void*)L_7);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:219>
 		KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_8 = (KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E*)il2cpp_codegen_object_new(KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E_il2cpp_TypeInfo_var);
 		KeyboardEvent__ctor_m8AEDDFF22F694E2344093021CB3B0A720BF9D17B(L_8, NULL);
 		__this->___m_OnCharacterLimitReached = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnCharacterLimitReached), (void*)L_8);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:231>
 		__this->___m_SubmitOnEnter = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:256>
 		__this->___m_DoubleClickInterval = (2.0f);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:321>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var);
 		Func_1_t08635139FEEBD2634ECF7360AB72D183E1BEC53D* L_9 = ((U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var))->___U3CU3E9__110_0;
 		Func_1_t08635139FEEBD2634ECF7360AB72D183E1BEC53D* L_10 = L_9;
@@ -8154,6 +8615,7 @@ IL_0095:
 		NullCheck(G_B2_1);
 		G_B2_1->___m_KeyboardTextEventArgs = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___m_KeyboardTextEventArgs), (void*)L_14);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:322>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var);
 		Func_1_tC5F98CA07C327CF13B97705261281AFC2EDF0DEB* L_15 = ((U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var))->___U3CU3E9__110_1;
 		Func_1_tC5F98CA07C327CF13B97705261281AFC2EDF0DEB* L_16 = L_15;
@@ -8185,6 +8647,7 @@ IL_00c8:
 		NullCheck(G_B4_1);
 		G_B4_1->___m_KeyboardLayoutEventArgs = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___m_KeyboardLayoutEventArgs), (void*)L_20);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:323>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var);
 		Func_1_t7ED784B44C4BA899F2C96E15DBFBC82B641AEB4E* L_21 = ((U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var))->___U3CU3E9__110_2;
 		Func_1_t7ED784B44C4BA899F2C96E15DBFBC82B641AEB4E* L_22 = L_21;
@@ -8216,6 +8679,7 @@ IL_00fb:
 		NullCheck(G_B6_1);
 		G_B6_1->___m_KeyboardModifiersEventArgs = L_26;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B6_1->___m_KeyboardModifiersEventArgs), (void*)L_26);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:324>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var);
 		Func_1_t63D480596B70AE7E2799EBC464252C1219BC3CB6* L_27 = ((U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var))->___U3CU3E9__110_3;
 		Func_1_t63D480596B70AE7E2799EBC464252C1219BC3CB6* L_28 = L_27;
@@ -8247,6 +8711,7 @@ IL_012e:
 		NullCheck(G_B8_1);
 		G_B8_1->___m_KeyboardKeyEventArgs = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B8_1->___m_KeyboardKeyEventArgs), (void*)L_32);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:325>
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var);
 		Func_1_tC374819CBC84A359893C9F7CB030FBD11015AC27* L_33 = ((U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E_il2cpp_TypeInfo_var))->___U3CU3E9__110_4;
 		Func_1_tC374819CBC84A359893C9F7CB030FBD11015AC27* L_34 = L_33;
@@ -8278,15 +8743,17 @@ IL_0161:
 		NullCheck(G_B10_1);
 		G_B10_1->___m_KeyboardBaseEventArgs = L_38;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B10_1->___m_KeyboardBaseEventArgs), (void*)L_38);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:327>
 		__this->___m_CharacterLimit = (-1);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 137720
+// Method Definition Index: 140902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboard_U3CAwakeU3Eb__87_0_mE8CF2D98E233DC16045900561C89723F5317F57A (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:350>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_0 = ___0_key;
 		NullCheck(L_0);
 		XRKeyboardKey_set_keyboard_mB523A654DD354C4926B7BEDC978751D79865AD85(L_0, __this, NULL);
@@ -8355,10 +8822,11 @@ IL2CPP_EXTERN_C void SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70_mar
 IL2CPP_EXTERN_C void SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70_marshal_com_cleanup(SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 137721
+// Method Definition Index: 140903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA74ED5B798A1B905F5F0 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:29>
 		String_t* L_0 = __this->___m_LayoutString;
 		return L_0;
 	}
@@ -8372,10 +8840,11 @@ IL2CPP_EXTERN_C  String_t* SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA
 	_returnValue = SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA74ED5B798A1B905F5F0_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 137722
+// Method Definition Index: 140904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsetMapping_set_layoutString_mC3C9AF32774258815C893B9D61B3A3184FCA65F9 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:30>
 		String_t* L_0 = ___0_value;
 		__this->___m_LayoutString = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LayoutString), (void*)L_0);
@@ -8389,10 +8858,11 @@ IL2CPP_EXTERN_C  void SubsetMapping_set_layoutString_mC3C9AF32774258815C893B9D61
 	_thisAdjusted = reinterpret_cast<SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70*>(__this + _offset);
 	SubsetMapping_set_layoutString_mC3C9AF32774258815C893B9D61B3A3184FCA65F9_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 137723
+// Method Definition Index: 140905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* SubsetMapping_get_layoutRoot_m9702F9968E15EAF96B1DC9EF41EDB9C9229E6328 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:41>
 		XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_0 = __this->___m_LayoutRoot;
 		return L_0;
 	}
@@ -8406,10 +8876,11 @@ IL2CPP_EXTERN_C  XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* Sub
 	_returnValue = SubsetMapping_get_layoutRoot_m9702F9968E15EAF96B1DC9EF41EDB9C9229E6328_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 137724
+// Method Definition Index: 140906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsetMapping_set_layoutRoot_m85B561E2EFE7BB1869B51D69803F6E3B71C16F92 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:42>
 		XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_0 = ___0_value;
 		__this->___m_LayoutRoot = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LayoutRoot), (void*)L_0);
@@ -8423,10 +8894,11 @@ IL2CPP_EXTERN_C  void SubsetMapping_set_layoutRoot_m85B561E2EFE7BB1869B51D69803F
 	_thisAdjusted = reinterpret_cast<SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70*>(__this + _offset);
 	SubsetMapping_set_layoutRoot_m85B561E2EFE7BB1869B51D69803F6E3B71C16F92_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 137725
+// Method Definition Index: 140907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* SubsetMapping_get_toggleOnConfig_m10EE9674E4F11F31814A980D4EF451C7483EB2C1 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:53>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ToggleOnConfig;
 		return L_0;
 	}
@@ -8440,10 +8912,11 @@ IL2CPP_EXTERN_C  XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* Sub
 	_returnValue = SubsetMapping_get_toggleOnConfig_m10EE9674E4F11F31814A980D4EF451C7483EB2C1_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 137726
+// Method Definition Index: 140908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsetMapping_set_toggleOnConfig_m9624A81F45DA1179A1CF5F76EF4F436D51667AE4 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:54>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_ToggleOnConfig = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ToggleOnConfig), (void*)L_0);
@@ -8457,10 +8930,11 @@ IL2CPP_EXTERN_C  void SubsetMapping_set_toggleOnConfig_m9624A81F45DA1179A1CF5F76
 	_thisAdjusted = reinterpret_cast<SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70*>(__this + _offset);
 	SubsetMapping_set_toggleOnConfig_m9624A81F45DA1179A1CF5F76EF4F436D51667AE4_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 137727
+// Method Definition Index: 140909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* SubsetMapping_get_toggleOffConfig_m6BDB38DFDAD98CD906038D50A12BAEA437AF804D (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:65>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ToggleOffConfig;
 		return L_0;
 	}
@@ -8474,10 +8948,11 @@ IL2CPP_EXTERN_C  XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* Sub
 	_returnValue = SubsetMapping_get_toggleOffConfig_m6BDB38DFDAD98CD906038D50A12BAEA437AF804D_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 137728
+// Method Definition Index: 140910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsetMapping_set_toggleOffConfig_mDD723D03FE9C25E1366AE1CEE2E4DC311CA540A4 (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:66>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_ToggleOffConfig = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ToggleOffConfig), (void*)L_0);
@@ -8499,7 +8974,7 @@ IL2CPP_EXTERN_C  void SubsetMapping_set_toggleOffConfig_mDD723D03FE9C25E1366AE1C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137729
+// Method Definition Index: 140911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mAB3B08935F29B2E3CB9FCA8C93D83FB2720DBF93 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8516,7 +8991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mAB3B08935F29B2E3CB9FCA8C
 		return;
 	}
 }
-// Method Definition Index: 137730
+// Method Definition Index: 140912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m104AC3BB6192B11B2F2A784B1A58361AF21F3EC2 (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8524,7 +8999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m104AC3BB6192B11B2F2A784B1
 		return;
 	}
 }
-// Method Definition Index: 137731
+// Method Definition Index: 140913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* U3CU3Ec_U3C_ctorU3Eb__110_0_m470AD1B9314D7AE0D5CC2C596A02EC2AA047DD81 (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8534,12 +9009,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardTextEventArgs_tA4CA7DD4A82923A32C03AD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:321>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_0 = (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD*)il2cpp_codegen_object_new(KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD_il2cpp_TypeInfo_var);
 		KeyboardTextEventArgs__ctor_mA31ECAE845C31A981AD389D4127311EF40769C7C(L_0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 137732
+// Method Definition Index: 140914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* U3CU3Ec_U3C_ctorU3Eb__110_1_mB281CFC5C1C7825CD02DCB67DBD9680B7EE30F89 (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8549,12 +9025,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:322>
 		KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_0 = (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064*)il2cpp_codegen_object_new(KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064_il2cpp_TypeInfo_var);
 		KeyboardLayoutEventArgs__ctor_m9672351A08E7C67A4B01948F30E0F8B9B21F13AE(L_0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 137733
+// Method Definition Index: 140915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* U3CU3Ec_U3C_ctorU3Eb__110_2_m58CFEB710EA7B54390502E3ECC2B0918B154823A (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8564,12 +9041,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardModifiersEventArgs_tE81503B447DF545E4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:323>
 		KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_0 = (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748*)il2cpp_codegen_object_new(KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748_il2cpp_TypeInfo_var);
 		KeyboardModifiersEventArgs__ctor_m287C445C911050888567490379C1DE00BE3B2367(L_0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 137734
+// Method Definition Index: 140916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* U3CU3Ec_U3C_ctorU3Eb__110_3_m91721304AF21FB1521AECF10D00130321362E623 (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8579,12 +9057,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:324>
 		KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* L_0 = (KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38*)il2cpp_codegen_object_new(KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38_il2cpp_TypeInfo_var);
 		KeyboardKeyEventArgs__ctor_mB1E3DD8F496651D9004A9FFA4A50947C5AC3BF3E(L_0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 137735
+// Method Definition Index: 140917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* U3CU3Ec_U3C_ctorU3Eb__110_4_m8FA239B678F372AF2C137C022CF8DF12CF9BC661 (U3CU3Ec_t33E2D539B9F0DD08AD407AB6DB76E8773B65617E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8594,6 +9073,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D07
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:325>
 		KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* L_0 = (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D*)il2cpp_codegen_object_new(KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D_il2cpp_TypeInfo_var);
 		KeyboardBaseEventArgs__ctor_m6424D64D99D34DD000EBF5A061621F2E1B022C78(L_0, NULL);
 		return L_0;
@@ -8607,43 +9087,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D07
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137736
+// Method Definition Index: 140918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* XRKeyboardConfig_get_defaultKeyFunction_m4D74556D0E50E62CDDEEB208DD7D53CC3C0E3DA3 (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:157>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_DefaultKeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137737
+// Method Definition Index: 140919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardConfig_set_defaultKeyFunction_m618F8947B040104D033C27A3BF5384A582CE2D86 (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:158>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = ___0_value;
 		__this->___m_DefaultKeyFunction = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DefaultKeyFunction), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137738
+// Method Definition Index: 140920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* XRKeyboardConfig_get_keyMappings_mC66689B9B223F06D5042FD41B54F10EADB52EE36 (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:172>
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_0 = __this->___m_KeyMappings;
 		return L_0;
 	}
 }
-// Method Definition Index: 137739
+// Method Definition Index: 140921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardConfig_set_keyMappings_m7D810A43CFD2D20A7954B331F09DF485EBC3121E (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:173>
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_0 = ___0_value;
 		__this->___m_KeyMappings = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyMappings), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137740
+// Method Definition Index: 140922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardConfig__ctor_m2F3A0CFAE13793178709032259EDAACD1BB9D139 (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8659,184 +9143,204 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardConfig__ctor_m2F3A0CFAE1379317
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137741
+// Method Definition Index: 140923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyMapping_get_character_m5CFE72D9F27595F68507E34E2FAB9B20E6A17A02 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:27>
 		String_t* L_0 = __this->___m_Character;
 		return L_0;
 	}
 }
-// Method Definition Index: 137742
+// Method Definition Index: 140924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_character_mCD2DDE3DFF10CABD4271030CB71D122AB08A88E8 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:28>
 		String_t* L_0 = ___0_value;
 		__this->___m_Character = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Character), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137743
+// Method Definition Index: 140925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyMapping_get_displayCharacter_mBE28F99AD43107C49F03EEE2EA4CD582748C5BD8 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:40>
 		String_t* L_0 = __this->___m_DisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137744
+// Method Definition Index: 140926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_displayCharacter_m45AFC2A407D50CD1E5420F5561421778E28141D4 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:41>
 		String_t* L_0 = ___0_value;
 		__this->___m_DisplayCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisplayCharacter), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137745
+// Method Definition Index: 140927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyMapping_get_displayIcon_m84CA1D479F62ACD6D96C65C88B1F24D6A493760A (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:53>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_DisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137746
+// Method Definition Index: 140928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_displayIcon_m3DC0505B27C37EFB189B0750BB381292C1EED125 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:54>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_DisplayIcon = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisplayIcon), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137747
+// Method Definition Index: 140929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyMapping_get_shiftCharacter_m2FB7B61238CE4E4DD7A926756B65747AE0E6DE44 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:66>
 		String_t* L_0 = __this->___m_ShiftCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137748
+// Method Definition Index: 140930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_shiftCharacter_m382B70356111AB77DA21C34112B04203FEF73AAC (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:67>
 		String_t* L_0 = ___0_value;
 		__this->___m_ShiftCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftCharacter), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137749
+// Method Definition Index: 140931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyMapping_get_shiftDisplayCharacter_m36EA908AD8841AC805400AB62F117A261E2E9FEC (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:79>
 		String_t* L_0 = __this->___m_ShiftDisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137750
+// Method Definition Index: 140932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_shiftDisplayCharacter_mAD509AF2F8B03E2DF400363076E8F74C44A72CA5 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:80>
 		String_t* L_0 = ___0_value;
 		__this->___m_ShiftDisplayCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftDisplayCharacter), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137751
+// Method Definition Index: 140933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyMapping_get_shiftDisplayIcon_m48A624F41758209A045368E4377A491564970D16 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:92>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_ShiftDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137752
+// Method Definition Index: 140934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_shiftDisplayIcon_m4014544CB0709D3AFE87DB413797DF0F1F2A4B53 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:93>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_ShiftDisplayIcon = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftDisplayIcon), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137753
+// Method Definition Index: 140935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyMapping_get_overrideDefaultKeyFunction_m48AA7D7AE67FCB37D0E3A787FD1052AB7852A1CB (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:104>
 		bool L_0 = __this->___m_OverrideDefaultKeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137754
+// Method Definition Index: 140936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_overrideDefaultKeyFunction_mA9676EEF369ADC66C65D1F191ED0081D796F3A05 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:105>
 		bool L_0 = ___0_value;
 		__this->___m_OverrideDefaultKeyFunction = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137755
+// Method Definition Index: 140937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* KeyMapping_get_keyFunction_m3FA5A1894B6AEE4C66354A1E5AF7286C7E2CFA82 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:117>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137756
+// Method Definition Index: 140938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_keyFunction_m743A8F81CED7CFED3C74DA697B31780EC7E03273 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:118>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = ___0_value;
 		__this->___m_KeyFunction = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyFunction), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137757
+// Method Definition Index: 140939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KeyMapping_get_keyCode_mB209EEF708BD475CC24C2D0DAEA27D29D2EF1F1C (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:130>
 		int32_t L_0 = __this->___m_KeyCode;
 		return L_0;
 	}
 }
-// Method Definition Index: 137758
+// Method Definition Index: 140940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_keyCode_mBB5561A78CEE3548D30C1014E5E88785F269AE64 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:131>
 		int32_t L_0 = ___0_value;
 		__this->___m_KeyCode = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137759
+// Method Definition Index: 140941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyMapping_get_disabled_m4F731A9B73C829C8AF41B1D60AA691C8CBB52B9F (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:142>
 		bool L_0 = __this->___m_Disabled;
 		return L_0;
 	}
 }
-// Method Definition Index: 137760
+// Method Definition Index: 140942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping_set_disabled_m3A8A9BA4D41F4BF26EDA873401573D5090F6961F (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:143>
 		bool L_0 = ___0_value;
 		__this->___m_Disabled = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137761
+// Method Definition Index: 140943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping__ctor_m02206B1F4553337099906A1FDB9C912C49685E61 (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8852,15 +9356,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyMapping__ctor_m02206B1F4553337099906A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137762
+// Method Definition Index: 140944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* XRKeyboardDisplay_get_inputField_m6B77146EA05ACFBA7FE466AA11F2A40E55908A12 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:20>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_InputField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137763
+// Method Definition Index: 140945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_inputField_mE9F6BCAA389698C7232377BB1D088403D1A0EF43 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8874,6 +9379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_inputField_mE9F6BC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:23>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0;
 		L_0 = XRKeyboardDisplay_get_inputField_m6B77146EA05ACFBA7FE466AA11F2A40E55908A12_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -8885,6 +9391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_inputField_mE9F6BC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:24>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_2 = __this->___m_InputField;
 		NullCheck(L_2);
 		SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* L_3;
@@ -8897,9 +9404,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_inputField_mE9F6BC
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:26>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_5 = ___0_value;
 		__this->___m_InputField = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InputField), (void*)L_5);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:28>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_6;
 		L_6 = XRKeyboardDisplay_get_inputField_m6B77146EA05ACFBA7FE466AA11F2A40E55908A12_inline(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -8911,9 +9420,11 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:30>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_8 = __this->___m_InputField;
 		NullCheck(L_8);
 		TMP_InputField_set_resetOnDeActivation_mCB035C9EADE4A6896C42DDCEC996D00D4A7F6CB2_inline(L_8, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:31>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_9 = __this->___m_InputField;
 		NullCheck(L_9);
 		SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* L_10;
@@ -8926,218 +9437,243 @@ IL_002a:
 
 IL_0067:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 137764
+// Method Definition Index: 140946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* XRKeyboardDisplay_get_keyboard_mFC86325F6EE4B17A72D990C3C7DAFD2B3418568E (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:45>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137765
+// Method Definition Index: 140947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_keyboard_m8EE368E4CA76DD433FF14580B082B03FBAE5CED0 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:46>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_value;
 		XRKeyboardDisplay_SetKeyboard_m9E268A5020D7436A2CB8DA66375720B9C1E9DB34(__this, L_0, (bool)1, NULL);
 		return;
 	}
 }
-// Method Definition Index: 137766
+// Method Definition Index: 140948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_useSceneKeyboard_mB407135461F5064A3C874BE4183BCC3C67025680 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:58>
 		bool L_0 = __this->___m_UseSceneKeyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137767
+// Method Definition Index: 140949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_useSceneKeyboard_m62F803279864A89A242917BDFEA7852FF5452BA6 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:59>
 		bool L_0 = ___0_value;
 		__this->___m_UseSceneKeyboard = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137768
+// Method Definition Index: 140950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_updateOnKeyPress_m79C0F644216212970D70238D027571A88A622343 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:70>
 		bool L_0 = __this->___m_UpdateOnKeyPress;
 		return L_0;
 	}
 }
-// Method Definition Index: 137769
+// Method Definition Index: 140951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_updateOnKeyPress_m63C484C3A75D833A5C89140F1C898A30AC5FF899 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:71>
 		bool L_0 = ___0_value;
 		__this->___m_UpdateOnKeyPress = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137770
+// Method Definition Index: 140952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_alwaysObserveKeyboard_mD2B207A53C62A2D8EC2EF77E9BA4C041B95CF9DD (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:83>
 		bool L_0 = __this->___m_AlwaysObserveKeyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137771
+// Method Definition Index: 140953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_alwaysObserveKeyboard_m34BA6EB465494FFB4F921C0B8521E8A645C8A0FB (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:84>
 		bool L_0 = ___0_value;
 		__this->___m_AlwaysObserveKeyboard = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137772
+// Method Definition Index: 140954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_monitorInputFieldCharacterLimit_mD2B54DF59F1922B9F1397493A37AAFAAB082DE96 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:96>
 		bool L_0 = __this->___m_MonitorInputFieldCharacterLimit;
 		return L_0;
 	}
 }
-// Method Definition Index: 137773
+// Method Definition Index: 140955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_monitorInputFieldCharacterLimit_m80CC2F23923E87653829161F5DEBB6D4F4589152 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:97>
 		bool L_0 = ___0_value;
 		__this->___m_MonitorInputFieldCharacterLimit = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137774
+// Method Definition Index: 140956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_clearTextOnSubmit_m29C7000A9E427F5B988A9280C694539EF7A3CB77 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:108>
 		bool L_0 = __this->___m_ClearTextOnSubmit;
 		return L_0;
 	}
 }
-// Method Definition Index: 137775
+// Method Definition Index: 140957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_clearTextOnSubmit_m9C242E87DFDC8E8B08B88CFE8CC3F65EDCD4A7B4 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:109>
 		bool L_0 = ___0_value;
 		__this->___m_ClearTextOnSubmit = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137776
+// Method Definition Index: 140958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_clearTextOnOpen_mA4462B5F0883FF5737ABA617EBC4A2B08132E5FB (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:120>
 		bool L_0 = __this->___m_ClearTextOnOpen;
 		return L_0;
 	}
 }
-// Method Definition Index: 137777
+// Method Definition Index: 140959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_clearTextOnOpen_mCE77F84392A69A06A1B412E2502F3EC9D32752DC (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:121>
 		bool L_0 = ___0_value;
 		__this->___m_ClearTextOnOpen = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137778
+// Method Definition Index: 140960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_hideKeyboardOnDisable_m22042BF339F873FF857AE687DA2530618FA6ECBA (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:133>
 		bool L_0 = __this->___m_HideKeyboardOnDisable;
 		return L_0;
 	}
 }
-// Method Definition Index: 137779
+// Method Definition Index: 140961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_hideKeyboardOnDisable_m9FE2E386CAFF70A8D5CA3DECE448DB82814727A9 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:134>
 		bool L_0 = ___0_value;
 		__this->___m_HideKeyboardOnDisable = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137780
+// Method Definition Index: 140962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* XRKeyboardDisplay_get_onTextSubmitted_mF94EBC80CDE6BC41219E2277EF7CC84EA88FBE5F (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:145>
 		UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* L_0 = __this->___m_OnTextSubmitted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137781
+// Method Definition Index: 140963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_onTextSubmitted_m63B98F872CE1144EF4BDEAB848A6994B5AA6754A (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:146>
 		UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* L_0 = ___0_value;
 		__this->___m_OnTextSubmitted = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextSubmitted), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137782
+// Method Definition Index: 140964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* XRKeyboardDisplay_get_onKeyboardOpened_m3A901BCB415F52E7D6A89CA9C3ABC37FAC0FAEFB (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:157>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___m_OnKeyboardOpened;
 		return L_0;
 	}
 }
-// Method Definition Index: 137783
+// Method Definition Index: 140965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_onKeyboardOpened_m7A19EC9578639087C8663F4D15D1F248D3DAD8ED (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:158>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = ___0_value;
 		__this->___m_OnKeyboardOpened = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyboardOpened), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137784
+// Method Definition Index: 140966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* XRKeyboardDisplay_get_onKeyboardClosed_m2221A8885589DCDAA9C085BAFC5F93726C938D64 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:169>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___m_OnKeyboardClosed;
 		return L_0;
 	}
 }
-// Method Definition Index: 137785
+// Method Definition Index: 140967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_onKeyboardClosed_mF92B13B760510C17047DFDB5217B112AFC8BC7A7 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:170>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = ___0_value;
 		__this->___m_OnKeyboardClosed = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyboardClosed), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137786
+// Method Definition Index: 140968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* XRKeyboardDisplay_get_onKeyboardFocusChanged_m04BE4E6638CCCFBBA46320611F94E574160AB59B (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:181>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___m_OnKeyboardFocusChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137787
+// Method Definition Index: 140969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_set_onKeyboardFocusChanged_mBE04AD1D693629AC75A477DFE6B17F7ECBE6E222 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:182>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = ___0_value;
 		__this->___m_OnKeyboardFocusChanged = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyboardFocusChanged), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137788
+// Method Definition Index: 140970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Awake_mCAEB2588D395AFCCD07D679757B4E355123650C0 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9147,9 +9683,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Awake_mCAEB2588D395AFC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:196>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		__this->___m_ActiveKeyboard = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveKeyboard), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:198>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_1 = __this->___m_InputField;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -9160,9 +9698,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Awake_mCAEB2588D395AFC
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:201>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_3 = __this->___m_InputField;
 		NullCheck(L_3);
 		TMP_InputField_set_resetOnDeActivation_mCB035C9EADE4A6896C42DDCEC996D00D4A7F6CB2_inline(L_3, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:204>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_4 = __this->___m_InputField;
 		NullCheck(L_4);
 		TMP_InputField_set_shouldHideSoftKeyboard_m0414B5C0C3B07F0371671963D699EEA303D8A13E(L_4, (bool)1, NULL);
@@ -9170,6 +9710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Awake_mCAEB2588D395AFC
 
 IL_0032:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:207>
 		bool L_5 = __this->___m_AlwaysObserveKeyboard;
 		if (!L_5)
 		{
@@ -9187,16 +9728,18 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:208>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StartObservingKeyboard_mA92E4DB88300FB94C5C1FC2CC923C19F8A7CB29F(__this, L_8, NULL);
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 137789
+// Method Definition Index: 140971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnEnable_m1123C5D76384045D67DFE6FD6AD209FE2C9EC53B (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9209,6 +9752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnEnable_m1123C5D76384
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:216>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_InputField;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9219,6 +9763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnEnable_m1123C5D76384
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:217>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_2 = __this->___m_InputField;
 		NullCheck(L_2);
 		SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* L_3;
@@ -9231,10 +9776,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnEnable_m1123C5D76384
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:218>
 		return;
 	}
 }
-// Method Definition Index: 137790
+// Method Definition Index: 140972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnDisable_m724298AA29A2B3CABDB76F6DBAEB1DFF9E549D2C (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9249,6 +9795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnDisable_m724298AA29A
 	bool V_0 = false;
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:225>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_InputField;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9259,6 +9806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnDisable_m724298AA29A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:226>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_2 = __this->___m_InputField;
 		NullCheck(L_2);
 		SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* L_3;
@@ -9271,6 +9819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnDisable_m724298AA29A
 
 IL_002a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:229>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_ActiveKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -9307,6 +9856,7 @@ IL_0052:
 IL_0053:
 	{
 		V_0 = (bool)G_B6_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:230>
 		bool L_11 = __this->___m_HideKeyboardOnDisable;
 		bool L_12 = V_0;
 		if (!((int32_t)((int32_t)L_11&(int32_t)L_12)))
@@ -9325,6 +9875,7 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:231>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_15 = __this->___m_ActiveKeyboard;
 		NullCheck(L_15);
 		VirtualActionInvoker0::Invoke(18, L_15);
@@ -9332,19 +9883,22 @@ IL_0053:
 
 IL_0076:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:232>
 		return;
 	}
 }
-// Method Definition Index: 137791
+// Method Definition Index: 140973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnDestroy_m732CCA62F6CC6AFD5A09D3B081AD618573B7F8EE (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:239>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:240>
 		return;
 	}
 }
-// Method Definition Index: 137792
+// Method Definition Index: 140974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Start_m0613A41B48099042AAF960D43A1AA04F9683F120 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9355,6 +9909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Start_m0613A41B4809904
 	}
 	int32_t G_B6_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:248>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_ActiveKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9374,6 +9929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_Start_m0613A41B4809904
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:249>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_3;
 		L_3 = GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69_inline(NULL);
 		NullCheck(L_3);
@@ -9385,6 +9941,7 @@ IL_0016:
 
 IL_0026:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:252>
 		bool L_5 = __this->___m_AlwaysObserveKeyboard;
 		if (!L_5)
 		{
@@ -9408,22 +9965,25 @@ IL_0046:
 
 IL_0047:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:253>
 		if (!G_B6_0)
 		{
 			goto IL_0055;
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:254>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_9 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StartObservingKeyboard_mA92E4DB88300FB94C5C1FC2CC923C19F8A7CB29F(__this, L_9, NULL);
 	}
 
 IL_0055:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:255>
 		return;
 	}
 }
-// Method Definition Index: 137793
+// Method Definition Index: 140975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_SetKeyboard_m9E268A5020D7436A2CB8DA66375720B9C1E9DB34 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_updateKeyboard, bool ___1_observeKeyboard, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9433,6 +9993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_SetKeyboard_m9E268A502
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:259>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_updateKeyboard;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_1 = __this->___m_Keyboard;
 		if ((!(((RuntimeObject*)(XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3*)L_0) == ((RuntimeObject*)(XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3*)L_1))))
@@ -9441,19 +10002,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_SetKeyboard_m9E268A502
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:260>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:262>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:265>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_3 = ___0_updateKeyboard;
 		__this->___m_Keyboard = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Keyboard), (void*)L_3);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:268>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_4 = __this->___m_Keyboard;
 		__this->___m_ActiveKeyboard = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveKeyboard), (void*)L_4);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:270>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_ActiveKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -9480,16 +10046,18 @@ IL_000a:
 
 IL_0042:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:271>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_9 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StartObservingKeyboard_mA92E4DB88300FB94C5C1FC2CC923C19F8A7CB29F(__this, L_9, NULL);
 	}
 
 IL_004e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:272>
 		return;
 	}
 }
-// Method Definition Index: 137794
+// Method Definition Index: 140976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StartObservingKeyboard_mA92E4DB88300FB94C5C1FC2CC923C19F8A7CB29F (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_activeKeyboard, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9506,6 +10074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StartObservingKeyboard
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:276>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_activeKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9525,11 +10094,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StartObservingKeyboard
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:277>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:279>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_3 = ___0_activeKeyboard;
 		NullCheck(L_3);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_4;
@@ -9538,6 +10109,7 @@ IL_0012:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_5, __this, (intptr_t)((void*)XRKeyboardDisplay_OnTextUpdate_mC190E220B5819F3CB00778D236EC2A138F1F303C_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8(L_4, L_5, UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:280>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_6 = ___0_activeKeyboard;
 		NullCheck(L_6);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_7;
@@ -9546,6 +10118,7 @@ IL_0012:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_8, __this, (intptr_t)((void*)XRKeyboardDisplay_OnTextSubmit_mE33083A9D7450E85C4A7AC8FA484D84E0EFA2652_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
 		UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8(L_7, L_8, UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:281>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_9 = ___0_activeKeyboard;
 		NullCheck(L_9);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_10;
@@ -9554,6 +10127,7 @@ IL_0012:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_11, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardClosing_mD815D4CD4E71ABFC16E0F8A1D1B745F6B2C71807_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8(L_10, L_11, UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:282>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_12 = ___0_activeKeyboard;
 		NullCheck(L_12);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_13;
@@ -9562,6 +10136,7 @@ IL_0012:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_14, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardOpening_mC9C2DF01805C6059191FA1498EA59B0CC4E16614_RuntimeMethod_var), NULL);
 		NullCheck(L_13);
 		UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8(L_13, L_14, UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:283>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_15 = ___0_activeKeyboard;
 		NullCheck(L_15);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_16;
@@ -9570,11 +10145,13 @@ IL_0012:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_17, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardFocusChanged_m90597053BF1B390483C6FDD79838BFB87EC2711F_RuntimeMethod_var), NULL);
 		NullCheck(L_16);
 		UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8(L_16, L_17, UnityEvent_1_AddListener_mA8E3AB4CD6B739F1C4775071630913AA30A881C8_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:285>
 		__this->___m_IsActivelyObservingKeyboard = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:286>
 		return;
 	}
 }
-// Method Definition Index: 137795
+// Method Definition Index: 140977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_activeKeyboard, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9591,6 +10168,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StopObservingKeyboard_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:290>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_activeKeyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -9601,11 +10179,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_StopObservingKeyboard_
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:291>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:293>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_activeKeyboard;
 		NullCheck(L_2);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_3;
@@ -9614,6 +10194,7 @@ IL_000a:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_4, __this, (intptr_t)((void*)XRKeyboardDisplay_OnTextUpdate_mC190E220B5819F3CB00778D236EC2A138F1F303C_RuntimeMethod_var), NULL);
 		NullCheck(L_3);
 		UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86(L_3, L_4, UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:294>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = ___0_activeKeyboard;
 		NullCheck(L_5);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_6;
@@ -9622,6 +10203,7 @@ IL_000a:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_7, __this, (intptr_t)((void*)XRKeyboardDisplay_OnTextSubmit_mE33083A9D7450E85C4A7AC8FA484D84E0EFA2652_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86(L_6, L_7, UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:295>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8 = ___0_activeKeyboard;
 		NullCheck(L_8);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_9;
@@ -9630,6 +10212,7 @@ IL_000a:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_10, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardClosing_mD815D4CD4E71ABFC16E0F8A1D1B745F6B2C71807_RuntimeMethod_var), NULL);
 		NullCheck(L_9);
 		UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86(L_9, L_10, UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:296>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_11 = ___0_activeKeyboard;
 		NullCheck(L_11);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_12;
@@ -9638,6 +10221,7 @@ IL_000a:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_13, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardOpening_mC9C2DF01805C6059191FA1498EA59B0CC4E16614_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
 		UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86(L_12, L_13, UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:297>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_14 = ___0_activeKeyboard;
 		NullCheck(L_14);
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_15;
@@ -9646,11 +10230,13 @@ IL_000a:
 		UnityAction_1__ctor_mA71659D9476D567F616DF640A65120E609FD2830(L_16, __this, (intptr_t)((void*)XRKeyboardDisplay_KeyboardFocusChanged_m90597053BF1B390483C6FDD79838BFB87EC2711F_RuntimeMethod_var), NULL);
 		NullCheck(L_15);
 		UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86(L_15, L_16, UnityEvent_1_RemoveListener_m2323BB8F7B82BA9EFF4985826BCDCB5727A46F86_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:299>
 		__this->___m_IsActivelyObservingKeyboard = (bool)0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:300>
 		return;
 	}
 }
-// Method Definition Index: 137796
+// Method Definition Index: 140978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnInputFieldGainedFocus_m6E0AFFF8377D5E070C882527B266EF8362C69B85 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9660,6 +10246,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnInputFieldGainedFocu
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:306>
 		bool L_0 = __this->___m_IsActivelyObservingKeyboard;
 		if (!L_0)
 		{
@@ -9675,6 +10262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnInputFieldGainedFocu
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:308>
 		bool L_2 = __this->___m_UseSceneKeyboard;
 		if (!L_2)
 		{
@@ -9694,6 +10282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnInputFieldGainedFocu
 
 IL_0026:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:309>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_5;
 		L_5 = GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69_inline(NULL);
 		NullCheck(L_5);
@@ -9702,6 +10291,7 @@ IL_0026:
 
 IL_0030:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:312>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_6 = __this->___m_InputField;
 		NullCheck(L_6);
 		int32_t L_7;
@@ -9716,6 +10306,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:313>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_10 = __this->___m_InputField;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_11 = __this->___m_ActiveKeyboard;
 		NullCheck(L_11);
@@ -9727,11 +10318,13 @@ IL_0030:
 
 IL_005e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:315>
 		return;
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:318>
 		bool L_13 = __this->___m_ClearTextOnOpen;
 		if (!L_13)
 		{
@@ -9739,6 +10332,7 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:319>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_14 = __this->___m_InputField;
 		String_t* L_15 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		NullCheck(L_14);
@@ -9747,6 +10341,7 @@ IL_005f:
 
 IL_0077:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:322>
 		bool L_16 = __this->___m_UseSceneKeyboard;
 		if (!L_16)
 		{
@@ -9766,6 +10361,7 @@ IL_0077:
 
 IL_008d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:324>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_19;
 		L_19 = GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69_inline(NULL);
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_20 = __this->___m_InputField;
@@ -9777,6 +10373,7 @@ IL_008d:
 
 IL_00a5:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:328>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_22 = __this->___m_ActiveKeyboard;
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_23 = __this->___m_InputField;
 		bool L_24 = __this->___m_MonitorInputFieldCharacterLimit;
@@ -9786,6 +10383,7 @@ IL_00a5:
 
 IL_00bc:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:332>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_25 = __this->___m_InputField;
 		NullCheck(L_25);
 		int32_t L_26;
@@ -9800,6 +10398,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:333>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_29 = __this->___m_InputField;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_30 = __this->___m_ActiveKeyboard;
 		NullCheck(L_30);
@@ -9811,15 +10410,18 @@ IL_00bc:
 
 IL_00ea:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:336>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_32 = __this->___m_OnKeyboardOpened;
 		NullCheck(L_32);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_32, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:338>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_33 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StartObservingKeyboard_mA92E4DB88300FB94C5C1FC2CC923C19F8A7CB29F(__this, L_33, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:339>
 		return;
 	}
 }
-// Method Definition Index: 137797
+// Method Definition Index: 140979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnTextSubmit_mE33083A9D7450E85C4A7AC8FA484D84E0EFA2652 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9831,11 +10433,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnTextSubmit_mE33083A9
 	UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* G_B2_0 = NULL;
 	UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:343>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_0 = ___0_args;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = KeyboardTextEventArgs_get_keyboardText_m22134CB2381CDFA34C52B71F44A33550A8A48460_inline(L_0, NULL);
 		XRKeyboardDisplay_UpdateText_m1AE2F3C51605C469517AFB03E16B6EA54CA9564A(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:344>
 		UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* L_2 = __this->___m_OnTextSubmitted;
 		UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* L_3 = L_2;
 		if (L_3)
@@ -9861,6 +10465,7 @@ IL_0018:
 
 IL_0023:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:345>
 		bool L_6 = __this->___m_ClearTextOnSubmit;
 		if (!L_6)
 		{
@@ -9868,6 +10473,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:347>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_7;
 		L_7 = XRKeyboardDisplay_get_inputField_m6B77146EA05ACFBA7FE466AA11F2A40E55908A12_inline(__this, NULL);
 		String_t* L_8 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
@@ -9877,13 +10483,15 @@ IL_0023:
 
 IL_003b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:349>
 		return;
 	}
 }
-// Method Definition Index: 137798
+// Method Definition Index: 140980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnTextUpdate_mC190E220B5819F3CB00778D236EC2A138F1F303C (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* ___0_args, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:353>
 		bool L_0 = __this->___m_UpdateOnKeyPress;
 		if (L_0)
 		{
@@ -9891,26 +10499,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_OnTextUpdate_mC190E220
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:354>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:356>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_1 = ___0_args;
 		NullCheck(L_1);
 		String_t* L_2;
 		L_2 = KeyboardTextEventArgs_get_keyboardText_m22134CB2381CDFA34C52B71F44A33550A8A48460_inline(L_1, NULL);
 		XRKeyboardDisplay_UpdateText_m1AE2F3C51605C469517AFB03E16B6EA54CA9564A(__this, L_2, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:357>
 		return;
 	}
 }
-// Method Definition Index: 137799
+// Method Definition Index: 140981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_UpdateText_m1AE2F3C51605C469517AFB03E16B6EA54CA9564A (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:361>
 		String_t* L_0 = ___0_text;
 		V_0 = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:364>
 		bool L_1 = __this->___m_MonitorInputFieldCharacterLimit;
 		if (!L_1)
 		{
@@ -9932,6 +10545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_UpdateText_m1AE2F3C516
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:365>
 		String_t* L_6 = V_0;
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_7 = __this->___m_InputField;
 		NullCheck(L_7);
@@ -9945,10 +10559,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_UpdateText_m1AE2F3C516
 
 IL_0030:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:367>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_10 = __this->___m_InputField;
 		String_t* L_11 = V_0;
 		NullCheck(L_10);
 		TMP_InputField_set_text_m684E9CDA2D9E82D1C497B5E03DBE79C00584FF62(L_10, L_11, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:370>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_12 = __this->___m_InputField;
 		NullCheck(L_12);
 		int32_t L_13;
@@ -9963,6 +10579,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:371>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_16 = __this->___m_InputField;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_17 = __this->___m_ActiveKeyboard;
 		NullCheck(L_17);
@@ -9974,10 +10591,11 @@ IL_0030:
 
 IL_006a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:372>
 		return;
 	}
 }
-// Method Definition Index: 137800
+// Method Definition Index: 140982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardOpening_mC9C2DF01805C6059191FA1498EA59B0CC4E16614 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9987,6 +10605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardOpening_mC9C2D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:378>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_0 = ___0_args;
 		NullCheck(L_0);
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_1;
@@ -10001,11 +10620,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardOpening_mC9C2D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:379>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:381>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_4 = __this->___m_InputField;
 		NullCheck(L_4);
 		bool L_5;
@@ -10023,16 +10644,18 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:382>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_7 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15(__this, L_7, NULL);
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:383>
 		return;
 	}
 }
-// Method Definition Index: 137801
+// Method Definition Index: 140983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardClosing_mD815D4CD4E71ABFC16E0F8A1D1B745F6B2C71807 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10042,6 +10665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardClosing_mD815D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:389>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_0 = ___0_args;
 		NullCheck(L_0);
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_1;
@@ -10056,11 +10680,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardClosing_mD815D
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:390>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:392>
 		bool L_4 = __this->___m_AlwaysObserveKeyboard;
 		if (L_4)
 		{
@@ -10068,19 +10694,22 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:393>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15(__this, L_5, NULL);
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:395>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_6 = __this->___m_OnKeyboardClosed;
 		NullCheck(L_6);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:396>
 		return;
 	}
 }
-// Method Definition Index: 137802
+// Method Definition Index: 140984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardFocusChanged_m90597053BF1B390483C6FDD79838BFB87EC2711F (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10090,6 +10719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardFocusChanged_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:402>
 		KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* L_0 = ___0_args;
 		NullCheck(L_0);
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_1;
@@ -10104,11 +10734,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay_KeyboardFocusChanged_m
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:403>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:405>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_4 = __this->___m_InputField;
 		NullCheck(L_4);
 		bool L_5;
@@ -10126,12 +10758,14 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:406>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_7 = __this->___m_ActiveKeyboard;
 		XRKeyboardDisplay_StopObservingKeyboard_m4F39EC10E3A8B227A7FE48881B0A5B6C47E04B15(__this, L_7, NULL);
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:409>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_8 = __this->___m_InputField;
 		NullCheck(L_8);
 		bool L_9;
@@ -10142,6 +10776,7 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:410>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_10 = __this->___m_OnKeyboardFocusChanged;
 		NullCheck(L_10);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_10, NULL);
@@ -10149,10 +10784,11 @@ IL_0035:
 
 IL_004d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:411>
 		return;
 	}
 }
-// Method Definition Index: 137803
+// Method Definition Index: 140985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay__ctor_m6E3CE1669127320EFE7B43966BE0009E5A546D67 (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10164,20 +10800,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay__ctor_m6E3CE1669127320
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:63>
 		__this->___m_UpdateOnKeyPress = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:125>
 		__this->___m_HideKeyboardOnDisable = (bool)1;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:138>
 		UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257* L_0 = (UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257*)il2cpp_codegen_object_new(UnityEvent_1_tC9859540CF1468306CAB6D758C0A0D95DBCEC257_il2cpp_TypeInfo_var);
 		UnityEvent_1__ctor_m0F7D790DACD6F3D18E865D01FE4427603C1B0CC6(L_0, UnityEvent_1__ctor_m0F7D790DACD6F3D18E865D01FE4427603C1B0CC6_RuntimeMethod_var);
 		__this->___m_OnTextSubmitted = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnTextSubmitted), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:150>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977*)il2cpp_codegen_object_new(UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var);
 		UnityEvent__ctor_m03D3E5121B9A6100351984D0CE3050B909CD3235(L_1, NULL);
 		__this->___m_OnKeyboardOpened = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyboardOpened), (void*)L_1);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:162>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_2 = (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977*)il2cpp_codegen_object_new(UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var);
 		UnityEvent__ctor_m03D3E5121B9A6100351984D0CE3050B909CD3235(L_2, NULL);
 		__this->___m_OnKeyboardClosed = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnKeyboardClosed), (void*)L_2);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:174>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_3 = (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977*)il2cpp_codegen_object_new(UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var);
 		UnityEvent__ctor_m03D3E5121B9A6100351984D0CE3050B909CD3235(L_3, NULL);
 		__this->___m_OnKeyboardFocusChanged = L_3;
@@ -10194,25 +10836,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardDisplay__ctor_m6E3CE1669127320
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137804
+// Method Definition Index: 140986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* KeyboardBaseEventArgs_get_keyboard_mC6EF5C2B4A8C82CBC9C3F2724347A0AE3933EA8C (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:17>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137805
+// Method Definition Index: 140987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:17>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_value;
 		__this->___U3CkeyboardU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyboardU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137806
+// Method Definition Index: 140988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBaseEventArgs__ctor_m6424D64D99D34DD000EBF5A061621F2E1B022C78 (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10228,25 +10872,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBaseEventArgs__ctor_m6424D64D99D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137807
+// Method Definition Index: 140989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyboardTextEventArgs_get_keyboardText_m22134CB2381CDFA34C52B71F44A33550A8A48460 (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:28>
 		String_t* L_0 = __this->___U3CkeyboardTextU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137808
+// Method Definition Index: 140990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8 (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:28>
 		String_t* L_0 = ___0_value;
 		__this->___U3CkeyboardTextU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyboardTextU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137809
+// Method Definition Index: 140991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardTextEventArgs__ctor_mA31ECAE845C31A981AD389D4127311EF40769C7C (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10262,25 +10908,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardTextEventArgs__ctor_mA31ECAE845C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137810
+// Method Definition Index: 140992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* KeyboardKeyEventArgs_get_key_mE7F8D945B41B1E5C6EA7107F399E18BB67246BE9 (KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:39>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_0 = __this->___U3CkeyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137811
+// Method Definition Index: 140993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardKeyEventArgs_set_key_m3C7CAC3489D33334140E94E29B8448F83F0DA2A0 (KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:39>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_0 = ___0_value;
 		__this->___U3CkeyU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137812
+// Method Definition Index: 140994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardKeyEventArgs__ctor_mB1E3DD8F496651D9004A9FFA4A50947C5AC3BF3E (KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10296,24 +10944,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardKeyEventArgs__ctor_mB1E3DD8F4966
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137813
+// Method Definition Index: 140995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardBoolEventArgs_get_value_m996B432D407A53193EC60A3BE93602517B79CAE8 (KeyboardBoolEventArgs_t494690F2A448149DB6F015C2850AE584CB28A497* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:50>
 		bool L_0 = __this->___U3CvalueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137814
+// Method Definition Index: 140996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBoolEventArgs_set_value_m2F343B1973D0863FD4B61082F644EB58CA435850 (KeyboardBoolEventArgs_t494690F2A448149DB6F015C2850AE584CB28A497* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:50>
 		bool L_0 = ___0_value;
 		__this->___U3CvalueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137815
+// Method Definition Index: 140997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBoolEventArgs__ctor_mE6C69A9EEF2E5B980B04584DE015296591525359 (KeyboardBoolEventArgs_t494690F2A448149DB6F015C2850AE584CB28A497* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10329,25 +10979,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBoolEventArgs__ctor_mE6C69A9EEF2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137816
+// Method Definition Index: 140998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KeyboardLayoutEventArgs_get_layout_mCB6C063B2B2F9D54CC7D93FFE7CF534B33AAF706 (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:61>
 		String_t* L_0 = __this->___U3ClayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137817
+// Method Definition Index: 140999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardLayoutEventArgs_set_layout_m288E0C549EB829D1546B1F66903606E8888541E2 (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:61>
 		String_t* L_0 = ___0_value;
 		__this->___U3ClayoutU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClayoutU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137818
+// Method Definition Index: 141000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardLayoutEventArgs__ctor_m9672351A08E7C67A4B01948F30E0F8B9B21F13AE (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10363,41 +11015,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardLayoutEventArgs__ctor_m9672351A0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137819
+// Method Definition Index: 141001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardModifiersEventArgs_get_shiftValue_m94F6431F0BBFC0769375012E6BE72F2EBBA7BE0C (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:72>
 		bool L_0 = __this->___U3CshiftValueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137820
+// Method Definition Index: 141002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs_set_shiftValue_mD0A5CB3DEE67374D0641100408352E22508FB8C9 (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:72>
 		bool L_0 = ___0_value;
 		__this->___U3CshiftValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137821
+// Method Definition Index: 141003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyboardModifiersEventArgs_get_capsLockValue_m07131747B60A617792E6D5B22C82C7AC59D48712 (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:77>
 		bool L_0 = __this->___U3CcapsLockValueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137822
+// Method Definition Index: 141004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs_set_capsLockValue_m49DE42E1A275D9950946F78AE72C6A1640450A0E (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:77>
 		bool L_0 = ___0_value;
 		__this->___U3CcapsLockValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137823
+// Method Definition Index: 141005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs__ctor_m287C445C911050888567490379C1DE00BE3B2367 (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10413,7 +11069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs__ctor_m287C44
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137824
+// Method Definition Index: 141006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardEvent__ctor_m8AEDDFF22F694E2344093021CB3B0A720BF9D17B (KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10435,7 +11091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardEvent__ctor_m8AEDDFF22F694E23440
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137825
+// Method Definition Index: 141007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardTextEvent__ctor_m471C74AD38605094DE63161E095517043E1177F8 (KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10457,7 +11113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardTextEvent__ctor_m471C74AD3860509
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137826
+// Method Definition Index: 141008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardKeyEvent__ctor_mA7F4C7C00522F6A6223F945612B282F9DB443A0D (KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10479,7 +11135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardKeyEvent__ctor_mA7F4C7C00522F6A6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137827
+// Method Definition Index: 141009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBoolEvent__ctor_mA5C77DADB50EE30BA10452CA2EA407E8F71D8631 (KeyboardBoolEvent_tDDD2074FA6651C650B9E6B513B876F6E762D6CA2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10501,7 +11157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardBoolEvent__ctor_mA5C77DADB50EE30
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137828
+// Method Definition Index: 141010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardLayoutEvent__ctor_m46B4010B03BC53BC4330571779E519AE461CBFB7 (KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10523,7 +11179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardLayoutEvent__ctor_m46B4010B03BC5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137829
+// Method Definition Index: 141011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEvent__ctor_mB494AB435BC3869BDC664D86EBCDEBABDE0F1D03 (KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10545,87 +11201,98 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyboardModifiersEvent__ctor_mB494AB435B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137830
+// Method Definition Index: 141012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* XRKeyboardKey_get_keyFunction_mF38E5DD9DB1D9439BD30A9F92FC7243DCC72377A (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:22>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137831
+// Method Definition Index: 141013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyFunction_m99ADB71CA491F69FA3B79589B5E55014F52EA153 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:23>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = ___0_value;
 		__this->___m_KeyFunction = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyFunction), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137832
+// Method Definition Index: 141014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRKeyboardKey_get_keyCode_m1074C147E8755B5AA57D77F55C244AA43F2F3C62 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:34>
 		int32_t L_0 = __this->___m_KeyCode;
 		return L_0;
 	}
 }
-// Method Definition Index: 137833
+// Method Definition Index: 141015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyCode_m0CFB94D14EC2BDCF1551FEC929E3116B69683668 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:35>
 		int32_t L_0 = ___0_value;
 		__this->___m_KeyCode = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137834
+// Method Definition Index: 141016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_get_character_m4F5222D56777895AD72B6FF6393C0EA783D145D1 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:47>
 		String_t* L_0 = __this->___m_Character;
 		return L_0;
 	}
 }
-// Method Definition Index: 137835
+// Method Definition Index: 141017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_character_m7DB885CC64169E7D1BBD63EE0CB8492CDA2E48B8 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:48>
 		String_t* L_0 = ___0_value;
 		__this->___m_Character = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Character), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137836
+// Method Definition Index: 141018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_get_displayCharacter_m52CF79599C4C1DF77329AE9C05D03636C8C34A18 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:60>
 		String_t* L_0 = __this->___m_DisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137837
+// Method Definition Index: 141019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_displayCharacter_mDA40D2EE14E40A665D7C15D9B56509CF89C689FD (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:63>
 		String_t* L_0 = ___0_value;
 		__this->___m_DisplayCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisplayCharacter), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:64>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 137838
+// Method Definition Index: 141020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* XRKeyboardKey_get_displayIcon_m7D6FF6BDA716EB342FB53A6CC084E7A5FDFB1C2C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:77>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_DisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137839
+// Method Definition Index: 141021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_displayIcon_m57A54283C3DFD8A7AA27C8C00A25D9FF8C879901 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10635,9 +11302,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_displayIcon_m57A54283C
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:80>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_DisplayIcon = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DisplayIcon), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:81>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_1 = __this->___m_IconComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -10648,10 +11317,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_displayIcon_m57A54283C
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:83>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3 = __this->___m_IconComponent;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_4 = __this->___m_DisplayIcon;
 		NullCheck(L_3);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_3, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:84>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = __this->___m_IconComponent;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_6 = __this->___m_DisplayIcon;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
@@ -10663,56 +11334,65 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_displayIcon_m57A54283C
 
 IL_003d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:87>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 137840
+// Method Definition Index: 141022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_get_shiftCharacter_m215B1B216075F7F3E95E3AFD5B13C803E644EADD (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:100>
 		String_t* L_0 = __this->___m_ShiftCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137841
+// Method Definition Index: 141023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftCharacter_m5B4D304E13F5F6D6035C84B191031FC14455C8FB (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:101>
 		String_t* L_0 = ___0_value;
 		__this->___m_ShiftCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftCharacter), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137842
+// Method Definition Index: 141024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_get_shiftDisplayCharacter_m022D6C9FB3C2CED26F126C04ACB4D67B128E9CC7 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:114>
 		String_t* L_0 = __this->___m_ShiftDisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137843
+// Method Definition Index: 141025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftDisplayCharacter_mFDC15E7A36D727779307B0E0C5F628203F03F110 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:117>
 		String_t* L_0 = ___0_value;
 		__this->___m_ShiftDisplayCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftDisplayCharacter), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:118>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 137844
+// Method Definition Index: 141026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* XRKeyboardKey_get_shiftDisplayIcon_mA0E87E79BC58D5E44AC6F0F2C0CB016CE9E8645B (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:131>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_ShiftDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137845
+// Method Definition Index: 141027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftDisplayIcon_mFACDC49A6F95427B5175DC1F444CC4F547CA3E45 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10722,9 +11402,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftDisplayIcon_mFACD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:134>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_ShiftDisplayIcon = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftDisplayIcon), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:135>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_1 = __this->___m_IconComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -10735,11 +11417,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftDisplayIcon_mFACD
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:137>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_3 = __this->___m_IconComponent;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_4;
 		L_4 = XRKeyboardKey_get_shiftDisplayIcon_mA0E87E79BC58D5E44AC6F0F2C0CB016CE9E8645B_inline(__this, NULL);
 		NullCheck(L_3);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_3, L_4, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:138>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = __this->___m_IconComponent;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_6;
 		L_6 = XRKeyboardKey_get_shiftDisplayIcon_mA0E87E79BC58D5E44AC6F0F2C0CB016CE9E8645B_inline(__this, NULL);
@@ -10752,144 +11436,163 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftDisplayIcon_mFACD
 
 IL_003d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:141>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 137846
+// Method Definition Index: 141028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardKey_get_updateOnKeyDown_mAF2BD877367B9BFC8524E332E4920294AB56A218 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:153>
 		bool L_0 = __this->___m_UpdateOnKeyDown;
 		return L_0;
 	}
 }
-// Method Definition Index: 137847
+// Method Definition Index: 141029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_updateOnKeyDown_m57346E617FF32982F9CE1EAE02F729CD745576B3 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:154>
 		bool L_0 = ___0_value;
 		__this->___m_UpdateOnKeyDown = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137848
+// Method Definition Index: 141030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* XRKeyboardKey_get_textComponent_m0434DBCF4E17DECFF74A2AAEB9291D8517F69FCB (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:165>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_0 = __this->___m_TextComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137849
+// Method Definition Index: 141031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_textComponent_m598457DD0E30969C8B62E5D14CEDD08C507D3A97 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:166>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_0 = ___0_value;
 		__this->___m_TextComponent = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TextComponent), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137850
+// Method Definition Index: 141032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* XRKeyboardKey_get_iconComponent_mE140C7C564710E849CBA4D3D4CA9C5A79D66DEF2 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:177>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___m_IconComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137851
+// Method Definition Index: 141033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_iconComponent_mADAE901FF8B8C389488312EB5CE9942B6717B41A (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:178>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = ___0_value;
 		__this->___m_IconComponent = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_IconComponent), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137852
+// Method Definition Index: 141034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* XRKeyboardKey_get_highlightComponent_m54AB1A28FDE6B3AC37B52FCAF8A7C4A0ED6E7BCA (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:189>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___m_HighlightComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137853
+// Method Definition Index: 141035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_highlightComponent_m57026605ADC2501BE8A39D03F324CD255E19FBB8 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:190>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = ___0_value;
 		__this->___m_HighlightComponent = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HighlightComponent), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137854
+// Method Definition Index: 141036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* XRKeyboardKey_get_audioSource_mE73EFCB94C19915D0C664119C544D88301526F4B (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:201>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___m_AudioSource;
 		return L_0;
 	}
 }
-// Method Definition Index: 137855
+// Method Definition Index: 141037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_audioSource_mA1DBD7C1DB68A6320337112E7069D32E482DB3BA (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:202>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = ___0_value;
 		__this->___m_AudioSource = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AudioSource), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137856
+// Method Definition Index: 141038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool XRKeyboardKey_get_shifted_m501B89874D6A4B241F9F31DDAFCD9CB4A222918E (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:215>
 		bool L_0 = __this->___m_Shifted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137857
+// Method Definition Index: 141039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shifted_m277945478FE8722DDF7B51897FF07F1F41385594 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:218>
 		bool L_0 = ___0_value;
 		__this->___m_Shifted = L_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:219>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:220>
 		return;
 	}
 }
-// Method Definition Index: 137858
+// Method Definition Index: 141040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRKeyboardKey_get_lastClickTime_mBAAC9141B44704FD911DFFF39261721873851975 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:226>
 		float L_0 = __this->___m_LastClickTime;
 		return L_0;
 	}
 }
-// Method Definition Index: 137859
+// Method Definition Index: 141041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float XRKeyboardKey_get_timeSinceLastClick_m2E3C0923861F209E36C3F3FA7C2364EA9DA8CBD7 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:231>
 		float L_0;
 		L_0 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
 		float L_1 = __this->___m_LastClickTime;
 		return ((float)il2cpp_codegen_subtract(L_0, L_1));
 	}
 }
-// Method Definition Index: 137860
+// Method Definition Index: 141042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* XRKeyboardKey_get_keyboard_m950E137C99CDED7E035EF47F3733522B6A4EB4DB (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:238>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137861
+// Method Definition Index: 141043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyboard_mB523A654DD354C4926B7BEDC978751D79865AD85 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10905,6 +11608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyboard_mB523A654DD35
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:241>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10915,6 +11619,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyboard_mB523A654DD35
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:243>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = __this->___m_Keyboard;
 		NullCheck(L_2);
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_3;
@@ -10923,6 +11628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyboard_mB523A654DD35
 		UnityAction_1__ctor_m3BFAA9A4433CCA05522ADADD42EFCFF51360B468(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 45)), NULL);
 		NullCheck(L_3);
 		UnityEvent_1_RemoveListener_m3AC6AAC6A1D899D3F1E2A0A3939EBB008967221C(L_3, L_4, UnityEvent_1_RemoveListener_m3AC6AAC6A1D899D3F1E2A0A3939EBB008967221C_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:244>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_Keyboard;
 		NullCheck(L_5);
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_6;
@@ -10935,9 +11641,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyboard_mB523A654DD35
 
 IL_0048:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:247>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8 = ___0_value;
 		__this->___m_Keyboard = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Keyboard), (void*)L_8);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:249>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_9 = __this->___m_Keyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_10;
@@ -10948,6 +11656,7 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:251>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_11 = __this->___m_Keyboard;
 		NullCheck(L_11);
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_12;
@@ -10956,6 +11665,7 @@ IL_0048:
 		UnityAction_1__ctor_m3BFAA9A4433CCA05522ADADD42EFCFF51360B468(L_13, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 45)), NULL);
 		NullCheck(L_12);
 		UnityEvent_1_AddListener_m2F9504E6A4B5CEA2B75DC89C1658540BD3B824F2(L_12, L_13, UnityEvent_1_AddListener_m2F9504E6A4B5CEA2B75DC89C1658540BD3B824F2_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:252>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_14 = __this->___m_Keyboard;
 		NullCheck(L_14);
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_15;
@@ -10968,19 +11678,23 @@ IL_0048:
 
 IL_0097:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:254>
 		return;
 	}
 }
-// Method Definition Index: 137862
+// Method Definition Index: 141044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_Start_m2CC0C08C5964F93A2D01927A9C94058D4546D053 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:260>
 		UIBehaviour_Start_mB12643ED6D859CD3682B4BF5B9CA7F72E8A72B45(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:261>
 		XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:262>
 		return;
 	}
 }
-// Method Definition Index: 137863
+// Method Definition Index: 141045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnDestroy_m9F4654125AAC28716CF0E5F8E2FA2153774041BC (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10994,7 +11708,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnDestroy_m9F4654125AAC287
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:267>
 		UIBehaviour_OnDestroy_mF225CF9163823F19BE5E2B2735D35898A20D608B(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:268>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11005,6 +11721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnDestroy_m9F4654125AAC287
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:270>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = __this->___m_Keyboard;
 		NullCheck(L_2);
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_3;
@@ -11013,6 +11730,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnDestroy_m9F4654125AAC287
 		UnityAction_1__ctor_m3BFAA9A4433CCA05522ADADD42EFCFF51360B468(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 45)), NULL);
 		NullCheck(L_3);
 		UnityEvent_1_RemoveListener_m3AC6AAC6A1D899D3F1E2A0A3939EBB008967221C(L_3, L_4, UnityEvent_1_RemoveListener_m3AC6AAC6A1D899D3F1E2A0A3939EBB008967221C_RuntimeMethod_var);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:271>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_Keyboard;
 		NullCheck(L_5);
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_6;
@@ -11025,15 +11743,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnDestroy_m9F4654125AAC287
 
 IL_004e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 137864
+// Method Definition Index: 141046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnPointerDown_m106234B6DDD079EFB7BFF40198EF87591C266D2C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:278>
 		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_0 = ___0_eventData;
 		Selectable_OnPointerDown_m4425D3C7641AAD2430A7E666F35047E2F3B623D3(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:279>
 		bool L_1 = __this->___m_UpdateOnKeyDown;
 		if (!L_1)
 		{
@@ -11049,20 +11770,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnPointerDown_m106234B6DDD
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:280>
 		VirtualActionInvoker0::Invoke(43, __this);
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:281>
 		return;
 	}
 }
-// Method Definition Index: 137865
+// Method Definition Index: 141047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnPointerClick_m6CCC9974082658F79975E83FD648C64BEDA0EF78 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:286>
 		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_0 = ___0_eventData;
 		Button_OnPointerClick_mB76B80D7374811C7BBE11DA188E2656904AE5422(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:287>
 		bool L_1 = __this->___m_UpdateOnKeyDown;
 		if (L_1)
 		{
@@ -11070,15 +11795,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnPointerClick_m6CCC997408
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:288>
 		VirtualActionInvoker0::Invoke(43, __this);
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:289>
 		return;
 	}
 }
-// Method Definition Index: 137866
+// Method Definition Index: 141048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyClick_m2832BC364FBC3E407F1F399D5AFD6B4A89ECB0C8 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11088,7 +11815,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyClick_m2832BC364FBC3E40
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:294>
 		VirtualActionInvoker0::Invoke(44, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:296>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11099,14 +11828,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyClick_m2832BC364FBC3E40
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:298>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_2 = __this->___m_KeyFunction;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_3 = __this->___m_Keyboard;
 		NullCheck(L_2);
 		VirtualActionInvoker2< XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3*, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(4, L_2, L_3, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:299>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_4 = __this->___m_KeyFunction;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_Keyboard;
 		NullCheck(L_4);
 		VirtualActionInvoker2< XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3*, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(5, L_4, L_5, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:300>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_6 = __this->___m_KeyFunction;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_7 = __this->___m_Keyboard;
 		NullCheck(L_6);
@@ -11116,12 +11848,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyClick_m2832BC364FBC3E40
 
 IL_004c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:305>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8 = __this->___m_Keyboard;
 		NullCheck(L_8);
 		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(6, L_8, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:306>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_9 = __this->___m_Keyboard;
 		NullCheck(L_9);
 		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(5, L_9, __this);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:307>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_10 = __this->___m_Keyboard;
 		NullCheck(L_10);
 		VirtualActionInvoker1< XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* >::Invoke(7, L_10, __this);
@@ -11129,13 +11864,15 @@ IL_004c:
 
 IL_0070:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:310>
 		float L_11;
 		L_11 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
 		__this->___m_LastClickTime = L_11;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:311>
 		return;
 	}
 }
-// Method Definition Index: 137867
+// Method Definition Index: 141049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyPressed_m74D21891D1FA65346110CD81BC01F76AB5B0EF58 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11146,6 +11883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyPressed_m74D21891D1FA65
 	}
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:318>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___m_AudioSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11156,6 +11894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyPressed_m74D21891D1FA65
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:320>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2 = __this->___m_AudioSource;
 		NullCheck(L_2);
 		bool L_3;
@@ -11166,6 +11905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyPressed_m74D21891D1FA65
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:321>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = __this->___m_AudioSource;
 		NullCheck(L_4);
 		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_4, NULL);
@@ -11173,13 +11913,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_KeyPressed_m74D21891D1FA65
 
 IL_0026:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:323>
 		float L_5;
 		L_5 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494((0.949999988f), (1.04999995f), NULL);
 		V_0 = L_5;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:324>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6 = __this->___m_AudioSource;
 		float L_7 = V_0;
 		NullCheck(L_6);
 		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_6, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:325>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8 = __this->___m_AudioSource;
 		NullCheck(L_8);
 		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_8, NULL);
@@ -11187,27 +11930,31 @@ IL_0026:
 
 IL_004d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:327>
 		return;
 	}
 }
-// Method Definition Index: 137868
+// Method Definition Index: 141050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnKeyboardShift_m7990E1EA32C750ADFB8C231C0AB2471B7245AA9C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* ___0_args, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:331>
 		KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* L_0 = ___0_args;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = KeyboardModifiersEventArgs_get_shiftValue_m94F6431F0BBFC0769375012E6BE72F2EBBA7BE0C_inline(L_0, NULL);
 		XRKeyboardKey_set_shifted_m277945478FE8722DDF7B51897FF07F1F41385594(__this, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:332>
 		return;
 	}
 }
-// Method Definition Index: 137869
+// Method Definition Index: 141051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_OnKeyboardLayoutChange_mA65B3779D7E41088AE7C62F144047C704CFA4D6C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* ___0_args, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:336>
 		KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* L_0 = ___0_args;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -11237,12 +11984,14 @@ IL_0023:
 IL_0024:
 	{
 		V_0 = (bool)G_B3_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:337>
 		bool L_6 = V_0;
 		XRKeyboardKey_EnableHighlight_m71312085311B446CCA2ADA9A85C5F149C4B6C0A4(__this, L_6, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:338>
 		return;
 	}
 }
-// Method Definition Index: 137870
+// Method Definition Index: 141052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_EnableHighlight_m71312085311B446CCA2ADA9A85C5F149C4B6C0A4 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11252,6 +12001,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_EnableHighlight_m713120853
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:346>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___m_HighlightComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11262,6 +12012,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_EnableHighlight_m713120853
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:348>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->___m_HighlightComponent;
 		bool L_3 = ___0_enable;
 		NullCheck(L_2);
@@ -11270,10 +12021,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_EnableHighlight_m713120853
 
 IL_001a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:350>
 		return;
 	}
 }
-// Method Definition Index: 137871
+// Method Definition Index: 141053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_RefreshDisplayCharacter_m3F4F512A726AA252B3684613F18CF2B5FD2B681A (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11283,6 +12035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_RefreshDisplayCharacter_m3
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:355>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11303,6 +12056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_RefreshDisplayCharacter_m3
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:356>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_4 = __this->___m_KeyFunction;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_5 = __this->___m_Keyboard;
 		NullCheck(L_4);
@@ -11311,6 +12065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_RefreshDisplayCharacter_m3
 
 IL_002e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:358>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_6 = __this->___m_IconComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -11321,11 +12076,13 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:360>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = __this->___m_IconComponent;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_9;
 		L_9 = VirtualFuncInvoker0< Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* >::Invoke(48, __this);
 		NullCheck(L_8);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_8, L_9, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:361>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = __this->___m_IconComponent;
 		NullCheck(L_10);
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11;
@@ -11339,17 +12096,21 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:363>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_13 = __this->___m_TextComponent;
 		NullCheck(L_13);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_13, (bool)0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:364>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_14 = __this->___m_IconComponent;
 		NullCheck(L_14);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_14, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:365>
 		return;
 	}
 
 IL_0079:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:369>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_15 = __this->___m_TextComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_16;
@@ -11360,14 +12121,17 @@ IL_0079:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:371>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_17 = __this->___m_TextComponent;
 		String_t* L_18;
 		L_18 = VirtualFuncInvoker0< String_t* >::Invoke(47, __this);
 		NullCheck(L_17);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_17, L_18);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:372>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_19 = __this->___m_TextComponent;
 		NullCheck(L_19);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_19, (bool)1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:373>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_20 = __this->___m_IconComponent;
 		NullCheck(L_20);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_20, (bool)0, NULL);
@@ -11375,14 +12139,16 @@ IL_0079:
 
 IL_00b0:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:375>
 		return;
 	}
 }
-// Method Definition Index: 137872
+// Method Definition Index: 141054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveDisplayCharacter_m960745112B20888EB993FAC05A06DA457B099E4C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:381>
 		String_t* L_0 = __this->___m_DisplayCharacter;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -11392,6 +12158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveDisplayCh
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:382>
 		String_t* L_2 = __this->___m_DisplayCharacter;
 		V_0 = L_2;
 		goto IL_0032;
@@ -11399,6 +12166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveDisplayCh
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:383>
 		String_t* L_3 = __this->___m_Character;
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -11408,6 +12176,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:384>
 		String_t* L_5 = __this->___m_Character;
 		V_0 = L_5;
 		goto IL_0032;
@@ -11415,12 +12184,14 @@ IL_0016:
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:386>
 		String_t* L_6 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		V_0 = L_6;
 	}
 
 IL_0032:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:389>
 		bool L_7 = __this->___m_Shifted;
 		if (!L_7)
 		{
@@ -11428,6 +12199,7 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:391>
 		String_t* L_8 = __this->___m_ShiftDisplayCharacter;
 		bool L_9;
 		L_9 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_8, NULL);
@@ -11437,6 +12209,7 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:392>
 		String_t* L_10 = __this->___m_ShiftDisplayCharacter;
 		V_0 = L_10;
 		goto IL_006d;
@@ -11444,6 +12217,7 @@ IL_0032:
 
 IL_0050:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:393>
 		String_t* L_11 = __this->___m_ShiftCharacter;
 		bool L_12;
 		L_12 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_11, NULL);
@@ -11453,6 +12227,7 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:394>
 		String_t* L_13 = __this->___m_ShiftCharacter;
 		V_0 = L_13;
 		goto IL_006d;
@@ -11460,6 +12235,7 @@ IL_0050:
 
 IL_0066:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:396>
 		String_t* L_14 = V_0;
 		NullCheck(L_14);
 		String_t* L_15;
@@ -11469,11 +12245,12 @@ IL_0066:
 
 IL_006d:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:399>
 		String_t* L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 137873
+// Method Definition Index: 141055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* XRKeyboardKey_GetEffectiveDisplayIcon_m821D1DD6FB1461CC971044240F3807C00CCF86A0 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11483,6 +12260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:404>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11514,6 +12292,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:405>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_7 = __this->___m_KeyFunction;
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_8 = __this->___m_Keyboard;
 		NullCheck(L_7);
@@ -11524,6 +12303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 
 IL_0043:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:407>
 		bool L_10 = __this->___m_Shifted;
 		if (L_10)
 		{
@@ -11541,10 +12321,11 @@ IL_0052:
 		return L_12;
 	}
 }
-// Method Definition Index: 137874
+// Method Definition Index: 141056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveCharacter_mEBDAB15FBBE1F0BFF8C0853DD5A6D20A27CE16CA (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:417>
 		bool L_0 = __this->___m_Shifted;
 		if (!L_0)
 		{
@@ -11552,6 +12333,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveCharacter
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:419>
 		String_t* L_1 = __this->___m_ShiftCharacter;
 		bool L_2;
 		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
@@ -11561,12 +12343,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XRKeyboardKey_GetEffectiveCharacter
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:420>
 		String_t* L_3 = __this->___m_ShiftCharacter;
 		return L_3;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:422>
 		String_t* L_4 = __this->___m_Character;
 		NullCheck(L_4);
 		String_t* L_5;
@@ -11576,11 +12360,12 @@ IL_001c:
 
 IL_0028:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:425>
 		String_t* L_6 = __this->___m_Character;
 		return L_6;
 	}
 }
-// Method Definition Index: 137875
+// Method Definition Index: 141057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_SetButtonInteractable_mF71759300A4D0C7C9C6B5A510C855C1149FCE06C (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11600,8 +12385,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_SetButtonInteractable_mF71
 	float G_B9_0 = 0.0f;
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* G_B9_1 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:438>
 		bool L_0 = ___0_enable;
 		Selectable_set_interactable_m8DD581C1AD99B2EFA8B3EE9AF69EDDF26688B492(__this, L_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:439>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1 = __this->___m_TextComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -11612,6 +12399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey_SetButtonInteractable_mF71
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:441>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_3 = __this->___m_TextComponent;
 		bool L_4 = ___0_enable;
 		if (L_4)
@@ -11641,6 +12429,7 @@ IL_002a:
 
 IL_002f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:444>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = __this->___m_IconComponent;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_6;
@@ -11651,11 +12440,13 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:446>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_7 = __this->___m_IconComponent;
 		NullCheck(L_7);
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8;
 		L_8 = VirtualFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(22, L_7);
 		V_0 = L_8;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:447>
 		bool L_9 = ___0_enable;
 		if (L_9)
 		{
@@ -11679,6 +12470,7 @@ IL_0055:
 IL_005a:
 	{
 		G_B9_1->___a = G_B9_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:448>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = __this->___m_IconComponent;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11 = V_0;
 		NullCheck(L_10);
@@ -11687,10 +12479,11 @@ IL_005a:
 
 IL_006b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:450>
 		return;
 	}
 }
-// Method Definition Index: 137876
+// Method Definition Index: 141058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey__ctor_m151EC4D60476BAED9F2C7BB143D923DA2DE02A55 (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11706,44 +12499,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardKey__ctor_m151EC4D60476BAED9F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137877
+// Method Definition Index: 141059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* XRKeyboardLayout_get_defaultKeyMapping_m73D1BEAACE59FCC3AD84AC8394D8D768E188A4D1 (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:17>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_DefaultKeyMapping;
 		return L_0;
 	}
 }
-// Method Definition Index: 137878
+// Method Definition Index: 141060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_set_defaultKeyMapping_m8DD8DC96D6DFF4CDB44823E4C567178F2D8CB944 (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:18>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_DefaultKeyMapping = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DefaultKeyMapping), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137879
+// Method Definition Index: 141061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* XRKeyboardLayout_get_activeKeyMapping_m944F7636FF70D49F5707047847F1FFA30658717D (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:29>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ActiveKeyMapping;
 		return L_0;
 	}
 }
-// Method Definition Index: 137880
+// Method Definition Index: 141062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_set_activeKeyMapping_mD35CB10504850FD1C1E3930F975389F85B813453 (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:32>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_ActiveKeyMapping = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveKeyMapping), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:33>
 		XRKeyboardLayout_PopulateKeys_m90FF2586FFA6481D839A5823304A6B0BBE7AAB83(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 137881
+// Method Definition Index: 141063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_Awake_mB71082B5236F4DC5088CFB1382F3BB47C2185AD5 (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11753,22 +12552,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_Awake_mB71082B5236F4DC5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:44>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_0;
 		L_0 = Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000(__this, Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000_RuntimeMethod_var);
 		__this->___m_Keys = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Keys), (void*)L_0);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 137882
+// Method Definition Index: 141064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_Start_m86CAA46E530CE53A180852A5F2D08771225636AB (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:52>
 		XRKeyboardLayout_PopulateKeys_m90FF2586FFA6481D839A5823304A6B0BBE7AAB83(__this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 137883
+// Method Definition Index: 141065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_SetDefaultLayout_m8391A99032B76BA1EC4A07BAE6CB69342F84FB4B (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11778,6 +12581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_SetDefaultLayout_m8391A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:62>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_DefaultKeyMapping;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11788,16 +12592,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_SetDefaultLayout_m8391A
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:63>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_2 = __this->___m_DefaultKeyMapping;
 		XRKeyboardLayout_set_activeKeyMapping_mD35CB10504850FD1C1E3930F975389F85B813453(__this, L_2, NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 137884
+// Method Definition Index: 141066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_PopulateKeys_m90FF2586FFA6481D839A5823304A6B0BBE7AAB83 (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11822,6 +12628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_PopulateKeys_m90FF2586F
 	XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* G_B11_1 = NULL;
 	XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* G_B11_2 = NULL;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:75>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ActiveKeyMapping;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -11832,16 +12639,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout_PopulateKeys_m90FF2586F
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:76>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:78>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_2 = __this->___m_ActiveKeyMapping;
 		NullCheck(L_2);
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_3;
 		L_3 = XRKeyboardConfig_get_keyMappings_mC66689B9B223F06D5042FD41B54F10EADB52EE36_inline(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:80>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_4 = __this->___m_Keys;
 		if (!L_4)
 		{
@@ -11859,6 +12669,7 @@ IL_000f:
 
 IL_002c:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:81>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_6;
 		L_6 = Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000(__this, Component_GetComponentsInChildren_TisXRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F_m7138A493CE15D5F6D32E2AC7DCFBA8900A770000_RuntimeMethod_var);
 		__this->___m_Keys = L_6;
@@ -11867,6 +12678,7 @@ IL_002c:
 
 IL_0038:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:84>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_7 = __this->___m_Keys;
 		NullCheck(L_7);
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_8 = V_0;
@@ -11879,30 +12691,36 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:86>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteral47739F970A3A152E2C0EA8D2B4912AD00A1EFAB4, __this, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:87>
 		return;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:90>
 		V_1 = 0;
 		goto IL_00f2;
 	}
 
 IL_005b:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:92>
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_10 = V_0;
 		int32_t L_11 = V_1;
 		NullCheck(L_10);
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_12;
 		L_12 = List_1_get_Item_mB5B59EFCB6F05EAD052C341E218EB840CD7D9E09(L_10, L_11, List_1_get_Item_mB5B59EFCB6F05EAD052C341E218EB840CD7D9E09_RuntimeMethod_var);
 		V_2 = L_12;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:93>
 		XRKeyboardKeyU5BU5D_tE4BB008D1C957B8D185231F04670C21CCAED5760* L_13 = __this->___m_Keys;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		int32_t L_15 = L_14;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:95>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_17 = L_16;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_18 = V_2;
 		NullCheck(L_18);
@@ -11910,6 +12728,7 @@ IL_005b:
 		L_19 = KeyMapping_get_character_m5CFE72D9F27595F68507E34E2FAB9B20E6A17A02_inline(L_18, NULL);
 		NullCheck(L_17);
 		XRKeyboardKey_set_character_m7DB885CC64169E7D1BBD63EE0CB8492CDA2E48B8_inline(L_17, L_19, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:96>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_20 = L_17;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_21 = V_2;
 		NullCheck(L_21);
@@ -11917,6 +12736,7 @@ IL_005b:
 		L_22 = KeyMapping_get_displayCharacter_mBE28F99AD43107C49F03EEE2EA4CD582748C5BD8_inline(L_21, NULL);
 		NullCheck(L_20);
 		XRKeyboardKey_set_displayCharacter_mDA40D2EE14E40A665D7C15D9B56509CF89C689FD(L_20, L_22, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:98>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_23 = L_20;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_24 = V_2;
 		NullCheck(L_24);
@@ -11924,6 +12744,7 @@ IL_005b:
 		L_25 = KeyMapping_get_shiftCharacter_m2FB7B61238CE4E4DD7A926756B65747AE0E6DE44_inline(L_24, NULL);
 		NullCheck(L_23);
 		XRKeyboardKey_set_shiftCharacter_m5B4D304E13F5F6D6035C84B191031FC14455C8FB_inline(L_23, L_25, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:99>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_26 = L_23;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_27 = V_2;
 		NullCheck(L_27);
@@ -11931,6 +12752,7 @@ IL_005b:
 		L_28 = KeyMapping_get_shiftDisplayCharacter_m36EA908AD8841AC805400AB62F117A261E2E9FEC_inline(L_27, NULL);
 		NullCheck(L_26);
 		XRKeyboardKey_set_shiftDisplayCharacter_mFDC15E7A36D727779307B0E0C5F628203F03F110(L_26, L_28, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:101>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_29 = L_26;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_30 = V_2;
 		NullCheck(L_30);
@@ -11971,6 +12793,7 @@ IL_00b7:
 	{
 		NullCheck(G_B11_1);
 		XRKeyboardKey_set_keyFunction_m99ADB71CA491F69FA3B79589B5E55014F52EA153_inline(G_B11_1, G_B11_0, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:102>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_36 = G_B11_2;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_37 = V_2;
 		NullCheck(L_37);
@@ -11978,6 +12801,7 @@ IL_00b7:
 		L_38 = KeyMapping_get_keyCode_mB209EEF708BD475CC24C2D0DAEA27D29D2EF1F1C_inline(L_37, NULL);
 		NullCheck(L_36);
 		XRKeyboardKey_set_keyCode_m0CFB94D14EC2BDCF1551FEC929E3116B69683668_inline(L_36, L_38, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:104>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_39 = L_36;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_40 = V_2;
 		NullCheck(L_40);
@@ -11985,6 +12809,7 @@ IL_00b7:
 		L_41 = KeyMapping_get_displayIcon_m84CA1D479F62ACD6D96C65C88B1F24D6A493760A_inline(L_40, NULL);
 		NullCheck(L_39);
 		XRKeyboardKey_set_displayIcon_m57A54283C3DFD8A7AA27C8C00A25D9FF8C879901(L_39, L_41, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:105>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_42 = L_39;
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_43 = V_2;
 		NullCheck(L_43);
@@ -11992,18 +12817,21 @@ IL_00b7:
 		L_44 = KeyMapping_get_shiftDisplayIcon_m48A624F41758209A045368E4377A491564970D16_inline(L_43, NULL);
 		NullCheck(L_42);
 		XRKeyboardKey_set_shiftDisplayIcon_mFACDC49A6F95427B5175DC1F444CC4F547CA3E45(L_42, L_44, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:107>
 		KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* L_45 = V_2;
 		NullCheck(L_45);
 		bool L_46;
 		L_46 = KeyMapping_get_disabled_m4F731A9B73C829C8AF41B1D60AA691C8CBB52B9F_inline(L_45, NULL);
 		NullCheck(L_42);
 		VirtualActionInvoker1< bool >::Invoke(50, L_42, (bool)((((int32_t)L_46) == ((int32_t)0))? 1 : 0));
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:90>
 		int32_t L_47 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00f2:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:90>
 		int32_t L_48 = V_1;
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_49 = V_0;
 		NullCheck(L_49);
@@ -12015,10 +12843,11 @@ IL_00f2:
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 137885
+// Method Definition Index: 141067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout__ctor_m28B5B3E9D50C881BBDBB54BE6E83153A2A27CD0F (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12034,7 +12863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XRKeyboardLayout__ctor_m28B5B3E9D50C881B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137886
+// Method Definition Index: 141068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction_ProcessKey_mEF1D9BF9C8C2D39C71DB8C1BD3251F761F2968F5 (HideFunction_tFFB1C199B67D8011F2AAB7E0CBB0BED3E18E5841* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12044,6 +12873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction_ProcessKey_mEF1D9BF9C8C2D39
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/HideFunction.cs:13>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12054,6 +12884,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction_ProcessKey_mEF1D9BF9C8C2D39
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/HideFunction.cs:14>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		NullCheck(L_2);
 		VirtualActionInvoker2< bool, bool >::Invoke(19, L_2, (bool)0, (bool)1);
@@ -12061,10 +12892,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction_ProcessKey_mEF1D9BF9C8C2D39
 
 IL_0011:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/HideFunction.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 137887
+// Method Definition Index: 141069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction__ctor_mE770095BEAC595EA62074AD1577B3879E0A3EAEF (HideFunction_tFFB1C199B67D8011F2AAB7E0CBB0BED3E18E5841* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12080,7 +12912,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideFunction__ctor_mE770095BEAC595EA6207
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137888
+// Method Definition Index: 141070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction_ProcessKey_mEB40E5C3E2BB064235E3951C0257DCA510C6BE9A (KeyCodeFunction_tCD06CBFEC66A22045E301FE5C92BF36252CDE036* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12090,6 +12922,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction_ProcessKey_mEB40E5C3E2BB
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/KeyCodeFunction.cs:13>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12100,6 +12933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction_ProcessKey_mEB40E5C3E2BB
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/KeyCodeFunction.cs:14>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
 		NullCheck(L_3);
@@ -12112,10 +12946,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction_ProcessKey_mEB40E5C3E2BB
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/KeyCodeFunction.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 137889
+// Method Definition Index: 141071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction__ctor_m69FE296BB838D43B819E161C915E8DD52C918CFB (KeyCodeFunction_tCD06CBFEC66A22045E301FE5C92BF36252CDE036* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12131,7 +12966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyCodeFunction__ctor_m69FE296BB838D43B8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137890
+// Method Definition Index: 141072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction_ProcessKey_m809F4BCE4734F56CC5D66D977E3443C76C12ACD2 (LayoutFunction_tE6A47978DD78D1369F47598F5870DCE139B44E19* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12141,6 +12976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction_ProcessKey_m809F4BCE4734F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/LayoutFunction.cs:13>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12151,6 +12987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction_ProcessKey_m809F4BCE4734F
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/LayoutFunction.cs:14>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
 		NullCheck(L_3);
@@ -12163,10 +13000,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction_ProcessKey_m809F4BCE4734F
 
 IL_0016:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/LayoutFunction.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 137891
+// Method Definition Index: 141073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction__ctor_m15C1A6A9C2BB5C34EEAF3B642435782AAEFBEA6F (LayoutFunction_tE6A47978DD78D1369F47598F5870DCE139B44E19* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12182,33 +13020,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutFunction__ctor_m15C1A6A9C2BB5C34EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137892
+// Method Definition Index: 141074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ShiftFunction_get_capsLockDisplayIcon_mBCA6C4EDA0254E1B0471222CF1A84DE522A6E75A (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:15>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_CapsLockDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137893
+// Method Definition Index: 141075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_set_capsLockDisplayIcon_m77B9E6DA5B7968E3D1BBB19E2DFEC90B3760BF6D (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:16>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_CapsLockDisplayIcon = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CapsLockDisplayIcon), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137894
+// Method Definition Index: 141076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ShiftFunction_GetDisplayIcon_mBA5261961C412F4CFEF029F2BCD18626A5A4D4E0 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:25>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_CapsLockDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137895
+// Method Definition Index: 141077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShiftFunction_OverrideDisplayIcon_mCFE2992EA1C5BC0EF9418282D743B1754112F835 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12218,6 +13059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShiftFunction_OverrideDisplayIcon_mCFE29
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:31>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12240,7 +13082,7 @@ IL_0010:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 137896
+// Method Definition Index: 141078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_ProcessKey_mB0A95811AAC9BB588BDB3E45305067ACE679D3F7 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12251,6 +13093,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_ProcessKey_mB0A95811AAC9BB
 	}
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:37>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12261,12 +13104,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_ProcessKey_mB0A95811AAC9BB
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:38>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:40>
 		V_0 = ((int32_t)304);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:43>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		NullCheck(L_2);
 		bool L_3;
@@ -12303,46 +13149,55 @@ IL_000a:
 
 IL_002e:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:44>
 		V_0 = ((int32_t)301);
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:46>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_10 = ___0_keyboardContext;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		bool L_12;
 		L_12 = VirtualFuncInvoker1< bool, int32_t >::Invoke(4, L_10, L_11);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 137897
+// Method Definition Index: 141079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_PostprocessKey_mE6A30863F3E9AADC7DE4BA9B72453DCA0546485C (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:52>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_1 = ___1_key;
 		KeyFunction_PostprocessKey_mD22FD227547E9C1050727522AC89F44D3D08DAF4(__this, L_0, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:53>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
 		ShiftFunction_RefreshKeyHighlight_m2D7E936DBC3634D6E56BEE1FAEC237965142AAB9(__this, L_2, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 137898
+// Method Definition Index: 141080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_ProcessRefreshDisplay_mD5B150978E8850C1A5FB5D692C7A690F05939E2A (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:59>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_1 = ___1_key;
 		KeyFunction_ProcessRefreshDisplay_m7CB91DE70F92D72DBD5C1FC96996235977A5A536(__this, L_0, L_1, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:60>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
 		ShiftFunction_RefreshKeyHighlight_m2D7E936DBC3634D6E56BEE1FAEC237965142AAB9(__this, L_2, L_3, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 137899
+// Method Definition Index: 141081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_RefreshKeyHighlight_m2D7E936DBC3634D6E56BEE1FAEC237965142AAB9 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12354,6 +13209,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_RefreshKeyHighlight_m2D7E9
 	bool V_0 = false;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:65>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12364,11 +13220,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction_RefreshKeyHighlight_m2D7E9
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:66>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:68>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		NullCheck(L_2);
 		bool L_3;
@@ -12395,14 +13253,16 @@ IL_001a:
 IL_001b:
 	{
 		V_0 = (bool)G_B5_0;
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:69>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_6 = ___1_key;
 		bool L_7 = V_0;
 		NullCheck(L_6);
 		XRKeyboardKey_EnableHighlight_m71312085311B446CCA2ADA9A85C5F149C4B6C0A4(L_6, L_7, NULL);
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ShiftFunction.cs:70>
 		return;
 	}
 }
-// Method Definition Index: 137900
+// Method Definition Index: 141082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction__ctor_m5B151061856FBCD7C2740C0A530A07FD3C9747B4 (ShiftFunction_tBBF7F5A47B9C6788832FFD2464F68CED955D10F2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12418,7 +13278,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShiftFunction__ctor_m5B151061856FBCD7C27
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137901
+// Method Definition Index: 141083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction_ProcessKey_mC0B554EED80CF18778FB5806DDD4DF70DC1EF76A (ValueKeyFunction_tB354372A3A70066EAF2595F7DE142536EBC77776* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_keyboardContext, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12428,6 +13288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction_ProcessKey_mC0B554EED80
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ValueKeyFunction.cs:13>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_keyboardContext;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12438,6 +13299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction_ProcessKey_mC0B554EED80
 		}
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ValueKeyFunction.cs:14>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_2 = ___0_keyboardContext;
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_3 = ___1_key;
 		NullCheck(L_3);
@@ -12449,10 +13311,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction_ProcessKey_mC0B554EED80
 
 IL_0015:
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/KeyFunctions/ValueKeyFunction.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 137902
+// Method Definition Index: 141084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction__ctor_mA78550F38833813CDADB83DFC45097EA9DF4A94B (ValueKeyFunction_tB354372A3A70066EAF2595F7DE142536EBC77776* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12468,7 +13331,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueKeyFunction__ctor_mA78550F38833813C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 137903
+// Method Definition Index: 141085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t U3CPrivateImplementationDetailsU3E_ComputeStringHash_mE77D56015F4254A2CDA973B3D1805264DF874720 (String_t* ___0_s, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -12537,7 +13400,7 @@ IL_002a:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 137595
+// Method Definition Index: 140777
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* GlobalNonNativeKeyboard_get_instance_m9FF816CA1973CEB4A536D681B744624BA2A81B69_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12547,11 +13410,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlobalNonNativeKeyboard_tBA651BF7
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:12>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_0 = ((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137596
+// Method Definition Index: 140778
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_instance_m955CE26051781367B14977B2DEFCF99FC77B2771_inline (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12561,98 +13425,92 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:12>
 		GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* L_0 = ___0_value;
 		((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_StaticFields*)il2cpp_codegen_static_fields_for(GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF_il2cpp_TypeInfo_var))->___U3CinstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137602
+// Method Definition Index: 140784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlobalNonNativeKeyboard_set_keyboard_m924862613733252FB002D6178685F4065F05F56E_inline (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:48>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_value;
 		__this->___m_Keyboard = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Keyboard), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137601
+// Method Definition Index: 140783
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* GlobalNonNativeKeyboard_get_keyboard_m15F98E74A4C2DA38D5FEA0913B21AD25F5396CE4_inline (GlobalNonNativeKeyboard_tBA651BF7DC94CE6057374438270F9B735B8578AF* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/GlobalNonNativeKeyboard.cs:47>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137659
+// Method Definition Index: 140841
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* XRKeyboard_get_text_mA8B24F23854C5298779BF4BF80CA35491CCAEABA_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:78>
 		String_t* L_0 = __this->___m_Text;
 		return L_0;
 	}
 }
-// Method Definition Index: 70285
+// Method Definition Index: 71475
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
 		float L_4 = L_3.___y;
 		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
 		float L_7 = L_6.___z;
 		float L_8 = ___1_d;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
-		V_0 = L_9;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
-		return L_10;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
 	}
 }
-// Method Definition Index: 70282
+// Method Definition Index: 71472
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
 		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
 		float L_5 = L_4.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
 		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
 		float L_9 = L_8.___z;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
 		float L_11 = L_10.___z;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		memset((&L_12), 0, sizeof(L_12));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), ((float)il2cpp_codegen_add(L_9, L_11)), NULL);
-		V_0 = L_12;
-		goto IL_0030;
-	}
-
-IL_0030:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
-		return L_13;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
 	}
 }
-// Method Definition Index: 70278
+// Method Definition Index: 71468
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12661,74 +13519,49 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
-		V_0 = L_0;
-		goto IL_0009;
-	}
-
-IL_0009:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
-		return L_1;
+		return L_0;
 	}
 }
-// Method Definition Index: 70283
+// Method Definition Index: 71473
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
 		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
 		float L_5 = L_4.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
 		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
 		float L_9 = L_8.___z;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
 		float L_11 = L_10.___z;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		memset((&L_12), 0, sizeof(L_12));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), ((float)il2cpp_codegen_subtract(L_1, L_3)), ((float)il2cpp_codegen_subtract(L_5, L_7)), ((float)il2cpp_codegen_subtract(L_9, L_11)), NULL);
-		V_0 = L_12;
-		goto IL_0030;
-	}
-
-IL_0030:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
-		return L_13;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
 	}
 }
-// Method Definition Index: 70260
+// Method Definition Index: 71447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
 	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = (*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)__this);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
-		L_1 = Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline(L_0, NULL);
-		V_0 = L_1;
-		goto IL_000f;
-	}
-
-IL_000f:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = V_0;
-		return L_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
 	}
 }
-// Method Definition Index: 70261
+// Method Definition Index: 71448
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
@@ -12742,17 +13575,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A3
 		float L_9 = L_8.___z;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
 		float L_11 = L_10.___z;
-		V_0 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
-		goto IL_002d;
-	}
-
-IL_002d:
-	{
-		float L_12 = V_0;
-		return L_12;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 70275
+// Method Definition Index: 72692
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_0 = ((Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_StaticFields*)il2cpp_codegen_static_fields_for(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var))->___k_Identity;
+		return L_0;
+	}
+}
+// Method Definition Index: 71465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12761,62 +13602,57 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
-		V_0 = L_0;
-		goto IL_0009;
-	}
-
-IL_0009:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
-		return L_1;
+		return L_0;
 	}
 }
-// Method Definition Index: 116151
+// Method Definition Index: 118684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* Selectable_get_targetGraphic_m659A2940226EC644AAFC2D5CCC326ABEE6384388_inline (Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/UGUI/UI/Core/Selectable.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/UGUI/UI/Core/Selectable.cs:330>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = __this->___m_TargetGraphic;
 		return L_0;
 	}
 }
-// Method Definition Index: 137848
+// Method Definition Index: 141030
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* XRKeyboardKey_get_textComponent_m0434DBCF4E17DECFF74A2AAEB9291D8517F69FCB_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:165>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_0 = __this->___m_TextComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137850
+// Method Definition Index: 141032
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* XRKeyboardKey_get_iconComponent_mE140C7C564710E849CBA4D3D4CA9C5A79D66DEF2_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:177>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___m_IconComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137852
+// Method Definition Index: 141034
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* XRKeyboardKey_get_highlightComponent_m54AB1A28FDE6B3AC37B52FCAF8A7C4A0ED6E7BCA_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:189>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___m_HighlightComponent;
 		return L_0;
 	}
 }
-// Method Definition Index: 137691
+// Method Definition Index: 140873
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRKeyboard_get_caretPosition_m1AA040763E5E358FE3E0F9A653A51173B30F7073_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:292>
 		int32_t L_0 = __this->___m_CaretPosition;
 		return L_0;
 	}
 }
-// Method Definition Index: 707
+// Method Definition Index: 710
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12824,7 +13660,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 2118
+// Method Definition Index: 2123
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Math_Clamp_mAB687477D3AAC0E7243D724F45626026980CE2FF_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12883,573 +13719,631 @@ IL_0017:
 		return L_10;
 	}
 }
-// Method Definition Index: 137692
+// Method Definition Index: 140874
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboard_set_caretPosition_m8F05A04F9F630F671F3C60E0AB48FB59675FD85D_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:293>
 		int32_t L_0 = ___0_value;
 		__this->___m_CaretPosition = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137805
+// Method Definition Index: 140987
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardBaseEventArgs_set_keyboard_m6CA881EC42205076C1B87C91F367DA293A70BDEA_inline (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* __this, XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:17>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = ___0_value;
 		__this->___U3CkeyboardU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyboardU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137808
+// Method Definition Index: 140990
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardTextEventArgs_set_keyboardText_m6E379A0FECA038CF2AB64229730CEC2E0F9335A8_inline (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:28>
 		String_t* L_0 = ___0_value;
 		__this->___U3CkeyboardTextU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyboardTextU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137665
+// Method Definition Index: 140847
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onTextUpdated_mD40DAD40D8F99815281AD6B5A8C0D1F50A445E74_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:142>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnTextUpdated;
 		return L_0;
 	}
 }
-// Method Definition Index: 137677
+// Method Definition Index: 140859
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onFocusChanged_m074E2608B7E207D37F38B9827201DD5DB57A19BA_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:214>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnFocusChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137721
+// Method Definition Index: 140903
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SubsetMapping_get_layoutString_m6C01E1D8F8263EF3DAACA74ED5B798A1B905F5F0_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:29>
 		String_t* L_0 = __this->___m_LayoutString;
 		return L_0;
 	}
 }
-// Method Definition Index: 137723
+// Method Definition Index: 140905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* SubsetMapping_get_layoutRoot_m9702F9968E15EAF96B1DC9EF41EDB9C9229E6328_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:41>
 		XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_0 = __this->___m_LayoutRoot;
 		return L_0;
 	}
 }
-// Method Definition Index: 137690
+// Method Definition Index: 140872
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboard_set_keys_m5E166CECC3FA0F177947E231C94ECDBE38429BBD_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:283>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_0 = ___0_value;
 		__this->___U3CkeysU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeysU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137689
+// Method Definition Index: 140871
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* XRKeyboard_get_keys_mB07D00C48CA1CAFFD5602445C25DB580A215A65B_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:283>
 		List_1_tC05DCCFDA67663BE004B7A7D56F25D6B4FE64AFF* L_0 = __this->___U3CkeysU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137681
+// Method Definition Index: 140863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRKeyboard_get_submitOnEnter_m33B5EC6E87786017D7258A09FB3076D9773DD3DF_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:239>
 		bool L_0 = __this->___m_SubmitOnEnter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137860
+// Method Definition Index: 141042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* XRKeyboardKey_get_keyboard_m950E137C99CDED7E035EF47F3733522B6A4EB4DB_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:238>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___m_Keyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137667
+// Method Definition Index: 140849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* XRKeyboard_get_onKeyPressed_mE17A4E64160E51AFA071F30E19B22C256035018D_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:154>
 		KeyboardKeyEvent_t58DA0BDC0C1D23FA38EF4B5BDB2CFA380D8EF687* L_0 = __this->___m_OnKeyPressed;
 		return L_0;
 	}
 }
-// Method Definition Index: 137832
+// Method Definition Index: 141014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRKeyboardKey_get_keyCode_m1074C147E8755B5AA57D77F55C244AA43F2F3C62_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:34>
 		int32_t L_0 = __this->___m_KeyCode;
 		return L_0;
 	}
 }
-// Method Definition Index: 137811
+// Method Definition Index: 140993
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardKeyEventArgs_set_key_m3C7CAC3489D33334140E94E29B8448F83F0DA2A0_inline (KeyboardKeyEventArgs_tE3B808B9F65E5B09CD63F3F98E938F046961BD38* __this, XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:39>
 		XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* L_0 = ___0_value;
 		__this->___U3CkeyU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CkeyU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137679
+// Method Definition Index: 140861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* XRKeyboard_get_onCharacterLimitReached_mBD79A435D915627C1C0437435DD7382C6A5F3014_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:226>
 		KeyboardEvent_t3EC42C4C5064BFABAC7774FB38C270936A2D8F8E* L_0 = __this->___m_OnCharacterLimitReached;
 		return L_0;
 	}
 }
-// Method Definition Index: 137820
+// Method Definition Index: 141002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs_set_shiftValue_mD0A5CB3DEE67374D0641100408352E22508FB8C9_inline (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:72>
 		bool L_0 = ___0_value;
 		__this->___U3CshiftValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137822
+// Method Definition Index: 141004
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardModifiersEventArgs_set_capsLockValue_m49DE42E1A275D9950946F78AE72C6A1640450A0E_inline (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:77>
 		bool L_0 = ___0_value;
 		__this->___U3CcapsLockValueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137669
+// Method Definition Index: 140851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* XRKeyboard_get_onShifted_m0DCB0C37679F5F448C5434123BF3BFFE91BE59F2_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:166>
 		KeyboardModifiersEvent_t23AE5D4798D6E51CA902DC4F48C2137D38E8C136* L_0 = __this->___m_OnShifted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137663
+// Method Definition Index: 140845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onTextSubmitted_m80397073FCFA7F8A3DC8DF5CDD856F3BAE372835_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:130>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnTextSubmitted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137683
+// Method Definition Index: 140865
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRKeyboard_get_closeOnSubmit_m9EFE14D736F6055A6E40B31318B750A9333A94E5_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:251>
 		bool L_0 = __this->___m_CloseOnSubmit;
 		return L_0;
 	}
 }
-// Method Definition Index: 137879
+// Method Definition Index: 141061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* XRKeyboardLayout_get_activeKeyMapping_m944F7636FF70D49F5707047847F1FFA30658717D_inline (XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardLayout.cs:29>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ActiveKeyMapping;
 		return L_0;
 	}
 }
-// Method Definition Index: 137725
+// Method Definition Index: 140907
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* SubsetMapping_get_toggleOnConfig_m10EE9674E4F11F31814A980D4EF451C7483EB2C1_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:53>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ToggleOnConfig;
 		return L_0;
 	}
 }
-// Method Definition Index: 137727
+// Method Definition Index: 140909
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* SubsetMapping_get_toggleOffConfig_m6BDB38DFDAD98CD906038D50A12BAEA437AF804D_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:65>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = __this->___m_ToggleOffConfig;
 		return L_0;
 	}
 }
-// Method Definition Index: 137817
+// Method Definition Index: 140999
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void KeyboardLayoutEventArgs_set_layout_m288E0C549EB829D1546B1F66903606E8888541E2_inline (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:61>
 		String_t* L_0 = ___0_value;
 		__this->___U3ClayoutU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClayoutU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137671
+// Method Definition Index: 140853
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* XRKeyboard_get_onLayoutChanged_mF24E1E2D159BFB0E5163DBE9FFEEEE6B9D3BA3F4_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:178>
 		KeyboardLayoutEvent_tB728F7DE29A5CD880965405482DC19B8BF255A7E* L_0 = __this->___m_OnLayoutChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137661
+// Method Definition Index: 140843
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* XRKeyboard_get_currentInputField_mB6F15AA860B4134B155C9F1AE98F3DFAB9B4959D_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:103>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_CurrentInputField;
 		return L_0;
 	}
 }
-// Method Definition Index: 105343
+// Method Definition Index: 106474
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TMP_InputField_get_characterLimit_m59833E0A22BACBDF3EDA6A70A30B87272FBAA409_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:754>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:757>
 		int32_t L_0 = __this->___m_CharacterLimit;
 		return L_0;
 	}
 }
-// Method Definition Index: 105300
+// Method Definition Index: 106431
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* TMP_InputField_get_text_mA4ACBF52435893D9DFD822A492454301740B3C6A_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:592>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:595>
 		String_t* L_0 = __this->___m_Text;
 		return L_0;
 	}
 }
-// Method Definition Index: 137673
+// Method Definition Index: 140855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onOpened_m7FC7C13C82FC4CCAF84F04A19CF8ADAF0165AA5C_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:190>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnOpened;
 		return L_0;
 	}
 }
-// Method Definition Index: 137675
+// Method Definition Index: 140857
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* XRKeyboard_get_onClosed_m546D7F12CF990CE18095DE173401F257980840B5_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:202>
 		KeyboardTextEvent_t479FC764B48E2FDF5654FAEEC8F67D83BA7C71D2* L_0 = __this->___m_OnClosed;
 		return L_0;
 	}
 }
-// Method Definition Index: 105337
+// Method Definition Index: 106468
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR OnChangeEvent_tDBB13012ABF81899E4DFDD82258EB7E9BB7A9F1D* TMP_InputField_get_onValueChanged_m407B5F5BFD1F4B04032F6B90B06F5072F5993407_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:746>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:749>
 		OnChangeEvent_tDBB13012ABF81899E4DFDD82258EB7E9BB7A9F1D* L_0 = __this->___m_OnValueChanged;
 		return L_0;
 	}
 }
-// Method Definition Index: 137722
+// Method Definition Index: 140904
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsetMapping_set_layoutString_mC3C9AF32774258815C893B9D61B3A3184FCA65F9_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:30>
 		String_t* L_0 = ___0_value;
 		__this->___m_LayoutString = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LayoutString), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137724
+// Method Definition Index: 140906
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsetMapping_set_layoutRoot_m85B561E2EFE7BB1869B51D69803F6E3B71C16F92_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:42>
 		XRKeyboardLayout_t625ACEBCBA853E229D063930D8CF3173B08AD227* L_0 = ___0_value;
 		__this->___m_LayoutRoot = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LayoutRoot), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137726
+// Method Definition Index: 140908
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsetMapping_set_toggleOnConfig_m9624A81F45DA1179A1CF5F76EF4F436D51667AE4_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:54>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_ToggleOnConfig = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ToggleOnConfig), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137728
+// Method Definition Index: 140910
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsetMapping_set_toggleOffConfig_mDD723D03FE9C25E1366AE1CEE2E4DC311CA540A4_inline (SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70* __this, XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:66>
 		XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* L_0 = ___0_value;
 		__this->___m_ToggleOffConfig = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ToggleOffConfig), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137762
+// Method Definition Index: 140944
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* XRKeyboardDisplay_get_inputField_m6B77146EA05ACFBA7FE466AA11F2A40E55908A12_inline (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:20>
 		TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* L_0 = __this->___m_InputField;
 		return L_0;
 	}
 }
-// Method Definition Index: 105329
+// Method Definition Index: 106460
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* TMP_InputField_get_onSelect_m6762226148A4B3265EE5FD70ED894BBE8DE86AF0_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:738>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:741>
 		SelectionEvent_t8FC75B869F70C9F0BF13390AD0237AD310511119* L_0 = __this->___m_OnSelect;
 		return L_0;
 	}
 }
-// Method Definition Index: 105352
+// Method Definition Index: 106483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TMP_InputField_set_resetOnDeActivation_mCB035C9EADE4A6896C42DDCEC996D00D4A7F6CB2_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:820>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:823>
 		bool L_0 = ___0_value;
 		__this->___m_ResetOnDeActivation = L_0;
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:820>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:823>
 		return;
 	}
 }
-// Method Definition Index: 137770
+// Method Definition Index: 140952
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRKeyboardDisplay_get_alwaysObserveKeyboard_mD2B207A53C62A2D8EC2EF77E9BA4C041B95CF9DD_inline (XRKeyboardDisplay_t419E512E27CEFDD40FDD3E47BF11EEEDBE6877A0* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardDisplay.cs:83>
 		bool L_0 = __this->___m_AlwaysObserveKeyboard;
 		return L_0;
 	}
 }
-// Method Definition Index: 137807
+// Method Definition Index: 140989
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyboardTextEventArgs_get_keyboardText_m22134CB2381CDFA34C52B71F44A33550A8A48460_inline (KeyboardTextEventArgs_tA4CA7DD4A82923A32C03ADDBED9B2E32561D93DD* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:28>
 		String_t* L_0 = __this->___U3CkeyboardTextU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137804
+// Method Definition Index: 140986
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* KeyboardBaseEventArgs_get_keyboard_mC6EF5C2B4A8C82CBC9C3F2724347A0AE3933EA8C_inline (KeyboardBaseEventArgs_tFB7BB6DD23E9F474009D0743C17112E11461383D* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:17>
 		XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 105304
+// Method Definition Index: 106435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TMP_InputField_get_isFocused_m7FD1AA3B92404C30596FF6EE5F644757A2F060DE_inline (TMP_InputField_t3488E0EE8C3DF56C6A328EC95D1BEEA2DF4A7D5F* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/TMP/TMP_InputField.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/TMP/TMP_InputField.cs:675>
 		bool L_0 = __this->___m_AllowInput;
 		return L_0;
 	}
 }
-// Method Definition Index: 137844
+// Method Definition Index: 141026
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* XRKeyboardKey_get_shiftDisplayIcon_mA0E87E79BC58D5E44AC6F0F2C0CB016CE9E8645B_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:131>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_ShiftDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 116153
+// Method Definition Index: 118686
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Selectable_get_interactable_m17DD0484DC62DCB4467109488D7A599BC85EC112_inline (Selectable_t3251808068A17B8E92FB33590A4C2FA66D456712* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/UGUI/UI/Core/Selectable.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/UGUI/UI/Core/Selectable.cs:363>
 		bool L_0 = __this->___m_Interactable;
 		return L_0;
 	}
 }
-// Method Definition Index: 137819
+// Method Definition Index: 141001
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool KeyboardModifiersEventArgs_get_shiftValue_m94F6431F0BBFC0769375012E6BE72F2EBBA7BE0C_inline (KeyboardModifiersEventArgs_tE81503B447DF545E4813ECECA4B081F0CFB6E748* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:72>
 		bool L_0 = __this->___U3CshiftValueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 137816
+// Method Definition Index: 140998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyboardLayoutEventArgs_get_layout_mCB6C063B2B2F9D54CC7D93FFE7CF534B33AAF706_inline (KeyboardLayoutEventArgs_tB62505E21DE4B9F3EC14E0805F31A9D3C1E0A064* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardEvents.cs:61>
 		String_t* L_0 = __this->___U3ClayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 115389
+// Method Definition Index: 117925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@a73b706e285a/Runtime/UGUI/UI/Core/Image.cs:280>
+		//<source_info:./Library/PackageCache/com.unity.ugui@473409526770/Runtime/UGUI/UI/Core/Image.cs:281>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_Sprite;
 		return L_0;
 	}
 }
-// Method Definition Index: 137738
+// Method Definition Index: 140920
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* XRKeyboardConfig_get_keyMappings_mC66689B9B223F06D5042FD41B54F10EADB52EE36_inline (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:172>
 		List_1_tB46E229551E8AE3ED9361C132D5A0833D116C10A* L_0 = __this->___m_KeyMappings;
 		return L_0;
 	}
 }
-// Method Definition Index: 137741
+// Method Definition Index: 140923
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyMapping_get_character_m5CFE72D9F27595F68507E34E2FAB9B20E6A17A02_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:27>
 		String_t* L_0 = __this->___m_Character;
 		return L_0;
 	}
 }
-// Method Definition Index: 137835
+// Method Definition Index: 141017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboardKey_set_character_m7DB885CC64169E7D1BBD63EE0CB8492CDA2E48B8_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:48>
 		String_t* L_0 = ___0_value;
 		__this->___m_Character = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Character), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137743
+// Method Definition Index: 140925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyMapping_get_displayCharacter_mBE28F99AD43107C49F03EEE2EA4CD582748C5BD8_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:40>
 		String_t* L_0 = __this->___m_DisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137747
+// Method Definition Index: 140929
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyMapping_get_shiftCharacter_m2FB7B61238CE4E4DD7A926756B65747AE0E6DE44_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:66>
 		String_t* L_0 = __this->___m_ShiftCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137841
+// Method Definition Index: 141023
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboardKey_set_shiftCharacter_m5B4D304E13F5F6D6035C84B191031FC14455C8FB_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:101>
 		String_t* L_0 = ___0_value;
 		__this->___m_ShiftCharacter = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShiftCharacter), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137749
+// Method Definition Index: 140931
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* KeyMapping_get_shiftDisplayCharacter_m36EA908AD8841AC805400AB62F117A261E2E9FEC_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:79>
 		String_t* L_0 = __this->___m_ShiftDisplayCharacter;
 		return L_0;
 	}
 }
-// Method Definition Index: 137753
+// Method Definition Index: 140935
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool KeyMapping_get_overrideDefaultKeyFunction_m48AA7D7AE67FCB37D0E3A787FD1052AB7852A1CB_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:104>
 		bool L_0 = __this->___m_OverrideDefaultKeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137736
+// Method Definition Index: 140918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* XRKeyboardConfig_get_defaultKeyFunction_m4D74556D0E50E62CDDEEB208DD7D53CC3C0E3DA3_inline (XRKeyboardConfig_t9FE4A3A80AFC9DB5232B85EB91E6B3A017E46DE8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:157>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_DefaultKeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137755
+// Method Definition Index: 140937
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* KeyMapping_get_keyFunction_m3FA5A1894B6AEE4C66354A1E5AF7286C7E2CFA82_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:117>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = __this->___m_KeyFunction;
 		return L_0;
 	}
 }
-// Method Definition Index: 137831
+// Method Definition Index: 141013
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyFunction_m99ADB71CA491F69FA3B79589B5E55014F52EA153_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:23>
 		KeyFunction_t2656B5C92AD61E58F8A724801A6B91403867056E* L_0 = ___0_value;
 		__this->___m_KeyFunction = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_KeyFunction), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 137757
+// Method Definition Index: 140939
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyMapping_get_keyCode_mB209EEF708BD475CC24C2D0DAEA27D29D2EF1F1C_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:130>
 		int32_t L_0 = __this->___m_KeyCode;
 		return L_0;
 	}
 }
-// Method Definition Index: 137833
+// Method Definition Index: 141015
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRKeyboardKey_set_keyCode_m0CFB94D14EC2BDCF1551FEC929E3116B69683668_inline (XRKeyboardKey_t8964882D349D44689A75594CD1D846CB1044C19F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardKey.cs:35>
 		int32_t L_0 = ___0_value;
 		__this->___m_KeyCode = L_0;
 		return;
 	}
 }
-// Method Definition Index: 137745
+// Method Definition Index: 140927
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyMapping_get_displayIcon_m84CA1D479F62ACD6D96C65C88B1F24D6A493760A_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:53>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_DisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137751
+// Method Definition Index: 140933
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* KeyMapping_get_shiftDisplayIcon_m48A624F41758209A045368E4377A491564970D16_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:92>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_ShiftDisplayIcon;
 		return L_0;
 	}
 }
-// Method Definition Index: 137759
+// Method Definition Index: 140941
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool KeyMapping_get_disabled_m4F731A9B73C829C8AF41B1D60AA691C8CBB52B9F_inline (KeyMapping_t695B1F7D23603D339FE70E89B17ED07C1C488365* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboardConfig.cs:142>
 		bool L_0 = __this->___m_Disabled;
 		return L_0;
 	}
 }
-// Method Definition Index: 137694
+// Method Definition Index: 140876
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRKeyboard_get_capsLocked_m720EDF80CCDE80E1973AC99A8D87CE291FBC7F1F_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:308>
 		bool L_0 = __this->___m_CapsLocked;
 		return L_0;
 	}
 }
-// Method Definition Index: 137693
+// Method Definition Index: 140875
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRKeyboard_get_shifted_mE0A4970B5C018F414A3D5FEEBDE360CB28B8EA51_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:301>
 		bool L_0 = __this->___m_Shifted;
 		return L_0;
 	}
 }
-// Method Definition Index: 137685
+// Method Definition Index: 140867
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float XRKeyboard_get_doubleClickInterval_m091175889EB4A1EF31299C21C2EEFB2A7084368E_inline (XRKeyboard_tD34A4DF306589F65F8739D55C0EB293D93E61DF3* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/ronaisa/Documents/G3/ConstructionVR/Assets/Samples/XR Interaction Toolkit/3.3.0/Spatial Keyboard/Scripts/XRKeyboard.cs:263>
 		float L_0 = __this->___m_DoubleClickInterval;
 		return L_0;
 	}
 }
-// Method Definition Index: 11438
+// Method Definition Index: 11473
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m78BB23565074193D54F19228FCDFDE2B1F7FBD52_gshared_inline (List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13457,7 +14351,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m78BB235
 		return L_0;
 	}
 }
-// Method Definition Index: 11449
+// Method Definition Index: 11484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mE0A3ABCF1B5C1528D578B2D899CBBC2597F8433B_gshared_inline (List_1_tA28A8373D1BBD695CEE6C6AF1AD0820853030C62* __this, KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 ___0_item, const RuntimeMethod* method) 
 {
 	KeyDataU5BU5D_t8E369D6F27ED870803D2F23D88EF7A3D16BB6CB4* V_0 = NULL;
@@ -13495,7 +14389,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11500
+// Method Definition Index: 11535
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyData_t20680CF05BE65E59FFAA69DC762E6A439D3C0857 Enumerator_get_Current_m203838A7B4B9433CA3ABFA1517CD73D26C9E9C2F_gshared_inline (Enumerator_t969AC5618A4C39F51191F4FAE161358435624599* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13503,7 +14397,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyData_t20680CF05BE65E59FFAA69DC
 		return L_0;
 	}
 }
-// Method Definition Index: 11500
+// Method Definition Index: 11535
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70 Enumerator_get_Current_mE6083020F1E64267411AB32EB4C21907548E3E2E_gshared_inline (Enumerator_t89AC72C0561A9541A9BD22F6EA10F582ED519F85* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13511,7 +14405,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SubsetMapping_t5759BBD72F864DDC98
 		return L_0;
 	}
 }
-// Method Definition Index: 11449
+// Method Definition Index: 11484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mECF06CDFC39003D8C2916FB346AAD7216921727F_gshared_inline (List_1_t4C999C4477027FC6C7CAE9FB961C6624D6B406C3* __this, SubsetMapping_t5759BBD72F864DDC98E94F0A191DA2CD3F6C5E70 ___0_item, const RuntimeMethod* method) 
 {
 	SubsetMappingU5BU5D_t455BD509C72549BE087380AE953E252129517420* V_0 = NULL;
@@ -13549,7 +14443,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 109619
+// Method Definition Index: 111002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m139A176CD271A0532D75BE08DA7831C8C45CE28F_gshared_inline (Enumerator_t72556E98D7DDBE118A973D782D523D15A96461C8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13557,7 +14451,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11438
+// Method Definition Index: 11473
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13565,128 +14459,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 70250
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
-{
-	{
-		float L_0 = ___0_x;
-		__this->___x = L_0;
-		float L_1 = ___1_y;
-		__this->___y = L_1;
-		float L_2 = ___2_z;
-		__this->___z = L_2;
-		return;
-	}
-}
-// Method Definition Index: 70258
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	bool V_1 = false;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
-		float L_1;
-		L_1 = Vector3_Magnitude_m21652D951393A3D7CE92CE40049A0E7F76544D1B_inline(L_0, NULL);
-		V_0 = L_1;
-		float L_2 = V_0;
-		V_1 = (bool)((((float)L_2) > ((float)(9.99999975E-06f)))? 1 : 0);
-		bool L_3 = V_1;
-		if (!L_3)
-		{
-			goto IL_001e;
-		}
-	}
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_value;
-		float L_5 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-		L_6 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_4, L_5, NULL);
-		V_2 = L_6;
-		goto IL_0026;
-	}
-
-IL_001e:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
-		L_7 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		V_2 = L_7;
-		goto IL_0026;
-	}
-
-IL_0026:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_2;
-		return L_8;
-	}
-}
-// Method Definition Index: 70268
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Magnitude_m21652D951393A3D7CE92CE40049A0E7F76544D1B_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	float V_0 = 0.0f;
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_vector;
-		float L_1 = L_0.___x;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_vector;
-		float L_3 = L_2.___x;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_vector;
-		float L_5 = L_4.___y;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_vector;
-		float L_7 = L_6.___y;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_vector;
-		float L_9 = L_8.___z;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___0_vector;
-		float L_11 = L_10.___z;
-		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		double L_12;
-		L_12 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))))));
-		V_0 = ((float)L_12);
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		float L_13 = V_0;
-		return L_13;
-	}
-}
-// Method Definition Index: 70287
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
-{
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
-		float L_1 = L_0.___x;
-		float L_2 = ___1_d;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
-		float L_4 = L_3.___y;
-		float L_5 = ___1_d;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
-		float L_7 = L_6.___z;
-		float L_8 = ___1_d;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), ((float)(L_1/L_2)), ((float)(L_4/L_5)), ((float)(L_7/L_8)), NULL);
-		V_0 = L_9;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
-		return L_10;
-	}
-}
-// Method Definition Index: 70274
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+// Method Definition Index: 71445
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -13694,17 +14468,63 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
-		V_0 = L_0;
-		goto IL_0009;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_3;
 	}
 
-IL_0009:
+IL_0015:
 	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
-		return L_1;
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		return L_13;
+	}
+}
+// Method Definition Index: 71457
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_6;
+		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
+		return ((float)L_6);
 	}
 }

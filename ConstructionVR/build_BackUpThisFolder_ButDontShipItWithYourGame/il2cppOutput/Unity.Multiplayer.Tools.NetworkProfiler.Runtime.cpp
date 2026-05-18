@@ -115,7 +115,7 @@ IL2CPP_EXTERN_C RuntimeClass* NetworkAdapters_t920951156C811E1CA3946E5BC7885C8D5
 IL2CPP_EXTERN_C RuntimeClass* ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____0FD040CAF17B3838D226FC959FADFEDA60BC33A7DF10E12E14236D5B4354076D_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____840D193FEA2E508583234090A80B82665FE65B57AA08FFD0613F3E742A62F085_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____8B3232A00D5EC3CF03B5A7ABFBB96CFBA51C4C2F7ABEB98E0489AD7E1008C4E0_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral1538A07424430301B159B5CE5821E6993791EE42;
 IL2CPP_EXTERN_C String_t* _stringLiteral2732277E9D8A4846B7023B9ABCA3C260EFCD3ABA;
 IL2CPP_EXTERN_C String_t* _stringLiteral44EE6C16B361AF984DE871897FDED43002CA0C67;
@@ -490,7 +490,7 @@ struct UnsubscribeFromAllAdapters_t2C59AA45D1C66736C7F8B20FD0A85FF292D43CD3  : p
 struct U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863_StaticFields
 {
 	__StaticArrayInitTypeSizeU3D761_tB8A9A46CFCC36C3B033EF65A02782CB7FE594665 ___0FD040CAF17B3838D226FC959FADFEDA60BC33A7DF10E12E14236D5B4354076D;
-	__StaticArrayInitTypeSizeU3D1334_t84F2B8121DA852FFEE3922948959B68B2A10ABD7 ___840D193FEA2E508583234090A80B82665FE65B57AA08FFD0613F3E742A62F085;
+	__StaticArrayInitTypeSizeU3D1334_t84F2B8121DA852FFEE3922948959B68B2A10ABD7 ___8B3232A00D5EC3CF03B5A7ABFBB96CFBA51C4C2F7ABEB98E0489AD7E1008C4E0;
 };
 struct FrameInfo_t143CD9AEDBA9EE19B1D8979BA3A7CF8F524B2F9D_StaticFields
 {
@@ -720,7 +720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetStatSerializer__ctor_m9C4C58C9E498B39
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141520
+// Method Definition Index: 144696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t10EC088C87702F597E3E4D1DA20BE26DEA28DAC4 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m26761998FF53875431A3F3372351DC8EB573789F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -728,7 +728,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t10EC088C87702F597E3E4D1DA20BE
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____0FD040CAF17B3838D226FC959FADFEDA60BC33A7DF10E12E14236D5B4354076D_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____840D193FEA2E508583234090A80B82665FE65B57AA08FFD0613F3E742A62F085_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____8B3232A00D5EC3CF03B5A7ABFBB96CFBA51C4C2F7ABEB98E0489AD7E1008C4E0_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_t10EC088C87702F597E3E4D1DA20BE26DEA28DAC4 V_0;
@@ -737,7 +737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t10EC088C87702F597E3E4D1DA20BE
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t10EC088C87702F597E3E4D1DA20BE26DEA28DAC4));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1334));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____840D193FEA2E508583234090A80B82665FE65B57AA08FFD0613F3E742A62F085_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t78BEFB64C5D04F43EE276FA97460B2F8F0B07863____8B3232A00D5EC3CF03B5A7ABFBB96CFBA51C4C2F7ABEB98E0489AD7E1008C4E0_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -754,7 +754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t10EC088C87702F597E3E4D1DA20BE
 		return L_6;
 	}
 }
-// Method Definition Index: 141521
+// Method Definition Index: 144697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m53F59AF3D717CE6238BD3E7C3ADB5F9421D7B2A0 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tBA5ACE5D46C24BFD43FDEEBFCC65AAC587B53479* __this, const RuntimeMethod* method) 
 {
 	{
@@ -840,7 +840,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t10EC088C87702F597E3E4D1DA20BE26DEA28DAC4_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141522
+// Method Definition Index: 144698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ByteCounterFactory_Construct_m8A1A2CC18FB1140AC1D89D0353CEAC82E6B8C282 (ByteCounterFactory_t77A05E9859E185C56FFAA6829EC3D5C45272DF03* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -851,9 +851,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ByteCounterFactory_Construct_m
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:8>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:9>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ByteCounterFactory.cs:10>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0;
 		L_0 = ProfilerCategory_get_Network_m4932239B021D1A289BC102F3ECBE36922B14EA93(NULL);
 		String_t* L_1 = ___0_name;
@@ -865,7 +865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ByteCounterFactory_Construct_m
 		return L_3;
 	}
 }
-// Method Definition Index: 141523
+// Method Definition Index: 144699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ByteCounterFactory__ctor_mA8E17E6D3EA7E058CE93D4DC9DC14BC1B022E1D6 (ByteCounterFactory_t77A05E9859E185C56FFAA6829EC3D5C45272DF03* __this, const RuntimeMethod* method) 
 {
 	{
@@ -881,24 +881,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ByteCounterFactory__ctor_mA8E17E6D3EA7E0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141524
+// Method Definition Index: 144700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CounterWrapper__ctor_m37735EED16E0349741D489482253790D47C864C2 (CounterWrapper_t66372376907DC445BA05E96ABAC10E760B83319E* __this, ProfilerCounter_1_t164CEA6505C01A0E203C256D3F24F0D943978945 ___0_counter, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:9>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:11>
 		ProfilerCounter_1_t164CEA6505C01A0E203C256D3F24F0D943978945 L_0 = ___0_counter;
 		__this->___m_Counter = L_0;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:12>
 		return;
 	}
 }
-// Method Definition Index: 141525
+// Method Definition Index: 144701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CounterWrapper_Sample_m59073B4F0E40734844C12A7F5D0863CA220FFF7B (CounterWrapper_t66372376907DC445BA05E96ABAC10E760B83319E* __this, int64_t ___0_inValue, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/CounterWrapper.cs:17>
 		return;
 	}
 }
@@ -910,7 +910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CounterWrapper_Sample_m59073B4F0E4073484
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141526
+// Method Definition Index: 144702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EventCounterFactory_Construct_m03130019B1B30CB13DF4501B9310E029902DE2F2 (EventCounterFactory_tB381B04E06434F06171FC4594BFF08F8332A0CAD* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -921,9 +921,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EventCounterFactory_Construct_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:8>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:9>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/EventCounterFactory.cs:10>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0;
 		L_0 = ProfilerCategory_get_Network_m4932239B021D1A289BC102F3ECBE36922B14EA93(NULL);
 		String_t* L_1 = ___0_name;
@@ -935,7 +935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EventCounterFactory_Construct_
 		return L_3;
 	}
 }
-// Method Definition Index: 141527
+// Method Definition Index: 144703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventCounterFactory__ctor_m06A4FB7FBE5FEDFA31B6D6C5CE0D37E774A9E6B3 (EventCounterFactory_tB381B04E06434F06171FC4594BFF08F8332A0CAD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -951,7 +951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventCounterFactory__ctor_m06A4FB7FBE5FE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141530
+// Method Definition Index: 144706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters__ctor_m44351F0FF084F187182477B4DD7F7EE19DD0F023 (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, String_t* ___0_displayName, RuntimeObject* ___1_counterFactory, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -963,21 +963,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters__ctor_m44351F0FF084F1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:11>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:13>
 		String_t* L_0 = ___0_displayName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteralDCED23E1213A3021436B3BC46D18A3C173E15BD2, NULL);
 		__this->___U3CSentU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSentU3Ek__BackingField), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:14>
 		String_t* L_2 = ___0_displayName;
 		String_t* L_3;
 		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteral9AFD7D1866B24741AF70BA5BC7A596B8D4710B10, NULL);
 		__this->___U3CReceivedU3Ek__BackingField = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReceivedU3Ek__BackingField), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:16>
 		RuntimeObject* L_4 = ___1_counterFactory;
 		String_t* L_5;
 		L_5 = MetricByteCounters_get_Sent_mC97D8190FB75086A6566747A73E5CEA1EECFB4E6_inline(__this, NULL);
@@ -986,7 +986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters__ctor_m44351F0FF084F1
 		L_6 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(0, ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_il2cpp_TypeInfo_var, L_4, L_5);
 		__this->___m_SentCounter = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SentCounter), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:17>
 		RuntimeObject* L_7 = ___1_counterFactory;
 		String_t* L_8;
 		L_8 = MetricByteCounters_get_Received_m59C838195C22C352ABA8D7F0AB49FC09ED7E93F2_inline(__this, NULL);
@@ -995,29 +995,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters__ctor_m44351F0FF084F1
 		L_9 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(0, ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_il2cpp_TypeInfo_var, L_7, L_8);
 		__this->___m_ReceivedCounter = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ReceivedCounter), (void*)L_9);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:18>
 		return;
 	}
 }
-// Method Definition Index: 141531
+// Method Definition Index: 144707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetricByteCounters_get_Sent_mC97D8190FB75086A6566747A73E5CEA1EECFB4E6 (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:20>
 		String_t* L_0 = __this->___U3CSentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141532
+// Method Definition Index: 144708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetricByteCounters_get_Received_m59C838195C22C352ABA8D7F0AB49FC09ED7E93F2 (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:22>
 		String_t* L_0 = __this->___U3CReceivedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141534
+// Method Definition Index: 144710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters_Sample_m1927F17A64286D9EAEA1B63ED92C86FB09CE7045 (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, int64_t ___0_sent, int64_t ___1_received, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1027,17 +1027,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters_Sample_m1927F17A64286
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:48>
 		RuntimeObject* L_0 = __this->___m_SentCounter;
 		int64_t L_1 = ___0_sent;
 		NullCheck(L_0);
 		InterfaceActionInvoker1< int64_t >::Invoke(0, ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_il2cpp_TypeInfo_var, L_0, L_1);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:49>
 		RuntimeObject* L_2 = __this->___m_ReceivedCounter;
 		int64_t L_3 = ___1_received;
 		NullCheck(L_2);
 		InterfaceActionInvoker1< int64_t >::Invoke(0, ICounter_tE38FA14E302A126F1FC00B75B0BE81B2899E76A5_il2cpp_TypeInfo_var, L_2, L_3);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:50>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:50>
 		return;
 	}
 }
@@ -1049,7 +1049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricByteCounters_Sample_m1927F17A64286
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141535
+// Method Definition Index: 144711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricCounters__ctor_m43C1A8C767A6A90CAC226CDCAE69A34BF1F71B7B (MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* __this, String_t* ___0_displayName, RuntimeObject* ___1_byteCounterFactory, RuntimeObject* ___2_eventCounterFactory, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1060,26 +1060,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricCounters__ctor_m43C1A8C767A6A90CAC
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:11>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:12>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:13>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:14>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:16>
 		String_t* L_0 = ___0_displayName;
 		RuntimeObject* L_1 = ___1_byteCounterFactory;
 		MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* L_2 = (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16*)il2cpp_codegen_object_new(MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_il2cpp_TypeInfo_var);
 		MetricByteCounters__ctor_m44351F0FF084F187182477B4DD7F7EE19DD0F023(L_2, L_0, L_1, NULL);
 		__this->___Bytes = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Bytes), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:17>
 		String_t* L_3 = ___0_displayName;
 		RuntimeObject* L_4 = ___2_eventCounterFactory;
 		MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* L_5 = (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172*)il2cpp_codegen_object_new(MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172_il2cpp_TypeInfo_var);
 		MetricEventCounters__ctor_m34751E1F30D66C6D45690621898DD0DC3D467C15(L_5, L_3, L_4, NULL);
 		__this->___Events = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Events), (void*)L_5);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricCounters.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricCounters.cs:18>
 		return;
 	}
 }
@@ -1091,25 +1091,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricCounters__ctor_m43C1A8C767A6A90CAC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141537
+// Method Definition Index: 144713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetricEventCounters_get_Sent_m78BE5E723C71AB0CAAF3BBC0F5FDC6DC35871D7F (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:7>
 		String_t* L_0 = __this->___U3CSentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141538
+// Method Definition Index: 144714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetricEventCounters_get_Received_m8B0522797455165C4CA584D2351D008182DF0C42 (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:10>
 		String_t* L_0 = __this->___U3CReceivedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141539
+// Method Definition Index: 144715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricEventCounters__ctor_m34751E1F30D66C6D45690621898DD0DC3D467C15 (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* __this, String_t* ___0_displayName, RuntimeObject* ___1_counterFactory, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1121,21 +1121,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricEventCounters__ctor_m34751E1F30D66
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:13>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:15>
 		String_t* L_0 = ___0_displayName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteral1538A07424430301B159B5CE5821E6993791EE42, NULL);
 		__this->___U3CSentU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSentU3Ek__BackingField), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:16>
 		String_t* L_2 = ___0_displayName;
 		String_t* L_3;
 		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteralDF6F7FF07E4FC2B4634134C15CFB28E58F405274, NULL);
 		__this->___U3CReceivedU3Ek__BackingField = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReceivedU3Ek__BackingField), (void*)L_3);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:18>
 		RuntimeObject* L_4 = ___1_counterFactory;
 		String_t* L_5;
 		L_5 = MetricEventCounters_get_Sent_m78BE5E723C71AB0CAAF3BBC0F5FDC6DC35871D7F_inline(__this, NULL);
@@ -1144,7 +1144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricEventCounters__ctor_m34751E1F30D66
 		L_6 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(0, ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_il2cpp_TypeInfo_var, L_4, L_5);
 		__this->___m_SentCounter = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SentCounter), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:19>
 		RuntimeObject* L_7 = ___1_counterFactory;
 		String_t* L_8;
 		L_8 = MetricEventCounters_get_Received_m8B0522797455165C4CA584D2351D008182DF0C42_inline(__this, NULL);
@@ -1153,7 +1153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricEventCounters__ctor_m34751E1F30D66
 		L_9 = InterfaceFuncInvoker1< RuntimeObject*, String_t* >::Invoke(0, ICounterFactory_tF750668AF4BD2A64BF1BDA6FB3E97ADC1DF3B63D_il2cpp_TypeInfo_var, L_7, L_8);
 		__this->___m_ReceivedCounter = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ReceivedCounter), (void*)L_9);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:20>
 		return;
 	}
 }
@@ -1165,7 +1165,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetricEventCounters__ctor_m34751E1F30D66
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141541
+// Method Definition Index: 144717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* ProfilerCounters_get_Instance_m55A0FA5692DC4C5C6E0E37A8C247DAE78328383B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1177,7 +1177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerCounters_t1C839C38EFDAC44F3D884ADD616
 	ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* G_B2_0 = NULL;
 	ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:9>
 		ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* L_0 = ((ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_StaticFields*)il2cpp_codegen_static_fields_for(ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3_il2cpp_TypeInfo_var))->___s_Singleton;
 		ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* L_1 = L_0;
 		if (L_1)
@@ -1201,7 +1201,7 @@ IL_0016:
 		return G_B2_0;
 	}
 }
-// Method Definition Index: 141542
+// Method Definition Index: 144718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounters__ctor_m98EDA29C1F0F4B614803C8E0B7FC86342E0CAC84 (ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* __this, RuntimeObject* ___0_byteCounterFactory, RuntimeObject* ___1_eventCounterFactory, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1224,11 +1224,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounters__ctor_m98EDA29C1F0F4B61
 	RuntimeObject* G_B3_0 = NULL;
 	ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* G_B3_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:27>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:28>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:31>
 		RuntimeObject* L_0 = ___0_byteCounterFactory;
 		RuntimeObject* L_1 = L_0;
 		if (L_1)
@@ -1252,7 +1252,7 @@ IL_0011:
 		NullCheck(G_B2_1);
 		G_B2_1->___m_ByteCounterFactory = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___m_ByteCounterFactory), (void*)G_B2_0);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:32>
 		RuntimeObject* L_3 = ___1_eventCounterFactory;
 		RuntimeObject* L_4 = L_3;
 		if (L_4)
@@ -1276,71 +1276,71 @@ IL_0021:
 		NullCheck(G_B4_1);
 		G_B4_1->___m_EventCounterFactory = G_B4_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___m_EventCounterFactory), (void*)G_B4_0);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:34>
 		MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* L_6;
 		L_6 = ProfilerCounters_ConstructMetricByteCounters_m5F1E1E208D3ADE2E551FBC1E79152D2183792710(__this, _stringLiteral44EE6C16B361AF984DE871897FDED43002CA0C67, NULL);
 		__this->___totalBytes = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___totalBytes), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:35>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_7;
 		L_7 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 2, NULL);
 		__this->___rpc = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___rpc), (void*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:36>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_8;
 		L_8 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 3, NULL);
 		__this->___namedMessage = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___namedMessage), (void*)L_8);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:37>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_9;
 		L_9 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 4, NULL);
 		__this->___unnamedMessage = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___unnamedMessage), (void*)L_9);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:38>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_10;
 		L_10 = ProfilerCounters_ConstructMetricCounters_mC8C2650935AE7D7EE0D603A3AFA89C76CE3BC3FC(__this, _stringLiteralBEFA0761F62E788ABF8AA2FED23A4C073F0BFAC8, NULL);
 		__this->___networkVariableDelta = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___networkVariableDelta), (void*)L_10);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:39>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_11;
 		L_11 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 6, NULL);
 		__this->___objectSpawned = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___objectSpawned), (void*)L_11);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:40>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_12;
 		L_12 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 7, NULL);
 		__this->___objectDestroyed = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___objectDestroyed), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:41>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_13;
 		L_13 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, ((int32_t)9), NULL);
 		__this->___serverLog = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___serverLog), (void*)L_13);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:42>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_14;
 		L_14 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, ((int32_t)10), NULL);
 		__this->___sceneEvent = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___sceneEvent), (void*)L_14);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:43>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_15;
 		L_15 = ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90(__this, 8, NULL);
 		__this->___ownershipChange = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___ownershipChange), (void*)L_15);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:44>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_16;
 		L_16 = ProfilerCounters_ConstructMetricCounters_mC8C2650935AE7D7EE0D603A3AFA89C76CE3BC3FC(__this, _stringLiteral2732277E9D8A4846B7023B9ABCA3C260EFCD3ABA, NULL);
 		__this->___customMessage = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___customMessage), (void*)L_16);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:45>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_17;
 		L_17 = ProfilerCounters_ConstructMetricCounters_mC8C2650935AE7D7EE0D603A3AFA89C76CE3BC3FC(__this, _stringLiteralF7B4990D9AE3010693EE63F2E120DFD72243DFDC, NULL);
 		__this->___networkMessage = L_17;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___networkMessage), (void*)L_17);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 141543
+// Method Definition Index: 144719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* ProfilerCounters_ConstructMetricByteCounters_m5F1E1E208D3ADE2E551FBC1E79152D2183792710 (ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1350,9 +1350,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricByteCounters_t93939B32EAFF5C62DEAC49479
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:49>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:50>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:50>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:51>
 		String_t* L_0 = ___0_name;
 		RuntimeObject* L_1 = __this->___m_ByteCounterFactory;
 		MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* L_2 = (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16*)il2cpp_codegen_object_new(MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16_il2cpp_TypeInfo_var);
@@ -1360,11 +1360,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricByteCounters_t93939B32EAFF5C62DEAC49479
 		return L_2;
 	}
 }
-// Method Definition Index: 141544
+// Method Definition Index: 144720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* ProfilerCounters_ConstructMetricCounters_m7A5BC7EB97AE5A9EA28998EC5DB296A6943CAB90 (ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* __this, int32_t ___0_metricType, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:54>
 		int32_t L_0 = ___0_metricType;
 		String_t* L_1;
 		L_1 = MetricTypeExtensions_GetDisplayNameString_mB9E62BEA967B432D1FD19797ECF7E2E6FAB4086B(L_0, NULL);
@@ -1373,7 +1373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricCounters_t5EED6DBE4970C6486197333F04361
 		return L_2;
 	}
 }
-// Method Definition Index: 141545
+// Method Definition Index: 144721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* ProfilerCounters_ConstructMetricCounters_mC8C2650935AE7D7EE0D603A3AFA89C76CE3BC3FC (ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1383,7 +1383,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricCounters_t5EED6DBE4970C6486197333F04361
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:56>
 		String_t* L_0 = ___0_name;
 		RuntimeObject* L_1 = __this->___m_ByteCounterFactory;
 		RuntimeObject* L_2 = __this->___m_EventCounterFactory;
@@ -1392,7 +1392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MetricCounters_t5EED6DBE4970C6486197333F04361
 		return L_3;
 	}
 }
-// Method Definition Index: 141546
+// Method Definition Index: 144722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounters_UpdateFromMetrics_mD3171E543D39C1180FD915DF42AD0130628C677E (ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* __this, MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1436,13 +1436,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCounters_UpdateFromMetrics_mD317
 	int64_t G_B6_1 = 0;
 	MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* G_B6_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:60>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:61>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:62>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:63>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:64>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:65>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:66>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:66>
 		MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* L_0 = __this->___totalBytes;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_1 = ___0_collection;
 		il2cpp_codegen_runtime_class_init_inline(DirectedMetricTypeExtensions_t368DEC67A1D713C796EFBD53D90D272061943079_il2cpp_TypeInfo_var);
@@ -1514,9 +1514,9 @@ IL_003a:
 	{
 		NullCheck(G_B6_2);
 		MetricByteCounters_Sample_m1927F17A64286D9EAEA1B63ED92C86FB09CE7045(G_B6_2, G_B6_1, G_B6_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:68>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:69>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:70>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:70>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_11 = __this->___rpc;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_12 = ___0_collection;
 		il2cpp_codegen_runtime_class_init_inline(DirectedMetricTypeExtensions_t368DEC67A1D713C796EFBD53D90D272061943079_il2cpp_TypeInfo_var);
@@ -1531,9 +1531,9 @@ IL_003a:
 		L_17 = MetricsCollectionExtensions_GetEventValues_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m073FF9F81951ECBC82E8329D558F765775359029(L_15, L_16, MetricsCollectionExtensions_GetEventValues_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m073FF9F81951ECBC82E8329D558F765775359029_RuntimeMethod_var);
 		NullCheck(L_11);
 		MetricCounters_Sample_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m7475E81112BDB0F5D023EBE634CB18BA1C1EC4E1(L_11, L_14, L_17, MetricCounters_Sample_TisRpcEvent_t02957B0FACFEFA736A8043B009FC5D24EF890EDA_m7475E81112BDB0F5D023EBE634CB18BA1C1EC4E1_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:72>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:73>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:74>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_18 = __this->___namedMessage;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_19 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_20;
@@ -1547,9 +1547,9 @@ IL_003a:
 		L_24 = MetricsCollectionExtensions_GetEventValues_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m40772A5E04ADDA7B07559FDDA6A63D6F673142A2(L_22, L_23, MetricsCollectionExtensions_GetEventValues_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m40772A5E04ADDA7B07559FDDA6A63D6F673142A2_RuntimeMethod_var);
 		NullCheck(L_18);
 		MetricCounters_Sample_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m28EDC67146EB2608955F94EEF7714F2CF50780FA(L_18, L_21, L_24, MetricCounters_Sample_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m28EDC67146EB2608955F94EEF7714F2CF50780FA_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:76>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:77>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:78>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_25 = __this->___unnamedMessage;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_26 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_27;
@@ -1563,9 +1563,9 @@ IL_003a:
 		L_31 = MetricsCollectionExtensions_GetEventValues_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_mC0B26349C2802FD06004545C88E3708232A295E1(L_29, L_30, MetricsCollectionExtensions_GetEventValues_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_mC0B26349C2802FD06004545C88E3708232A295E1_RuntimeMethod_var);
 		NullCheck(L_25);
 		MetricCounters_Sample_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_m9F5AF9549AC2E06FF2E3054DD21652D280BCACE4(L_25, L_28, L_31, MetricCounters_Sample_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_m9F5AF9549AC2E06FF2E3054DD21652D280BCACE4_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:81>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:82>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:81>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:83>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_32 = __this->___customMessage;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_33 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_34;
@@ -1579,9 +1579,9 @@ IL_003a:
 		L_38 = MetricsCollectionExtensions_GetEventValues_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m40772A5E04ADDA7B07559FDDA6A63D6F673142A2(L_36, L_37, MetricsCollectionExtensions_GetEventValues_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m40772A5E04ADDA7B07559FDDA6A63D6F673142A2_RuntimeMethod_var);
 		NullCheck(L_32);
 		MetricCounters_Sample_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m28EDC67146EB2608955F94EEF7714F2CF50780FA(L_32, L_35, L_38, MetricCounters_Sample_TisNamedMessageEvent_t49461F3ACEB9D8EEF54BD7DAB057EE0E07CCB08C_m28EDC67146EB2608955F94EEF7714F2CF50780FA_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:84>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:85>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:86>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_39 = __this->___customMessage;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_40 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_41;
@@ -1595,9 +1595,9 @@ IL_003a:
 		L_45 = MetricsCollectionExtensions_GetEventValues_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_mC0B26349C2802FD06004545C88E3708232A295E1(L_43, L_44, MetricsCollectionExtensions_GetEventValues_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_mC0B26349C2802FD06004545C88E3708232A295E1_RuntimeMethod_var);
 		NullCheck(L_39);
 		MetricCounters_Sample_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_m9F5AF9549AC2E06FF2E3054DD21652D280BCACE4(L_39, L_42, L_45, MetricCounters_Sample_TisUnnamedMessageEvent_t46FC0EE36E43495452CA9BB2ADB9256D94373220_m9F5AF9549AC2E06FF2E3054DD21652D280BCACE4_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:88>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:89>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:90>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_46 = __this->___networkVariableDelta;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_47 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_48;
@@ -1611,9 +1611,9 @@ IL_003a:
 		L_52 = MetricsCollectionExtensions_GetEventValues_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_m19AC92279B68D88517B45E5AAE1A0A0D6A0A6036(L_50, L_51, MetricsCollectionExtensions_GetEventValues_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_m19AC92279B68D88517B45E5AAE1A0A0D6A0A6036_RuntimeMethod_var);
 		NullCheck(L_46);
 		MetricCounters_Sample_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_m5EFE5E2111D544D9AE9BC6B90112E341B44D679C(L_46, L_49, L_52, MetricCounters_Sample_TisNetworkVariableEvent_tAC73181CA57FA3B7E18557E831648524A1BBC19D_m5EFE5E2111D544D9AE9BC6B90112E341B44D679C_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:92>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:93>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:92>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:93>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:94>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_53 = __this->___objectSpawned;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_54 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_55;
@@ -1627,9 +1627,9 @@ IL_003a:
 		L_59 = MetricsCollectionExtensions_GetEventValues_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m275A041D7F3A1E75172B9E1F39EA2304A43E1C72(L_57, L_58, MetricsCollectionExtensions_GetEventValues_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m275A041D7F3A1E75172B9E1F39EA2304A43E1C72_RuntimeMethod_var);
 		NullCheck(L_53);
 		MetricCounters_Sample_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m2F2297306D77AD05DE12AE2AD2C643E9178B417A(L_53, L_56, L_59, MetricCounters_Sample_TisObjectSpawnedEvent_tFCC2F87A9852BE3CC803D674023828B189B48BBF_m2F2297306D77AD05DE12AE2AD2C643E9178B417A_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:96>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:97>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:98>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:96>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:98>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_60 = __this->___objectDestroyed;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_61 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_62;
@@ -1643,9 +1643,9 @@ IL_003a:
 		L_66 = MetricsCollectionExtensions_GetEventValues_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_m0EC8AE9FE40BDB493C598CD41EEF7DB25CE0E08F(L_64, L_65, MetricsCollectionExtensions_GetEventValues_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_m0EC8AE9FE40BDB493C598CD41EEF7DB25CE0E08F_RuntimeMethod_var);
 		NullCheck(L_60);
 		MetricCounters_Sample_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_mC47BD2474BD13F6D07C917DDFC4EE67B761F57E0(L_60, L_63, L_66, MetricCounters_Sample_TisObjectDestroyedEvent_t37337CBDE861F8B9EDF6F5ABB4487602C17E53F5_mC47BD2474BD13F6D07C917DDFC4EE67B761F57E0_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:100>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:101>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:102>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:100>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:101>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:102>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_67 = __this->___serverLog;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_68 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_69;
@@ -1659,9 +1659,9 @@ IL_003a:
 		L_73 = MetricsCollectionExtensions_GetEventValues_TisServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_m238768EC409BF5DE9E12ED660221A6A4A35A1E56(L_71, L_72, MetricsCollectionExtensions_GetEventValues_TisServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_m238768EC409BF5DE9E12ED660221A6A4A35A1E56_RuntimeMethod_var);
 		NullCheck(L_67);
 		MetricCounters_Sample_TisServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_mFBA81E76F01FCEA269277979B1B5135ED7DF2F0F(L_67, L_70, L_73, MetricCounters_Sample_TisServerLogEvent_tC74D1D7C544E4874605F582EE3D3F9913AEBFDCF_mFBA81E76F01FCEA269277979B1B5135ED7DF2F0F_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:104>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:105>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:104>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:105>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:106>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_74 = __this->___sceneEvent;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_75 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_76;
@@ -1675,9 +1675,9 @@ IL_003a:
 		L_80 = MetricsCollectionExtensions_GetEventValues_TisSceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_mDFBD78EFF34C30F8B419CD86AE71858EB0D08196(L_78, L_79, MetricsCollectionExtensions_GetEventValues_TisSceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_mDFBD78EFF34C30F8B419CD86AE71858EB0D08196_RuntimeMethod_var);
 		NullCheck(L_74);
 		MetricCounters_Sample_TisSceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_m841BD460B09CC5B2C4AB9923D6786C81C3D28A89(L_74, L_77, L_80, MetricCounters_Sample_TisSceneEventMetric_tA698F44A9A76CFD517DAFC17B82BC424973E3D11_m841BD460B09CC5B2C4AB9923D6786C81C3D28A89_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:108>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:109>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:110>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:108>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:109>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:110>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_81 = __this->___ownershipChange;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_82 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_83;
@@ -1691,9 +1691,9 @@ IL_003a:
 		L_87 = MetricsCollectionExtensions_GetEventValues_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_m9B5D95A4E2AC17EE162E6C8EBFC72EE160B9A586(L_85, L_86, MetricsCollectionExtensions_GetEventValues_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_m9B5D95A4E2AC17EE162E6C8EBFC72EE160B9A586_RuntimeMethod_var);
 		NullCheck(L_81);
 		MetricCounters_Sample_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_m921A8F16EBD161F4148FB4A7F0D7E8CF185F1155(L_81, L_84, L_87, MetricCounters_Sample_TisOwnershipChangeEvent_t87B6E5EFF0A89CF29ED5E6A410C4D8562101AD38_m921A8F16EBD161F4148FB4A7F0D7E8CF185F1155_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:112>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:113>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:112>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:113>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:114>
 		MetricCounters_t5EED6DBE4970C6486197333F04361A49608FC5A0* L_88 = __this->___networkMessage;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_89 = ___0_collection;
 		MetricId_t9B12C3D1517436215EA243A319FDFC36F9C4438C L_90;
@@ -1707,7 +1707,7 @@ IL_003a:
 		L_94 = MetricsCollectionExtensions_GetEventValues_TisNetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_mB0BFDC2E03FD0F6A9139F01EF00E2180CB54699A(L_92, L_93, MetricsCollectionExtensions_GetEventValues_TisNetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_mB0BFDC2E03FD0F6A9139F01EF00E2180CB54699A_RuntimeMethod_var);
 		NullCheck(L_88);
 		MetricCounters_Sample_TisNetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_m04E027EDB5549EF366C6F88C9156209D212CF01A(L_88, L_91, L_94, MetricCounters_Sample_TisNetworkMessageEvent_tD3FF4DD5E7E500CCD93C16B4D3877F2C21199E21_m04E027EDB5549EF366C6F88C9156209D212CF01A_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:115>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/ProfilerCounters.cs:115>
 		return;
 	}
 }
@@ -1719,7 +1719,7 @@ IL_003a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141547
+// Method Definition Index: 144723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameInfo__cctor_m9B13BF4C44239CDAC464AA765ED32865EC413E34 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1730,7 +1730,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameInfo__cctor_m9B13BF4C44239CDAC464AA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Frame/FrameInfo.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Frame/FrameInfo.cs:7>
 		Guid_t L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Guid__ctor_mAE66BA1C43B4194F4F7991E2E30370E36CBBF830((&L_0), _stringLiteral881CFDF35EA59A6A902F74DFC7CD5D24039ECC88, NULL);
@@ -1746,7 +1746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FrameInfo__cctor_m9B13BF4C44239CDAC464AA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141548
+// Method Definition Index: 144724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_SubscribeToAdapterAndMetricEvents_mD5C1B513417F2C0D86A7851DE04261960EB523F3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1760,7 +1760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_SubscribeTo
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:18>
 		il2cpp_codegen_runtime_class_init_inline(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var);
 		bool L_0 = ((ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_StaticFields*)il2cpp_codegen_static_fields_for(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var))->___s_Initialized;
 		if (L_0)
@@ -1769,12 +1769,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_SubscribeTo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:20>
 		il2cpp_codegen_runtime_class_init_inline(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var);
 		((ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_StaticFields*)il2cpp_codegen_static_fields_for(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var))->___s_Initialized = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:21>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:22>
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:23>
 		Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11* L_1 = (Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11*)il2cpp_codegen_object_new(Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11_il2cpp_TypeInfo_var);
 		Action_1__ctor_m3880508FAD3D34B163F6EBF8E1292EDC8BC3BA11(L_1, NULL, (intptr_t)((void*)ProfilerAdapterEventListener_OnAdapterAdded_mE8FFB57D503CDB4FEB9BB80A62C489436689CD71_RuntimeMethod_var), NULL);
 		Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11* L_2 = (Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11*)il2cpp_codegen_object_new(Action_1_t8DDBAA92DE7828AE17B1CC89A0C19513FF23DB11_il2cpp_TypeInfo_var);
@@ -1786,11 +1786,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_SubscribeTo
 
 IL_002b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 141549
+// Method Definition Index: 144725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterAdded_mE8FFB57D503CDB4FEB9BB80A62C489436689CD71 (RuntimeObject* ___0_adapter, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1804,13 +1804,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterAd
 	}
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:29>
 		RuntimeObject* L_0 = ___0_adapter;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = GenericInterfaceFuncInvoker0< RuntimeObject* >::Invoke(INetworkAdapter_GetComponent_TisIMetricCollectionEvent_tA72E299C92E8C93B12BA2474EB44722BE3EFF258_m7765E89563B9852071A89ABE8C094E3A4155D645_RuntimeMethod_var, L_0);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:30>
 		RuntimeObject* L_2 = V_0;
 		if (!L_2)
 		{
@@ -1818,7 +1818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterAd
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:32>
 		RuntimeObject* L_3 = V_0;
 		Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079* L_4 = (Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079*)il2cpp_codegen_object_new(Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4F86B44384B4643D150CD9065F7B672056D27145(L_4, NULL, (intptr_t)((void*)ProfilerAdapterEventListener_OnMetricsReceived_m23E7098C67648C4CC541351C6ADEA74C638C6D97_RuntimeMethod_var), NULL);
@@ -1828,11 +1828,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterAd
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 141550
+// Method Definition Index: 144726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterRemoved_m2D96FF92DE1111A3CAB6B07E1852C80C1B03A6BB (RuntimeObject* ___0_adapter, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1846,13 +1846,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterRe
 	}
 	RuntimeObject* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:38>
 		RuntimeObject* L_0 = ___0_adapter;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = GenericInterfaceFuncInvoker0< RuntimeObject* >::Invoke(INetworkAdapter_GetComponent_TisIMetricCollectionEvent_tA72E299C92E8C93B12BA2474EB44722BE3EFF258_m7765E89563B9852071A89ABE8C094E3A4155D645_RuntimeMethod_var, L_0);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:39>
 		RuntimeObject* L_2 = V_0;
 		if (!L_2)
 		{
@@ -1860,7 +1860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterRe
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:41>
 		RuntimeObject* L_3 = V_0;
 		Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079* L_4 = (Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079*)il2cpp_codegen_object_new(Action_1_t76E00A62308B4884D5FBE7973531637E07E7B079_il2cpp_TypeInfo_var);
 		Action_1__ctor_m4F86B44384B4643D150CD9065F7B672056D27145(L_4, NULL, (intptr_t)((void*)ProfilerAdapterEventListener_OnMetricsReceived_m23E7098C67648C4CC541351C6ADEA74C638C6D97_RuntimeMethod_var), NULL);
@@ -1870,19 +1870,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnAdapterRe
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 141551
+// Method Definition Index: 144727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_OnMetricsReceived_m23E7098C67648C4CC541351C6ADEA74C638C6D97 (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_metricCollection, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 141552
+// Method Definition Index: 144728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_PopulateProfilerIfEnabled_mA1EE8D6408312BC481F95A8E9E91E17B23EEAA23 (MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* ___0_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1895,13 +1895,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener_PopulatePro
 	NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:55>
 		ProfilerCounters_t1C839C38EFDAC44F3D884ADD616F6AF8F23A00C3* L_0;
 		L_0 = ProfilerCounters_get_Instance_m55A0FA5692DC4C5C6E0E37A8C247DAE78328383B(NULL);
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_1 = ___0_collection;
 		NullCheck(L_0);
 		ProfilerCounters_UpdateFromMetrics_mD3171E543D39C1180FD915DF42AD0130628C677E(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:57>
 		il2cpp_codegen_runtime_class_init_inline(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var);
 		NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E* L_2 = ((ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_StaticFields*)il2cpp_codegen_static_fields_for(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var))->___s_NetStatSerializer;
 		MetricCollection_tC854AC2B17132ADE592D32683C1EF00AB6B2B8AA* L_3 = ___0_collection;
@@ -1922,7 +1922,7 @@ FINALLY_0019:
 		});
 		try
 		{
-			//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:62>
+			//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:62>
 			goto IL_0027;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1933,11 +1933,11 @@ FINALLY_0019:
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 141553
+// Method Definition Index: 144729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener__cctor_m95F9F00DD1794CD7AE0D1578EB785861B798A8C9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1948,7 +1948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener__cctor_m95F
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:50>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/ProfilerAdapterEventListener.cs:50>
 		NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E* L_0 = (NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E*)il2cpp_codegen_object_new(NetStatSerializer_t9F27B48ACF02B224520014E32721BDFE2B25697E_il2cpp_TypeInfo_var);
 		NetStatSerializer__ctor_m9C4C58C9E498B39BD958D5596470165CC74318F2(L_0, NULL);
 		((ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_StaticFields*)il2cpp_codegen_static_fields_for(ProfilerAdapterEventListener_t8B16080549E55A9638611877E08003299BA642C3_il2cpp_TypeInfo_var))->___s_NetStatSerializer = L_0;
@@ -1983,47 +1983,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAdapterEventListener__cctor_m95F
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 141531
+// Method Definition Index: 144707
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetricByteCounters_get_Sent_mC97D8190FB75086A6566747A73E5CEA1EECFB4E6_inline (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:20>
 		String_t* L_0 = __this->___U3CSentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141532
+// Method Definition Index: 144708
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetricByteCounters_get_Received_m59C838195C22C352ABA8D7F0AB49FC09ED7E93F2_inline (MetricByteCounters_t93939B32EAFF5C62DEAC49479C24B257BED5AC16* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricByteCounters.cs:22>
 		String_t* L_0 = __this->___U3CReceivedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141537
+// Method Definition Index: 144713
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetricEventCounters_get_Sent_m78BE5E723C71AB0CAAF3BBC0F5FDC6DC35871D7F_inline (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:7>
 		String_t* L_0 = __this->___U3CSentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141538
+// Method Definition Index: 144714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetricEventCounters_get_Received_m8B0522797455165C4CA584D2351D008182DF0C42_inline (MetricEventCounters_t6018F3D388A02986183F5884F3D18564D9F6C172* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkProfiler/Runtime/Counter/MetricEventCounters.cs:10>
 		String_t* L_0 = __this->___U3CReceivedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141778
+// Method Definition Index: 145000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerCounter_1__ctor_m72EFD69FAA82C502E583EA8D3745B0DE476199ED_gshared_inline (ProfilerCounter_1_t164CEA6505C01A0E203C256D3F24F0D943978945* __this, ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ___0_category, String_t* ___1_name, uint8_t ___2_dataUnit, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.profiling.core@aac7b93912bc/Runtime/ProfilerCounter.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.profiling.core@8a49f7027d06/Runtime/ProfilerCounter.cs:47>
 		return;
 	}
 }

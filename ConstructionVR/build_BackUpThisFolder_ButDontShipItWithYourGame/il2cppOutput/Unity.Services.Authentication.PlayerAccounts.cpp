@@ -333,7 +333,7 @@ IL2CPP_EXTERN_C RuntimeClass* WebRequestException_tB4435488CB501884582FDD7C7A1BF
 IL2CPP_EXTERN_C RuntimeClass* WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____9B997C41D77D74D07AB74DE762C8B346EC5DD1FDD4D8817B72EC62D9286E1031_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____A8DAAA7520AB23A20C8EE6B02E1375E92970AA298E8F5DAC06FD93F1D9AC47DA_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____D5FDCD3351ADA1FDA1DC47D5179A7E205D9AB589D6197C459E179C6437253B95_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral053EEFAEF1C074E36F0A13EAC660D9884666B708;
 IL2CPP_EXTERN_C String_t* _stringLiteral0627F6FC301C78226398439EB512D558EF378B65;
 IL2CPP_EXTERN_C String_t* _stringLiteral063CF8D39471E989CB65BB9D666850AA223AFB9E;
@@ -1630,7 +1630,7 @@ struct JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF  : publi
 struct U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529_StaticFields
 {
 	__StaticArrayInitTypeSizeU3D2078_t390917F1EB73D302D940790B56265AFFC700AC31 ___9B997C41D77D74D07AB74DE762C8B346EC5DD1FDD4D8817B72EC62D9286E1031;
-	__StaticArrayInitTypeSizeU3D3714_tE2A76F8AA2BC764819EE04256EBE64913E7016AE ___A8DAAA7520AB23A20C8EE6B02E1375E92970AA298E8F5DAC06FD93F1D9AC47DA;
+	__StaticArrayInitTypeSizeU3D3714_tE2A76F8AA2BC764819EE04256EBE64913E7016AE ___D5FDCD3351ADA1FDA1DC47D5179A7E205D9AB589D6197C459E179C6437253B95;
 };
 struct CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_StaticFields
 {
@@ -2253,7 +2253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnityWebRequest_get_result_mEF83848C5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasNetworkError_mA6635AAE75369AED4B3865E4BC5053330AD52951 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasServerError_mA3865941549FD662041433133B46C57DB0331707 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5 (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DownloadHandler_get_text_mA6DE5CB2647A21E577B963708DC3D0DA4DBFE7D8 (DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* UnityWebRequest_GetResponseHeaders_m67147A5D3FF83FD75071AA42F4890439DA2092DF (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_RequestCompleted_m52978E443AC8A2B74AFE93955ECBA0837289955A (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* ___0_tcs, int64_t ___1_responseCode, bool ___2_isNetworkError, bool ___3_isServerError, String_t* ___4_errorText, String_t* ___5_bodyText, RuntimeObject* ___6_headers, const RuntimeMethod* method) ;
@@ -2278,7 +2278,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138366
+// Method Definition Index: 141362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tA4EE41B55EAAF738D178CA35E84ADD2AF700515B UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m592D722A5034ED3F722391778AE41EC477991D97 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2286,7 +2286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tA4EE41B55EAAF738D178CA35E84AD
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____9B997C41D77D74D07AB74DE762C8B346EC5DD1FDD4D8817B72EC62D9286E1031_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____A8DAAA7520AB23A20C8EE6B02E1375E92970AA298E8F5DAC06FD93F1D9AC47DA_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____D5FDCD3351ADA1FDA1DC47D5179A7E205D9AB589D6197C459E179C6437253B95_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_tA4EE41B55EAAF738D178CA35E84ADD2AF700515B V_0;
@@ -2295,7 +2295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tA4EE41B55EAAF738D178CA35E84AD
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tA4EE41B55EAAF738D178CA35E84ADD2AF700515B));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)3714));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____A8DAAA7520AB23A20C8EE6B02E1375E92970AA298E8F5DAC06FD93F1D9AC47DA_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tE633942CC72A1788BBDF24E8CADEE671973B6529____D5FDCD3351ADA1FDA1DC47D5179A7E205D9AB589D6197C459E179C6437253B95_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -2312,7 +2312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tA4EE41B55EAAF738D178CA35E84AD
 		return L_6;
 	}
 }
-// Method Definition Index: 138367
+// Method Definition Index: 141363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mC6BD4BA47A87F4FA288D33653FB8AB84D79BEDD5 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t566284C15027EB9D558926C9B7AAF65890B23B6B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2398,7 +2398,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tA4EE41B55EAAF738D178CA35E84ADD2AF700515B_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138368
+// Method Definition Index: 141364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityServicesExtensions_GetPlayerAccountService_m5BCE9A5E7B868371B6C8B3EC795CF4EAFE9E8E77 (RuntimeObject* ___0_unityServices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2408,7 +2408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityServicesExtensions_GetPla
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Extensions/UnityServicesExtensions.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Extensions/UnityServicesExtensions.cs:14>
 		RuntimeObject* L_0 = ___0_unityServices;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -2432,20 +2432,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UnityServicesExtensions_GetPla
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138369
+// Method Definition Index: 141365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsException__ctor_mEEC2657191677598E4D480210A45B9360A341FED (PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* __this, int32_t ___0_errorCode, String_t* ___1_message, Exception_t* ___2_innerException, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:19>
 		int32_t L_0 = ___0_errorCode;
 		String_t* L_1 = ___1_message;
 		Exception_t* L_2 = ___2_innerException;
 		RequestFailedException__ctor_m5F2BC9B778764EF58CA947E789CAEEAD27341C7A(__this, L_0, L_1, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 138370
+// Method Definition Index: 141366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010 (int32_t ___0_errorCode, String_t* ___1_message, Exception_t* ___2_innerException, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2455,7 +2455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountsException_t7D1F799C7ACFC4EDC4A1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsException.cs:30>
 		int32_t L_0 = ___0_errorCode;
 		String_t* L_1 = ___1_message;
 		Exception_t* L_2 = ___2_innerException;
@@ -2472,7 +2472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountsException_t7D1F799C7ACFC4EDC4A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138371
+// Method Definition Index: 141367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* PlayerAccountsExceptionHandler_HandleError_m2BEE923F2D82EB78068A484489F9A4BCDAF8B0D7 (String_t* ___0_error, String_t* ___1_description, Exception_t* ___2_innerException, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2703,7 +2703,7 @@ IL_00f4:
 
 IL_0103:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:23>
 		String_t* L_29 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_30;
 		L_30 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10104), L_29, (Exception_t*)NULL, NULL);
@@ -2712,7 +2712,7 @@ IL_0103:
 
 IL_0110:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:25>
 		String_t* L_31 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_32;
 		L_32 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10101), L_31, (Exception_t*)NULL, NULL);
@@ -2721,7 +2721,7 @@ IL_0110:
 
 IL_011d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:27>
 		String_t* L_33 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_34;
 		L_34 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10105), L_33, (Exception_t*)NULL, NULL);
@@ -2730,7 +2730,7 @@ IL_011d:
 
 IL_012a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:29>
 		String_t* L_35 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_36;
 		L_36 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10108), L_35, (Exception_t*)NULL, NULL);
@@ -2739,7 +2739,7 @@ IL_012a:
 
 IL_0137:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:31>
 		String_t* L_37 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_38;
 		L_38 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10110), L_37, (Exception_t*)NULL, NULL);
@@ -2748,7 +2748,7 @@ IL_0137:
 
 IL_0144:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:33>
 		String_t* L_39 = ___1_description;
 		Exception_t* L_40 = ___2_innerException;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_41;
@@ -2758,7 +2758,7 @@ IL_0144:
 
 IL_0151:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:35>
 		String_t* L_42 = ___1_description;
 		Exception_t* L_43 = ___2_innerException;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_44;
@@ -2768,7 +2768,7 @@ IL_0151:
 
 IL_015e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:37>
 		String_t* L_45 = ___1_description;
 		Exception_t* L_46 = ___2_innerException;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_47;
@@ -2778,7 +2778,7 @@ IL_015e:
 
 IL_016b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Exceptions/PlayerAccountsExceptionHandler.cs:39>
 		String_t* L_48 = ___0_error;
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_49;
 		L_49 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10100), L_48, (Exception_t*)NULL, NULL);
@@ -2793,50 +2793,50 @@ IL_016b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138386
+// Method Definition Index: 141382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseJwt__ctor_m0ABC9B1E79B8708266516FE0A0E57EEBB2161CE6 (BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:16>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 138387
+// Method Definition Index: 141383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BaseJwt_get_ExpirationTime_m10F606FC87A78C9E37E15824D123EF35BB2D8F98 (BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:40>
 		int32_t L_0 = __this->___ExpirationTimeUnix;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
 		L_1 = BaseJwt_ConvertTimestamp_mF9CAA4922250BA82B162B2F2BC753BCF983C8DAA(__this, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 138388
+// Method Definition Index: 141384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BaseJwt_get_IssuedAtTime_m846E71C59DBF01EA7A225EE084188C05DC6ABACC (BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:46>
 		int32_t L_0 = __this->___IssuedAtTimeUnix;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
 		L_1 = BaseJwt_ConvertTimestamp_mF9CAA4922250BA82B162B2F2BC753BCF983C8DAA(__this, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 138389
+// Method Definition Index: 141385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BaseJwt_get_NotBeforeTime_m62F6996B3BCC2A38D61596D9BF132ACB86ABEB03 (BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:52>
 		int32_t L_0 = __this->___NotBeforeTimeUnix;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
 		L_1 = BaseJwt_ConvertTimestamp_mF9CAA4922250BA82B162B2F2BC753BCF983C8DAA(__this, L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 138390
+// Method Definition Index: 141386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BaseJwt_ConvertTimestamp_mF9CAA4922250BA82B162B2F2BC753BCF983C8DAA (BaseJwt_t5389A436A01ACFC833B3DC6201DB9E3410B2C8A5* __this, int32_t ___0_timestamp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2848,7 +2848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:56>
 		int32_t L_0 = ___0_timestamp;
 		if (!L_0)
 		{
@@ -2856,13 +2856,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:58>
 		int32_t L_1 = ___0_timestamp;
 		il2cpp_codegen_runtime_class_init_inline(DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_il2cpp_TypeInfo_var);
 		DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 L_2;
 		L_2 = DateTimeOffset_FromUnixTimeSeconds_mE1FA5E04CCCE8A0E8903C9DACC64526C721C0A47(((int64_t)L_1), NULL);
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:59>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:59>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_3;
 		L_3 = DateTimeOffset_get_DateTime_mDF6DC57E7A5647D8B964D3FD5B6855E7D66EF324((&V_0), NULL);
 		return L_3;
@@ -2870,7 +2870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/BaseJwt.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/BaseJwt.cs:62>
 		Exception_t* L_4 = (Exception_t*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)));
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAABA5583336EE2A2E15567578298B9945602F0B1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BaseJwt_ConvertTimestamp_mF9CAA4922250BA82B162B2F2BC753BCF983C8DAA_RuntimeMethod_var)));
@@ -2884,88 +2884,88 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138391
+// Method Definition Index: 141387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken__ctor_m4807F4A2DD303363E8D3B223A7DF7B6AFBD65487 (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:15>
 		BaseJwt__ctor_m0ABC9B1E79B8708266516FE0A0E57EEBB2161CE6(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 138392
+// Method Definition Index: 141388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IdToken_get_Email_mCC57C38DC46DA81C3E3B045EECCF56834033072E (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:27>
 		String_t* L_0 = __this->___U3CEmailU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138393
+// Method Definition Index: 141389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken_set_Email_m883A1531E7DCCFCFD3901D454ADAB4A143AC81A2 (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:27>
 		String_t* L_0 = ___0_value;
 		__this->___U3CEmailU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEmailU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138394
+// Method Definition Index: 141390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IdToken_get_EmailVerified_m2D43B5E1BC0378486925CF15CF5A27671811DF8B (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:33>
 		bool L_0 = __this->___U3CEmailVerifiedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138395
+// Method Definition Index: 141391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken_set_EmailVerified_m05ABBD1DC91270E55777AB562E541898F08A881C (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:33>
 		bool L_0 = ___0_value;
 		__this->___U3CEmailVerifiedU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138396
+// Method Definition Index: 141392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IdToken_get_IsPrivateEmail_m576620877A241AFB763C62E3EF5EB0068D4B9CAF (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:39>
 		bool L_0 = __this->___U3CIsPrivateEmailU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138397
+// Method Definition Index: 141393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken_set_IsPrivateEmail_mBACD627C619F02B00EB7937142A3C9796D573517 (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:39>
 		bool L_0 = ___0_value;
 		__this->___U3CIsPrivateEmailU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138398
+// Method Definition Index: 141394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IdToken_get_Nonce_m8B547DE1FCC00EFCBDC48F26174CAA9C16DCD0D2 (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:57>
 		String_t* L_0 = __this->___U3CNonceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138399
+// Method Definition Index: 141395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken_set_Nonce_m0A8464DE977116033ACB30FC9962D13324F26605 (IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/IdToken.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/IdToken.cs:57>
 		String_t* L_0 = ___0_value;
 		__this->___U3CNonceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNonceU3Ek__BackingField), (void*)L_0);
@@ -2980,13 +2980,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdToken_set_Nonce_m0A8464DE977116033ACB3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138400
+// Method Definition Index: 141396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsErrorResponse__ctor_m1EC8C8E3BD47381A1CD28E6E0F9E53221A9EDCDB (PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/PlayerAccountsErrorResponse.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/PlayerAccountsErrorResponse.cs:12>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/PlayerAccountsErrorResponse.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/PlayerAccountsErrorResponse.cs:12>
 		return;
 	}
 }
@@ -2998,13 +2998,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsErrorResponse__ctor_m1EC8C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138401
+// Method Definition Index: 141397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SignInResponse__ctor_mF2A0FC510E39419118BA56308F27A7053237796B (SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/SignInResponse.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/SignInResponse.cs:11>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Models/SignInResponse.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Models/SignInResponse.cs:11>
 		return;
 	}
 }
@@ -3016,7 +3016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SignInResponse__ctor_mF2A0FC510E39419118
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138402
+// Method Definition Index: 141398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PlayerAccountService_get_Instance_mE2B15DA39983E739186D679F0B63F274563BF282 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3026,7 +3026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PlayerAccountService_get_Insta
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:23>
 		RuntimeObject* L_0 = ((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance;
 		if (L_0)
 		{
@@ -3034,9 +3034,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PlayerAccountService_get_Insta
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:25>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:26>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:27>
 		ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631* L_1 = (ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ServicesInitializationException_tBF84F1801B1054DE91A79436CA6D3FA5F0F68631_il2cpp_TypeInfo_var)));
 		ServicesInitializationException__ctor_m638AF9055D8C8C6BA7AC554FF3066C26EA869F55(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral45CD42719F4ABE4EAF3348F7AF3290DB36B48053)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PlayerAccountService_get_Instance_mE2B15DA39983E739186D679F0B63F274563BF282_RuntimeMethod_var)));
@@ -3044,12 +3044,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PlayerAccountService_get_Insta
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:30>
 		RuntimeObject* L_2 = ((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance;
 		return L_2;
 	}
 }
-// Method Definition Index: 138403
+// Method Definition Index: 141399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountService_set_Instance_mA1653AEC91B3B17B3F77D5383AE3C3DBB271EBB3 (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3059,7 +3059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountService_set_Instance_mA1653
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:32>
 		RuntimeObject* L_0 = ___0_value;
 		((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance), (void*)L_0);
@@ -3074,7 +3074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountService_set_Instance_mA1653
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138404
+// Method Definition Index: 141400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_add_SignedIn_m17FEC58F814882FD50B8C3219749C3FBE57959F7 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3117,7 +3117,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138405
+// Method Definition Index: 141401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_remove_SignedIn_m90C786499C8BA987FC95DD1436DE0C4EF8DE14C5 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3160,7 +3160,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138406
+// Method Definition Index: 141402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_add_SignedOut_mFC60DB49807CAEE46EDDB3F2142AB7453337FBCF (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3203,7 +3203,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138407
+// Method Definition Index: 141403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_remove_SignedOut_m56297C4E5A240B5660602C40FC113AE7F2D1E993 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3246,7 +3246,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138408
+// Method Definition Index: 141404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_add_SignInFailed_m7963D13411ECDF751F8D566509C7B787B61867C6 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3289,7 +3289,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138409
+// Method Definition Index: 141405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_remove_SignInFailed_m6724D26AD8E65022E860C6B81864C14F9280E214 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3332,7 +3332,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 138410
+// Method Definition Index: 141406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_AccountPortalUrl_m2F361C358B1A5BEF843D6BDB62E461758DDDA441 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3342,15 +3342,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_Ac
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:21>
 		return _stringLiteralA43D0A84D6A640DA4BB441E8AEFC11D8C2F36B57;
 	}
 }
-// Method Definition Index: 138411
+// Method Definition Index: 141407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlayerAccountServiceInternal_get_IsSignedIn_m527462FB3D90E2F456C39040701892BA84ECFF91 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:22>
 		int32_t L_0;
 		L_0 = PlayerAccountServiceInternal_get_SignInState_m4BA49C5D6B741FF0BFCADE828F1057C8F16B2C30_inline(__this, NULL);
 		if ((((int32_t)L_0) == ((int32_t)2)))
@@ -3369,152 +3369,152 @@ IL_0013:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 138412
+// Method Definition Index: 141408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_AccessToken_m3E9BD39C31727C14F94D1145046BFE48F640AAD1 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
 		String_t* L_0 = __this->___U3CAccessTokenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138413
+// Method Definition Index: 141409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_AccessToken_mB92E04E3CBC31F1D142478CB079A77AD056E5928 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
 		String_t* L_0 = ___0_value;
 		__this->___U3CAccessTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAccessTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138414
+// Method Definition Index: 141410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_IdToken_m992996AE93A48F42B165C6F722FB355120CD8F53 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
 		String_t* L_0 = __this->___U3CIdTokenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138415
+// Method Definition Index: 141411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_IdToken_m95B28959530F5819D926CE8986F7CAA3CC6BBBFF (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
 		String_t* L_0 = ___0_value;
 		__this->___U3CIdTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIdTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138416
+// Method Definition Index: 141412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_RefreshToken_m1DC93AB5DAEEB36FBF688924868983C69C7BAC43 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
 		String_t* L_0 = __this->___U3CRefreshTokenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138417
+// Method Definition Index: 141413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_RefreshToken_m0238D4D7A4ADE6A3D81FFBCA62314FA9E00ADD5D (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRefreshTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRefreshTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138418
+// Method Definition Index: 141414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* PlayerAccountServiceInternal_get_IdTokenClaims_m6D116224ECA25FDB6D1B23B937F643AA72B81778 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
 		IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* L_0 = __this->___U3CIdTokenClaimsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138419
+// Method Definition Index: 141415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_IdTokenClaims_mF17C1550FD93BAFCD1D46C4BBBF5696AA0BC79B3 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
 		IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* L_0 = ___0_value;
 		__this->___U3CIdTokenClaimsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIdTokenClaimsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138420
+// Method Definition Index: 141416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerAccountServiceInternal_get_SignInState_m4BA49C5D6B741FF0BFCADE828F1057C8F16B2C30 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
 		int32_t L_0 = __this->___U3CSignInStateU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138421
+// Method Definition Index: 141417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
 		int32_t L_0 = ___0_value;
 		__this->___U3CSignInStateU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138422
+// Method Definition Index: 141418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_RedirectUri_m7C3396850890021387520CBFFA576D5832755850 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
 		String_t* L_0 = __this->___U3CRedirectUriU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138423
+// Method Definition Index: 141419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_RedirectUri_m6315D273EC9F9A496BF47E9E5F817A98552D930D (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRedirectUriU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRedirectUriU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138424
+// Method Definition Index: 141420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_CodeVerifier_m628CF323B3CC27386FF37AFDB38C8119E54B92B7 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
 		String_t* L_0 = __this->___U3CCodeVerifierU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138425
+// Method Definition Index: 141421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_CodeVerifier_mC508B450CD4CFEEEE6E8A0C626DA325A08BA3E6C (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
 		String_t* L_0 = ___0_value;
 		__this->___U3CCodeVerifierU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CCodeVerifierU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138426
+// Method Definition Index: 141422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_ClientId_mBD22C2D7DA99406466B20739F2C2CC41CA98457D (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* G_B2_0 = NULL;
 	UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:31>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_0 = __this->___m_Settings;
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_1 = L_0;
 		if (L_1)
@@ -3536,7 +3536,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 138427
+// Method Definition Index: 141423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal__ctor_m21265CF4B32DC3B26E0B546D089DF7DD9CC16CAC (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* ___0_settings, RuntimeObject* ___1_cloudProjectId, RuntimeObject* ___2_jwtDecoder, RuntimeObject* ___3_networkingClient, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3549,21 +3549,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal__ctor_m2126
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:39>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:40>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:41>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:42>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:43>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:45>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_0 = ___0_settings;
 		__this->___m_Settings = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Settings), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:46>
 		RuntimeObject* L_1 = ___1_cloudProjectId;
 		__this->___m_CloudProjectId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CloudProjectId), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:47>
 		RuntimeObject* L_2 = __this->___m_CloudProjectId;
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_3 = __this->___m_Settings;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_4 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
@@ -3572,26 +3572,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal__ctor_m2126
 		L_5 = BrowserUtils_CreateBrowserUtils_m9E776A97C714A336D9C4F201B55E4275EF58DBC8(L_2, L_3, L_4, NULL);
 		__this->___m_BrowserUtils = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BrowserUtils), (void*)L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:48>
 		RuntimeObject* L_6 = ___2_jwtDecoder;
 		__this->___m_JwtDecoder = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_JwtDecoder), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:49>
 		RuntimeObject* L_7 = ___3_networkingClient;
 		__this->___m_NetworkingClient = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_NetworkingClient), (void*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:51>
 		PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(__this, 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:53>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
 		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_8, __this, (intptr_t)((void*)PlayerAccountServiceInternal_OnDeepLinkActivated_m9C8EE7E5BCF164D3C8CDD2AE8AD22B60FF75B0C8_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_add_deepLinkActivated_m65DB6854F5FA8DA9842618D0DF5F6F293161081D(L_8, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 138428
+// Method Definition Index: 141424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountServiceInternal_StartSignInAsync_mE308E4A5E56F28666312B6541BD50E2C76389DA2 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, bool ___0_isSigningUp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3628,7 +3628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 138429
+// Method Definition Index: 141425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountServiceInternal_RefreshTokenAsync_m68EF580A1C8451A96D88D24525FC64C22EA65D15 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3654,7 +3654,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:94>
 		bool L_2;
 		L_2 = PlayerAccountServiceInternal_get_IsSignedIn_m527462FB3D90E2F456C39040701892BA84ECFF91(__this, NULL);
 		if (L_2)
@@ -3663,7 +3663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:96>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:96>
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_3;
 		L_3 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10101), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral16960D269AF36C7A9AF66DDA2C3E26FDF155B705)), (Exception_t*)NULL, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PlayerAccountServiceInternal_RefreshTokenAsync_m68EF580A1C8451A96D88D24525FC64C22EA65D15_RuntimeMethod_var)));
@@ -3671,11 +3671,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 
 IL_0026:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:99>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:99>
 		String_t* L_4;
 		L_4 = PlayerAccountServiceInternal_get_RefreshToken_m1DC93AB5DAEEB36FBF688924868983C69C7BAC43_inline(__this, NULL);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:101>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:101>
 		String_t* L_5 = V_1;
 		bool L_6;
 		L_6 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_5, NULL);
@@ -3685,7 +3685,7 @@ IL_0026:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:103>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:103>
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_7;
 		L_7 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10107), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF15E7BB8AE8A284C01522194580F0790C2D73F42)), (Exception_t*)NULL, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PlayerAccountServiceInternal_RefreshTokenAsync_m68EF580A1C8451A96D88D24525FC64C22EA65D15_RuntimeMethod_var)));
@@ -3693,12 +3693,12 @@ IL_0026:
 
 IL_0046:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:106>
 		PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(__this, 3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:107>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:108>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:109>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:110>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:107>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:108>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:109>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:110>
 		U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* L_8 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = L_9;
@@ -3724,7 +3724,7 @@ IL_0046:
 		NullCheck(L_8);
 		L_8->___refreshRequest = L_17;
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___refreshRequest), (void*)L_17);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:112>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:112>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_18 = __this->___m_Settings;
 		NullCheck(L_18);
 		String_t* L_19;
@@ -3737,7 +3737,7 @@ IL_0046:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:114>
 		U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* L_21 = V_0;
 		U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* L_22 = V_0;
 		NullCheck(L_22);
@@ -3755,7 +3755,7 @@ IL_0046:
 
 IL_00b6:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:117>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:117>
 		U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* L_27 = V_0;
 		Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009* L_28 = (Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009*)il2cpp_codegen_object_new(Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009_il2cpp_TypeInfo_var);
 		Func_1__ctor_m2317371B83DFD27262DC7FCD6B10CDE2AD0A0F4A(L_28, L_27, (intptr_t)((void*)U3CU3Ec__DisplayClass54_0_U3CRefreshTokenAsyncU3Eb__0_m6C44DE7195BFCC0FE1BF1810A089C9ADF9536F0E_RuntimeMethod_var), NULL);
@@ -3764,27 +3764,27 @@ IL_00b6:
 		return L_29;
 	}
 }
-// Method Definition Index: 138430
+// Method Definition Index: 141426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_SignOut_mAEF76585F33127AB14194B4DB38A97E3DCEA3EFA (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B3_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:122>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:122>
 		PlayerAccountServiceInternal_set_AccessToken_mB92E04E3CBC31F1D142478CB079A77AD056E5928_inline(__this, (String_t*)NULL, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:123>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:123>
 		int32_t L_0;
 		L_0 = PlayerAccountServiceInternal_get_SignInState_m4BA49C5D6B741FF0BFCADE828F1057C8F16B2C30_inline(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:124>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:124>
 		PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(__this, 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:126>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:126>
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
 			goto IL_0027;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:128>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:128>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = __this->___SignedOut;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = L_1;
 		if (L_2)
@@ -3806,11 +3806,11 @@ IL_0022:
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:130>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:130>
 		return;
 	}
 }
-// Method Definition Index: 138431
+// Method Definition Index: 141427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_BuildAuthorizationRequestUrl_m731E603E568CE4550C23210FFF25DC96715DF7D9 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, bool ___0_isSigningUp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3841,29 +3841,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_BuildA
 	String_t* G_B3_0 = NULL;
 	PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* G_B3_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:135>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:135>
 		CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* L_0 = (CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0*)il2cpp_codegen_object_new(CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0_il2cpp_TypeInfo_var);
 		CodeChallengeGenerator__ctor_mA7521011960D225DC4B9E1E69ABC1F50C18A3D1C(L_0, NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:136>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:136>
 		CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* L_1 = V_0;
 		NullCheck(L_1);
 		String_t* L_2;
 		L_2 = CodeChallengeGenerator_GenerateCode_m04CDF0435E34090CB2D1E431EADAE7BA198C1570(L_1, NULL);
 		PlayerAccountServiceInternal_set_CodeVerifier_mC508B450CD4CFEEEE6E8A0C626DA325A08BA3E6C_inline(__this, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:137>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:137>
 		CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* L_3 = V_0;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = CodeChallengeGenerator_GenerateStateString_m55EFAE6D579831487D665EFC793117D7D33332DE(L_3, NULL);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:138>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:138>
 		String_t* L_5;
 		L_5 = PlayerAccountServiceInternal_get_CodeVerifier_m628CF323B3CC27386FF37AFDB38C8119E54B92B7_inline(__this, NULL);
 		String_t* L_6;
 		L_6 = CodeChallengeGenerator_S256EncodeChallenge_m9BC89A28A94BD7CAB771D55AA137F491B09908D5(L_5, NULL);
 		V_2 = L_6;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:140>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:140>
 		RuntimeObject* L_7 = __this->___m_BrowserUtils;
 		RuntimeObject* L_8 = L_7;
 		if (L_8)
@@ -3894,14 +3894,14 @@ IL_0038:
 	{
 		NullCheck(G_B3_1);
 		PlayerAccountServiceInternal_set_RedirectUri_m6315D273EC9F9A496BF47E9E5F817A98552D930D_inline(G_B3_1, G_B3_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:143>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:144>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:145>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:146>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:147>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:148>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:149>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:150>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:144>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:145>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:146>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:147>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:148>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:149>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:150>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
 		NullCheck(L_11);
@@ -3942,7 +3942,7 @@ IL_0038:
 		String_t* L_25;
 		L_25 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_24, NULL);
 		V_3 = L_25;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:152>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:152>
 		bool L_26 = ___0_isSigningUp;
 		if (!L_26)
 		{
@@ -3950,7 +3950,7 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:154>
 		String_t* L_27 = V_3;
 		String_t* L_28;
 		L_28 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_27, _stringLiteral52DFA36D8BB190DFE033A982006E57C394DCA91D, NULL);
@@ -3959,7 +3959,7 @@ IL_0038:
 
 IL_00a0:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:157>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_29 = __this->___m_Settings;
 		NullCheck(L_29);
 		String_t* L_30;
@@ -3972,7 +3972,7 @@ IL_00a0:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:159>
 		String_t* L_32 = V_3;
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_33 = __this->___m_Settings;
 		NullCheck(L_33);
@@ -3985,17 +3985,17 @@ IL_00a0:
 
 IL_00c9:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:162>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:162>
 		String_t* L_36 = V_3;
 		String_t* L_37;
 		L_37 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralFF601D24799C3509BC18DE458A8E6C21CC00EE76, L_36, NULL);
 		Logger_Log_m5CB8192659FDD4D6624088DDAE823C79D6DB4DD3(L_37, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:164>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:164>
 		String_t* L_38 = V_3;
 		return L_38;
 	}
 }
-// Method Definition Index: 138432
+// Method Definition Index: 141428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_OnDeepLinkActivated_m9C8EE7E5BCF164D3C8CDD2AE8AD22B60FF75B0C8 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4013,12 +4013,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_OnDeepLinkA
 	String_t* V_3 = NULL;
 	String_t* V_4 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:169>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:169>
 		String_t* L_0 = ___0_url;
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_1 = (Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E*)il2cpp_codegen_object_new(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var);
 		Uri__ctor_m6CA436E6AD2768A121FA851CBEEFA3623E849D3A(L_1, L_0, NULL);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:171>
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_2 = V_0;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -4035,113 +4035,144 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_OnDeepLinkA
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:173>
 		return;
 	}
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:176>
-		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_7 = V_0;
-		NullCheck(L_7);
-		String_t* L_8;
-		L_8 = Uri_get_Query_m17DEC663263C486C8C8177AF9C4BFE2FFBE51178(L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:176>
+		int32_t L_7;
+		L_7 = PlayerAccountServiceInternal_get_SignInState_m4BA49C5D6B741FF0BFCADE828F1057C8F16B2C30_inline(__this, NULL);
+		if ((((int32_t)L_7) == ((int32_t)1)))
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:178>
+		return;
+	}
+
+IL_002a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:181>
+		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_8 = V_0;
 		NullCheck(L_8);
 		String_t* L_9;
-		L_9 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_8, NULL);
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_10;
-		L_10 = UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C(L_9, NULL);
-		V_1 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:177>
-		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_11 = V_0;
-		NullCheck(L_11);
-		String_t* L_12;
-		L_12 = Uri_get_Fragment_m3CB7AD14DA9618ADE406039D4713F67D6951D835(L_11, NULL);
+		L_9 = Uri_get_Query_m17DEC663263C486C8C8177AF9C4BFE2FFBE51178(L_8, NULL);
+		NullCheck(L_9);
+		String_t* L_10;
+		L_10 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_9, NULL);
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_11;
+		L_11 = UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C(L_10, NULL);
+		V_1 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:182>
+		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_12 = V_0;
 		NullCheck(L_12);
 		String_t* L_13;
-		L_13 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_12, NULL);
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_14;
-		L_14 = UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C(L_13, NULL);
-		V_2 = L_14;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:179>
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_15 = V_1;
-		NullCheck(L_15);
-		bool L_16;
-		L_16 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_15, _stringLiteral60A2E461CC4A1D49199A67B5216F128319CE63CC, (&V_3), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:180>
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_17 = V_1;
-		NullCheck(L_17);
-		bool L_18;
-		L_18 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_17, _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2, (&V_4), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:182>
-		String_t* L_19 = V_3;
-		bool L_20;
-		L_20 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_19, NULL);
-		if (!L_20)
+		L_13 = Uri_get_Fragment_m3CB7AD14DA9618ADE406039D4713F67D6951D835(L_12, NULL);
+		NullCheck(L_13);
+		String_t* L_14;
+		L_14 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_13, NULL);
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_15;
+		L_15 = UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C(L_14, NULL);
+		V_2 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:184>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_16 = V_1;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_16, _stringLiteral60A2E461CC4A1D49199A67B5216F128319CE63CC, (&V_3), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:185>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_18 = V_1;
+		NullCheck(L_18);
+		bool L_19;
+		L_19 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_18, _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2, (&V_4), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:187>
+		String_t* L_20 = V_3;
+		bool L_21;
+		L_21 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_20, NULL);
+		if (!L_21)
 		{
-			goto IL_0074;
+			goto IL_007e;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:184>
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_21 = V_2;
-		NullCheck(L_21);
-		bool L_22;
-		L_22 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_21, _stringLiteral60A2E461CC4A1D49199A67B5216F128319CE63CC, (&V_3), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:189>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_22 = V_2;
+		NullCheck(L_22);
+		bool L_23;
+		L_23 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_22, _stringLiteral60A2E461CC4A1D49199A67B5216F128319CE63CC, (&V_3), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
 	}
 
-IL_0074:
+IL_007e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:187>
-		String_t* L_23 = V_4;
-		bool L_24;
-		L_24 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_23, NULL);
-		if (!L_24)
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:192>
+		String_t* L_24 = V_4;
+		bool L_25;
+		L_25 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_24, NULL);
+		if (!L_25)
 		{
-			goto IL_008b;
+			goto IL_0095;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:189>
-		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_25 = V_2;
-		NullCheck(L_25);
-		bool L_26;
-		L_26 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_25, _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2, (&V_4), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:194>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_26 = V_2;
+		NullCheck(L_26);
+		bool L_27;
+		L_27 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_26, _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2, (&V_4), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
 	}
 
-IL_008b:
+IL_0095:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:192>
-		String_t* L_27 = V_4;
-		bool L_28;
-		L_28 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_27, NULL);
-		if (L_28)
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:197>
+		String_t* L_28 = V_4;
+		bool L_29;
+		L_29 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_28, NULL);
+		if (L_29)
 		{
-			goto IL_009e;
+			goto IL_00a8;
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:194>
-		String_t* L_29 = V_4;
-		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_30;
-		L_30 = PlayerAccountsExceptionHandler_HandleError_m2BEE923F2D82EB78068A484489F9A4BCDAF8B0D7(L_29, (String_t*)NULL, (Exception_t*)NULL, NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_30, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PlayerAccountServiceInternal_OnDeepLinkActivated_m9C8EE7E5BCF164D3C8CDD2AE8AD22B60FF75B0C8_RuntimeMethod_var)));
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:199>
+		String_t* L_30 = V_4;
+		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_31;
+		L_31 = PlayerAccountsExceptionHandler_HandleError_m2BEE923F2D82EB78068A484489F9A4BCDAF8B0D7(L_30, (String_t*)NULL, (Exception_t*)NULL, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_31, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PlayerAccountServiceInternal_OnDeepLinkActivated_m9C8EE7E5BCF164D3C8CDD2AE8AD22B60FF75B0C8_RuntimeMethod_var)));
 	}
 
-IL_009e:
+IL_00a8:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:200>
-		String_t* L_31 = V_3;
-		PlayerAccountServiceInternal_OnAuthCodeReceived_mF6232EE1C837153024CE8238903C60731833CE02(__this, L_31, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:201>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:202>
+		String_t* L_32 = V_3;
+		bool L_33;
+		L_33 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_32, NULL);
+		if (!L_33)
+		{
+			goto IL_00b1;
+		}
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:204>
+		return;
+	}
+
+IL_00b1:
+	{
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:210>
+		String_t* L_34 = V_3;
+		PlayerAccountServiceInternal_OnAuthCodeReceived_mF6232EE1C837153024CE8238903C60731833CE02(__this, L_34, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:211>
 		return;
 	}
 }
-// Method Definition Index: 138433
+// Method Definition Index: 141429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_OnAuthCodeReceived_mF6232EE1C837153024CE8238903C60731833CE02 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_code, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:205>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:215>
 		String_t* L_0 = ___0_code;
 		String_t* L_1;
 		L_1 = PlayerAccountServiceInternal_get_CodeVerifier_m628CF323B3CC27386FF37AFDB38C8119E54B92B7_inline(__this, NULL);
@@ -4149,11 +4180,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_OnAuthCodeR
 		L_2 = PlayerAccountServiceInternal_get_RedirectUri_m7C3396850890021387520CBFFA576D5832755850_inline(__this, NULL);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_3;
 		L_3 = PlayerAccountServiceInternal_SignInRequestAsync_mEE1E2CDE9A19ABA3EE3CDE7D3EA4E89E8663477B(__this, L_0, L_1, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:216>
 		return;
 	}
 }
-// Method Definition Index: 138434
+// Method Definition Index: 141430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountServiceInternal_SignInRequestAsync_mEE1E2CDE9A19ABA3EE3CDE7D3EA4E89E8663477B (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_code, String_t* ___1_codeVerifier, String_t* ___2_redirectUri, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4180,12 +4211,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:210>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:211>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:212>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:213>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:214>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:215>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:220>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:221>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:222>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:224>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:225>
 		U3CU3Ec__DisplayClass59_0_tB3B2E95D746F4C3764F21E6ACE5EE8931021A714* L_2 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = L_3;
@@ -4228,7 +4259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		NullCheck(L_2);
 		L_2->___signInRequestBody = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___signInRequestBody), (void*)L_18);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:217>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:227>
 		U3CU3Ec__DisplayClass59_0_tB3B2E95D746F4C3764F21E6ACE5EE8931021A714* L_19 = V_0;
 		Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009* L_20 = (Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009*)il2cpp_codegen_object_new(Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009_il2cpp_TypeInfo_var);
 		Func_1__ctor_m2317371B83DFD27262DC7FCD6B10CDE2AD0A0F4A(L_20, L_19, (intptr_t)((void*)U3CU3Ec__DisplayClass59_0_U3CSignInRequestAsyncU3Eb__0_m91300BBF6B3D25AE8FB3E058B897777DABA2707F_RuntimeMethod_var), NULL);
@@ -4237,7 +4268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_21;
 	}
 }
-// Method Definition Index: 138435
+// Method Definition Index: 141431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountServiceInternal_HandleSignInRequestAsync_mB9EFD1308EF77A737E3ACCEACFFA930815A34C51 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009* ___0_signInRequest, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4275,13 +4306,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_4;
 	}
 }
-// Method Definition Index: 138436
+// Method Definition Index: 141432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_SendSignInFailedEvent_mB44A3B5B03BFE926A33677981C0E20B11E07A2C9 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* ___0_exception, bool ___1_forceSignOut, const RuntimeMethod* method) 
 {
 	Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* G_B2_0 = NULL;
 	Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:245>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:255>
 		Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* L_0 = __this->___SignInFailed;
 		Action_1_tBF3D0A2B57171A142B7E5430B25E9CFF5F30B860* L_1 = L_0;
 		if (L_1)
@@ -4304,7 +4335,7 @@ IL_000c:
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:246>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:256>
 		bool L_3 = ___1_forceSignOut;
 		if (!L_3)
 		{
@@ -4312,17 +4343,17 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:248>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:258>
 		PlayerAccountServiceInternal_SignOut_mAEF76585F33127AB14194B4DB38A97E3DCEA3EFA(__this, NULL);
 	}
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:250>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:260>
 		return;
 	}
 }
-// Method Definition Index: 138437
+// Method Definition Index: 141433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_CompleteSignIn_mC4E608F6B50DD018DF6A40A32791725EC7C58031 (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* ___0_signInResponse, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4346,7 +4377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_CompleteSig
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B13_0 = NULL;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B12_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:254>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:264>
 		SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* L_0 = ___0_signInResponse;
 		if (L_0)
 		{
@@ -4374,7 +4405,7 @@ IL_000d:
 	{
 		NullCheck(G_B3_1);
 		PlayerAccountServiceInternal_set_AccessToken_mB92E04E3CBC31F1D142478CB079A77AD056E5928_inline(G_B3_1, G_B3_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:255>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:265>
 		SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* L_3 = ___0_signInResponse;
 		if (L_3)
 		{
@@ -4402,7 +4433,7 @@ IL_001f:
 	{
 		NullCheck(G_B6_1);
 		PlayerAccountServiceInternal_set_IdToken_m95B28959530F5819D926CE8986F7CAA3CC6BBBFF_inline(G_B6_1, G_B6_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:257>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:267>
 		String_t* L_6;
 		L_6 = PlayerAccountServiceInternal_get_IdToken_m992996AE93A48F42B165C6F722FB355120CD8F53_inline(__this, NULL);
 		if (!L_6)
@@ -4411,7 +4442,7 @@ IL_001f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:259>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:269>
 		RuntimeObject* L_7 = __this->___m_JwtDecoder;
 		String_t* L_8;
 		L_8 = PlayerAccountServiceInternal_get_IdToken_m992996AE93A48F42B165C6F722FB355120CD8F53_inline(__this, NULL);
@@ -4423,7 +4454,7 @@ IL_001f:
 
 IL_0043:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:272>
 		SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* L_10 = ___0_signInResponse;
 		if (L_10)
 		{
@@ -4451,9 +4482,9 @@ IL_0050:
 	{
 		NullCheck(G_B11_1);
 		PlayerAccountServiceInternal_set_RefreshToken_m0238D4D7A4ADE6A3D81FFBCA62314FA9E00ADD5D_inline(G_B11_1, G_B11_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:273>
 		PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(__this, 2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:274>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_13 = __this->___SignedIn;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_14 = L_13;
 		if (L_14)
@@ -4471,7 +4502,7 @@ IL_0067:
 	{
 		NullCheck(G_B13_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B13_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:265>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:275>
 		return;
 	}
 }
@@ -4483,7 +4514,7 @@ IL_0067:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138438
+// Method Definition Index: 141434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass54_0__ctor_mA1E464253B65D6E3B1ECB085B2906EDF6F3C8AC5 (U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4491,7 +4522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass54_0__ctor_mA1E4642
 		return;
 	}
 }
-// Method Definition Index: 138439
+// Method Definition Index: 141435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08AFDE* U3CU3Ec__DisplayClass54_0_U3CRefreshTokenAsyncU3Eb__0_m6C44DE7195BFCC0FE1BF1810A089C9ADF9536F0E (U3CU3Ec__DisplayClass54_0_t49F1213F384655232EAD38AB82DCB6D82AF25025* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4502,7 +4533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:117>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:117>
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		RuntimeObject* L_1 = L_0->___m_NetworkingClient;
@@ -4521,7 +4552,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138440
+// Method Definition Index: 141436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass59_0__ctor_mBEA0318AB2AB4D58AA3BBF293871A8A6F4064BB7 (U3CU3Ec__DisplayClass59_0_tB3B2E95D746F4C3764F21E6ACE5EE8931021A714* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4529,7 +4560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass59_0__ctor_mBEA0318
 		return;
 	}
 }
-// Method Definition Index: 138441
+// Method Definition Index: 141437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08AFDE* U3CU3Ec__DisplayClass59_0_U3CSignInRequestAsyncU3Eb__0_m91300BBF6B3D25AE8FB3E058B897777DABA2707F (U3CU3Ec__DisplayClass59_0_tB3B2E95D746F4C3764F21E6ACE5EE8931021A714* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4540,7 +4571,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:217>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:227>
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		RuntimeObject* L_1 = L_0->___m_NetworkingClient;
@@ -4559,7 +4590,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138442
+// Method Definition Index: 141438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleSignInRequestAsyncU3Ed__60_MoveNext_m527211B84A8A487CD5274EE637B6DE1B10CFD30B (U3CHandleSignInRequestAsyncU3Ed__60_t6D5DCD1BCD1FD805DDEA9792024F8B16BE55863E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4608,11 +4639,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleSignInRequestAsyncU3Ed__60_Move
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:224>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:234>
 				PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_4 = V_1;
 				NullCheck(L_4);
 				PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(L_4, 1, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:225>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:235>
 				Func_1_t4F3C4F15222A3A28289246C8535BF0B36C17F009* L_5 = __this->___signInRequest;
 				NullCheck(L_5);
 				Task_1_t37EFAE3C0A40E8488D9A9AE9699F1EFB9C08AFDE* L_6;
@@ -4657,12 +4688,12 @@ IL_0074_2:
 				SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* L_15;
 				L_15 = TaskAwaiter_1_GetResult_mF6ACC6454D1E0AD0A7985C53EBFCA05BF3279074((&V_3), TaskAwaiter_1_GetResult_mF6ACC6454D1E0AD0A7985C53EBFCA05BF3279074_RuntimeMethod_var);
 				V_2 = L_15;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:226>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:236>
 				PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_16 = V_1;
 				SignInResponse_t6FFE17C3DF72D1FE9174E74B19B4ED336E916D80* L_17 = V_2;
 				NullCheck(L_16);
 				PlayerAccountServiceInternal_CompleteSignIn_mC4E608F6B50DD018DF6A40A32791725EC7C58031(L_16, L_17, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:227>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:237>
 				goto IL_00cc_1;
 			}
 		}
@@ -4684,14 +4715,14 @@ IL_0074_2:
 CATCH_0085_1:
 		{
 			RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* L_18 = ((RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00*)IL2CPP_GET_ACTIVE_EXCEPTION(RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00*));;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:228>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:238>
 			V_4 = L_18;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:230>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:240>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_19 = V_1;
 			RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* L_20 = V_4;
 			NullCheck(L_19);
 			PlayerAccountServiceInternal_SendSignInFailedEvent_mB44A3B5B03BFE926A33677981C0E20B11E07A2C9(L_19, L_20, (bool)1, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:231>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:241>
 			IL2CPP_RETHROW_MANAGED_EXCEPTION(IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*));
 		}
 
@@ -4699,9 +4730,9 @@ CATCH_0092_1:
 		{
 			{
 				WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* L_21 = ((WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736*)IL2CPP_GET_ACTIVE_EXCEPTION(WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736*));;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:233>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:243>
 				V_5 = L_21;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:235>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:245>
 				WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* L_22 = V_5;
 				NullCheck(L_22);
 				String_t* L_23;
@@ -4710,7 +4741,7 @@ CATCH_0092_1:
 				PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A* L_24;
 				L_24 = JsonConvert_DeserializeObject_TisPlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A_m8D33B8BBD4E502F0960FA2B43F37CE3B7337DD95(L_23, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonConvert_DeserializeObject_TisPlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A_m8D33B8BBD4E502F0960FA2B43F37CE3B7337DD95_RuntimeMethod_var)));
 				V_6 = L_24;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:236>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:246>
 				PlayerAccountsErrorResponse_t8BDAFE986DD4244C556AF9F889674E3B23E0771A* L_25 = V_6;
 				if (L_25)
 				{
@@ -4760,10 +4791,10 @@ IL_00be_1:
 				WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* L_31 = V_5;
 				PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_32;
 				L_32 = PlayerAccountsExceptionHandler_HandleError_m2BEE923F2D82EB78068A484489F9A4BCDAF8B0D7(G_B14_1, G_B14_0, L_31, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:238>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:248>
 				PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_33 = L_32;
 				Logger_LogException_m416E127D3F92DA62115068BA2B47F3CA79A70D07(L_33, NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:239>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:249>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				IL2CPP_RAISE_MANAGED_EXCEPTION(L_33, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CHandleSignInRequestAsyncU3Ed__60_MoveNext_m527211B84A8A487CD5274EE637B6DE1B10CFD30B_RuntimeMethod_var)));
 			}
@@ -4799,7 +4830,7 @@ CATCH_00ce:
 
 IL_00e7:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:241>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:251>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_37 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -4818,7 +4849,7 @@ IL2CPP_EXTERN_C  void U3CHandleSignInRequestAsyncU3Ed__60_MoveNext_m527211B84A8A
 	_thisAdjusted = reinterpret_cast<U3CHandleSignInRequestAsyncU3Ed__60_t6D5DCD1BCD1FD805DDEA9792024F8B16BE55863E*>(__this + _offset);
 	U3CHandleSignInRequestAsyncU3Ed__60_MoveNext_m527211B84A8A487CD5274EE637B6DE1B10CFD30B(_thisAdjusted, method);
 }
-// Method Definition Index: 138443
+// Method Definition Index: 141439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleSignInRequestAsyncU3Ed__60_SetStateMachine_m563D8F41DD286A89E6E348E41384BEDEDDE9699E (U3CHandleSignInRequestAsyncU3Ed__60_t6D5DCD1BCD1FD805DDEA9792024F8B16BE55863E* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4850,7 +4881,7 @@ IL2CPP_EXTERN_C  void U3CHandleSignInRequestAsyncU3Ed__60_SetStateMachine_m563D8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138444
+// Method Definition Index: 141440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF821A297FBAB40CCE118819 (U3CStartSignInAsyncU3Ed__53_tABBA8810B75EA9600F8458FC677C57CD097996A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4885,7 +4916,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSignInAsyncU3Ed__53_MoveNext_m88
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:58>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:58>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_3 = V_1;
 			NullCheck(L_3);
 			int32_t L_4;
@@ -4908,7 +4939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSignInAsyncU3Ed__53_MoveNext_m88
 
 IL_0023_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:60>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:60>
 			PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_7;
 			L_7 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10101), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral498EC216D9F371D1C2C11245CF9EBC22222FF906)), (Exception_t*)NULL, NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF821A297FBAB40CCE118819_RuntimeMethod_var)));
@@ -4916,7 +4947,7 @@ IL_0023_1:
 
 IL_0034_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:63>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:63>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_8 = V_1;
 			NullCheck(L_8);
 			String_t* L_9;
@@ -4929,7 +4960,7 @@ IL_0034_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:65>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:65>
 			PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_11;
 			L_11 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10102), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE7942D88B5986D6FE00C22D8DAE8319430BFFF0E)), (Exception_t*)NULL, NULL);
 			IL2CPP_RAISE_MANAGED_EXCEPTION(L_11, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF821A297FBAB40CCE118819_RuntimeMethod_var)));
@@ -4937,7 +4968,7 @@ IL_0034_1:
 
 IL_0052_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:68>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:68>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_12 = V_1;
 			NullCheck(L_12);
 			PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline(L_12, 1, NULL);
@@ -4956,7 +4987,7 @@ IL_0059_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:72>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:72>
 				PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_14 = V_1;
 				NullCheck(L_14);
 				RuntimeObject* L_15 = L_14->___m_BrowserUtils;
@@ -4969,7 +5000,7 @@ IL_0059_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:74>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:74>
 				PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_17;
 				L_17 = PlayerAccountsException_Create_m9BF484FD8C60DB7CC21E6D254AD4A620674FF010(((int32_t)10101), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA91D3DB507258D8FA5662356EA92F8C5FA4EF9E6)), (Exception_t*)NULL, NULL);
 				IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF821A297FBAB40CCE118819_RuntimeMethod_var)));
@@ -4977,7 +5008,7 @@ IL_0059_1:
 
 IL_007b_2:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:77>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:77>
 				PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_18 = V_1;
 				NullCheck(L_18);
 				RuntimeObject* L_19 = L_18->___m_BrowserUtils;
@@ -5027,7 +5058,7 @@ IL_00c1_2:
 IL_00dd_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:78>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:78>
 				goto IL_010d_1;
 			}
 		}
@@ -5049,25 +5080,25 @@ IL_00dd_2:
 CATCH_00e6_1:
 		{
 			PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_32 = ((PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E*)IL2CPP_GET_ACTIVE_EXCEPTION(PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E*));;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:79>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:79>
 			V_3 = L_32;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:81>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:81>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_33 = V_1;
 			PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_34 = V_3;
 			NullCheck(L_33);
 			PlayerAccountServiceInternal_SendSignInFailedEvent_mB44A3B5B03BFE926A33677981C0E20B11E07A2C9(L_33, L_34, (bool)1, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:82>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:82>
 			IL2CPP_RETHROW_MANAGED_EXCEPTION(IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*));
 		}
 
 CATCH_00f1_1:
 		{
 			RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* L_35 = ((RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00*)IL2CPP_GET_ACTIVE_EXCEPTION(RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00*));;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:84>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:84>
 			V_4 = L_35;
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:86>
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:87>
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:88>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:86>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:87>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:88>
 			PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_36 = V_1;
 			RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* L_37 = V_4;
 			NullCheck(L_37);
@@ -5077,7 +5108,7 @@ CATCH_00f1_1:
 			RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7(L_39, L_38, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6CB1E0A579E90C34B66712D0A4094BE65BB9EF95)), NULL);
 			NullCheck(L_36);
 			PlayerAccountServiceInternal_SendSignInFailedEvent_mB44A3B5B03BFE926A33677981C0E20B11E07A2C9(L_36, L_39, (bool)1, NULL);
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:89>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:89>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_010d_1;
 		}
@@ -5112,7 +5143,7 @@ CATCH_010f:
 
 IL_0128:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:90>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_43 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -5131,7 +5162,7 @@ IL2CPP_EXTERN_C  void U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF82
 	_thisAdjusted = reinterpret_cast<U3CStartSignInAsyncU3Ed__53_tABBA8810B75EA9600F8458FC677C57CD097996A0*>(__this + _offset);
 	U3CStartSignInAsyncU3Ed__53_MoveNext_m882471C50F5D577FBF821A297FBAB40CCE118819(_thisAdjusted, method);
 }
-// Method Definition Index: 138445
+// Method Definition Index: 141441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSignInAsyncU3Ed__53_SetStateMachine_mA116315C49ADAB0F52E36E2DDB91B05B73049215 (U3CStartSignInAsyncU3Ed__53_tABBA8810B75EA9600F8458FC677C57CD097996A0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5163,7 +5194,15 @@ IL2CPP_EXTERN_C  void U3CStartSignInAsyncU3Ed__53_SetStateMachine_mA116315C49ADA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138446
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 141442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer_InitializeOnLoad_m1EE7930C73A3C03F59671A5E5820D51C6549F3D7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5173,19 +5212,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer_Initial
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:13>
 		PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* L_0 = (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD*)il2cpp_codegen_object_new(PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD_il2cpp_TypeInfo_var);
 		PlayerAccountsPackageInitializer__ctor_m54712F149AD812CCFC4480A79E2FCAA979F7BEAE(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:14>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_1;
 		L_1 = CorePackageRegistry_get_Instance_m9D9D57AF47C2D9C332C67F69AF4E0121E3352DE0_inline(NULL);
 		NullCheck(L_0);
 		PlayerAccountsPackageInitializer_Register_mAF6B6D3E908C4BE19A5641CDC7C99EA8FA4961D7(L_0, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 138447
+// Method Definition Index: 141443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer_Register_mAF6B6D3E908C4BE19A5641CDC7C99EA8FA4961D7 (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* __this, CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5198,8 +5237,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer_Registe
 	CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:19>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:20>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_0 = ___0_registry;
 		NullCheck(L_0);
 		CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 L_1;
@@ -5207,11 +5246,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer_Registe
 		V_0 = L_1;
 		CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 L_2;
 		L_2 = CoreRegistration_DependsOn_TisICloudProjectId_t366B66869ECC734B15C1F60633D2B998CD9231FE_mE5B2A026998399E51D853DF4B3D4F9AA85BF84D4((&V_0), CoreRegistration_DependsOn_TisICloudProjectId_t366B66869ECC734B15C1F60633D2B998CD9231FE_mE5B2A026998399E51D853DF4B3D4F9AA85BF84D4_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:21>
 		return;
 	}
 }
-// Method Definition Index: 138448
+// Method Definition Index: 141444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountsPackageInitializer_Initialize_m1A28319E65CB3C42BA008D615FEE116EE882717E (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5221,19 +5260,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:25>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ___0_registry;
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_1;
 		L_1 = PlayerAccountsPackageInitializer_InitializeService_mB6C727173416EB222BFFDCE48ACEC97753838501(__this, L_0, NULL);
 		PlayerAccountService_set_Instance_mA1653AEC91B3B17B3F77D5383AE3C3DBB271EBB3_inline(L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:26>
 		il2cpp_codegen_runtime_class_init_inline(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_2;
 		L_2 = Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline(NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 138449
+// Method Definition Index: 141445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* PlayerAccountsPackageInitializer_InitializeInstanceAsync_mA9B067464891AE998E2A69E2778564CA17601D46 (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5243,18 +5282,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:31>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ___0_registry;
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_1;
 		L_1 = PlayerAccountsPackageInitializer_InitializeService_mB6C727173416EB222BFFDCE48ACEC97753838501(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:32>
 		il2cpp_codegen_runtime_class_init_inline(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_2;
 		L_2 = Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline(NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 138450
+// Method Definition Index: 141446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* PlayerAccountsPackageInitializer_InitializeService_mB6C727173416EB222BFFDCE48ACEC97753838501 (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5275,12 +5314,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountServiceInternal_tA247BB96C1EE80B
 	RuntimeObject* V_3 = NULL;
 	PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* V_4 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:37>
 		il2cpp_codegen_runtime_class_init_inline(UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_il2cpp_TypeInfo_var);
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_0;
 		L_0 = UnityPlayerAccountSettings_Load_mB2CD8E2608EA9B8E6B15AE4BACEDFFEA95718B60(NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:38>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_1 = V_0;
 		if (L_1)
 		{
@@ -5288,30 +5327,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAccountServiceInternal_tA247BB96C1EE80B
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:38>
 		return (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03*)NULL;
 	}
 
 IL_000b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:40>
 		NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1* L_2 = (NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1*)il2cpp_codegen_object_new(NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1_il2cpp_TypeInfo_var);
 		NetworkHandler__ctor_m0D4A836C3FFBABEDE51D0C4321D2192F89766074(L_2, NULL);
 		V_1 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:41>
 		DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED* L_3 = (DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED*)il2cpp_codegen_object_new(DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED_il2cpp_TypeInfo_var);
 		DateTimeWrapper__ctor_mA901990ADBAF66E9BBD7EA0273FC95C8C26D6A80(L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:42>
 		JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB* L_4 = (JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB*)il2cpp_codegen_object_new(JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_il2cpp_TypeInfo_var);
 		JwtDecoder__ctor_mE364DED6EF2AC45F040333E0DEFCDBF643A1701B(L_4, L_3, NULL);
 		V_2 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:43>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_5 = ___0_registry;
 		NullCheck(L_5);
 		RuntimeObject* L_6;
 		L_6 = CoreRegistry_GetServiceComponent_TisICloudProjectId_t366B66869ECC734B15C1F60633D2B998CD9231FE_mF7458A4E56377FCF3301F3ECE3A64B8C709EB38F(L_5, CoreRegistry_GetServiceComponent_TisICloudProjectId_t366B66869ECC734B15C1F60633D2B998CD9231FE_mF7458A4E56377FCF3301F3ECE3A64B8C709EB38F_RuntimeMethod_var);
 		V_3 = L_6;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:44>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_7 = V_0;
 		RuntimeObject* L_8 = V_3;
 		JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB* L_9 = V_2;
@@ -5319,17 +5358,17 @@ IL_000b:
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_11 = (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03*)il2cpp_codegen_object_new(PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03_il2cpp_TypeInfo_var);
 		PlayerAccountServiceInternal__ctor_m21265CF4B32DC3B26E0B546D089DF7DD9CC16CAC(L_11, L_7, L_8, L_9, L_10, NULL);
 		V_4 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:45>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_12 = ___0_registry;
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_13 = V_4;
 		NullCheck(L_12);
 		CoreRegistry_RegisterService_TisIPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_mF53FD518AF9D56DCCD86BB562B8C61556E94520E(L_12, L_13, CoreRegistry_RegisterService_TisIPlayerAccountService_t6F67093560D98C59C1B4B420DDA38F804618D76E_mF53FD518AF9D56DCCD86BB562B8C61556E94520E_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountsPackageInitializer.cs:46>
 		PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* L_14 = V_4;
 		return L_14;
 	}
 }
-// Method Definition Index: 138451
+// Method Definition Index: 141447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer__ctor_m54712F149AD812CCFC4480A79E2FCAA979F7BEAE (PlayerAccountsPackageInitializer_tC05DE4D3CCBE91A476581C1E1F554C9B9A69ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5345,34 +5384,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAccountsPackageInitializer__ctor_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 138452
+// Method Definition Index: 141448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnityPlayerAccountSettings_get_ScopeFlags_m8E612AF2701E34EBFEBC531CDDD471D67F2104B9 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:91>
 		int32_t L_0 = __this->___scopeMask;
 		return (int32_t)(L_0);
 	}
 }
-// Method Definition Index: 138453
+// Method Definition Index: 141449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings_set_ScopeFlags_m89FDB4CF0B1FA3C7D21B539EF58B9F69868B5111 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:92>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:92>
 		int32_t L_0 = ___0_value;
 		__this->___scopeMask = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138454
+// Method Definition Index: 141450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_ClientId_mA5FC49064A3B3739ACB2566843FC1D952ADCC313 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	String_t* V_0 = NULL;
@@ -5380,7 +5411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_Clie
 	String_t* G_B1_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:102>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:102>
 		String_t* L_0 = __this->___clientId;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -5406,7 +5437,7 @@ IL_000d:
 IL_0012:
 	{
 		V_0 = G_B3_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:103>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:103>
 		String_t* L_3 = V_0;
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -5425,11 +5456,11 @@ IL_001d:
 		return (String_t*)NULL;
 	}
 }
-// Method Definition Index: 138455
+// Method Definition Index: 141451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings_set_ClientId_m109D84D9EF03C01EE5389DFD68AF0D52A888F2DD (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:105>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:105>
 		String_t* L_0 = ___0_value;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -5439,7 +5470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings_set_ClientId_
 		return;
 	}
 }
-// Method Definition Index: 138456
+// Method Definition Index: 141452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_Scope_m7717F6A990A8620E0C3409AE57FD0B330FA30C85 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5463,13 +5494,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_Scop
 	KeyValuePair_2_t5841201723EE1EDBC8EB8BABEB1BC72875BBA1FC V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:115>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:115>
 		V_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:116>
 		int32_t L_0;
 		L_0 = UnityPlayerAccountSettings_get_ScopeFlags_m8E612AF2701E34EBFEBC531CDDD471D67F2104B9_inline(__this, NULL);
 		V_1 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
 		il2cpp_codegen_runtime_class_init_inline(UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_il2cpp_TypeInfo_var);
 		Dictionary_2_t7BE76E9BD4817B7B010DDD6CBF4857A97AEF448B* L_1 = ((UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_StaticFields*)il2cpp_codegen_static_fields_for(UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_il2cpp_TypeInfo_var))->___k_SupportedScopesDictionary;
 		NullCheck(L_1);
@@ -5495,11 +5526,11 @@ FINALLY_0059:
 
 IL_001a_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
 				KeyValuePair_2_t5841201723EE1EDBC8EB8BABEB1BC72875BBA1FC L_3;
 				L_3 = Enumerator_get_Current_mA505872C9E9577BFD0481FE936C1DCBDC5384BE9_inline((&V_2), Enumerator_get_Current_mA505872C9E9577BFD0481FE936C1DCBDC5384BE9_RuntimeMethod_var);
 				V_3 = L_3;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:120>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:120>
 				int32_t L_4 = V_1;
 				int32_t L_5 = L_4;
 				int32_t L_6;
@@ -5512,7 +5543,7 @@ IL_001a_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:122>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:122>
 				String_t* L_9 = V_0;
 				String_t* L_10;
 				L_10 = KeyValuePair_2_get_Value_m29E14312C98CA034B147EC4B72FDB6F06C7A6E52_inline((&V_3), KeyValuePair_2_get_Value_m29E14312C98CA034B147EC4B72FDB6F06C7A6E52_RuntimeMethod_var);
@@ -5523,7 +5554,7 @@ IL_001a_1:
 
 IL_004e_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:118>
 				bool L_12;
 				L_12 = Enumerator_MoveNext_m59D79332F350F264938FAC0A27A437E41E6985FC((&V_2), Enumerator_MoveNext_m59D79332F350F264938FAC0A27A437E41E6985FC_RuntimeMethod_var);
 				if (L_12)
@@ -5543,7 +5574,7 @@ IL_004e_1:
 
 IL_0067:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:126>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:126>
 		String_t* L_13 = V_0;
 		NullCheck(L_13);
 		String_t* L_14;
@@ -5551,16 +5582,16 @@ IL_0067:
 		return L_14;
 	}
 }
-// Method Definition Index: 138457
+// Method Definition Index: 141453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnityPlayerAccountSettings_get_UseCustomUri_mD0307D73500FB411229E3D7486332E293CA248D6 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:133>
 		bool L_0 = __this->___useCustomDeepLinkUri;
 		return L_0;
 	}
 }
-// Method Definition Index: 138458
+// Method Definition Index: 141454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_DeepLinkUriScheme_mCBEE28888651083CA2B34B399B46D8B898CCA30A (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5570,7 +5601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_Deep
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:138>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:138>
 		bool L_0 = __this->___useCustomDeepLinkUri;
 		if (L_0)
 		{
@@ -5587,7 +5618,7 @@ IL_000e:
 		return L_1;
 	}
 }
-// Method Definition Index: 138459
+// Method Definition Index: 141455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_DeepLinkUriHostPrefix_mB4AC31029E77FED3F21BF702A81F842A7F43D737 (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5597,7 +5628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityPlayerAccountSettings_get_Deep
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:143>
 		bool L_0 = __this->___useCustomDeepLinkUri;
 		if (L_0)
 		{
@@ -5614,7 +5645,7 @@ IL_000e:
 		return L_1;
 	}
 }
-// Method Definition Index: 138460
+// Method Definition Index: 141456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* UnityPlayerAccountSettings_Load_mB2CD8E2608EA9B8E6B15AE4BACEDFFEA95718B60 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5625,13 +5656,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityPlayerAccountSettings_tF855D98FF58F14F06
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:150>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:150>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_0;
 		L_0 = Resources_Load_TisUnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_mF8474ADED9E4DBB7CB52BAB88187B22F11FCF500(_stringLiteral6FDF384D35A18AAC447C6EA53C0642D158632591, Resources_Load_TisUnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057_mF8474ADED9E4DBB7CB52BAB88187B22F11FCF500_RuntimeMethod_var);
 		return L_0;
 	}
 }
-// Method Definition Index: 138461
+// Method Definition Index: 141457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__ctor_m5BD51E2C60A0708F8E179A2C20328B6372C130BE (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5641,7 +5672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__ctor_m5BD51E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:28>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (SupportedScopesEnum_tB31C50569430F49DE4A78C99C1B18324C50D978A_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
 		Type_t* L_1;
@@ -5655,7 +5686,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__ctor_m5BD51E
 		return;
 	}
 }
-// Method Definition Index: 138462
+// Method Definition Index: 141458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__cctor_mDEECA3AAF5935941E16EB2136728AB422EB2124C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5671,12 +5702,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__cctor_mDEECA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:57>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:58>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:59>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:60>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:61>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:59>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:62>
 		Dictionary_2_t7BE76E9BD4817B7B010DDD6CBF4857A97AEF448B* L_0 = (Dictionary_2_t7BE76E9BD4817B7B010DDD6CBF4857A97AEF448B*)il2cpp_codegen_object_new(Dictionary_2_t7BE76E9BD4817B7B010DDD6CBF4857A97AEF448B_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m0A043A0474B1632176B80ACCD9CCAE980C50D1F9(L_0, Dictionary_2__ctor_m0A043A0474B1632176B80ACCD9CCAE980C50D1F9_RuntimeMethod_var);
 		Dictionary_2_t7BE76E9BD4817B7B010DDD6CBF4857A97AEF448B* L_1 = L_0;
@@ -5709,25 +5740,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityPlayerAccountSettings__cctor_mDEECA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138463
+// Method Definition Index: 141459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidBrowserUtils__ctor_mDFD7128C444940ECA91F4C1E012B12FB3CDCF22E (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* __this, RuntimeObject* ___0_cloudProjectId, UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* ___1_settings, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:16>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:18>
 		RuntimeObject* L_0 = ___0_cloudProjectId;
 		__this->___m_CloudProjectId = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CloudProjectId), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:19>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_1 = ___1_settings;
 		__this->___m_Settings = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Settings), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:20>
 		return;
 	}
 }
-// Method Definition Index: 138464
+// Method Definition Index: 141460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* AndroidBrowserUtils_LaunchUrlAsync_m916285069FB83DB2FD7FC5991998A4CAF682BA33 (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5738,34 +5769,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:24>
 		String_t* L_0 = ___0_url;
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_OpenURL_mE748FA4D503715DEE12BCA4BDD8A5305AE41DB89(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:26>
 		il2cpp_codegen_runtime_class_init_inline(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_1;
 		L_1 = Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline(NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 138465
+// Method Definition Index: 141461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidBrowserUtils_Bind_mD38C9632965A001E6A8FF2525D4295B6FE7F13AE (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:31>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 138466
+// Method Definition Index: 141462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidBrowserUtils_Dismiss_m71026411804F6A81F9C5432DAC957330FF253E9A (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 138467
+// Method Definition Index: 141463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidBrowserUtils_GetRedirectUri_mDA75DBA5C1118556795281439C29CAE0D8E0FF72 (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5784,7 +5815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidBrowserUtils_GetRedirectUri_
 	String_t* G_B5_1 = NULL;
 	String_t* G_B5_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:40>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_0 = __this->___m_Settings;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -5795,13 +5826,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidBrowserUtils_GetRedirectUri_
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:42>
 		return (String_t*)NULL;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/AndroidBrowserUtils.cs:45>
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_2 = __this->___m_Settings;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -5862,7 +5893,7 @@ IL_0055:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138468
+// Method Definition Index: 141464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BrowserUtils_CreateBrowserUtils_m9E776A97C714A336D9C4F201B55E4275EF58DBC8 (RuntimeObject* ___0_cloudProjectId, UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* ___1_settings, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___2_onAuthCodeReceived, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5872,7 +5903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BrowserUtils_CreateBrowserUtil
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Browser/BrowserUtils.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Browser/BrowserUtils.cs:15>
 		RuntimeObject* L_0 = ___0_cloudProjectId;
 		UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* L_1 = ___1_settings;
 		AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B* L_2 = (AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B*)il2cpp_codegen_object_new(AndroidBrowserUtils_t7808FD8AA55D5EA3B3112BD65F82E52362D3473B_il2cpp_TypeInfo_var);
@@ -5888,7 +5919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BrowserUtils_CreateBrowserUtil
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138473
+// Method Definition Index: 141469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeChallengeGenerator__ctor_mA7521011960D225DC4B9E1E69ABC1F50C18A3D1C (CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5898,18 +5929,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeChallengeGenerator__ctor_mA752101196
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:15>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:17>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_0, ((int32_t)128), NULL);
 		__this->___m_CodeBuilder = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CodeBuilder), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:18>
 		return;
 	}
 }
-// Method Definition Index: 138474
+// Method Definition Index: 141470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_GenerateCode_m04CDF0435E34090CB2D1E431EADAE7BA198C1570 (CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5925,10 +5956,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_GenerateCode
 	RNGCryptoServiceProvider_tAD9D75EFF3D2ED0929EEE27A53BE82AB83D78170* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:22>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)128));
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:23>
 		RNGCryptoServiceProvider_tAD9D75EFF3D2ED0929EEE27A53BE82AB83D78170* L_1 = (RNGCryptoServiceProvider_tAD9D75EFF3D2ED0929EEE27A53BE82AB83D78170*)il2cpp_codegen_object_new(RNGCryptoServiceProvider_tAD9D75EFF3D2ED0929EEE27A53BE82AB83D78170_il2cpp_TypeInfo_var);
 		RNGCryptoServiceProvider__ctor_m605146E692C0209B3FFE83F7AC94335CA089CA09(L_1, NULL);
 		V_1 = L_1;
@@ -5960,12 +5991,12 @@ IL_0023:
 		});
 		try
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:25>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:25>
 			RNGCryptoServiceProvider_tAD9D75EFF3D2ED0929EEE27A53BE82AB83D78170* L_4 = V_1;
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
 			NullCheck(L_4);
 			VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_4, L_5);
-			//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:26>
+			//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:26>
 			goto IL_0024;
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5976,19 +6007,19 @@ IL_0023:
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:28>
 		StringBuilder_t* L_6 = __this->___m_CodeBuilder;
 		NullCheck(L_6);
 		StringBuilder_t* L_7;
 		L_7 = StringBuilder_Clear_m2D76F6533574F40A4E3E2DC4E730277CBD0AF8F6(L_6, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
 		V_2 = 0;
 		goto IL_005c;
 	}
 
 IL_0034:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:31>
 		StringBuilder_t* L_8 = __this->___m_CodeBuilder;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_0;
 		int32_t L_10 = V_2;
@@ -6004,14 +6035,14 @@ IL_0034:
 		NullCheck(L_8);
 		StringBuilder_t* L_15;
 		L_15 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_8, L_14, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
 		int32_t L_16 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_005c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:29>
 		int32_t L_17 = V_2;
 		if ((((int32_t)L_17) < ((int32_t)((int32_t)128))))
 		{
@@ -6019,7 +6050,7 @@ IL_005c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:34>
 		StringBuilder_t* L_18 = __this->___m_CodeBuilder;
 		NullCheck(L_18);
 		String_t* L_19;
@@ -6027,13 +6058,13 @@ IL_005c:
 		return L_19;
 	}
 }
-// Method Definition Index: 138475
+// Method Definition Index: 141471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_GenerateStateString_m55EFAE6D579831487D665EFC793117D7D33332DE (CodeChallengeGenerator_tC567CF662610A4E23A24C69EFDE67B7C4FB1B4A0* __this, const RuntimeMethod* method) 
 {
 	Guid_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:39>
 		Guid_t L_0;
 		L_0 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 		V_0 = L_0;
@@ -6042,15 +6073,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_GenerateStat
 		return L_1;
 	}
 }
-// Method Definition Index: 138476
+// Method Definition Index: 141472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_S256EncodeChallenge_m9BC89A28A94BD7CAB771D55AA137F491B09908D5 (String_t* ___0_code, const RuntimeMethod* method) 
 {
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:44>
 		SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_0;
 		L_0 = SHA256_Create_m41FBBA07C26677E1028E44E3530AC1BA17D26BBC(NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:45>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
 		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		String_t* L_2 = ___0_code;
@@ -6058,18 +6089,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_S256EncodeCh
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
 		L_3 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_1, L_2);
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:46>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
 		NullCheck(L_0);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
 		L_5 = HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB(L_0, L_4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:47>
 		String_t* L_6;
 		L_6 = CodeChallengeGenerator_UrlSafeBase64Encode_mF9C8C666E68BB30578C8F9BD67AC0F0C1016A768(L_5, NULL);
 		return L_6;
 	}
 }
-// Method Definition Index: 138477
+// Method Definition Index: 141473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_UrlSafeBase64Encode_mF9C8C666E68BB30578C8F9BD67AC0F0C1016A768 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6081,10 +6112,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_UrlSafeBase6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:52>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:53>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:54>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/CodeChallengeGenerator.cs:55>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
 		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
 		String_t* L_1;
@@ -6109,7 +6140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CodeChallengeGenerator_UrlSafeBase6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138480
+// Method Definition Index: 141476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTimeWrapper_get_UtcNow_mB65E347B1FB3347A07C432946E414146E4C6F925 (DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6119,14 +6150,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:16>
 		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		L_0 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 138481
+// Method Definition Index: 141477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double DateTimeWrapper_SecondsSinceUnixEpoch_m4EAC1A7411DF638817FBA7FA92486F05B40DDD10 (DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6141,7 +6172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double DateTimeWrapper_SecondsSinceUnixEpoch_
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:20>
 		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		L_0 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -6159,7 +6190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double DateTimeWrapper_SecondsSinceUnixEpoch_
 		return L_4;
 	}
 }
-// Method Definition Index: 138482
+// Method Definition Index: 141478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DateTimeWrapper__ctor_mA901990ADBAF66E9BBD7EA0273FC95C8C26D6A80 (DateTimeWrapper_t2EADF348AA1C70A3281EFD7C6FE8B19E6F5E6DED* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6167,7 +6198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DateTimeWrapper__ctor_mA901990ADBAF66E9B
 		return;
 	}
 }
-// Method Definition Index: 138483
+// Method Definition Index: 141479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DateTimeWrapper__cctor_m12586C428157C80E9CD81468EC82AFAB7F1C9AAA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6177,7 +6208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DateTimeWrapper__cctor_m12586C428157C80E
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/DateTimeWrapper.cs:14>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		DateTime__ctor_m30157484F8C1D6527DC8B93AC6C9268EDB0B1168((&L_0), ((int32_t)1970), 1, 1, 0, 0, 0, 0, 1, NULL);
@@ -6193,7 +6224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DateTimeWrapper__cctor_m12586C428157C80E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138485
+// Method Definition Index: 141481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__ctor_mE364DED6EF2AC45F040333E0DEFCDBF643A1701B (JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB* __this, RuntimeObject* ___0_dateTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6203,22 +6234,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__ctor_mE364DED6EF2AC45F040333
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:25>
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_0 = (JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF*)il2cpp_codegen_object_new(JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF_il2cpp_TypeInfo_var);
 		JsonSerializerSettings__ctor_mE1C9A90375BA88DF7F6911F1F96AEEC6A98CD22F(L_0, NULL);
 		__this->___m_JsonSerializerSettings = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_JsonSerializerSettings), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:31>
 		RuntimeObject* L_1 = ___0_dateTime;
 		__this->___m_DateTime = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DateTime), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 138487
+// Method Definition Index: 141483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* JwtDecoder_Base64UrlDecode_mA4989A6A93293439F62FB0B1C4C5E8A48F404F89 (String_t* ___0_input, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6230,28 +6261,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 	String_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:77>
 		String_t* L_0 = ___0_input;
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:78>
 		String_t* L_1 = V_0;
 		NullCheck(L_1);
 		String_t* L_2;
 		L_2 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_1, ((int32_t)45), ((int32_t)43), NULL);
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:79>
 		String_t* L_3 = V_0;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_3, ((int32_t)95), ((int32_t)47), NULL);
 		V_0 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:81>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:81>
 		String_t* L_5 = ___0_input;
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
 		V_1 = ((int32_t)(L_6%4));
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:82>
 		int32_t L_7 = V_1;
 		if ((((int32_t)L_7) <= ((int32_t)0)))
 		{
@@ -6259,7 +6290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:84>
 		String_t* L_8 = V_0;
 		int32_t L_9 = V_1;
 		String_t* L_10;
@@ -6271,16 +6302,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:87>
 		String_t* L_12 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13;
 		L_13 = Convert_FromBase64String_m267327B074B41D93C9622D142B95CFAA4ACCCA9C(L_12, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:88>
 		return L_13;
 	}
 }
-// Method Definition Index: 138488
+// Method Definition Index: 141484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__cctor_mE6247EBCBF280359D338697B87B9C41A7CDE5746 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6291,12 +6322,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__cctor_mE6247EBCBF280359D3386
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:23>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		DateTime__ctor_m30157484F8C1D6527DC8B93AC6C9268EDB0B1168((&L_0), ((int32_t)1970), 1, 1, 0, 0, 0, 0, 1, NULL);
 		((JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_StaticFields*)il2cpp_codegen_static_fields_for(JwtDecoder_t4FC1A9A3437F2CDD9F8B62B659CCD410F1F5A6AB_il2cpp_TypeInfo_var))->___k_UnixEpoch = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/JwtDecoder.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/JwtDecoder.cs:24>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)1);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_2 = L_1;
 		NullCheck(L_2);
@@ -6314,7 +6345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__cctor_mE6247EBCBF280359D3386
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138489
+// Method Definition Index: 141485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m5CB8192659FDD4D6624088DDAE823C79D6DB4DD3 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6326,7 +6357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m5CB8192659FDD4D6624088DDAE82
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:15>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6336,7 +6367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_Log_m5CB8192659FDD4D6624088DDAE82
 		return;
 	}
 }
-// Method Definition Index: 138490
+// Method Definition Index: 141486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_m77E401F7611DFC01198F1AE6744D68DCEC3EF6CA (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6348,7 +6379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_m77E401F7611DFC01198F1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:16>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6358,7 +6389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogWarning_m77E401F7611DFC01198F1
 		return;
 	}
 }
-// Method Definition Index: 138491
+// Method Definition Index: 141487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_mF2EDB3307D7382DD86F233A64C28468C12F6B421 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6370,7 +6401,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_mF2EDB3307D7382DD86F233A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:17>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6380,7 +6411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogError_mF2EDB3307D7382DD86F233A
 		return;
 	}
 }
-// Method Definition Index: 138492
+// Method Definition Index: 141488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_m416E127D3F92DA62115068BA2B47F3CA79A70D07 (Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6392,7 +6423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_m416E127D3F92DA62115
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:18>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6402,7 +6433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogException_m416E127D3F92DA62115
 		return;
 	}
 }
-// Method Definition Index: 138493
+// Method Definition Index: 141489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_mF26F83835C48A3704607768717AD0E5777E6F0A0 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6414,7 +6445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_mF26F83835C48A370460
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:21>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6424,7 +6455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogAssertion_mF26F83835C48A370460
 		return;
 	}
 }
-// Method Definition Index: 138494
+// Method Definition Index: 141490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogVerbose_m5E23FC5A68DF02E3B52D15464190FDFF92F2C526 (RuntimeObject* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6436,7 +6467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogVerbose_m5E23FC5A68DF02E3B52D1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Logger.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Logger.cs:24>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline(NULL);
@@ -6454,7 +6485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger_LogVerbose_m5E23FC5A68DF02E3B52D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138495
+// Method Definition Index: 141491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HttpUtilities_ParseQueryString_mB6C208EB31C8692609313A53B9F9661B6E3A2459 (String_t* ___0_queryString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6474,11 +6505,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HttpUtilities_ParseQueryString
 	String_t* V_5 = NULL;
 	String_t* V_6 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:24>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_0, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:25>
 		String_t* L_1 = ___0_queryString;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_2 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)2);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_3 = L_2;
@@ -6490,7 +6521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HttpUtilities_ParseQueryString
 		NullCheck(L_1);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5;
 		L_5 = String_Split_m101D35FEC86371D2BB4E3480F6F896880093B2E9(L_1, L_4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
 		V_1 = L_5;
 		V_2 = 0;
 		goto IL_0063;
@@ -6498,20 +6529,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HttpUtilities_ParseQueryString
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_6 = V_1;
 		int32_t L_7 = V_2;
 		NullCheck(L_6);
 		int32_t L_8 = L_7;
 		String_t* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
 		V_3 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:29>
 		String_t* L_10 = V_3;
 		NullCheck(L_10);
 		int32_t L_11;
 		L_11 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_10, ((int32_t)61), NULL);
 		V_4 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:30>
 		int32_t L_12 = V_4;
 		if ((((int32_t)L_12) < ((int32_t)0)))
 		{
@@ -6519,7 +6550,7 @@ IL_0021:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:32>
 		String_t* L_13 = V_3;
 		int32_t L_14 = V_4;
 		NullCheck(L_13);
@@ -6528,7 +6559,7 @@ IL_0021:
 		String_t* L_16;
 		L_16 = HttpUtilities_UnescapeUrlString_m43CB02BFC04E05ADFCC9CFC313F3ECE3F33D88F5(L_15, NULL);
 		V_5 = L_16;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:33>
 		String_t* L_17 = V_3;
 		int32_t L_18 = V_4;
 		NullCheck(L_17);
@@ -6537,7 +6568,7 @@ IL_0021:
 		String_t* L_20;
 		L_20 = HttpUtilities_UnescapeUrlString_m43CB02BFC04E05ADFCC9CFC313F3ECE3F33D88F5(L_19, NULL);
 		V_6 = L_20;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:34>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_21 = V_0;
 		String_t* L_22 = V_5;
 		String_t* L_23 = V_6;
@@ -6553,7 +6584,7 @@ IL_005f:
 
 IL_0063:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:27>
 		int32_t L_25 = V_2;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_26 = V_1;
 		NullCheck(L_26);
@@ -6563,12 +6594,12 @@ IL_0063:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:38>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_27 = V_0;
 		return L_27;
 	}
 }
-// Method Definition Index: 138496
+// Method Definition Index: 141492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_EncodeQueryString_m26076830A25E20D40586631EB540DEB1763BB057 (RuntimeObject* ___0_queryParams, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6589,13 +6620,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_EncodeQueryString_m26
 	KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:51>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:53>
 		V_1 = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
 		RuntimeObject* L_1 = ___0_queryParams;
 		NullCheck(L_1);
 		RuntimeObject* L_2;
@@ -6635,13 +6666,13 @@ IL_0066:
 
 IL_0011_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
 				RuntimeObject* L_5 = V_2;
 				NullCheck(L_5);
 				KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A L_6;
 				L_6 = InterfaceFuncInvoker0< KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A >::Invoke(0, IEnumerator_1_t174BFB804F1D416642CD11B72858B43316D8B26D_il2cpp_TypeInfo_var, L_5);
 				V_3 = L_6;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:56>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:56>
 				bool L_7 = V_1;
 				if (L_7)
 				{
@@ -6649,7 +6680,7 @@ IL_0011_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:58>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:58>
 				StringBuilder_t* L_8 = V_0;
 				NullCheck(L_8);
 				StringBuilder_t* L_9;
@@ -6659,13 +6690,13 @@ IL_0011_1:
 
 IL_0026_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:62>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:62>
 				V_1 = (bool)0;
 			}
 
 IL_0028_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:65>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:65>
 				StringBuilder_t* L_10 = V_0;
 				String_t* L_11;
 				L_11 = KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_inline((&V_3), KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_RuntimeMethod_var);
@@ -6688,7 +6719,7 @@ IL_0028_1:
 
 IL_0053_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:54>
 				RuntimeObject* L_18 = V_2;
 				NullCheck(L_18);
 				bool L_19;
@@ -6710,7 +6741,7 @@ IL_0053_1:
 
 IL_0067:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:68>
 		StringBuilder_t* L_20 = V_0;
 		NullCheck(L_20);
 		String_t* L_21;
@@ -6718,7 +6749,7 @@ IL_0067:
 		return L_21;
 	}
 }
-// Method Definition Index: 138497
+// Method Definition Index: 141493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HttpUtilities_TryBindListenerOnFreePort_m07576AC63AE82B0BE6EFCC04F417152F4288B431 (HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01** ___0_httpListener, int32_t* ___1_port, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6731,7 +6762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HttpUtilities_TryBindListenerOnFreePort_
 	bool V_0 = false;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
 		int32_t* L_0 = ___1_port;
 		*((int32_t*)L_0) = (int32_t)((int32_t)49215);
 		goto IL_0041;
@@ -6739,13 +6770,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HttpUtilities_TryBindListenerOnFreePort_
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:81>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:81>
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01** L_1 = ___0_httpListener;
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01* L_2 = (HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01*)il2cpp_codegen_object_new(HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01_il2cpp_TypeInfo_var);
 		HttpListener__ctor_m16577B4C2A3E2D5CA19F2CB38EEEC6DE3DD70463(L_2, NULL);
-		*((RuntimeObject**)L_1) = (RuntimeObject*)L_2;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_1, (void*)(RuntimeObject*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:82>
+		*((HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_1) = (HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01*)L_2;
+		Il2CppCodeGenWriteBarrier((void**)(HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_1, (void*)(HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:82>
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01** L_3 = ___0_httpListener;
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01* L_4 = *((HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_3);
 		NullCheck(L_4);
@@ -6762,12 +6793,12 @@ IL_0009:
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:85>
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01** L_11 = ___0_httpListener;
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01* L_12 = *((HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_11);
 		NullCheck(L_12);
 		HttpListener_Start_mFFF59C04274FCAA5F9C86A1908DDBE1FDC48D867(L_12, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:86>
 		V_0 = (bool)1;
 		goto IL_0052;
 	}
@@ -6784,15 +6815,15 @@ IL_0009:
 CATCH_0038:
 	{
 		RuntimeObject* L_13 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:88>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:91>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_003b;
 	}
 
 IL_003b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
 		int32_t* L_14 = ___1_port;
 		int32_t* L_15 = ___1_port;
 		int32_t L_16 = *((int32_t*)L_15);
@@ -6801,7 +6832,7 @@ IL_003b:
 
 IL_0041:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:79>
 		int32_t* L_17 = ___1_port;
 		int32_t L_18 = *((int32_t*)L_17);
 		if ((((int32_t)L_18) < ((int32_t)((int32_t)65535))))
@@ -6810,25 +6841,25 @@ IL_0041:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:94>
 		int32_t* L_19 = ___1_port;
 		*((int32_t*)L_19) = (int32_t)0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:95>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:95>
 		HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01** L_20 = ___0_httpListener;
-		*((RuntimeObject**)L_20) = (RuntimeObject*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_20, (void*)(RuntimeObject*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:96>
+		*((HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_20) = (HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01**)L_20, (void*)(HttpListener_t64CDB1E1A5227C151C7A271A8747DBC88EBC8F01*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:96>
 		return (bool)0;
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:97>
 		bool L_21 = V_0;
 		return L_21;
 	}
 }
-// Method Definition Index: 138498
+// Method Definition Index: 141494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_EscapeUrlString_m6AA551474AB5EF619C7EC622194890D27581971A (String_t* ___0_rawString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6838,7 +6869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_EscapeUrlString_m6AA5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:107>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:107>
 		String_t* L_0 = ___0_rawString;
 		il2cpp_codegen_runtime_class_init_inline(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var);
 		String_t* L_1;
@@ -6846,7 +6877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_EscapeUrlString_m6AA5
 		return L_1;
 	}
 }
-// Method Definition Index: 138499
+// Method Definition Index: 141495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_UnescapeUrlString_m43CB02BFC04E05ADFCC9CFC313F3ECE3F33D88F5 (String_t* ___0_urlString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6856,7 +6887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_UnescapeUrlString_m43
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:117>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/HttpUtilities.cs:117>
 		String_t* L_0 = ___0_urlString;
 		il2cpp_codegen_runtime_class_init_inline(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var);
 		String_t* L_1;
@@ -6872,51 +6903,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HttpUtilities_UnescapeUrlString_m43
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138508
+// Method Definition Index: 141504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NetworkConfiguration_get_Retries_m22A8CF4D7EFF3E7A7F6DBB47B989BA7E0C426EDB (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
 		int32_t L_0 = __this->___U3CRetriesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138509
+// Method Definition Index: 141505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkConfiguration_set_Retries_m7B67F2EB85CE31A73EAD8A5452EB3C439E085793 (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
 		int32_t L_0 = ___0_value;
 		__this->___U3CRetriesU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138510
+// Method Definition Index: 141506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NetworkConfiguration_get_Timeout_m5ED5EED2F32AEFC34D9F1C9E68F074233E1453D9 (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
 		int32_t L_0 = __this->___U3CTimeoutU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138511
+// Method Definition Index: 141507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkConfiguration_set_Timeout_m7B479B893B3B1471F4A428CD6BC1A63A719665C3 (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
 		int32_t L_0 = ___0_value;
 		__this->___U3CTimeoutU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138512
+// Method Definition Index: 141508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkConfiguration__ctor_mA9B1E04C35ACE9A30A5D525E949DC7C9027330C2 (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:8>
 		__this->___U3CRetriesU3Ek__BackingField = 2;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkConfiguration.cs:9>
 		__this->___U3CTimeoutU3Ek__BackingField = 5;
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		return;
@@ -6930,16 +6961,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkConfiguration__ctor_mA9B1E04C35AC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138513
+// Method Definition Index: 141509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkHandler_get_Configuration_m50F5CD18AB54068DDF841DBE0DADDADEF4F5707F (NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:15>
 		RuntimeObject* L_0 = __this->___U3CConfigurationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138514
+// Method Definition Index: 141510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkHandler__ctor_m0D4A836C3FFBABEDE51D0C4321D2192F89766074 (NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6950,23 +6981,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkHandler__ctor_m0D4A836C3FFBABEDE5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:16>
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_0 = (JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF*)il2cpp_codegen_object_new(JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF_il2cpp_TypeInfo_var);
 		JsonSerializerSettings__ctor_mE1C9A90375BA88DF7F6911F1F96AEEC6A98CD22F(L_0, NULL);
 		__this->___m_JsonSerializerSettings = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_JsonSerializerSettings), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:20>
 		NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5* L_1 = (NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5*)il2cpp_codegen_object_new(NetworkConfiguration_t90B9A1939E75E01C5EC9587C4B36C71EB9D3A2B5_il2cpp_TypeInfo_var);
 		NetworkConfiguration__ctor_mA9B1E04C35ACE9A30A5D525E949DC7C9027330C2(L_1, NULL);
 		__this->___U3CConfigurationU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CConfigurationU3Ek__BackingField), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:21>
 		return;
 	}
 }
-// Method Definition Index: 138519
+// Method Definition Index: 141515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* NetworkHandler_DeleteAsync_mC99F5F5E34EC0194F37FD6845EF56DBA01FEE3DC (NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1* __this, String_t* ___0_url, RuntimeObject* ___1_headers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6977,20 +7008,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:79>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:80>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:81>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:82>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:83>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:84>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:81>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:85>
 		RuntimeObject* L_0;
 		L_0 = NetworkHandler_get_Configuration_m50F5CD18AB54068DDF841DBE0DADDADEF4F5707F_inline(__this, NULL);
 		String_t* L_1 = ___0_url;
 		RuntimeObject* L_2 = ___1_headers;
 		WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* L_3 = (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E*)il2cpp_codegen_object_new(WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E_il2cpp_TypeInfo_var);
 		WebRequest__ctor_m12D76239C00E3E973CA7B04CFAEAB1F1E0F64A32(L_3, L_0, 3, L_1, L_2, (String_t*)NULL, _stringLiteral64058CC688A96A90239811EF06C9D20DB0499C3E, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:87>
 		NullCheck(L_3);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_4;
 		L_4 = WebRequest_SendAsync_mDCAF9DF3C421B4C2BD416CABCD956155815E0904(L_3, NULL);
@@ -7021,35 +7052,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138521
+// Method Definition Index: 141517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebRequest_get_Configuration_mF73075FF2224D1F9CA9DEEE29C1ED796B57DE1DA (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:28>
 		RuntimeObject* L_0 = __this->___U3CConfigurationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138522
+// Method Definition Index: 141518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t WebRequest_get_Retries_m31E5DB371C9CAEBF27035E99230CD11B14220DFD (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
 		int32_t L_0 = __this->___U3CRetriesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138523
+// Method Definition Index: 141519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_set_Retries_m040E2FC502CC6890662987494C59480B676A5369 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
 		int32_t L_0 = ___0_value;
 		__this->___U3CRetriesU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138524
+// Method Definition Index: 141520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest__ctor_m12D76239C00E3E973CA7B04CFAEAB1F1E0F64A32 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, RuntimeObject* ___0_configuration, int32_t ___1_verb, String_t* ___2_url, RuntimeObject* ___3_headers, String_t* ___4_payload, String_t* ___5_payloadContentType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7059,7 +7090,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest__ctor_m12D76239C00E3E973CA7B0
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:26>
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_0 = (JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF*)il2cpp_codegen_object_new(JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF_il2cpp_TypeInfo_var);
 		JsonSerializerSettings__ctor_mE1C9A90375BA88DF7F6911F1F96AEEC6A98CD22F(L_0, NULL);
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_1 = L_0;
@@ -7067,41 +7098,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest__ctor_m12D76239C00E3E973CA7B0
 		JsonSerializerSettings_set_NullValueHandling_mC389679010477A90BA5F811621B460004710CF16(L_1, 1, NULL);
 		__this->___m_JsonSerializerSettings = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_JsonSerializerSettings), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:31>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:32>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:33>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:34>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:35>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:36>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:38>
 		RuntimeObject* L_2 = ___0_configuration;
 		__this->___U3CConfigurationU3Ek__BackingField = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CConfigurationU3Ek__BackingField), (void*)L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:39>
 		int32_t L_3 = ___1_verb;
 		__this->___m_Verb = L_3;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:40>
 		String_t* L_4 = ___2_url;
 		__this->___m_Url = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Url), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:41>
 		RuntimeObject* L_5 = ___3_headers;
 		__this->___m_Headers = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Headers), (void*)L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:42>
 		String_t* L_6 = ___4_payload;
 		__this->___m_Payload = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Payload), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:43>
 		String_t* L_7 = ___5_payloadContentType;
 		__this->___m_PayloadContentType = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PayloadContentType), (void*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 138525
+// Method Definition Index: 141521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* WebRequest_SendAsync_mDCAF9DF3C421B4C2BD416CABCD956155815E0904 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7112,7 +7143,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:48>
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_0 = (TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372*)il2cpp_codegen_object_new(TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_m1E0F0E41DAFB9401D33DE03A55F9BDC5565F0CF1(L_0, TaskCompletionSource_1__ctor_m1E0F0E41DAFB9401D33DE03A55F9BDC5565F0CF1_RuntimeMethod_var);
 		Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_1;
@@ -7120,7 +7151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_1;
 	}
 }
-// Method Definition Index: 138527
+// Method Definition Index: 141523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* WebRequest_SendAttemptAsync_m815CFCAD8AA7A7721A4CD76927D6199D19A7A9C3 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* ___0_tcs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7151,24 +7182,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A
 	}
 	try
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:80>
 		U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* L_4 = V_0;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_5;
 		L_5 = WebRequest_Build_mF7D4D19D6180FDAF959CC6EEA8C82D2090FD1E91(__this, NULL);
 		NullCheck(L_4);
 		L_4->___request = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___request), (void*)L_5);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:82>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:83>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:84>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:85>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:86>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:87>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:88>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:89>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:90>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:91>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:92>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:92>
 		U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* L_6 = V_0;
 		NullCheck(L_6);
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_7 = L_6->___request;
@@ -7180,7 +7211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A
 		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_10, L_9, (intptr_t)((void*)U3CU3Ec__DisplayClass16_0_U3CSendAttemptAsyncU3Eb__0_m3F6B7777809715550835C3240E46DC27F1CD82EF_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_8, L_10, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:93>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:93>
 		goto IL_004d;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -7196,23 +7227,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A
 CATCH_003e:
 	{
 		Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:94>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:94>
 		V_1 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:96>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:96>
 		U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* L_12 = V_0;
 		NullCheck(L_12);
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_13 = L_12->___tcs;
 		Exception_t* L_14 = V_1;
 		NullCheck(L_13);
 		TaskCompletionSource_1_SetException_mBDE1D57E882888E999765C0CA78DBB1E7DED5AA6(L_13, L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TaskCompletionSource_1_SetException_mBDE1D57E882888E999765C0CA78DBB1E7DED5AA6_RuntimeMethod_var)));
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:97>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_004d;
 	}
 
 IL_004d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:99>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:99>
 		U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* L_15 = V_0;
 		NullCheck(L_15);
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_16 = L_15->___tcs;
@@ -7222,7 +7253,7 @@ IL_004d:
 		return L_17;
 	}
 }
-// Method Definition Index: 138528
+// Method Definition Index: 141524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* WebRequest_Build_mF7D4D19D6180FDAF959CC6EEA8C82D2090FD1E91 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7249,7 +7280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB0
 	KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:110>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:110>
 		int32_t L_0 = __this->___m_Verb;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -7279,7 +7310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB0
 
 IL_0022:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:113>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:113>
 		String_t* L_2 = __this->___m_Payload;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -7289,7 +7320,7 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:116>
 		String_t* L_4 = __this->___m_Url;
 		String_t* L_5 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_6;
@@ -7300,11 +7331,11 @@ IL_0022:
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:123>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:124>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:125>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:126>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:127>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:123>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:124>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:125>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:126>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:127>
 		String_t* L_7 = __this->___m_Url;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_8 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)il2cpp_codegen_object_new(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_il2cpp_TypeInfo_var);
 		UnityWebRequest__ctor_mD4739B0BF1C4937479A83B24B531C6B819712A3E(L_8, L_7, _stringLiteral14E338D17C42E552FA7AF42CDAE40CA1F0E8A04D, NULL);
@@ -7325,24 +7356,24 @@ IL_0045:
 		NullCheck(L_14);
 		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_14, L_15, NULL);
 		V_0 = L_14;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:130>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:130>
 		goto IL_011d;
 	}
 
 IL_0081:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:132>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:132>
 		String_t* L_16 = __this->___m_Url;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_17;
 		L_17 = UnityWebRequest_Get_m1A332EE069BB5052368307F254A5A7627BB5FD86(L_16, NULL);
 		V_0 = L_17;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:133>
 		goto IL_011d;
 	}
 
 IL_0092:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:135>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:135>
 		String_t* L_18 = __this->___m_Payload;
 		bool L_19;
 		L_19 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_18, NULL);
@@ -7352,7 +7383,7 @@ IL_0092:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:138>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:138>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_20 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_20, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral10E85A1C982FD89AD3C7F21301C7CEF7FA7E7CEC)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebRequest_Build_mF7D4D19D6180FDAF959CC6EEA8C82D2090FD1E91_RuntimeMethod_var)));
@@ -7360,11 +7391,11 @@ IL_0092:
 
 IL_00aa:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:142>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:143>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:144>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:145>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:146>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:142>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:144>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:145>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:146>
 		String_t* L_21 = __this->___m_Url;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_22 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)il2cpp_codegen_object_new(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_il2cpp_TypeInfo_var);
 		UnityWebRequest__ctor_mD4739B0BF1C4937479A83B24B531C6B819712A3E(L_22, L_21, _stringLiteral053EEFAEF1C074E36F0A13EAC660D9884666B708, NULL);
@@ -7385,30 +7416,30 @@ IL_00aa:
 		NullCheck(L_28);
 		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_28, L_29, NULL);
 		V_0 = L_28;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:148>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:148>
 		goto IL_011d;
 	}
 
 IL_00e3:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:150>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:150>
 		String_t* L_30 = __this->___m_Url;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_31;
 		L_31 = UnityWebRequest_Delete_mB86F20E8BF883C7F5831ED29A9ADF2A54E7F7021(L_30, NULL);
 		V_0 = L_31;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:151>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:151>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_32 = V_0;
 		DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974* L_33 = (DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974*)il2cpp_codegen_object_new(DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_il2cpp_TypeInfo_var);
 		DownloadHandlerBuffer__ctor_m5EE7C9E8AB468B2B937A7C9C66B4176A884147AF(L_33, NULL);
 		NullCheck(L_32);
 		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_32, L_33, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:152>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:152>
 		goto IL_011d;
 	}
 
 IL_00fc:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:154>
 		int32_t* L_34 = (int32_t*)(&__this->___m_Verb);
 		Il2CppFakeBox<int32_t> L_35(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&WebRequestVerb_tA7B6331122802E23E71C273E3E5FD36F4A77C3B6_il2cpp_TypeInfo_var)), L_34);
 		String_t* L_36;
@@ -7422,7 +7453,7 @@ IL_00fc:
 
 IL_011d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:157>
 		String_t* L_39 = __this->___m_PayloadContentType;
 		bool L_40;
 		L_40 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_39, NULL);
@@ -7432,7 +7463,7 @@ IL_011d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:159>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_41 = V_0;
 		String_t* L_42 = __this->___m_PayloadContentType;
 		NullCheck(L_41);
@@ -7441,7 +7472,7 @@ IL_011d:
 
 IL_013b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:162>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:162>
 		RuntimeObject* L_43 = __this->___m_Headers;
 		if (!L_43)
 		{
@@ -7449,7 +7480,7 @@ IL_013b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
 		RuntimeObject* L_44 = __this->___m_Headers;
 		NullCheck(L_44);
 		RuntimeObject* L_45;
@@ -7489,13 +7520,13 @@ IL_017f:
 
 IL_0151_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
 				RuntimeObject* L_48 = V_2;
 				NullCheck(L_48);
 				KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A L_49;
 				L_49 = InterfaceFuncInvoker0< KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A >::Invoke(0, IEnumerator_1_t174BFB804F1D416642CD11B72858B43316D8B26D_il2cpp_TypeInfo_var, L_48);
 				V_3 = L_49;
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:166>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:166>
 				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_50 = V_0;
 				String_t* L_51;
 				L_51 = KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_inline((&V_3), KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_RuntimeMethod_var);
@@ -7507,7 +7538,7 @@ IL_0151_1:
 
 IL_016c_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
+				//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:164>
 				RuntimeObject* L_53 = V_2;
 				NullCheck(L_53);
 				bool L_54;
@@ -7529,7 +7560,7 @@ IL_016c_1:
 
 IL_0180:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:170>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:170>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_55 = V_0;
 		RuntimeObject* L_56;
 		L_56 = WebRequest_get_Configuration_mF73075FF2224D1F9CA9DEEE29C1ED796B57DE1DA_inline(__this, NULL);
@@ -7538,12 +7569,12 @@ IL_0180:
 		L_57 = InterfaceFuncInvoker0< int32_t >::Invoke(1, INetworkConfiguration_tA713CFA14C699541DE4844F406BCA2F072B365B3_il2cpp_TypeInfo_var, L_56);
 		NullCheck(L_55);
 		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_55, L_57, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:171>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_58 = V_0;
 		return L_58;
 	}
 }
-// Method Definition Index: 138529
+// Method Definition Index: 141525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_RequestCompleted_m52978E443AC8A2B74AFE93955ECBA0837289955A (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* ___0_tcs, int64_t ___1_responseCode, bool ___2_isNetworkError, bool ___3_isServerError, String_t* ___4_errorText, String_t* ___5_bodyText, RuntimeObject* ___6_headers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7562,7 +7593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_RequestCompleted_m52978E443AC
 	WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* V_2 = NULL;
 	String_t* G_B8_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:187>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:187>
 		bool L_0 = ___2_isNetworkError;
 		if (!L_0)
 		{
@@ -7583,15 +7614,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_RequestCompleted_m52978E443AC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:189>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:189>
 		Logger_LogWarning_m77E401F7611DFC01198F1AE6744D68DCEC3EF6CA(_stringLiteral9D8209EB4C6E9DAA475A67D53CE5B15D8209D862, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:190>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:190>
 		int32_t L_4;
 		L_4 = WebRequest_get_Retries_m31E5DB371C9CAEBF27035E99230CD11B14220DFD_inline(__this, NULL);
 		V_0 = L_4;
 		int32_t L_5 = V_0;
 		WebRequest_set_Retries_m040E2FC502CC6890662987494C59480B676A5369_inline(__this, ((int32_t)il2cpp_codegen_add(L_5, 1)), NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:191>
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_6 = ___0_tcs;
 		Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_7;
 		L_7 = WebRequest_SendAttemptAsync_m815CFCAD8AA7A7721A4CD76927D6199D19A7A9C3(__this, L_6, NULL);
@@ -7600,7 +7631,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequest_RequestCompleted_m52978E443AC
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:195>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:195>
 		bool L_8 = ___2_isNetworkError;
 		bool L_9 = ___3_isServerError;
 		if (!((int32_t)((int32_t)L_8|(int32_t)L_9)))
@@ -7609,7 +7640,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:199>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:199>
 		bool L_10 = ___3_isServerError;
 		if (!L_10)
 		{
@@ -7642,7 +7673,7 @@ IL_0050:
 IL_0052:
 	{
 		V_1 = G_B8_0;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:200>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:200>
 		bool L_15 = ___2_isNetworkError;
 		bool L_16 = ___3_isServerError;
 		int64_t L_17 = ___1_responseCode;
@@ -7651,12 +7682,12 @@ IL_0052:
 		WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* L_20 = (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736*)il2cpp_codegen_object_new(WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736_il2cpp_TypeInfo_var);
 		WebRequestException__ctor_m87ABE5E55E4638147E41228EDF534B998B8104E6(L_20, L_15, L_16, (bool)0, L_17, L_18, L_19, NULL);
 		V_2 = L_20;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:201>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:201>
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_21 = ___0_tcs;
 		WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* L_22 = V_2;
 		NullCheck(L_21);
 		TaskCompletionSource_1_SetException_mBDE1D57E882888E999765C0CA78DBB1E7DED5AA6(L_21, L_22, TaskCompletionSource_1_SetException_mBDE1D57E882888E999765C0CA78DBB1E7DED5AA6_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:202>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:202>
 		String_t* L_23 = V_1;
 		String_t* L_24;
 		L_24 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral4511699820F543B7439635CD03C9DF85473764E4, L_23, NULL);
@@ -7666,20 +7697,20 @@ IL_0052:
 
 IL_0079:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:206>
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_25 = ___0_tcs;
 		String_t* L_26 = ___5_bodyText;
 		NullCheck(L_25);
 		TaskCompletionSource_1_SetResult_mA4FD1E75C7272079BE7032F18BCDC158463FE3E1(L_25, L_26, TaskCompletionSource_1_SetResult_mA4FD1E75C7272079BE7032F18BCDC158463FE3E1_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:209>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 138530
+// Method Definition Index: 141526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasServerError_mA3865941549FD662041433133B46C57DB0331707 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:213>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:213>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_request;
 		NullCheck(L_0);
 		int64_t L_1;
@@ -7687,7 +7718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasServerError_mA38659
 		return (bool)((((int32_t)((((int64_t)L_1) < ((int64_t)((int64_t)((int32_t)400))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 138531
+// Method Definition Index: 141527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasNetworkError_mA6635AAE75369AED4B3865E4BC5053330AD52951 (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7697,7 +7728,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequest_RequestHasNetworkError_mA6635
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:219>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:219>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_request;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -7730,7 +7761,7 @@ IL_001a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138532
+// Method Definition Index: 141528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0__ctor_mBC907D2678C734CB788DEA29E952317A3907F193 (U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7738,7 +7769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0__ctor_mBC907D2
 		return;
 	}
 }
-// Method Definition Index: 138533
+// Method Definition Index: 141529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0_U3CSendAttemptAsyncU3Eb__0_m3F6B7777809715550835C3240E46DC27F1CD82EF (U3CU3Ec__DisplayClass16_0_t532316499E5E2A4B20ADE240785FB6447B63AE39* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_operation, const RuntimeMethod* method) 
 {
 	DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* G_B2_0 = NULL;
@@ -7763,13 +7794,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0_U3CSendAttempt
 	TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* G_B3_5 = NULL;
 	WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* G_B3_6 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:84>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:85>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:86>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:87>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:88>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:89>
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:90>
 		WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* L_0 = __this->___U3CU3E4__this;
 		TaskCompletionSource_1_tC9FC5C6EACD2138DA270912A14414A2FCA266372* L_1 = __this->___tcs;
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_2 = __this->___request;
@@ -7793,7 +7824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass16_0_U3CSendAttempt
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_12 = __this->___request;
 		NullCheck(L_12);
 		DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_13;
-		L_13 = UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5(L_12, NULL);
+		L_13 = UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5_inline(L_12, NULL);
 		DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_14 = L_13;
 		if (L_14)
 		{
@@ -7847,11 +7878,11 @@ IL_005b:
 		L_17 = UnityWebRequest_GetResponseHeaders_m67147A5D3FF83FD75071AA42F4890439DA2092DF(L_16, NULL);
 		NullCheck(G_B3_6);
 		WebRequest_RequestCompleted_m52978E443AC8A2B74AFE93955ECBA0837289955A(G_B3_6, G_B3_5, G_B3_4, G_B3_3, G_B3_2, G_B3_1, G_B3_0, L_17, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:91>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_18 = __this->___request;
 		NullCheck(L_18);
 		UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_18, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:92>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:92>
 		return;
 	}
 }
@@ -7863,103 +7894,103 @@ IL_005b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138536
+// Method Definition Index: 141532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequestException_get_NetworkError_m3941728E326EE8C178D6A4FE2543649EAA00CB44 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
 		bool L_0 = __this->___U3CNetworkErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138537
+// Method Definition Index: 141533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException_set_NetworkError_mF0B50E370738756950332FF714E2382454C7D127 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
 		bool L_0 = ___0_value;
 		__this->___U3CNetworkErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138538
+// Method Definition Index: 141534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequestException_get_DeserializationError_m4193682895BEDCFB7118CF05C131744388CA100B (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
 		bool L_0 = __this->___U3CDeserializationErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138539
+// Method Definition Index: 141535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException_set_DeserializationError_mCA7E7DF7274DC26A1B0D457A884F84DE433F89F3 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
 		bool L_0 = ___0_value;
 		__this->___U3CDeserializationErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138540
+// Method Definition Index: 141536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequestException_get_ServerError_m5A8E9EA217B750DA44062EA79FC195A4120AF12E (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
 		bool L_0 = __this->___U3CServerErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138541
+// Method Definition Index: 141537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException_set_ServerError_mF98B915119BC8BDFA6A5C3378E21EE471DA8B1CE (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
 		bool L_0 = ___0_value;
 		__this->___U3CServerErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138542
+// Method Definition Index: 141538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t WebRequestException_get_ResponseCode_m1D0ECFA3B5ACEE493A9D8413E0DB51586BBB4531 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
 		int64_t L_0 = __this->___U3CResponseCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138543
+// Method Definition Index: 141539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException_set_ResponseCode_m174F300F6300AD0159662806B52F7A767AB3D24D (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
 		int64_t L_0 = ___0_value;
 		__this->___U3CResponseCodeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138544
+// Method Definition Index: 141540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* WebRequestException_get_ResponseHeaders_m9037A238F640C182A60BA2A4537D7B19BAC9074A (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
 		RuntimeObject* L_0 = __this->___U3CResponseHeadersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138545
+// Method Definition Index: 141541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException_set_ResponseHeaders_m187BD801FE5DA1F62B43BDC9D4E38474E1F74B96 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CResponseHeadersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CResponseHeadersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138546
+// Method Definition Index: 141542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_m87ABE5E55E4638147E41228EDF534B998B8104E6 (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_isNetworkError, bool ___1_isServerError, bool ___2_isDeserializationError, int64_t ___3_responseCode, String_t* ___4_errorMessage, RuntimeObject* ___5_responseHeaders, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7969,26 +8000,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_m87ABE5E55E463
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:14>
 		String_t* L_0 = ___4_errorMessage;
 		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:16>
 		bool L_1 = ___0_isNetworkError;
 		WebRequestException_set_NetworkError_mF0B50E370738756950332FF714E2382454C7D127_inline(__this, L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:17>
 		bool L_2 = ___1_isServerError;
 		WebRequestException_set_ServerError_mF98B915119BC8BDFA6A5C3378E21EE471DA8B1CE_inline(__this, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:18>
 		bool L_3 = ___2_isDeserializationError;
 		WebRequestException_set_DeserializationError_mCA7E7DF7274DC26A1B0D457A884F84DE433F89F3_inline(__this, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:19>
 		int64_t L_4 = ___3_responseCode;
 		WebRequestException_set_ResponseCode_m174F300F6300AD0159662806B52F7A767AB3D24D_inline(__this, L_4, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:20>
 		RuntimeObject* L_5 = ___5_responseHeaders;
 		WebRequestException_set_ResponseHeaders_m187BD801FE5DA1F62B43BDC9D4E38474E1F74B96_inline(__this, L_5, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:21>
 		return;
 	}
 }
@@ -8000,7 +8031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_m87ABE5E55E463
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138547
+// Method Definition Index: 141543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C (String_t* ___0_queryString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8018,7 +8049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F31
 	int32_t V_2 = 0;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_3 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:17>
 		String_t* L_0 = ___0_queryString;
 		if (L_0)
 		{
@@ -8026,7 +8057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F31
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:19>
 		PlayerAccountsException_t7D1F799C7ACFC4EDC4A11565ABF7ECC85ADCD48E* L_1;
 		L_1 = PlayerAccountsExceptionHandler_HandleError_m2BEE923F2D82EB78068A484489F9A4BCDAF8B0D7(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3D03F70CBE3559E434D0C7A25129A9B529FF6561)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4A52C94250B706788BE71FFFE6E3ECE734DB1D98)), (Exception_t*)NULL, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&UriHelper_ParseQueryString_m212F2FA00094FB9923DA9344F01485424ED61F9C_RuntimeMethod_var)));
@@ -8034,11 +8065,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F31
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:22>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_2 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_2, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:23>
 		String_t* L_3 = ___0_queryString;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_4 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)2);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_5 = L_4;
@@ -8053,7 +8084,7 @@ IL_0014:
 		NullCheck(L_7);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_8;
 		L_8 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_7, ((int32_t)38), 0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
 		V_1 = L_8;
 		V_2 = 0;
 		goto IL_0064;
@@ -8061,18 +8092,18 @@ IL_0014:
 
 IL_003d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9 = V_1;
 		int32_t L_10 = V_2;
 		NullCheck(L_9);
 		int32_t L_11 = L_10;
 		String_t* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:27>
 		NullCheck(L_12);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13;
 		L_13 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_12, ((int32_t)61), 0, NULL);
 		V_3 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:28>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = V_3;
 		NullCheck(L_14);
 		if ((!(((uint32_t)((int32_t)(((RuntimeArray*)L_14)->max_length))) == ((uint32_t)2))))
@@ -8081,7 +8112,7 @@ IL_003d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:30>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_15 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = V_3;
 		NullCheck(L_16);
@@ -8106,7 +8137,7 @@ IL_0060:
 
 IL_0064:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:25>
 		int32_t L_24 = V_2;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_25 = V_1;
 		NullCheck(L_25);
@@ -8116,7 +8147,7 @@ IL_0064:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/UriHelper.cs:34>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/UriHelper.cs:34>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_26 = V_0;
 		return L_26;
 	}
@@ -8129,7 +8160,7 @@ IL_0064:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 138548
+// Method Definition Index: 141544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t U3CPrivateImplementationDetailsU3E_ComputeStringHash_mCD599087D682DE37D585B9B0FCE4A52ADA871AA7 (String_t* ___0_s, const RuntimeMethod* method) 
 {
 	uint32_t V_0 = 0;
@@ -8198,143 +8229,143 @@ IL_002a:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 138420
+// Method Definition Index: 141416
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerAccountServiceInternal_get_SignInState_m4BA49C5D6B741FF0BFCADE828F1057C8F16B2C30_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
 		int32_t L_0 = __this->___U3CSignInStateU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138421
+// Method Definition Index: 141417
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_SignInState_m8874FA71324B7BFED792F4DCD3EF6A46F123C47C_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:28>
 		int32_t L_0 = ___0_value;
 		__this->___U3CSignInStateU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138416
+// Method Definition Index: 141412
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_RefreshToken_m1DC93AB5DAEEB36FBF688924868983C69C7BAC43_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
 		String_t* L_0 = __this->___U3CRefreshTokenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138413
+// Method Definition Index: 141409
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_AccessToken_mB92E04E3CBC31F1D142478CB079A77AD056E5928_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:23>
 		String_t* L_0 = ___0_value;
 		__this->___U3CAccessTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAccessTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 883
+// Method Definition Index: 886
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 138425
+// Method Definition Index: 141421
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_CodeVerifier_mC508B450CD4CFEEEE6E8A0C626DA325A08BA3E6C_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
 		String_t* L_0 = ___0_value;
 		__this->___U3CCodeVerifierU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CCodeVerifierU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138424
+// Method Definition Index: 141420
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_CodeVerifier_m628CF323B3CC27386FF37AFDB38C8119E54B92B7_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:30>
 		String_t* L_0 = __this->___U3CCodeVerifierU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138423
+// Method Definition Index: 141419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_RedirectUri_m6315D273EC9F9A496BF47E9E5F817A98552D930D_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRedirectUriU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRedirectUriU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138422
+// Method Definition Index: 141418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_RedirectUri_m7C3396850890021387520CBFFA576D5832755850_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:29>
 		String_t* L_0 = __this->___U3CRedirectUriU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138415
+// Method Definition Index: 141411
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_IdToken_m95B28959530F5819D926CE8986F7CAA3CC6BBBFF_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
 		String_t* L_0 = ___0_value;
 		__this->___U3CIdTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIdTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138414
+// Method Definition Index: 141410
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* PlayerAccountServiceInternal_get_IdToken_m992996AE93A48F42B165C6F722FB355120CD8F53_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:24>
 		String_t* L_0 = __this->___U3CIdTokenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138419
+// Method Definition Index: 141415
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_IdTokenClaims_mF17C1550FD93BAFCD1D46C4BBBF5696AA0BC79B3_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:26>
 		IdToken_t4C479FFC334B4EC3F31FAD02172DBB483DE49790* L_0 = ___0_value;
 		__this->___U3CIdTokenClaimsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIdTokenClaimsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 138417
+// Method Definition Index: 141413
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountServiceInternal_set_RefreshToken_m0238D4D7A4ADE6A3D81FFBCA62314FA9E00ADD5D_inline (PlayerAccountServiceInternal_tA247BB96C1EE80B54C8A7910D8BEBAA5D5C47E03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountServiceInternal.cs:25>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRefreshTokenU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRefreshTokenU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 141135
+// Method Definition Index: 144219
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RequestFailedException_get_ErrorCode_mF3E649123FAA0AD7EEE1FFCBFACE6C2A20CBEDAE_inline (RequestFailedException_tBF4D4AF8AD31BEE32091AEBC120B629B052E2D00* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Core/RequestFailedException.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Core/RequestFailedException.cs:17>
 		int32_t L_0 = __this->___U3CErrorCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 134732
+// Method Definition Index: 137746
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* CorePackageRegistry_get_Instance_m9D9D57AF47C2D9C332C67F69AF4E0121E3352DE0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8344,12 +8375,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CorePackageRegistry_t8A84619B4312
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Core.Internal/Registry/CorePackageRegistry.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Core.Internal/Registry/CorePackageRegistry.cs:15>
 		CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275* L_0 = ((CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_StaticFields*)il2cpp_codegen_static_fields_for(CorePackageRegistry_t8A84619B4312955D3D73A62BDFF6042EBE1F0275_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138403
+// Method Definition Index: 141399
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountService_set_Instance_mA1653AEC91B3B17B3F77D5383AE3C3DBB271EBB3_inline (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8359,14 +8390,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAccountService_set_Ins
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/PlayerAccountService.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/PlayerAccountService.cs:32>
 		RuntimeObject* L_0 = ___0_value;
 		((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_StaticFields*)il2cpp_codegen_static_fields_for(PlayerAccountService_tD0BE922AD14F5A5E02A080408A54292D2347D119_il2cpp_TypeInfo_var))->___s_Instance), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 5143
+// Method Definition Index: 5167
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8381,25 +8412,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DF
 		return L_0;
 	}
 }
-// Method Definition Index: 138452
+// Method Definition Index: 141448
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnityPlayerAccountSettings_get_ScopeFlags_m8E612AF2701E34EBFEBC531CDDD471D67F2104B9_inline (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:91>
 		int32_t L_0 = __this->___scopeMask;
 		return (int32_t)(L_0);
 	}
 }
-// Method Definition Index: 138457
+// Method Definition Index: 141453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UnityPlayerAccountSettings_get_UseCustomUri_mD0307D73500FB411229E3D7486332E293CA248D6_inline (UnityPlayerAccountSettings_tF855D98FF58F14F0611834CBEAEBAB91B42A2057* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/UnityPlayerAccountSettings.cs:133>
 		bool L_0 = __this->___useCustomDeepLinkUri;
 		return L_0;
 	}
 }
-// Method Definition Index: 707
+// Method Definition Index: 710
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8407,7 +8438,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 68592
+// Method Definition Index: 69676
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_unityLogger_m4FDE4D41C187123244FE13124DA636BB50C9C1E1_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8422,107 +8453,115 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_unityLog
 		return L_0;
 	}
 }
-// Method Definition Index: 138513
+// Method Definition Index: 141509
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* NetworkHandler_get_Configuration_m50F5CD18AB54068DDF841DBE0DADDADEF4F5707F_inline (NetworkHandler_t837B2329903C4E0294F6C64B2D6668FC3E9C89A1* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/NetworkHandler.cs:15>
 		RuntimeObject* L_0 = __this->___U3CConfigurationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138521
+// Method Definition Index: 141517
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* WebRequest_get_Configuration_mF73075FF2224D1F9CA9DEEE29C1ED796B57DE1DA_inline (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:28>
 		RuntimeObject* L_0 = __this->___U3CConfigurationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138522
+// Method Definition Index: 141518
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t WebRequest_get_Retries_m31E5DB371C9CAEBF27035E99230CD11B14220DFD_inline (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
 		int32_t L_0 = __this->___U3CRetriesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 138523
+// Method Definition Index: 141519
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequest_set_Retries_m040E2FC502CC6890662987494C59480B676A5369_inline (WebRequest_t7B680FEC61FF6A70646D3D6B6C5A09E2FAD70C7E* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequest.cs:29>
 		int32_t L_0 = ___0_value;
 		__this->___U3CRetriesU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138537
+// Method Definition Index: 142590
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
+{
+	{
+		DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_0 = __this->___m_DownloadHandler;
+		return L_0;
+	}
+}
+// Method Definition Index: 141533
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequestException_set_NetworkError_mF0B50E370738756950332FF714E2382454C7D127_inline (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:8>
 		bool L_0 = ___0_value;
 		__this->___U3CNetworkErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138541
+// Method Definition Index: 141537
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequestException_set_ServerError_mF98B915119BC8BDFA6A5C3378E21EE471DA8B1CE_inline (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:10>
 		bool L_0 = ___0_value;
 		__this->___U3CServerErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138539
+// Method Definition Index: 141535
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequestException_set_DeserializationError_mCA7E7DF7274DC26A1B0D457A884F84DE433F89F3_inline (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:9>
 		bool L_0 = ___0_value;
 		__this->___U3CDeserializationErrorU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138543
+// Method Definition Index: 141539
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequestException_set_ResponseCode_m174F300F6300AD0159662806B52F7A767AB3D24D_inline (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:11>
 		int64_t L_0 = ___0_value;
 		__this->___U3CResponseCodeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 138545
+// Method Definition Index: 141541
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebRequestException_set_ResponseHeaders_m187BD801FE5DA1F62B43BDC9D4E38474E1F74B96_inline (WebRequestException_tB4435488CB501884582FDD7C7A1BF1DFC357E736* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.authentication@fe59e82b6d55/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.services.authentication@1cdc3224fb13/Player Accounts/Runtime/Utilities/Network/WebRequestException.cs:12>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CResponseHeadersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CResponseHeadersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 885
+// Method Definition Index: 888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 907
+// Method Definition Index: 910
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Func_1_Invoke_m1412272198DFA4066C83206E5B43353AF10A2EEE_gshared_inline (Func_1_tD5C081AE11746B200C711DD48DBEB00E3A9276D4* __this, const RuntimeMethod* method) 
 {
 	typedef RuntimeObject* (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11344
+// Method Definition Index: 11379
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tF70DDE0C5A349727371FB070D433FA147032A13B Enumerator_get_Current_m12EE850D56E586DF121B059557CEAF4A7472995B_gshared_inline (Enumerator_t72F234BE749BE6BA202FC41626B5E819E4F208B4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8530,7 +8569,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tF70DDE0C5A3497273
 		return L_0;
 	}
 }
-// Method Definition Index: 11429
+// Method Definition Index: 11464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Key_m9698075D0C5F788A3B6AEBF1ABDFACCAB5854E90_gshared_inline (KeyValuePair_2_tF70DDE0C5A349727371FB070D433FA147032A13B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8538,7 +8577,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Key_m9
 		return L_0;
 	}
 }
-// Method Definition Index: 11430
+// Method Definition Index: 11465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_m415A21240AEF58C2E0A2FBA97E2BB75637781DB5_gshared_inline (KeyValuePair_2_tF70DDE0C5A349727371FB070D433FA147032A13B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8546,7 +8585,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 11429
+// Method Definition Index: 11464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8554,7 +8593,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 11430
+// Method Definition Index: 11465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8562,7 +8601,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 4961
+// Method Definition Index: 4985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) 
 {
 	{

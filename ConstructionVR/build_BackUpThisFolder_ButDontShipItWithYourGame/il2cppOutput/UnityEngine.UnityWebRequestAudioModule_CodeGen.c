@@ -7,6 +7,8 @@
 
 
 
+extern void EmbeddedAttribute__ctor_m8A6F5EB659086DC4781CA804721125DF7290D019 (void);
+extern void RefSafetyRulesAttribute__ctor_m50DF643CF6DD4994B8AC198D2C5C3FC8079D060A (void);
 extern void DownloadHandlerAudioClip_Create_mF088040A27BB328CB057563702E95B57418F1B71 (void);
 extern void DownloadHandlerAudioClip_InternalCreateAudioClip_m789B76138CF7B91F510EE1936A63A07C08975098 (void);
 extern void DownloadHandlerAudioClip__ctor_mB8C00870FDA938440C2E89BCAC682E636641B61F (void);
@@ -19,8 +21,10 @@ extern void DownloadHandlerAudioClip_Create_Injected_m94923E2B9434EB0A89D94DA65C
 extern void DownloadHandlerAudioClip_get_audioClip_Injected_m289A0FEF47542AAC49A30D15A8B14690F40062F4 (void);
 extern void BindingsMarshaller_ConvertToNative_m0B6B633B55007210A0C9A8F2BE35EE1AD1298016 (void);
 extern void UnityWebRequestMultimedia_GetAudioClip_mADB031D0B0B718A0459E69114922128C35846F7B (void);
-static Il2CppMethodPointer s_methodPointers[12] = 
+static Il2CppMethodPointer s_methodPointers[14] = 
 {
+	EmbeddedAttribute__ctor_m8A6F5EB659086DC4781CA804721125DF7290D019,
+	RefSafetyRulesAttribute__ctor_m50DF643CF6DD4994B8AC198D2C5C3FC8079D060A,
 	DownloadHandlerAudioClip_Create_mF088040A27BB328CB057563702E95B57418F1B71,
 	DownloadHandlerAudioClip_InternalCreateAudioClip_m789B76138CF7B91F510EE1936A63A07C08975098,
 	DownloadHandlerAudioClip__ctor_mB8C00870FDA938440C2E89BCAC682E636641B61F,
@@ -34,26 +38,28 @@ static Il2CppMethodPointer s_methodPointers[12] =
 	BindingsMarshaller_ConvertToNative_m0B6B633B55007210A0C9A8F2BE35EE1AD1298016,
 	UnityWebRequestMultimedia_GetAudioClip_mADB031D0B0B718A0459E69114922128C35846F7B,
 };
-static const int32_t s_InvokerIndices[12] = 
+static const int32_t s_InvokerIndices[14] = 
 {
-	26072,
-	8320,
-	8320,
-	19204,
-	21275,
-	21018,
-	21018,
-	33432,
-	26069,
-	33248,
-	33249,
-	29102,
+	23123,
+	17396,
+	28217,
+	8916,
+	8916,
+	20862,
+	23123,
+	22846,
+	22846,
+	36472,
+	28214,
+	36275,
+	36276,
+	31750,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_UnityWebRequestAudioModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_UnityWebRequestAudioModule_CodeGenModule = 
 {
 	"UnityEngine.UnityWebRequestAudioModule.dll",
-	12,
+	14,
 	s_methodPointers,
 	0,
 	NULL,

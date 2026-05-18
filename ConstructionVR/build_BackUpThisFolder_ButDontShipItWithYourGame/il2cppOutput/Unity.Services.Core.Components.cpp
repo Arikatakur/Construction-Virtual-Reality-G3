@@ -111,7 +111,7 @@ IL2CPP_EXTERN_C RuntimeClass* ServicesInitializationEvents_t8648B67E32EAAC12BB37
 IL2CPP_EXTERN_C RuntimeClass* UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____38D493A2B90CA4705667AE1860FCCD215F9BC6EB776626CC88AAB6A0C7294389_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____F40A007C698878E7C2C4F764964B1F9E35E0C9AE8874EF2FEA5B9422E3C01F80_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____F7E34D3DFF13FD8D10A0DBAEBF800F0D68F0F548AD8AE92D8BA39DDEC362B415_FieldInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral1B3211DBE32867758EEF2D80E75AAE41597EA87C;
 IL2CPP_EXTERN_C String_t* _stringLiteral96CD5EF62F5E3F2524629C63D2D4CDA86F586E7F;
@@ -542,7 +542,7 @@ struct ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D  : publi
 };
 struct U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D334_t6807979B17076F9B7D1D3E4546F2A0A2809EB472 ___38D493A2B90CA4705667AE1860FCCD215F9BC6EB776626CC88AAB6A0C7294389;
+	__StaticArrayInitTypeSizeU3D334_t6807979B17076F9B7D1D3E4546F2A0A2809EB472 ___F40A007C698878E7C2C4F764964B1F9E35E0C9AE8874EF2FEA5B9422E3C01F80;
 	__StaticArrayInitTypeSizeU3D175_t28EF1BC69A53AF56200AB50043534FDAF9A3DB1E ___F7E34D3DFF13FD8D10A0DBAEBF800F0D68F0F548AD8AE92D8BA39DDEC362B415;
 };
 struct String_t_StaticFields
@@ -728,14 +728,14 @@ inline void UnityEvent_1__ctor_m7748BDF2EB0123FCE4ABF175EEAF4E248BBA71C3 (UnityE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141598
+// Method Definition Index: 144730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04BBDE077952071CD72DB2C5DBD45D6962A9DB40 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mA347E420C42AE02E1309EFE8A445211B3827AA3F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____38D493A2B90CA4705667AE1860FCCD215F9BC6EB776626CC88AAB6A0C7294389_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____F40A007C698878E7C2C4F764964B1F9E35E0C9AE8874EF2FEA5B9422E3C01F80_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____F7E34D3DFF13FD8D10A0DBAEBF800F0D68F0F548AD8AE92D8BA39DDEC362B415_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -745,7 +745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04BBDE077952071CD72DB2C5DBD45
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t04BBDE077952071CD72DB2C5DBD45D6962A9DB40));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)334));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____38D493A2B90CA4705667AE1860FCCD215F9BC6EB776626CC88AAB6A0C7294389_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tC34E4FA05386503A729CB4ADB0AA06B128245747____F40A007C698878E7C2C4F764964B1F9E35E0C9AE8874EF2FEA5B9422E3C01F80_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -762,7 +762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04BBDE077952071CD72DB2C5DBD45
 		return L_6;
 	}
 }
-// Method Definition Index: 141599
+// Method Definition Index: 144731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m3F020A1075D1B06EF6E69CF148F5B8407A50152A (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t6DCC9EF2440A856B01D38E72F2BB8FC39F8B1278* __this, const RuntimeMethod* method) 
 {
 	{
@@ -848,27 +848,27 @@ IL2CPP_EXTERN_C void MonoScriptData_t04BBDE077952071CD72DB2C5DBD45D6962A9DB40_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141600
+// Method Definition Index: 144732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289 (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:18>
 		RuntimeObject* L_0 = __this->___U3CServicesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141601
+// Method Definition Index: 144733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_set_Services_mD885EEEC53CE791F72BA3E989A9F97FF6660513B (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:18>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CServicesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CServicesU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 141602
+// Method Definition Index: 144734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_Start_mF7E98B4599DBED13F2081D85441603D12C0C6E7F (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -879,9 +879,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_Start_mF7E98B4599DBED1
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:45>
 		ServicesBehaviour_SetRegistry_m84EE8F16EB380240761F3E2E2C93766F6C923FAB(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:47>
 		RuntimeObject* L_0;
 		L_0 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		if (!L_0)
@@ -890,7 +890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_Start_mF7E98B4599DBED1
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:49>
 		RuntimeObject* L_1;
 		L_1 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		NullCheck(L_1);
@@ -902,21 +902,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_Start_mF7E98B4599DBED1
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:51>
 		VirtualActionInvoker0::Invoke(7, __this);
 		return;
 	}
 
 IL_0023:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:55>
 		RuntimeObject* L_3;
 		L_3 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_4, __this, (intptr_t)((void*)GetVirtualMethodInfo(__this, 7)), NULL);
 		NullCheck(L_3);
 		InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_il2cpp_TypeInfo_var, L_3, L_4);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:56>
 		RuntimeObject* L_5;
 		L_5 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -927,11 +927,11 @@ IL_0023:
 
 IL_0053:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:59>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:59>
 		return;
 	}
 }
-// Method Definition Index: 141603
+// Method Definition Index: 144735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_OnDestroy_m34FCFC3CC644EBE729A64F2031E39ADCD98B9BBD (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -942,7 +942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_OnDestroy_m34FCFC3CC64
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:63>
 		RuntimeObject* L_0;
 		L_0 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		if (!L_0)
@@ -951,7 +951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_OnDestroy_m34FCFC3CC64
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:65>
 		RuntimeObject* L_1;
 		L_1 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -962,13 +962,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_OnDestroy_m34FCFC3CC64
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:68>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:68>
 		VirtualActionInvoker0::Invoke(8, __this);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:69>
 		return;
 	}
 }
-// Method Definition Index: 141604
+// Method Definition Index: 144736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_SetRegistry_m84EE8F16EB380240761F3E2E2C93766F6C923FAB (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -985,11 +985,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour_SetRegistry_m84EE8F16E
 	ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* G_B4_0 = NULL;
 	ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:73>
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:74>
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:75>
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:76>
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:77>
 		bool L_0 = __this->___UseCustomServices;
 		if (L_0)
 		{
@@ -1050,13 +1050,13 @@ IL_003f:
 	{
 		NullCheck(G_B5_1);
 		ServicesBehaviour_set_Services_mD885EEEC53CE791F72BA3E989A9F97FF6660513B_inline(G_B5_1, G_B5_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:79>
 		VirtualActionInvoker0::Invoke(6, __this);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 141608
+// Method Definition Index: 144740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour__ctor_m5102C2B7108C9999ABE07EE09B53900BCEF9624A (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1072,26 +1072,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesBehaviour__ctor_m5102C2B7108C999
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141609
+// Method Definition Index: 144741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServicesInitialization_get_IsSetupDone_mD01838FFF2C7E6A9B2AAB3EB548865874D22FC14 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:46>
 		bool L_0 = __this->___U3CIsSetupDoneU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141610
+// Method Definition Index: 144742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_set_IsSetupDone_m4E24962819758DA151F00DD39083E4F178B16AB1 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:46>
 		bool L_0 = ___0_value;
 		__this->___U3CIsSetupDoneU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 141611
+// Method Definition Index: 144743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization__ctor_mC55F22EC64B85C839BC12168E8DD7EE81975B28F (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1102,21 +1102,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization__ctor_mC55F22EC64
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:37>
 		__this->___EnvironmentName = _stringLiteral1B3211DBE32867758EEF2D80E75AAE41597EA87C;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___EnvironmentName), (void*)_stringLiteral1B3211DBE32867758EEF2D80E75AAE41597EA87C);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:44>
 		ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_0 = (ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06*)il2cpp_codegen_object_new(ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06_il2cpp_TypeInfo_var);
 		ServicesInitializationEvents__ctor_m6E2A274328DAF745CEB9826E55B37B2048836796(L_0, NULL);
 		__this->___Events = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Events), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:48>
 		ServicesBehaviour__ctor_m5102C2B7108C9999ABE07EE09B53900BCEF9624A(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:50>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 141612
+// Method Definition Index: 144744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnServicesReady_m182D6FC5504BA7B4A88FC3B975E5AEBF6CF7D1B3 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1149,15 +1149,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnServicesReady_m
 		return;
 	}
 }
-// Method Definition Index: 141613
+// Method Definition Index: 144745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnServicesInitialized_mCD392E5CCA8772AE48BDF7E9D0EE45ED200F4ADE (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 141614
+// Method Definition Index: 144746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_Cleanup_mEE6EC4586E2FF434A30382D9D623D3A2FF71D0D0 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1171,7 +1171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_Cleanup_mEE6EC458
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:72>
 		RuntimeObject* L_0;
 		L_0 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		if (!L_0)
@@ -1180,14 +1180,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_Cleanup_mEE6EC458
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:74>
 		RuntimeObject* L_1;
 		L_1 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)ServicesInitialization_OnInitialized_mFBA5D0D8FE7BEEA6FB4C5F5D343B5D74CFD1792E_RuntimeMethod_var), NULL);
 		NullCheck(L_1);
 		InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_il2cpp_TypeInfo_var, L_1, L_2);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:75>
 		RuntimeObject* L_3;
 		L_3 = ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline(__this, NULL);
 		Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_4 = (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04*)il2cpp_codegen_object_new(Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04_il2cpp_TypeInfo_var);
@@ -1198,11 +1198,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_Cleanup_mEE6EC458
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 141615
+// Method Definition Index: 144747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ServicesInitialization_SetupAsync_mD848E29CD1DE3C08FF43D402726BA9A2FCAA6E5F (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1237,7 +1237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 141616
+// Method Definition Index: 144748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ServicesInitialization_InitializeOnStartAsync_mF1D17B473A34695A8734A9D6CCB52E9D11A93C98 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1272,7 +1272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 		return L_3;
 	}
 }
-// Method Definition Index: 141617
+// Method Definition Index: 144749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* ServicesInitialization_BuildInitializationOptions_mCC49852AB109F36AF17CB44E6AD09CDFD23AE826 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1283,11 +1283,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 	}
 	InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:116>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_0 = (InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A*)il2cpp_codegen_object_new(InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_il2cpp_TypeInfo_var);
 		InitializationOptions__ctor_m2D43EFD29B0A3E387D43FA9395F7D960D667E8F0(L_0, NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:118>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:118>
 		bool L_1 = __this->___UseCustomEnvironment;
 		if (!L_1)
 		{
@@ -1295,7 +1295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:120>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:120>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_2 = V_0;
 		String_t* L_3 = __this->___EnvironmentName;
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_4;
@@ -1304,12 +1304,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:123>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:123>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_5 = V_0;
 		return L_5;
 	}
 }
-// Method Definition Index: 141618
+// Method Definition Index: 144750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnInitialized_mFBA5D0D8FE7BEEA6FB4C5F5D343B5D74CFD1792E (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, const RuntimeMethod* method) 
 {
 	ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* G_B2_0 = NULL;
@@ -1317,7 +1317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnInitialized_mFB
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B4_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:128>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:128>
 		ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_0 = __this->___Events;
 		ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_1 = L_0;
 		if (L_1)
@@ -1351,11 +1351,11 @@ IL_0015:
 	{
 		NullCheck(G_B4_0);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(G_B4_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:129>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:129>
 		return;
 	}
 }
-// Method Definition Index: 141619
+// Method Definition Index: 144751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnInitializeFailed_m77B8BBE8BEA19794B7A387270C50FBDA6519E921 (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, Exception_t* ___0_e, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1369,7 +1369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitialization_OnInitializeFaile
 	UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE* G_B4_0 = NULL;
 	UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE* G_B3_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:133>
 		ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_0 = __this->___Events;
 		ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_1 = L_0;
 		if (L_1)
@@ -1404,7 +1404,7 @@ IL_0015:
 		Exception_t* L_4 = ___0_e;
 		NullCheck(G_B4_0);
 		UnityEvent_1_Invoke_mE656D9526D2BEF9B33F0398AFFC8D80ED02DB5CA(G_B4_0, L_4, UnityEvent_1_Invoke_mE656D9526D2BEF9B33F0398AFFC8D80ED02DB5CA_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:134>
 		return;
 	}
 }
@@ -1416,7 +1416,7 @@ IL_0015:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141620
+// Method Definition Index: 144752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeOnStartAsyncU3Ed__13_MoveNext_m01ED5ABCD403B04ECE61D4AFACB57170C5C680EA (U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1456,7 +1456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeOnStartAsyncU3Ed__13_MoveNe
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:99>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:99>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4;
@@ -1467,7 +1467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeOnStartAsyncU3Ed__13_MoveNe
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:101>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:101>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_5 = V_1;
 			NullCheck(L_5);
 			ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* L_6 = L_5->___Events;
@@ -1509,7 +1509,7 @@ IL_0030_1:
 
 IL_003f_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:102>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:102>
 			goto IL_00c9;
 		}
 
@@ -1526,7 +1526,7 @@ IL_0044_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:107>
+				//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:107>
 				ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_12 = V_1;
 				NullCheck(L_12);
 				RuntimeObject* L_13;
@@ -1576,7 +1576,7 @@ IL_0088_2:
 IL_00a4_2:
 			{
 				TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_2), NULL);
-				//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:108>
+				//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:108>
 				goto IL_00b0_1;
 			}
 		}
@@ -1593,8 +1593,8 @@ IL_00a4_2:
 CATCH_00ad_1:
 		{
 			Exception_t* L_25 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:109>
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:111>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:109>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:111>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00b0_1;
 		}
@@ -1629,7 +1629,7 @@ CATCH_00b2:
 
 IL_00c9:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:112>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:112>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_29 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -1648,7 +1648,7 @@ IL2CPP_EXTERN_C  void U3CInitializeOnStartAsyncU3Ed__13_MoveNext_m01ED5ABCD403B0
 	_thisAdjusted = reinterpret_cast<U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9*>(__this + _offset);
 	U3CInitializeOnStartAsyncU3Ed__13_MoveNext_m01ED5ABCD403B04ECE61D4AFACB57170C5C680EA(_thisAdjusted, method);
 }
-// Method Definition Index: 141621
+// Method Definition Index: 144753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeOnStartAsyncU3Ed__13_SetStateMachine_m4426AB91B58C58B67D20791111ADE8611C8BF16F (U3CInitializeOnStartAsyncU3Ed__13_t8D0A1B99D1096E019342FEE3ACEECC787CBC6BA9* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1680,7 +1680,7 @@ IL2CPP_EXTERN_C  void U3CInitializeOnStartAsyncU3Ed__13_SetStateMachine_m4426AB9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141622
+// Method Definition Index: 144754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnServicesReadyU3Ed__9_MoveNext_m244D865603DB4E4CEE1DCDD5028A9C7E5AC7D9EF (U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1711,7 +1711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnServicesReadyU3Ed__9_MoveNext_m244D
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:57>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:57>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_3 = V_1;
 			NullCheck(L_3);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_4;
@@ -1780,7 +1780,7 @@ CATCH_006b:
 
 IL_0082:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:58>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_16 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_16, NULL);
@@ -1798,7 +1798,7 @@ IL2CPP_EXTERN_C  void U3COnServicesReadyU3Ed__9_MoveNext_m244D865603DB4E4CEE1DCD
 	_thisAdjusted = reinterpret_cast<U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63*>(__this + _offset);
 	U3COnServicesReadyU3Ed__9_MoveNext_m244D865603DB4E4CEE1DCDD5028A9C7E5AC7D9EF(_thisAdjusted, method);
 }
-// Method Definition Index: 141623
+// Method Definition Index: 144755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnServicesReadyU3Ed__9_SetStateMachine_m782C155B9A43C1001243108988C17C161F7D3B68 (U3COnServicesReadyU3Ed__9_t5C5C2D7167E7423DFBAC65F2EEC420D5A1F5ED63* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -1823,7 +1823,7 @@ IL2CPP_EXTERN_C  void U3COnServicesReadyU3Ed__9_SetStateMachine_m782C155B9A43C10
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141624
+// Method Definition Index: 144756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D665DA5981B2E5FA23F1BCE8B2696E4699 (U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1860,7 +1860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:81>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:81>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_3 = V_1;
 			NullCheck(L_3);
 			RuntimeObject* L_4;
@@ -1874,7 +1874,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:83>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:83>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_6 = V_1;
 			NullCheck(L_6);
 			RuntimeObject* L_7;
@@ -1884,7 +1884,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 			Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_9, L_8, (intptr_t)((void*)ServicesInitialization_OnInitialized_mFBA5D0D8FE7BEEA6FB4C5F5D343B5D74CFD1792E_RuntimeMethod_var), NULL);
 			NullCheck(L_7);
 			InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_il2cpp_TypeInfo_var, L_7, L_9);
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:84>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:84>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_10 = V_1;
 			NullCheck(L_10);
 			RuntimeObject* L_11;
@@ -1894,7 +1894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 			Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_13, L_12, (intptr_t)((void*)ServicesInitialization_OnInitialized_mFBA5D0D8FE7BEEA6FB4C5F5D343B5D74CFD1792E_RuntimeMethod_var), NULL);
 			NullCheck(L_11);
 			InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(0, IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_il2cpp_TypeInfo_var, L_11, L_13);
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:85>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:85>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_14 = V_1;
 			NullCheck(L_14);
 			RuntimeObject* L_15;
@@ -1904,7 +1904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 			Action_1__ctor_m55F05090D04B2CE985AB61F6DB2C073AECD12A2E(L_17, L_16, (intptr_t)((void*)ServicesInitialization_OnInitializeFailed_m77B8BBE8BEA19794B7A387270C50FBDA6519E921_RuntimeMethod_var), NULL);
 			NullCheck(L_15);
 			InterfaceActionInvoker1< Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* >::Invoke(3, IUnityServices_t49EC0D24FF18A25F42A1FF0B56962B5E7AD1E9A9_il2cpp_TypeInfo_var, L_15, L_17);
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:86>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:86>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_18 = V_1;
 			NullCheck(L_18);
 			RuntimeObject* L_19;
@@ -1918,7 +1918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D6
 
 IL_007e_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:89>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:89>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_22 = V_1;
 			NullCheck(L_22);
 			RuntimeObject* L_23;
@@ -1941,7 +1941,7 @@ IL_007e_1:
 			}
 		}
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:91>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:91>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_27 = V_1;
 			NullCheck(L_27);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_28;
@@ -1988,7 +1988,7 @@ IL_00e4_1:
 
 IL_00eb_1:
 		{
-			//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:94>
+			//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:94>
 			ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* L_37 = V_1;
 			NullCheck(L_37);
 			ServicesInitialization_set_IsSetupDone_m4E24962819758DA151F00DD39083E4F178B16AB1_inline(L_37, (bool)1, NULL);
@@ -2020,7 +2020,7 @@ CATCH_00f4:
 
 IL_010b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:95>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:95>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_41 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
 		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
@@ -2039,7 +2039,7 @@ IL2CPP_EXTERN_C  void U3CSetupAsyncU3Ed__12_MoveNext_m937E72D665DA5981B2E5FA23F1
 	_thisAdjusted = reinterpret_cast<U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D*>(__this + _offset);
 	U3CSetupAsyncU3Ed__12_MoveNext_m937E72D665DA5981B2E5FA23F1BCE8B2696E4699(_thisAdjusted, method);
 }
-// Method Definition Index: 141625
+// Method Definition Index: 144757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSetupAsyncU3Ed__12_SetStateMachine_m9AA49ABF10AEF8EB53043223C5E7F59DB376EE25 (U3CSetupAsyncU3Ed__12_t1CB5F64262A3851B9CC662DCDC077252B726B97D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2071,7 +2071,7 @@ IL2CPP_EXTERN_C  void U3CSetupAsyncU3Ed__12_SetStateMachine_m9AA49ABF10AEF8EB530
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141626
+// Method Definition Index: 144758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitializationEvents__ctor_m6E2A274328DAF745CEB9826E55B37B2048836796 (ServicesInitializationEvents_t8648B67E32EAAC12BB370AB95D05FFBE4CDC0C06* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2083,12 +2083,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitializationEvents__ctor_m6E2A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitializationEvents.cs:17>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitializationEvents.cs:17>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = (UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977*)il2cpp_codegen_object_new(UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977_il2cpp_TypeInfo_var);
 		UnityEvent__ctor_m03D3E5121B9A6100351984D0CE3050B909CD3235(L_0, NULL);
 		__this->___Initialized = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Initialized), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitializationEvents.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitializationEvents.cs:23>
 		UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE* L_1 = (UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE*)il2cpp_codegen_object_new(UnityEvent_1_t8AE08889E42E3AA89F346439CBBAB73C6D0FF1FE_il2cpp_TypeInfo_var);
 		UnityEvent_1__ctor_m7748BDF2EB0123FCE4ABF175EEAF4E248BBA71C3(L_1, UnityEvent_1__ctor_m7748BDF2EB0123FCE4ABF175EEAF4E248BBA71C3_RuntimeMethod_var);
 		__this->___InitializeFailed = L_1;
@@ -2124,16 +2124,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServicesInitializationEvents__ctor_m6E2A
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 141600
+// Method Definition Index: 144732
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ServicesBehaviour_get_Services_m327DDF51CB2EDA4FFCE0C533255DB018F8C79289_inline (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:18>
 		RuntimeObject* L_0 = __this->___U3CServicesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141150
+// Method Definition Index: 144235
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* UnityServices_get_Instance_m5BA0D657E90B0A0837290E98A0CB13F9D39CA0CD_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2143,28 +2143,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* UnityServices_get_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Core/UnityServices.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Core/UnityServices.cs:35>
 		il2cpp_codegen_runtime_class_init_inline(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var);
 		RuntimeObject* L_0 = ((UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_StaticFields*)il2cpp_codegen_static_fields_for(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141601
+// Method Definition Index: 144733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServicesBehaviour_set_Services_mD885EEEC53CE791F72BA3E989A9F97FF6660513B_inline (ServicesBehaviour_t956CAD498F7371C039908EE25F13329225BAEEAE* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesBehaviour.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesBehaviour.cs:18>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CServicesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CServicesU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 141610
+// Method Definition Index: 144742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServicesInitialization_set_IsSetupDone_m4E24962819758DA151F00DD39083E4F178B16AB1_inline (ServicesInitialization_t6D9D776CA9A14A5E0F52A7897D799156F3CDB53D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.services.core@874e9d230d57/Runtime/Components/ServicesInitialization.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.services.core@8ba50f624741/Runtime/Components/ServicesInitialization.cs:46>
 		bool L_0 = ___0_value;
 		__this->___U3CIsSetupDoneU3Ek__BackingField = L_0;
 		return;

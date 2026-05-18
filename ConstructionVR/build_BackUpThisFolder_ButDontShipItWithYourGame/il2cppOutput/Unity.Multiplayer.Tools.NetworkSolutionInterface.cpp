@@ -17,7 +17,7 @@ IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF90
 IL2CPP_EXTERN_C RuntimeClass* NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeField* NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D____NetworkObjectProvider_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____B76EF5F528BE021E57977858E323732AD1C317B160032B80B17E4FB1306314B2_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____742E35C9E982C55C51787D1C9028F392A71200904D98652582546DBF2915D6EA_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____C42E99AD2E28133EC4995BF05600AD48E5D7E5E31E0CED2A5F9E731D86F629A1_FieldInfo_var;
 IL2CPP_EXTERN_C const RuntimeType* NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D_0_0_0_var;
 
@@ -169,7 +169,7 @@ struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5
 };
 struct U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D392_t2A58D387B307123B9864D3CCFFD52843F92961A1 ___B76EF5F528BE021E57977858E323732AD1C317B160032B80B17E4FB1306314B2;
+	__StaticArrayInitTypeSizeU3D392_t2A58D387B307123B9864D3CCFFD52843F92961A1 ___742E35C9E982C55C51787D1C9028F392A71200904D98652582546DBF2915D6EA;
 	__StaticArrayInitTypeSizeU3D221_tEB8BA8AA5F2AF9AA8C824BDC48664AAB5F45F9C6 ___C42E99AD2E28133EC4995BF05600AD48E5D7E5E31E0CED2A5F9E731D86F629A1;
 };
 struct NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_StaticFields
@@ -239,14 +239,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullNetworkObjectProvider__ctor_mF315AE0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141931
+// Method Definition Index: 145155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04D96D941670420EBBB28F3510F348A258742E71 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mA8BC3BE83F177313017657A57F37696C21561BA6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____B76EF5F528BE021E57977858E323732AD1C317B160032B80B17E4FB1306314B2_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____742E35C9E982C55C51787D1C9028F392A71200904D98652582546DBF2915D6EA_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____C42E99AD2E28133EC4995BF05600AD48E5D7E5E31E0CED2A5F9E731D86F629A1_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -256,7 +256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04D96D941670420EBBB28F3510F34
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t04D96D941670420EBBB28F3510F348A258742E71));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)392));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____B76EF5F528BE021E57977858E323732AD1C317B160032B80B17E4FB1306314B2_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t4AC32C8B2D15AEE03B7A4FF8028996DB7016ABDE____742E35C9E982C55C51787D1C9028F392A71200904D98652582546DBF2915D6EA_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -273,7 +273,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t04D96D941670420EBBB28F3510F34
 		return L_6;
 	}
 }
-// Method Definition Index: 141932
+// Method Definition Index: 145156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m950DF982966197624BB2564B5003B1241E98A042 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tF6F299F7B08D16744C5C0FD49AA7100470F9AA57* __this, const RuntimeMethod* method) 
 {
 	{
@@ -421,7 +421,7 @@ IL2CPP_EXTERN_C void NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141934
+// Method Definition Index: 145158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSolutionInterface_SetInterface_m6951E0453FA56CD6F66C3A009BB0499DFE06BD37 (NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D ___0_parameters, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -433,7 +433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSolutionInterface_SetInterface_m6
 	}
 	RuntimeObject** V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:14>
 		RuntimeObject** L_0 = (RuntimeObject**)(&(&___0_parameters)->___NetworkObjectProvider);
 		V_0 = L_0;
 		RuntimeObject** L_1 = V_0;
@@ -453,15 +453,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NetworkSolutionInterface_SetInterface_m6
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:15>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:15>
 		NetworkSolutionInterfaceParameters_t0BE8E0168DED742768E4623AD3E9A35EB0D5F93D L_5 = ___0_parameters;
 		((NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_StaticFields*)il2cpp_codegen_static_fields_for(NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_il2cpp_TypeInfo_var))->___s_Parameters = L_5;
 		Il2CppCodeGenWriteBarrier((void**)&(((&((NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_StaticFields*)il2cpp_codegen_static_fields_for(NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_il2cpp_TypeInfo_var))->___s_Parameters))->___NetworkObjectProvider), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 141935
+// Method Definition Index: 145159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkSolutionInterface_get_NetworkObjectProvider_m496222ED2FAAE98DCE8047ECDCDC8877D0612E2F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -471,7 +471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkSolutionInterface_get_N
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkSolutionInterface/Runtime/NetworkSolutionInterface.cs:18>
 		RuntimeObject* L_0 = (&((NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_StaticFields*)il2cpp_codegen_static_fields_for(NetworkSolutionInterface_t1C335F4E44E0FD696572D4060704CB7EECD56DB5_il2cpp_TypeInfo_var))->___s_Parameters)->___NetworkObjectProvider;
 		return L_0;
 	}
@@ -484,15 +484,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NetworkSolutionInterface_get_N
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141936
+// Method Definition Index: 145160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* NullNetworkObjectProvider_Unity_Multiplayer_Tools_INetworkObjectProvider_GetNetworkObject_m6191B3B1BFACD2224CBCDB6A9FF6FF8EDDAA660E (NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797* __this, uint64_t ___0_networkObjectId, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/NetworkSolutionInterface/Runtime/NullNetworkObjectProvider.cs:7>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/NetworkSolutionInterface/Runtime/NullNetworkObjectProvider.cs:7>
 		return (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL;
 	}
 }
-// Method Definition Index: 141937
+// Method Definition Index: 145161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullNetworkObjectProvider__ctor_mF315AE0B009BB80E13E6860F1E4D1E9B2C0C52F2 (NullNetworkObjectProvider_tD3ADC7FA65978DAB3252EB32A12927B6743DC797* __this, const RuntimeMethod* method) 
 {
 	{

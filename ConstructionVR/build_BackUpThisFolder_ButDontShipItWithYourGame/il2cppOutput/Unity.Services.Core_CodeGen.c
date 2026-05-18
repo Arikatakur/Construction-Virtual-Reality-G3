@@ -19,6 +19,7 @@ extern void ExternalUserIdProperty_remove_UserIdChanged_m9A12F1EF44ABF2FE2DB38C0
 extern void ExternalUserIdProperty_get_UserId_mF463E7814BFC0294128FEB39259BEB00692F3295 (void);
 extern void ExternalUserIdProperty_set_UserId_m49AF583912638B80D441E07E46D5743BC8FA50E7 (void);
 extern void ExternalUserIdProperty__ctor_m2FEBC14C2B8A45DEE3B1250F0B577EB3B8F629F7 (void);
+extern void IUnityServices_GetIdentifier_m8D4BC835D52E4A2929FDBE6447863C3D27A26F62 (void);
 extern void InitializationOptions_get_Values_m9D5E5B39B0E681240EC6C34E848D201B625A497B (void);
 extern void InitializationOptions__ctor_m2D43EFD29B0A3E387D43FA9395F7D960D667E8F0 (void);
 extern void InitializationOptions__ctor_mC00A133821529371B703109EC8884F73D3A43504 (void);
@@ -37,7 +38,6 @@ extern void ServicesInitializationException__ctor_m638AF9055D8C8C6BA7AC554FF3066
 extern void ServicesInitializationException__ctor_mF669B3E2EBFCAF30637035325CD9B965BC11B578 (void);
 extern void UnityProjectNotLinkedException__ctor_m841882F7BFEBE5DD101DB4E541A9A3FA4100FEED (void);
 extern void UnityProjectNotLinkedException__ctor_mAD5451CE9BDD12E0F183D8E7BA09A469A6C197A1 (void);
-extern void IUnityServices_GetIdentifier_m8D4BC835D52E4A2929FDBE6447863C3D27A26F62 (void);
 extern void RequestFailedException_get_ErrorCode_mF3E649123FAA0AD7EEE1FFCBFACE6C2A20CBEDAE (void);
 extern void RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7 (void);
 extern void RequestFailedException__ctor_m5F2BC9B778764EF58CA947E789CAEEAD27341C7A (void);
@@ -73,7 +73,7 @@ extern void UnityThreadUtils_get_UnityThreadScheduler_mE9C3F85F54EF3425CB76B8899
 extern void UnityThreadUtils_set_UnityThreadScheduler_m5AE27DBA9F88FE1CDCB8FBF241A3C1B5628F9BB6 (void);
 extern void UnityThreadUtils_CaptureUnityThreadInfo_m43D8C684F01F8CA911A1D6E80E7E70CC1A0CF579 (void);
 extern void UnityThreadUtils_get_IsRunningOnUnityThread_m5FD8E9090E2A2EE035677BC109B12A234B91A1B4 (void);
-static Il2CppMethodPointer s_methodPointers[82] = 
+static Il2CppMethodPointer s_methodPointers[83] = 
 {
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBB67EB0FE40CFF476F2037F657A4868B832E8746,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE98D5C8F1D281A1EBEF96B2FFE482D32EB685A7A,
@@ -87,6 +87,14 @@ static Il2CppMethodPointer s_methodPointers[82] =
 	ExternalUserIdProperty_get_UserId_mF463E7814BFC0294128FEB39259BEB00692F3295,
 	ExternalUserIdProperty_set_UserId_m49AF583912638B80D441E07E46D5743BC8FA50E7,
 	ExternalUserIdProperty__ctor_m2FEBC14C2B8A45DEE3B1250F0B577EB3B8F629F7,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	IUnityServices_GetIdentifier_m8D4BC835D52E4A2929FDBE6447863C3D27A26F62,
+	NULL,
 	InitializationOptions_get_Values_m9D5E5B39B0E681240EC6C34E848D201B625A497B,
 	InitializationOptions__ctor_m2D43EFD29B0A3E387D43FA9395F7D960D667E8F0,
 	InitializationOptions__ctor_mC00A133821529371B703109EC8884F73D3A43504,
@@ -106,17 +114,10 @@ static Il2CppMethodPointer s_methodPointers[82] =
 	ServicesInitializationException__ctor_mF669B3E2EBFCAF30637035325CD9B965BC11B578,
 	UnityProjectNotLinkedException__ctor_m841882F7BFEBE5DD101DB4E541A9A3FA4100FEED,
 	UnityProjectNotLinkedException__ctor_mAD5451CE9BDD12E0F183D8E7BA09A469A6C197A1,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	IUnityServices_GetIdentifier_m8D4BC835D52E4A2929FDBE6447863C3D27A26F62,
-	NULL,
 	RequestFailedException_get_ErrorCode_mF3E649123FAA0AD7EEE1FFCBFACE6C2A20CBEDAE,
 	RequestFailedException__ctor_mE50ABBA68C3EC48A3D31EE97594E2909FF7501F7,
 	RequestFailedException__ctor_m5F2BC9B778764EF58CA947E789CAEEAD27341C7A,
+	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -162,53 +163,53 @@ extern void U3CInitializeAsyncU3Ed__26_MoveNext_m9F0A09C29CB9AEC29348F56BF2D5195
 extern void U3CInitializeAsyncU3Ed__26_SetStateMachine_mC95F50245B32EED5BB3E29F9FBBDAF306591F0B4_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] = 
 {
-	{ 0x06000046, U3CInitializeAsyncU3Ed__26_MoveNext_m9F0A09C29CB9AEC29348F56BF2D519586745D9C6_AdjustorThunk },
-	{ 0x06000047, U3CInitializeAsyncU3Ed__26_SetStateMachine_mC95F50245B32EED5BB3E29F9FBBDAF306591F0B4_AdjustorThunk },
+	{ 0x06000047, U3CInitializeAsyncU3Ed__26_MoveNext_m9F0A09C29CB9AEC29348F56BF2D519586745D9C6_AdjustorThunk },
+	{ 0x06000048, U3CInitializeAsyncU3Ed__26_SetStateMachine_mC95F50245B32EED5BB3E29F9FBBDAF306591F0B4_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[82] = 
+static const int32_t s_InvokerIndices[83] = 
 {
-	35458,
-	21275,
-	16149,
-	8331,
-	3934,
-	21018,
-	16149,
-	16149,
-	16149,
-	21018,
-	16149,
-	21275,
-	21018,
-	21275,
-	16149,
-	16149,
-	5287,
-	5287,
-	5287,
-	5287,
-	-1,
-	6371,
-	6374,
-	6380,
-	6376,
-	16149,
-	21275,
-	16149,
-	8331,
-	21275,
-	16149,
+	38672,
+	23123,
+	17503,
+	8929,
+	4140,
+	22846,
+	17503,
+	17503,
+	17503,
+	22846,
+	17503,
+	23123,
 	-1,
 	-1,
 	-1,
 	-1,
 	-1,
 	-1,
-	21018,
+	22846,
 	-1,
-	20924,
-	7725,
-	3796,
+	22846,
+	23123,
+	17503,
+	17503,
+	5638,
+	5638,
+	5638,
+	5638,
+	-1,
+	6779,
+	6783,
+	6788,
+	6785,
+	17503,
+	23123,
+	17503,
+	8929,
+	23123,
+	17503,
+	22743,
+	8264,
+	3988,
 	-1,
 	-1,
 	-1,
@@ -217,43 +218,44 @@ static const int32_t s_InvokerIndices[82] =
 	-1,
 	-1,
 	-1,
-	33921,
-	33921,
-	33921,
-	33921,
-	35264,
-	33921,
-	35264,
-	35264,
-	33921,
-	35264,
-	35234,
-	35264,
-	33921,
-	35264,
-	33432,
-	35264,
-	33432,
-	35369,
-	35369,
-	21275,
-	16149,
-	35264,
-	33921,
-	33432,
-	8322,
-	13878,
-	3283,
-	13878,
-	35264,
-	33921,
-	35369,
-	35183,
+	-1,
+	37039,
+	37039,
+	37039,
+	37039,
+	38454,
+	37039,
+	38454,
+	38454,
+	37039,
+	38454,
+	38421,
+	38454,
+	37039,
+	38454,
+	36472,
+	38454,
+	36472,
+	38575,
+	38575,
+	23123,
+	17503,
+	38454,
+	37039,
+	36472,
+	8918,
+	15041,
+	3449,
+	15041,
+	38454,
+	37039,
+	38575,
+	38365,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[2] = 
 {
-	{ 0x0200000F, { 2, 10 } },
-	{ 0x06000015, { 0, 2 } },
+	{ 0x0200000F, { 2, 11 } },
+	{ 0x0600001D, { 0, 2 } },
 };
 extern const uint32_t g_rgctx_TU26_tF61CFCA1CBF3183F75C73846823BCCAC782508C1;
 extern const uint32_t g_rgctx_T_tE3E96C474304E41B9F62BAD7A48B859373E2FE2C;
@@ -262,12 +264,13 @@ extern const uint32_t g_rgctx_Action_1_tDB9E1511570E3302AB9FA308E8004F80F7E8BA6E
 extern const uint32_t g_rgctx_Action_1U26_t12A781975D4DC515799D07B5F7B8277A45742A38;
 extern const uint32_t g_rgctx_T_tA0C9F213023C8023210E0A63E471C0046B905F41;
 extern const uint32_t g_rgctx_ServiceObserver_1__ctor_mF42800789BC4DAFBC6C90ED7E580FC3832AF1A6F;
+extern const uint32_t g_rgctx_ServiceObserver_1_Init_mF4775E117C890F5134CA5C4FB92C01FD2B5466DE;
 extern const uint32_t g_rgctx_ServiceObserver_1_AssignService_m31A2B2F1A83973262835889C9447A4E5340A8AD6;
 extern const uint32_t g_rgctx_IUnityServices_GetService_TisT_tA0C9F213023C8023210E0A63E471C0046B905F41_mDD8B6791EE22BB4B8C4F1FD0767003D5865551C8;
 extern const uint32_t g_rgctx_ServiceObserver_1_set_Service_m79AB82950203A6481F542C999211E9FD9A7A0C0C;
 extern const uint32_t g_rgctx_ServiceObserver_1_get_Service_m41F49D08B256E369074A4FFC2E25D1A2BC0C0FE9;
 extern const uint32_t g_rgctx_Action_1_Invoke_m3DCAF82F101F1ECAAEB4199154B7204A46742544;
-static const Il2CppRGCTXDefinition s_rgctxValues[12] = 
+static const Il2CppRGCTXDefinition s_rgctxValues[13] = 
 {
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU26_tF61CFCA1CBF3183F75C73846823BCCAC782508C1 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tE3E96C474304E41B9F62BAD7A48B859373E2FE2C },
@@ -276,6 +279,7 @@ static const Il2CppRGCTXDefinition s_rgctxValues[12] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Action_1U26_t12A781975D4DC515799D07B5F7B8277A45742A38 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tA0C9F213023C8023210E0A63E471C0046B905F41 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ServiceObserver_1__ctor_mF42800789BC4DAFBC6C90ED7E580FC3832AF1A6F },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ServiceObserver_1_Init_mF4775E117C890F5134CA5C4FB92C01FD2B5466DE },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ServiceObserver_1_AssignService_m31A2B2F1A83973262835889C9447A4E5340A8AD6 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IUnityServices_GetService_TisT_tA0C9F213023C8023210E0A63E471C0046B905F41_mDD8B6791EE22BB4B8C4F1FD0767003D5865551C8 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ServiceObserver_1_set_Service_m79AB82950203A6481F542C999211E9FD9A7A0C0C },
@@ -286,7 +290,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_Services_Core_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_Services_Core_CodeGenModule = 
 {
 	"Unity.Services.Core.dll",
-	82,
+	83,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,
@@ -295,7 +299,7 @@ const Il2CppCodeGenModule g_Unity_Services_Core_CodeGenModule =
 	NULL,
 	2,
 	s_rgctxIndices,
-	12,
+	13,
 	s_rgctxValues,
 	NULL,
 	NULL,

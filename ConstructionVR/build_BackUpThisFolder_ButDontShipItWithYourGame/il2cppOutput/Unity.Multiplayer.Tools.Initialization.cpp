@@ -43,8 +43,8 @@ IL2CPP_EXTERN_C RuntimeClass* IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B2
 IL2CPP_EXTERN_C RuntimeClass* IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____11279D51FF82ACF215B23A6E9201ADB20ED002A65D9F817B81A17E63455F0043_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____6159869BF692ADE16914711D1180A2E0A1E38E07F8A921AA9E259A0D0F41FEA3_FieldInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____93259254BD59F1A84872E4317A121509964A99FEEC02D464716DBEABEB8EA204_FieldInfo_var;
 IL2CPP_EXTERN_C const RuntimeMethod* ContextsInitializer_DisableRuntimeContexts_mD007C46B7C34B2311167F70AAE6A3FA436AF5ABD_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* List_1_ToArray_m76486973DF88B024079A852D514956779D48366E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCF641A561BC4A151420D1FC3A10DF2CD3CD319E8_RuntimeMethod_var;
@@ -256,8 +256,8 @@ struct List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA_StaticFields
 };
 struct U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015_StaticFields
 {
+	__StaticArrayInitTypeSizeU3D215_t711C0573243F065671A5991930C4EAAE9ACAC212 ___11279D51FF82ACF215B23A6E9201ADB20ED002A65D9F817B81A17E63455F0043;
 	__StaticArrayInitTypeSizeU3D111_t576388366E5948A7237CCF30CC2DA2074B27598D ___6159869BF692ADE16914711D1180A2E0A1E38E07F8A921AA9E259A0D0F41FEA3;
-	__StaticArrayInitTypeSizeU3D215_t711C0573243F065671A5991930C4EAAE9ACAC212 ___93259254BD59F1A84872E4317A121509964A99FEEC02D464716DBEABEB8EA204;
 };
 struct ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_StaticFields
 {
@@ -378,15 +378,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141922
+// Method Definition Index: 145146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m8B1D9CB1C5CE3E42EBB232B4667482BA8F279B2F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____11279D51FF82ACF215B23A6E9201ADB20ED002A65D9F817B81A17E63455F0043_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____6159869BF692ADE16914711D1180A2E0A1E38E07F8A921AA9E259A0D0F41FEA3_FieldInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____93259254BD59F1A84872E4317A121509964A99FEEC02D464716DBEABEB8EA204_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586 V_0;
@@ -395,7 +395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)215));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____93259254BD59F1A84872E4317A121509964A99FEEC02D464716DBEABEB8EA204_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t805E9272D223F2768ADEA55E5E859BEB7EEC1015____11279D51FF82ACF215B23A6E9201ADB20ED002A65D9F817B81A17E63455F0043_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -412,7 +412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8
 		return L_6;
 	}
 }
-// Method Definition Index: 141923
+// Method Definition Index: 145147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m5F26542670A0D608EFC6ED092D19B7AD6DA1880F (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tDCF3734AD2623505E481718F185291414C01926B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -498,7 +498,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t4FF6634DDBCD6C715483EE287B4F8931FD25B586_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141924
+// Method Definition Index: 145148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* ContextsDefinition_get_Contexts_mF450DA5D67AD6F491AD086EE5ED8FA138F133C11 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -508,13 +508,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:8>
 		il2cpp_codegen_runtime_class_init_inline(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_0 = ((ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_StaticFields*)il2cpp_codegen_static_fields_for(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var))->___U3CContextsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 141925
+// Method Definition Index: 145149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition__cctor_m7604EE718951A69521AF579D32E98D71911E6A8C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -529,32 +529,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition__cctor_m7604EE718951A
 	}
 	List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:12>
 		List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* L_0 = (List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA*)il2cpp_codegen_object_new(List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA_il2cpp_TypeInfo_var);
 		List_1__ctor_mCF641A561BC4A151420D1FC3A10DF2CD3CD319E8(L_0, List_1__ctor_mCF641A561BC4A151420D1FC3A10DF2CD3CD319E8_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:14>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:14>
 		RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062* L_1 = (RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062*)il2cpp_codegen_object_new(RuntimeUpdater_t7537D59DF47998E67F0589195F728AE6AE15D062_il2cpp_TypeInfo_var);
 		RuntimeUpdater__ctor_m82FEF4E89D649CAB15C8699351D020621955C66C(L_1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:16>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:16>
 		List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* L_2 = V_0;
 		ContextsDefinition_InitializeNetVisContexts_m50604EC7CC64F5B9B401486E7C02AB1A0C6067AB(L_1, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:18>
 		List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* L_3 = V_0;
 		NullCheck(L_3);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_4;
 		L_4 = List_1_ToArray_m76486973DF88B024079A852D514956779D48366E(L_3, List_1_ToArray_m76486973DF88B024079A852D514956779D48366E_RuntimeMethod_var);
 		((ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_StaticFields*)il2cpp_codegen_static_fields_for(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var))->___U3CContextsU3Ek__BackingField = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&((ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_StaticFields*)il2cpp_codegen_static_fields_for(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var))->___U3CContextsU3Ek__BackingField), (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 141926
+// Method Definition Index: 145150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisContexts_m50604EC7CC64F5B9B401486E7C02AB1A0C6067AB (RuntimeObject* ___0_runtimeUpdater, List_1_tA808473BFCDF119C60D65DAAE2190C66214412CA* ___1_contexts, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:32>
 		return;
 	}
 }
@@ -566,7 +566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsDefinition_InitializeNetVisConte
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141927
+// Method Definition Index: 145151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A446B919854A4DE1EE0CE1FDB58FB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -580,22 +580,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer__cctor_mE74764BE541A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:31>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, NULL, (intptr_t)((void*)ContextsInitializer_DisableRuntimeContexts_mD007C46B7C34B2311167F70AAE6A3FA436AF5ABD_RuntimeMethod_var), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		Application_add_quitting_m5767AC63F23ABFD5BC3D60710906643BA536CCC5(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:33>
 		il2cpp_codegen_runtime_class_init_inline(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_1;
 		L_1 = ContextsDefinition_get_Contexts_mF450DA5D67AD6F491AD086EE5ED8FA138F133C11_inline(NULL);
 		((ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_StaticFields*)il2cpp_codegen_static_fields_for(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var))->___s_Contexts = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_StaticFields*)il2cpp_codegen_static_fields_for(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var))->___s_Contexts), (void*)L_1);
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 141928
+// Method Definition Index: 145152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableEditorContexts_m8FC064FA2B08C4E3DECFF0F9C05C9812E4FD8B10 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -609,7 +609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableEditorContexts
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:44>
 		il2cpp_codegen_runtime_class_init_inline(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_0 = ((ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_StaticFields*)il2cpp_codegen_static_fields_for(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var))->___s_Contexts;
 		V_0 = L_0;
@@ -619,13 +619,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableEditorContexts
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:44>
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		RuntimeObject* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:46>
 		V_2 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B27BDFA54EBED_il2cpp_TypeInfo_var));
 		RuntimeObject* L_5 = V_2;
 		if (!L_5)
@@ -634,7 +634,7 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:48>
 		RuntimeObject* L_6 = V_2;
 		NullCheck(L_6);
 		InterfaceActionInvoker0::Invoke(0, IEditorSetupHandler_tD984B7D2F35111D49E1C6827202B27BDFA54EBED_il2cpp_TypeInfo_var, L_6);
@@ -648,7 +648,7 @@ IL_001c:
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:44>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:44>
 		int32_t L_8 = V_1;
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_9 = V_0;
 		NullCheck(L_9);
@@ -658,11 +658,11 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 141929
+// Method Definition Index: 145153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableRuntimeContexts_m73426613931500F441DCC7C3948F4980D0D2E3FF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -676,7 +676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableRuntimeContext
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:58>
 		il2cpp_codegen_runtime_class_init_inline(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_0 = ((ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_StaticFields*)il2cpp_codegen_static_fields_for(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var))->___s_Contexts;
 		V_0 = L_0;
@@ -686,13 +686,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_EnableRuntimeContext
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:58>
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		RuntimeObject* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:60>
 		V_2 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_il2cpp_TypeInfo_var));
 		RuntimeObject* L_5 = V_2;
 		if (!L_5)
@@ -701,7 +701,7 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:62>
 		RuntimeObject* L_6 = V_2;
 		NullCheck(L_6);
 		InterfaceActionInvoker0::Invoke(0, IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_il2cpp_TypeInfo_var, L_6);
@@ -715,7 +715,7 @@ IL_001c:
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:58>
 		int32_t L_8 = V_1;
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_9 = V_0;
 		NullCheck(L_9);
@@ -725,11 +725,11 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 141930
+// Method Definition Index: 145154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_DisableRuntimeContexts_mD007C46B7C34B2311167F70AAE6A3FA436AF5ABD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -743,7 +743,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_DisableRuntimeContex
 	int32_t V_1 = 0;
 	RuntimeObject* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:71>
 		il2cpp_codegen_runtime_class_init_inline(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_0 = ((ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_StaticFields*)il2cpp_codegen_static_fields_for(ContextsInitializer_t561A8E6B0DB7A4873B2B17A176FE1DDC8ABC1FA0_il2cpp_TypeInfo_var))->___s_Contexts;
 		V_0 = L_0;
@@ -753,13 +753,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ContextsInitializer_DisableRuntimeContex
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:71>
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_1 = V_0;
 		int32_t L_2 = V_1;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		RuntimeObject* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:73>
 		V_2 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_il2cpp_TypeInfo_var));
 		RuntimeObject* L_5 = V_2;
 		if (!L_5)
@@ -768,7 +768,7 @@ IL_000a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:75>
 		RuntimeObject* L_6 = V_2;
 		NullCheck(L_6);
 		InterfaceActionInvoker0::Invoke(1, IRuntimeSetupHandler_tCB79F0BCB39149D38CA4FFEAD4ACF51C4A4A0FD7_il2cpp_TypeInfo_var, L_6);
@@ -782,7 +782,7 @@ IL_001c:
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:71>
 		int32_t L_8 = V_1;
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_9 = V_0;
 		NullCheck(L_9);
@@ -792,7 +792,7 @@ IL_0020:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsInitializer.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsInitializer.cs:78>
 		return;
 	}
 }
@@ -823,7 +823,7 @@ IL_0020:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 141924
+// Method Definition Index: 145148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* ContextsDefinition_get_Contexts_mF450DA5D67AD6F491AD086EE5ED8FA138F133C11_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -833,7 +833,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IContextU5BU5D_t30E49896A3808DE7D
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@8395f16a9a9a/Initialization/ContextsDefinition.cs:8>
+		//<source_info:./Library/PackageCache/com.unity.multiplayer.tools@acc3b25185bb/Initialization/ContextsDefinition.cs:8>
 		il2cpp_codegen_runtime_class_init_inline(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var);
 		IContextU5BU5D_t30E49896A3808DE7DACDCDB1F4039D0085E68343* L_0 = ((ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_StaticFields*)il2cpp_codegen_static_fields_for(ContextsDefinition_tE54D5502AFD02027CB5A93C0CD93618412B09AF6_il2cpp_TypeInfo_var))->___U3CContextsU3Ek__BackingField;
 		return L_0;

@@ -7,13 +7,14 @@
 
 
 
+extern void EmbeddedAttribute__ctor_m720B656498A69B70F91C7FEDEE30EB53209087BD (void);
+extern void RefSafetyRulesAttribute__ctor_mD4883EFA6A7FB332CB6C3B41AEE96B4A7B0FD787 (void);
 extern void RemoteSettings_RemoteSettingsUpdated_m6202CCC0AF33D44838BB46977D075E54FD5EC069 (void);
 extern void RemoteSettings_RemoteSettingsBeforeFetchFromServer_m677DED4CFA8C9E498227A3E939242974DF8FA35C (void);
 extern void RemoteSettings_RemoteSettingsUpdateCompleted_m56713308E00B18BF0E5FADEC93D67A70F7E5FD86 (void);
 extern void UpdatedEventHandler__ctor_mB914409481F8FDC738B4EDB1DBB4883F743F863A (void);
 extern void UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50 (void);
 extern void RemoteConfigSettings_RemoteConfigSettingsUpdated_mA71E7C6CDAF5D349BF0B4880A4D54DF2365EB948 (void);
-extern void ContinuousEvent__ctor_m4D17724B72E6ACB92E66082474565F77D567B19C (void);
 extern void AnalyticsSessionInfo_CallSessionStateChanged_m6C3C7DD13064E37D7C3AE9411355BCEF77C4664B (void);
 extern void AnalyticsSessionInfo_CallIdentityTokenChanged_m1AD21A1840BCB9CB222455F609DBBF7B7B380911 (void);
 extern void SessionStateChanged__ctor_m8E04BB6766439BA455F9C808171BD791230496D8 (void);
@@ -28,15 +29,16 @@ extern void Analytics_RegisterEvent_m37FA6A8FB5105EF3D38AA5F2C0CE6AFFF98677A8 (v
 extern void Analytics_SendEvent_m173A6E9EA5B13374C565BB088C3178AD044B9F29 (void);
 extern void Analytics_RegisterEventWithLimit_Injected_m7865E719A06081BCEE159002407113A6CF030AEC (void);
 extern void Analytics_SendEventWithLimit_Injected_mB24459CF7DD8EA6934293C4F12AA601E484F05C6 (void);
-static Il2CppMethodPointer s_methodPointers[21] = 
+static Il2CppMethodPointer s_methodPointers[22] = 
 {
+	EmbeddedAttribute__ctor_m720B656498A69B70F91C7FEDEE30EB53209087BD,
+	RefSafetyRulesAttribute__ctor_mD4883EFA6A7FB332CB6C3B41AEE96B4A7B0FD787,
 	RemoteSettings_RemoteSettingsUpdated_m6202CCC0AF33D44838BB46977D075E54FD5EC069,
 	RemoteSettings_RemoteSettingsBeforeFetchFromServer_m677DED4CFA8C9E498227A3E939242974DF8FA35C,
 	RemoteSettings_RemoteSettingsUpdateCompleted_m56713308E00B18BF0E5FADEC93D67A70F7E5FD86,
 	UpdatedEventHandler__ctor_mB914409481F8FDC738B4EDB1DBB4883F743F863A,
 	UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50,
 	RemoteConfigSettings_RemoteConfigSettingsUpdated_mA71E7C6CDAF5D349BF0B4880A4D54DF2365EB948,
-	ContinuousEvent__ctor_m4D17724B72E6ACB92E66082474565F77D567B19C,
 	AnalyticsSessionInfo_CallSessionStateChanged_m6C3C7DD13064E37D7C3AE9411355BCEF77C4664B,
 	AnalyticsSessionInfo_CallIdentityTokenChanged_m1AD21A1840BCB9CB222455F609DBBF7B7B380911,
 	SessionStateChanged__ctor_m8E04BB6766439BA455F9C808171BD791230496D8,
@@ -52,35 +54,36 @@ static Il2CppMethodPointer s_methodPointers[21] =
 	Analytics_RegisterEventWithLimit_Injected_m7865E719A06081BCEE159002407113A6CF030AEC,
 	Analytics_SendEventWithLimit_Injected_mB24459CF7DD8EA6934293C4F12AA601E484F05C6,
 };
-static const int32_t s_InvokerIndices[21] = 
+static const int32_t s_InvokerIndices[22] = 
 {
-	33904,
-	35369,
-	27021,
-	8322,
-	21275,
-	30349,
-	21275,
-	24885,
-	33921,
-	8322,
-	2463,
-	8322,
-	16149,
-	35183,
-	21889,
-	24368,
-	22854,
-	22001,
-	24368,
-	21886,
-	24249,
+	23123,
+	17396,
+	37019,
+	38575,
+	29258,
+	8918,
+	23123,
+	33093,
+	26955,
+	37039,
+	8918,
+	2572,
+	8918,
+	17503,
+	38365,
+	23785,
+	26419,
+	24790,
+	23901,
+	26419,
+	23782,
+	26290,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_UnityAnalyticsModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_UnityAnalyticsModule_CodeGenModule = 
 {
 	"UnityEngine.UnityAnalyticsModule.dll",
-	21,
+	22,
 	s_methodPointers,
 	0,
 	NULL,

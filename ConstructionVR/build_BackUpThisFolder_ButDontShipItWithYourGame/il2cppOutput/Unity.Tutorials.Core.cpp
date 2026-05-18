@@ -38,7 +38,7 @@ IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B04
 IL2CPP_EXTERN_C RuntimeClass* Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____77CCD18BBA6BBF3DA9CD06D29B5E0F187C678F195AE78979A5B44F60074A8C71_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____7F8D988F4225C609FBB61CA45336072F280ED01845D2310A70B8397DA3D62C5B_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____9AA696108E4801AA14B226C3977F5C60E9662564CA3C887549A6A19248DA3D82_FieldInfo_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m09DE19CE8BE512804F1B072E77B5ECD86EB26F61_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_mC86BF4C1B038320C189E53D0A550463701912917_RuntimeMethod_var;
@@ -46,7 +46,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_m27D66BA14EEC0CB0492E60
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m714A3934DF46B5B44B6B5FDB090D6C3414724317_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m1957F69211A716A401A4831578C95DF4D69F8683_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Any_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m9CAA1E99784712E396A471452EDEFC1E39D90C5F_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_mD039C809771B43220367CD5A751DBE3286F5094F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RuntimeFindObjectUtils_FindObjectsByType_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m0BD6B86B987E3C4AD5879CA7D9F75C0B36E74DF7_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* SceneObjectGuid_U3CAwakeU3Eb__4_0_mDB461D0D907FF7F91B07AD6D66DA6FF8C0273794_RuntimeMethod_var;
 struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
@@ -308,7 +308,7 @@ struct SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935  : public MonoB
 };
 struct U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D311_tC9A55D41E4CD1325484F0A1641D18F1055022FB2 ___77CCD18BBA6BBF3DA9CD06D29B5E0F187C678F195AE78979A5B44F60074A8C71;
+	__StaticArrayInitTypeSizeU3D311_tC9A55D41E4CD1325484F0A1641D18F1055022FB2 ___7F8D988F4225C609FBB61CA45336072F280ED01845D2310A70B8397DA3D62C5B;
 	__StaticArrayInitTypeSizeU3D137_t63DAA5D6A3F44BA5FA6C5E8995E1C9D989C3DF13 ___9AA696108E4801AA14B226C3977F5C60E9662564CA3C887549A6A19248DA3D82;
 };
 struct SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields
@@ -407,7 +407,7 @@ struct SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628  : public
 };
 
 
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisRuntimeObject_m87D8A1F6E6A7C4F29366E2C46B4E6BA1BA3DB61C_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* RuntimeFindObjectUtils_FindObjectsByType_TisRuntimeObject_m93C0A01E09D19206CCC4A369A5D5654B2499938E_gshared (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Func_2__ctor_m13C0A7F33154D861E2A041B52E88461832DA1697_gshared (Func_2_tE1F0D41563EE092E5E5540B061449FDE88F1DC00* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerable_Any_TisRuntimeObject_mF6C6AC8DF8971883615734832D09C9210B956F0F_gshared (RuntimeObject* ___0_source, Func_2_tE1F0D41563EE092E5E5540B061449FDE88F1DC00* ___1_predicate, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
@@ -423,9 +423,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C (Guid_t* __this, const RuntimeMethod* method) ;
-inline SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628* RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_mD039C809771B43220367CD5A751DBE3286F5094F (const RuntimeMethod* method)
+inline SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628* RuntimeFindObjectUtils_FindObjectsByType_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m0BD6B86B987E3C4AD5879CA7D9F75C0B36E74DF7 (const RuntimeMethod* method)
 {
-	return ((  SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628* (*) (const RuntimeMethod*))RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisRuntimeObject_m87D8A1F6E6A7C4F29366E2C46B4E6BA1BA3DB61C_gshared)(method);
+	return ((  SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628* (*) (const RuntimeMethod*))RuntimeFindObjectUtils_FindObjectsByType_TisRuntimeObject_m93C0A01E09D19206CCC4A369A5D5654B2499938E_gshared)(method);
 }
 inline void Func_2__ctor_m1C8854EA28A8BB9016CFF83D7F34BA2E263AFDE6 (Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
@@ -479,14 +479,14 @@ inline void Dictionary_2__ctor_m1957F69211A716A401A4831578C95DF4D69F8683 (Dictio
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141849
+// Method Definition Index: 145097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC4DCEC71F882F0A8F284E7B9DAF273B39233419A UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mB04F1BF164657C2C4CFB696FB162E59620C4AD96 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____77CCD18BBA6BBF3DA9CD06D29B5E0F187C678F195AE78979A5B44F60074A8C71_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____7F8D988F4225C609FBB61CA45336072F280ED01845D2310A70B8397DA3D62C5B_FieldInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____9AA696108E4801AA14B226C3977F5C60E9662564CA3C887549A6A19248DA3D82_FieldInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -496,7 +496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC4DCEC71F882F0A8F284E7B9DAF27
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tC4DCEC71F882F0A8F284E7B9DAF273B39233419A));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)311));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
-		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____77CCD18BBA6BBF3DA9CD06D29B5E0F187C678F195AE78979A5B44F60074A8C71_FieldInfo_var) };
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t7AF89969C3B2042D5F4F251D2D507A04D8AF7E7E____7F8D988F4225C609FBB61CA45336072F280ED01845D2310A70B8397DA3D62C5B_FieldInfo_var) };
 		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
 		(&V_0)->___FilePathsData = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
@@ -513,7 +513,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tC4DCEC71F882F0A8F284E7B9DAF27
 		return L_6;
 	}
 }
-// Method Definition Index: 141850
+// Method Definition Index: 145098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m3CA17956292AE244C67CC75E4F04B2685AFA6AF6 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t2C1698A8DF38BDF9BC0EC90614BDA0341B644528* __this, const RuntimeMethod* method) 
 {
 	{
@@ -607,16 +607,16 @@ IL2CPP_EXTERN_C void MonoScriptData_tC4DCEC71F882F0A8F284E7B9DAF273B39233419A_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141853
+// Method Definition Index: 145100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SceneObjectGuid_get_Id_m983979D51117AA15F637BEFF4845975368A9D464 (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:26>
 		String_t* L_0 = __this->___m_Id;
 		return L_0;
 	}
 }
-// Method Definition Index: 141854
+// Method Definition Index: 145101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Awake_mF27E8C274B060EECC5081321A7DAC1593E68F0F5 (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -626,14 +626,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Awake_mF27E8C274B060EECC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Any_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m9CAA1E99784712E396A471452EDEFC1E39D90C5F_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_mD039C809771B43220367CD5A751DBE3286F5094F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeFindObjectUtils_FindObjectsByType_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m0BD6B86B987E3C4AD5879CA7D9F75C0B36E74DF7_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneObjectGuid_U3CAwakeU3Eb__4_0_mDB461D0D907FF7F91B07AD6D66DA6FF8C0273794_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	Guid_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:30>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isEditor_mEAC51E3ACE6DCE438087FB14BD75A3C219D354D0(NULL);
@@ -643,14 +643,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Awake_mF27E8C274B060EECC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:31>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(__this, NULL);
 	}
 
 IL_000d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:33>
 		String_t* L_1 = __this->___m_Id;
 		bool L_2;
 		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
@@ -660,7 +660,7 @@ IL_000d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:35>
 		Guid_t L_3;
 		L_3 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 		V_0 = L_3;
@@ -673,10 +673,10 @@ IL_000d:
 
 IL_0035:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:39>
 		SceneObjectGuidU5BU5D_t266C168F1AD9AFB1BC03DA121CB35C3DBB908628* L_5;
-		L_5 = RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_mD039C809771B43220367CD5A751DBE3286F5094F(RuntimeFindObjectUtils_FindObjectsByTypeUnsorted_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_mD039C809771B43220367CD5A751DBE3286F5094F_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:40>
+		L_5 = RuntimeFindObjectUtils_FindObjectsByType_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m0BD6B86B987E3C4AD5879CA7D9F75C0B36E74DF7(RuntimeFindObjectUtils_FindObjectsByType_TisSceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935_m0BD6B86B987E3C4AD5879CA7D9F75C0B36E74DF7_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:40>
 		Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F* L_6 = (Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F*)il2cpp_codegen_object_new(Func_2_tF19923C57AE66C6A28BC5FAFFBDB226130436F5F_il2cpp_TypeInfo_var);
 		Func_2__ctor_m1C8854EA28A8BB9016CFF83D7F34BA2E263AFDE6(L_6, __this, (intptr_t)((void*)SceneObjectGuid_U3CAwakeU3Eb__4_0_mDB461D0D907FF7F91B07AD6D66DA6FF8C0273794_RuntimeMethod_var), NULL);
 		bool L_7;
@@ -687,7 +687,7 @@ IL_0035:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:42>
 		Guid_t L_8;
 		L_8 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 		V_0 = L_8;
@@ -699,17 +699,17 @@ IL_0035:
 
 IL_0066:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:45>
 		int32_t L_10;
 		L_10 = Object_get_hideFlags_mA08F5E41671B8C6B5073C6B9E2799BCE6E0DF7F3(__this, NULL);
 		Object_set_hideFlags_mACB8BFC903FB3B01BBD427753E791BF28B5E33D4(__this, ((int32_t)((int32_t)L_10|2)), NULL);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:46>
 		SceneObjectGuid_Register_m20CC05211829574E918251BD38C7B9B2974A41EA(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 141855
+// Method Definition Index: 145102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Register_m20CC05211829574E918251BD38C7B9B2974A41EA (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -719,7 +719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Register_m20CC0521182957
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:51>
 		bool L_0 = __this->___m_Registered;
 		if (L_0)
 		{
@@ -738,40 +738,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_Register_m20CC0521182957
 
 IL_000f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:52>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:53>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:53>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_2;
 		L_2 = SceneObjectGuidManager_get_Instance_m01F3B2F98C1E295649E08A4BFA744A03AF9A44B6(NULL);
 		NullCheck(L_2);
 		SceneObjectGuidManager_Register_mDD7CC5A81BB3C9BD33105A3DD7617A5151031AC8(L_2, __this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:54>
 		__this->___m_Registered = (bool)1;
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 141856
+// Method Definition Index: 145103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_OnValidate_m6EFEDF1C002F049B071BC3A830139230D5CB159C (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:60>
 		SceneObjectGuid_Register_m20CC05211829574E918251BD38C7B9B2974A41EA(__this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 141857
+// Method Definition Index: 145104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid_OnDestroy_m8166B4D4ADCBA9F01A58F70AB2296C2227596986 (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* G_B2_0 = NULL;
 	SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* G_B1_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:65>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_0;
 		L_0 = SceneObjectGuidManager_get_Instance_m01F3B2F98C1E295649E08A4BFA744A03AF9A44B6(NULL);
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_1 = L_0;
@@ -791,11 +791,11 @@ IL_000a:
 		NullCheck(G_B2_0);
 		bool L_2;
 		L_2 = SceneObjectGuidManager_Unregister_m213FE7F478C8DA046F22173A19216E4CFD3A7510(G_B2_0, __this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:66>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 141858
+// Method Definition Index: 145105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid__ctor_m8ED62567D84C619A1D0D644A6D14CEE10AD4048E (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	{
@@ -803,7 +803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuid__ctor_m8ED62567D84C619A1
 		return;
 	}
 }
-// Method Definition Index: 141859
+// Method Definition Index: 145106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuid_U3CAwakeU3Eb__4_0_mDB461D0D907FF7F91B07AD6D66DA6FF8C0273794 (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* ___0_c, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -813,7 +813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuid_U3CAwakeU3Eb__4_0_mDB461
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:40>
 		SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* L_0 = ___0_c;
 		NullCheck(L_0);
 		String_t* L_1 = L_0->___m_Id;
@@ -846,7 +846,7 @@ IL_001b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 141860
+// Method Definition Index: 145107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* SceneObjectGuidManager_get_Instance_m01F3B2F98C1E295649E08A4BFA744A03AF9A44B6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -856,7 +856,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:22>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_0 = ((SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields*)il2cpp_codegen_static_fields_for(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var))->___m_Instance;
 		if (L_0)
 		{
@@ -864,7 +864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:24>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_1 = (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6*)il2cpp_codegen_object_new(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var);
 		SceneObjectGuidManager__ctor_m3D0C439BE44E1FF73D7DC360E7C7326DB49E922B(L_1, NULL);
 		((SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields*)il2cpp_codegen_static_fields_for(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var))->___m_Instance = L_1;
@@ -873,12 +873,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE
 
 IL_0011:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:26>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_2 = ((SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields*)il2cpp_codegen_static_fields_for(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var))->___m_Instance;
 		return L_2;
 	}
 }
-// Method Definition Index: 141861
+// Method Definition Index: 145108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager_set_Instance_m61273E4ED6A57C367CAC94AA5E9ED853E88FD578 (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -888,15 +888,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager_set_Instance_m612
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:28>
 		SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* L_0 = ___0_value;
 		((SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields*)il2cpp_codegen_static_fields_for(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var))->___m_Instance = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_StaticFields*)il2cpp_codegen_static_fields_for(SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6_il2cpp_TypeInfo_var))->___m_Instance), (void*)L_0);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 141862
+// Method Definition Index: 145109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager_Register_mDD7CC5A81BB3C9BD33105A3DD7617A5151031AC8 (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* __this, SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* ___0_component, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -906,7 +906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager_Register_mDD7CC5A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:39>
 		Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089* L_0 = __this->___m_Components;
 		SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* L_1 = ___0_component;
 		NullCheck(L_1);
@@ -915,11 +915,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager_Register_mDD7CC5A
 		SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* L_3 = ___0_component;
 		NullCheck(L_0);
 		Dictionary_2_Add_m09DE19CE8BE512804F1B072E77B5ECD86EB26F61(L_0, L_2, L_3, Dictionary_2_Add_m09DE19CE8BE512804F1B072E77B5ECD86EB26F61_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 141863
+// Method Definition Index: 145110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Contains_m286B9C5085707CA3F2C6B5BF8457B05A372D2D7B (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -929,7 +929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Contains_m286B9C5
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:49>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:49>
 		Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089* L_0 = __this->___m_Components;
 		String_t* L_1 = ___0_id;
 		NullCheck(L_0);
@@ -938,7 +938,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Contains_m286B9C5
 		return L_2;
 	}
 }
-// Method Definition Index: 141864
+// Method Definition Index: 145111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Unregister_m213FE7F478C8DA046F22173A19216E4CFD3A7510 (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* __this, SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* ___0_component, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -948,7 +948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Unregister_m213FE
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:59>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:59>
 		Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089* L_0 = __this->___m_Components;
 		SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* L_1 = ___0_component;
 		NullCheck(L_1);
@@ -960,7 +960,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneObjectGuidManager_Unregister_m213FE
 		return L_3;
 	}
 }
-// Method Definition Index: 141865
+// Method Definition Index: 145112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* SceneObjectGuidManager_GetComponent_m0602089F333A64EE0E33586EBA6FBC6E611793B7 (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -971,7 +971,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuid_t951911B945E3C41833588F141DBF
 	}
 	SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:69>
 		Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089* L_0 = __this->___m_Components;
 		String_t* L_1 = ___0_id;
 		NullCheck(L_0);
@@ -983,18 +983,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SceneObjectGuid_t951911B945E3C41833588F141DBF
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:71>
 		SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* L_3 = V_0;
 		return L_3;
 	}
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:73>
 		return (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935*)NULL;
 	}
 }
-// Method Definition Index: 141866
+// Method Definition Index: 145113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager__ctor_m3D0C439BE44E1FF73D7DC360E7C7326DB49E922B (SceneObjectGuidManager_tBC6AC9B7C2E568611DBAE24D780EF5A6E4F79CD6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1005,7 +1005,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager__ctor_m3D0C439BE4
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuidManager.cs:13>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuidManager.cs:13>
 		Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089* L_0 = (Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089*)il2cpp_codegen_object_new(Dictionary_2_t7BC07E60FCB3030DB1A6518BC01470F46B040089_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m1957F69211A716A401A4831578C95DF4D69F8683(L_0, Dictionary_2__ctor_m1957F69211A716A401A4831578C95DF4D69F8683_RuntimeMethod_var);
 		__this->___m_Components = L_0;
@@ -1041,11 +1041,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneObjectGuidManager__ctor_m3D0C439BE4
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 141853
+// Method Definition Index: 145100
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SceneObjectGuid_get_Id_m983979D51117AA15F637BEFF4845975368A9D464_inline (SceneObjectGuid_t951911B945E3C41833588F141DBFD9CFC9BEE935* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@c18a35c1d1a1/Runtime/SceneObjectGuid.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.learn.iet-framework@ef99a8956a31/Runtime/SceneObjectGuid.cs:26>
 		String_t* L_0 = __this->___m_Id;
 		return L_0;
 	}

@@ -208,7 +208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 142029
+// Method Definition Index: 145267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuditUserContext_get_CurrentUserName_mBFD640401F76A3F1E78D3130CBCD4DA446F32CB3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -223,7 +223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuditUserContext_get_CurrentUserNam
 		return L_0;
 	}
 }
-// Method Definition Index: 142030
+// Method Definition Index: 145268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuditUserContext_set_CurrentUserName_m4496A1E67F76C4CE92E0888965A2BB0E252023D5 (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -240,7 +240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuditUserContext_set_CurrentUserName_m44
 		return;
 	}
 }
-// Method Definition Index: 142031
+// Method Definition Index: 145269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuditUserContext_SetUserName_m7DDE3499FAAD43BCAF1AA464C99A94BFF4BB61B0 (String_t* ___0_userName, const RuntimeMethod* method) 
 {
 	{
@@ -275,7 +275,7 @@ IL_0009:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 142032
+// Method Definition Index: 145270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tE18F4D65CBA238B16671A0F36C98A27463BFF868 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEEA2BB3EAF98D5AFEF92B13961F91A0E7384FAF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -309,7 +309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tE18F4D65CBA238B16671A0F36C98A
 		return L_6;
 	}
 }
-// Method Definition Index: 142033
+// Method Definition Index: 145271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m9A1B344082ADFAEE83B6D326D9FB63BA73BAB9A8 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tF66D8B99314071B2D26D7A81C6C3998A9F6D90CA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -414,7 +414,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tE18F4D65CBA238B16671A0F36C98A27463BFF868_ma
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 142030
+// Method Definition Index: 145268
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AuditUserContext_set_CurrentUserName_m4496A1E67F76C4CE92E0888965A2BB0E252023D5_inline (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
