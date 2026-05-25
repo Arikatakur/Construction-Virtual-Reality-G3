@@ -19,7 +19,7 @@ public class NetworkAvatarSelector : NetworkBehaviour
     private readonly NetworkVariable<int> selectedAvatarIndex = new NetworkVariable<int>(
         -1,
         NetworkVariableReadPermission.Everyone,
-        NetworkVariableWritePermission.Server
+        NetworkVariableWritePermission.Owner
     );
 
     public override void OnNetworkSpawn()
@@ -55,58 +55,22 @@ public class NetworkAvatarSelector : NetworkBehaviour
             return;
         }
 
-        Debug.Log(
-            $"ChooseAvatar called on {gameObject.name}: avatarIndex={avatarIndex}, " +
-            $"IsOwner={IsOwner}, IsServer={IsServer}, OwnerClientId={OwnerClientId}"
-        );
+        if (!IsOwner)
+        {
+            Debug.LogWarning(
+                $"ChooseAvatar ignored on {gameObject.name}: only the owning player can change their avatar."
+            );
+            return;
+        }
 
         // Apply immediately for the choosing player.
         // This makes the local avatar change instantly.
         ApplyAvatar(avatarIndex);
-
-        if (IsServer)
-        {
-            selectedAvatarIndex.Value = avatarIndex;
-            ApplyAvatarClientRpc(avatarIndex);
-        }
-        else
-        {
-            ChooseAvatarServerRpc(avatarIndex);
-        }
-    }
-
-    [ServerRpc(RequireOwnership = false)]
-    private void ChooseAvatarServerRpc(int avatarIndex, ServerRpcParams serverRpcParams = default)
-    {
-        if (avatarIndex != 0 && avatarIndex != 1)
-        {
-            return;
-        }
-
-        Debug.Log(
-            $"ChooseAvatarServerRpc received on server for {gameObject.name}: " +
-            $"avatarIndex={avatarIndex}, senderClientId={serverRpcParams.Receive.SenderClientId}, OwnerClientId={OwnerClientId}"
-        );
-
         selectedAvatarIndex.Value = avatarIndex;
-
-        // Force all clients to apply the selected avatar.
-        ApplyAvatarClientRpc(avatarIndex);
-    }
-
-    [ClientRpc]
-    private void ApplyAvatarClientRpc(int avatarIndex)
-    {
-        ApplyAvatar(avatarIndex);
     }
 
     private void ApplyAvatar(int avatarIndex)
     {
-        Debug.Log(
-            $"ApplyAvatar on {gameObject.name}: avatarIndex={avatarIndex}, " +
-            $"maleAssigned={maleAvatar != null}, femaleAssigned={femaleAvatar != null}, normalAssigned={normalAvatar != null}"
-        );
-
         bool hasChosen = avatarIndex == 0 || avatarIndex == 1;
 
         if (normalAvatar != null)
