@@ -10743,7 +10743,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0825fc6dcaee32846938a0a3c8e09e76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Replay.ReplayPlayback
-  ghostPrefab: {fileID: 3462098820481628091, guid: 090538416c98acf4783a61bcaa59fa0e,
+  ghostPrefab: {fileID: 4121486693267872777, guid: a8c227fb584c40b42b22fa585f31c209,
+    type: 3}
+  maleGhostPrefab: {fileID: 4121486693267872777, guid: a8c227fb584c40b42b22fa585f31c209,
+    type: 3}
+  femaleGhostPrefab: {fileID: 623501623971963216, guid: 04aeedf611832564d975b63928e56d85,
     type: 3}
   playOnStart: 0
   loadSessionId: 

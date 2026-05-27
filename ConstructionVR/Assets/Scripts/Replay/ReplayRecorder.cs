@@ -88,15 +88,24 @@ namespace Replay
 
             // Build a lookup from Netcode clientId -> XRMultiplayer playerName
             var nameLookup = new Dictionary<string, string>();
+            var avatarLookup = new Dictionary<string, int>();
 
             var netPlayers = GameObject.FindObjectsOfType<XRINetworkPlayer>(true);
             Debug.Log($"[ReplayRecorder] XRINetworkPlayer found: {netPlayers.Length}");
             foreach (var p in netPlayers)
             {
-                    Debug.Log($"[ReplayRecorder] Player OwnerClientId={p.OwnerClientId} playerName='{p.playerName}'");
                 var pid = p.OwnerClientId.ToString();
+                Debug.Log($"[ReplayRecorder] Player OwnerClientId={p.OwnerClientId} playerName='{p.playerName}'");
+
                 if (!nameLookup.ContainsKey(pid) && !string.IsNullOrWhiteSpace(p.playerName))
                     nameLookup[pid] = p.playerName;
+
+                var avatarSelector = p.GetComponentInParent<NetworkAvatarSelector>();
+                if (avatarSelector == null)
+                    avatarSelector = p.GetComponentInChildren<NetworkAvatarSelector>(true);
+
+                if (avatarSelector != null)
+                    avatarLookup[pid] = avatarSelector.SelectedAvatarIndex;
             }
             Debug.Log("[ReplayRecorder] uniqueParticipants=" + string.Join(",", uniqueParticipants));
 
@@ -112,7 +121,8 @@ namespace Replay
                 _header.participants.Add(new ReplayParticipantInfo
                 {
                     participantId = pid,
-                    displayName = displayName
+                    displayName = displayName,
+                    avatarIndex = avatarLookup.TryGetValue(pid, out int avatarIndex) ? avatarIndex : -1
                 });
             }
 

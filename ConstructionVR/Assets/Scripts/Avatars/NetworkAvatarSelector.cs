@@ -93,4 +93,6 @@ public class NetworkAvatarSelector : NetworkBehaviour
     {
         return selectedAvatarIndex.Value == 0 || selectedAvatarIndex.Value == 1;
     }
+
+    public int SelectedAvatarIndex => selectedAvatarIndex.Value;
 }

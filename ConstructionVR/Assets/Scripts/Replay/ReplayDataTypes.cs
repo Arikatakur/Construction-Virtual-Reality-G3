@@ -10,6 +10,7 @@ namespace Replay
     {
         public string participantId;
         public string displayName;
+        public int avatarIndex = -1;
     }
 
     [Serializable]

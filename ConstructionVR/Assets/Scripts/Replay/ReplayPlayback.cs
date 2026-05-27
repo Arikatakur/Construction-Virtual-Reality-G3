@@ -12,7 +12,14 @@ namespace Replay
         public const float MAX_SPEED = 3.0f;
 
         [Header("Ghost Prefab")]
+        [Tooltip("Fallback ghost prefab used when a participant has no recorded avatar choice.")]
         public GameObject ghostPrefab;
+
+        [Tooltip("Ghost prefab for recorded male avatars. Avatar index 0.")]
+        public GameObject maleGhostPrefab;
+
+        [Tooltip("Ghost prefab for recorded female avatars. Avatar index 1.")]
+        public GameObject femaleGhostPrefab;
 
         [Header("Controls")]
         public bool playOnStart = false;
@@ -212,21 +219,38 @@ namespace Replay
                 SplitTrackId(trackFullId, out var participantId, out _);
                 if (_ghosts.ContainsKey(participantId)) continue;
 
-                var go = Instantiate(ghostPrefab);
-                go.name = $"Ghost_{participantId}";
-
-                var tag = go.GetComponentInChildren<GhostNameTag>(true);
-                if (tag != null)
+                var prefab = GetGhostPrefab(participantId);
+                if (prefab == null)
                 {
-                    tag.SetName(GetDisplayName(participantId));
+                    Debug.LogError($"[ReplayPlayback] No ghost prefab assigned for participant {participantId}. " +
+                                   "Assign ghostPrefab, maleGhostPrefab, or femaleGhostPrefab on ReplayPlayback.");
+                    continue;
                 }
 
+                var go = Instantiate(prefab);
+                go.name = $"Ghost_{participantId}";
 
                 var applier = go.GetComponentInChildren<IReplayPoseApplier>();
                 if (applier == null)
                 {
-                    Destroy(go);
-                    continue;
+                    applier = go.AddComponent<ReplayHumanoidGhostRig>();
+                }
+
+                var humanoidGhost = go.GetComponentInChildren<ReplayHumanoidGhostRig>(true);
+                if (humanoidGhost != null)
+                {
+                    humanoidGhost.SetAvatarIndex(GetAvatarIndex(participantId));
+                }
+
+                var tag = go.GetComponentInChildren<GhostNameTag>(true);
+                if (tag == null)
+                {
+                    tag = go.AddComponent<GhostNameTag>();
+                }
+
+                if (tag != null)
+                {
+                    tag.SetName(GetDisplayName(participantId));
                 }
 
                 _ghosts[participantId] = applier;
@@ -244,6 +268,34 @@ namespace Replay
             }
             return $"Player {participantId}";
         }
+
+        private GameObject GetGhostPrefab(string participantId)
+        {
+            int avatarIndex = GetAvatarIndex(participantId);
+
+            return avatarIndex switch
+            {
+                0 when maleGhostPrefab != null => maleGhostPrefab,
+                1 when femaleGhostPrefab != null => femaleGhostPrefab,
+                _ when ghostPrefab != null => ghostPrefab,
+                _ when maleGhostPrefab != null => maleGhostPrefab,
+                _ when femaleGhostPrefab != null => femaleGhostPrefab,
+                _ => null
+            };
+        }
+
+        private int GetAvatarIndex(string participantId)
+        {
+            if (_header?.participants != null)
+            {
+                var p = _header.participants.FirstOrDefault(x => x.participantId == participantId);
+                if (p != null)
+                    return p.avatarIndex;
+            }
+
+            return -1;
+        }
+
         public void ClearGhosts()
         {
             foreach (var g in _spawnedGhosts)
