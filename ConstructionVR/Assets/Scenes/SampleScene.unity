@@ -14739,7 +14739,6 @@ GameObject:
   - component: {fileID: 2234501004}
   - component: {fileID: 2234501005}
   - component: {fileID: 2234501006}
-  - component: {fileID: 2234501007}
   - component: {fileID: 2234501008}
   - component: {fileID: 2234501009}
   - component: {fileID: 2234501010}
@@ -14963,19 +14962,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cf92dada1cd96b47b2b33c0c58d8a4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AuditableTeleportButton
---- !u!114 &2234501007
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2234501000}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 39a9d65ee3454d24b8ab95c2ac3f862b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Rotator
-  rotationAmount: {x: 0, y: 30, z: 0}
 --- !u!114 &2234501008
 MonoBehaviour:
   m_ObjectHideFlags: 0
