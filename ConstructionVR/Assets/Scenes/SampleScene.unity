@@ -14742,6 +14742,7 @@ GameObject:
   - component: {fileID: 2234501007}
   - component: {fileID: 2234501008}
   - component: {fileID: 2234501009}
+  - component: {fileID: 2234501010}
   m_Layer: 0
   m_Name: Meeting Table Square Panel
   m_TagString: Untagged
@@ -15049,6 +15050,48 @@ MonoBehaviour:
   scaleX: 1
   scaleY: 1
   scaleZ: 0
+--- !u!114 &2234501010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2234501000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ab7be1cd6e8ec84bb72402b2f91a2f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rayOrigin: {fileID: 1006224620}
+  maxRayDistance: 100
+  controllerNode: 5
+  drawAction:
+    m_UseReference: 0
+    m_Action:
+      m_Name: Whiteboard Draw
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9d21fc90-9d92-4d13-ae95-0c18c95081ef
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings:
+      - m_Name: 
+        m_Id: 913a763c-143c-4a31-95a3-b7bfc2103c26
+        m_Path: <XRController>{RightHand}/{TriggerButton}
+        m_Interactions: 
+        m_Processors: 
+        m_Groups: 
+        m_Action: Whiteboard Draw
+        m_Flags: 0
+      m_Flags: 0
+    m_Reference: {fileID: 0}
+  activeTool: 0
+  resizablePanel: {fileID: 2234501009}
+  markerWidth: 0.035
+  minPointDistance: 0.015
+  eraserRadius: 0.12
+  surfaceOffset: 0.015
+  visibleSide: 1
 --- !u!1001 &625825809282665915
 PrefabInstance:
   m_ObjectHideFlags: 0
