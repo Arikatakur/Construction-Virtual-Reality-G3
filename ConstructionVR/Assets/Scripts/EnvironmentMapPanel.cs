@@ -9,12 +9,12 @@ public class EnvironmentMapPanel : MonoBehaviour
     [SerializeField] Transform captureBoundsTransform;
     [SerializeField] string captureBoundsName = "Cube";
     [SerializeField] bool useCaptureBounds = true;
-    [SerializeField] float captureBoundsZoom = 0.85f;
+    [SerializeField] float captureBoundsZoom = 0.75f;
     [SerializeField] Transform environmentRoot;
     [SerializeField] string environmentRootName = "FullEnvironment";
     [SerializeField] bool autoFrameEnvironment = true;
     [SerializeField] Vector3 mapCenter = Vector3.zero;
-    [SerializeField] float cameraHeight = 120f;
+    [SerializeField] float cameraHeight = 60f;
     [SerializeField] float orthographicSize = 85f;
     [SerializeField] float boundsPadding = 0.65f;
     [SerializeField] int textureSize = 1024;
@@ -112,8 +112,14 @@ public class EnvironmentMapPanel : MonoBehaviour
             mapCamera.backgroundColor = backgroundColor;
             mapCamera.cullingMask = cullingMask;
             mapCamera.targetTexture = mapTexture;
+            mapCamera.allowHDR = false;
+            mapCamera.allowMSAA = false;
         }
 
+        mapCamera.clearFlags = CameraClearFlags.SolidColor;
+        mapCamera.backgroundColor = backgroundColor;
+        mapCamera.allowHDR = false;
+        mapCamera.allowMSAA = false;
         UpdateCameraFrame();
     }
 
@@ -225,29 +231,9 @@ public class EnvironmentMapPanel : MonoBehaviour
         if (captureBoundsTransform == null)
             return false;
 
-        Renderer[] renderers = captureBoundsTransform.GetComponentsInChildren<Renderer>(false);
+        Collider[] colliders = captureBoundsTransform.GetComponentsInChildren<Collider>(false);
         bool hasBounds = false;
 
-        foreach (Renderer renderer in renderers)
-        {
-            if (renderer == null)
-                continue;
-
-            if (!hasBounds)
-            {
-                bounds = renderer.bounds;
-                hasBounds = true;
-            }
-            else
-            {
-                bounds.Encapsulate(renderer.bounds);
-            }
-        }
-
-        if (hasBounds)
-            return true;
-
-        Collider[] colliders = captureBoundsTransform.GetComponentsInChildren<Collider>(false);
         foreach (Collider collider in colliders)
         {
             if (collider == null)
@@ -261,6 +247,26 @@ public class EnvironmentMapPanel : MonoBehaviour
             else
             {
                 bounds.Encapsulate(collider.bounds);
+            }
+        }
+
+        if (hasBounds)
+            return true;
+
+        Renderer[] renderers = captureBoundsTransform.GetComponentsInChildren<Renderer>(false);
+        foreach (Renderer renderer in renderers)
+        {
+            if (renderer == null)
+                continue;
+
+            if (!hasBounds)
+            {
+                bounds = renderer.bounds;
+                hasBounds = true;
+            }
+            else
+            {
+                bounds.Encapsulate(renderer.bounds);
             }
         }
 
@@ -333,6 +339,12 @@ public class EnvironmentMapPanel : MonoBehaviour
 
     void SetMaterialTexture(Material material, Texture texture)
     {
+        if (material.HasProperty("_BaseColor"))
+            material.SetColor("_BaseColor", Color.white);
+
+        if (material.HasProperty("_Color"))
+            material.SetColor("_Color", Color.white);
+
         if (material.HasProperty("_BaseMap"))
             material.SetTexture("_BaseMap", texture);
 
