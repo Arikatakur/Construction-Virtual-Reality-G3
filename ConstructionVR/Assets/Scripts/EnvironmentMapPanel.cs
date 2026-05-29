@@ -1,7 +1,19 @@
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.XR;
 
 public class EnvironmentMapPanel : MonoBehaviour
 {
+    enum MapView
+    {
+        SitePlan,
+        ViewOne,
+        ViewTwo,
+        ViewThree
+    }
+
     [SerializeField] Renderer targetRenderer;
     [SerializeField] Transform mapCameraAnchor;
     [SerializeField] string mapCameraAnchorName = "camera";
@@ -19,11 +31,34 @@ public class EnvironmentMapPanel : MonoBehaviour
     [SerializeField] float boundsPadding = 0.65f;
     [SerializeField] int textureSize = 1024;
     [SerializeField] Color backgroundColor = new Color(0.02f, 0.025f, 0.03f, 1f);
+    [SerializeField] Color perspectiveBackgroundColor = new Color(0.45f, 0.58f, 0.68f, 1f);
     [SerializeField] LayerMask cullingMask = ~0;
+
+    [Header("View Selection")]
+    [SerializeField] MapView activeView = MapView.SitePlan;
+    [SerializeField] Transform rayOrigin;
+    [SerializeField] float maxRayDistance = 100f;
+    [SerializeField] XRNode controllerNode = XRNode.RightHand;
+    [SerializeField] InputActionProperty selectViewAction;
+    [SerializeField] float selectorVisibleSide = 1f;
+    [SerializeField] float selectorSurfaceOffset = 0.015f;
+    [SerializeField] Transform viewOneTransform;
+    [SerializeField] string viewOneName = "1";
+    [SerializeField] Transform viewTwoTransform;
+    [SerializeField] string viewTwoName = "2";
+    [SerializeField] Transform viewThreeTransform;
+    [SerializeField] string viewThreeName = "3";
+    [SerializeField] float viewFieldOfView = 65f;
 
     Camera mapCamera;
     RenderTexture mapTexture;
     Material runtimeMaterial;
+    Transform selectorRoot;
+    Transform selectorButtonRoot;
+    Transform selectorBackground;
+    readonly Dictionary<Collider, MapView> viewButtons = new Dictionary<Collider, MapView>();
+    readonly Dictionary<MapView, TextMeshPro> viewLabels = new Dictionary<MapView, TextMeshPro>();
+    bool wasSelectPressedLastFrame;
 
     void Awake()
     {
@@ -32,6 +67,7 @@ public class EnvironmentMapPanel : MonoBehaviour
 
     void OnEnable()
     {
+        selectViewAction.action?.Enable();
         Setup();
     }
 
@@ -41,6 +77,8 @@ public class EnvironmentMapPanel : MonoBehaviour
             return;
 
         UpdateCameraFrame();
+        UpdateViewSelector();
+        HandleViewSelection();
 
         bool rendererWasEnabled = targetRenderer != null && targetRenderer.enabled;
         if (targetRenderer != null)
@@ -59,6 +97,7 @@ public class EnvironmentMapPanel : MonoBehaviour
 
     void OnDisable()
     {
+        selectViewAction.action?.Disable();
         ReleaseResources();
     }
 
@@ -103,7 +142,7 @@ public class EnvironmentMapPanel : MonoBehaviour
 
         if (mapCamera == null)
         {
-            var cameraObject = new GameObject("Environment Map Camera");
+            var cameraObject = new GameObject("Environment Map View Camera");
             cameraObject.hideFlags = HideFlags.HideAndDontSave;
             mapCamera = cameraObject.AddComponent<Camera>();
             mapCamera.enabled = false;
@@ -120,6 +159,7 @@ public class EnvironmentMapPanel : MonoBehaviour
         mapCamera.backgroundColor = backgroundColor;
         mapCamera.allowHDR = false;
         mapCamera.allowMSAA = false;
+        CreateViewSelector();
         UpdateCameraFrame();
     }
 
@@ -127,14 +167,13 @@ public class EnvironmentMapPanel : MonoBehaviour
     {
         if (useCaptureBounds && TryGetCaptureBounds(out Bounds captureBounds))
         {
-            float captureHeight = Mathf.Max(cameraHeight, captureBounds.size.y + 20f);
-            mapCamera.orthographicSize = Mathf.Max(captureBounds.extents.x, captureBounds.extents.z) * captureBoundsZoom;
-            mapCamera.nearClipPlane = 0.1f;
-            mapCamera.farClipPlane = captureHeight + captureBounds.size.y + 50f;
-            mapCamera.transform.SetPositionAndRotation(
-                new Vector3(captureBounds.center.x, captureBounds.center.y + captureHeight, captureBounds.center.z),
-                Quaternion.LookRotation(Vector3.down, Vector3.forward)
-            );
+            if (activeView != MapView.SitePlan && TryGetSelectedViewTransform(out Transform viewTransform))
+            {
+                ApplyTransformView(viewTransform, captureBounds);
+                return;
+            }
+
+            ApplySitePlanView(captureBounds);
             return;
         }
 
@@ -170,6 +209,222 @@ public class EnvironmentMapPanel : MonoBehaviour
             center + Vector3.up * height,
             Quaternion.LookRotation(Vector3.down, Vector3.forward)
         );
+    }
+
+    void ApplySitePlanView(Bounds bounds)
+    {
+        Vector3 center = bounds.center;
+        float height = Mathf.Max(cameraHeight, bounds.size.y + 20f);
+
+        mapCamera.orthographic = true;
+        mapCamera.clearFlags = CameraClearFlags.SolidColor;
+        mapCamera.backgroundColor = backgroundColor;
+        mapCamera.orthographicSize = Mathf.Max(bounds.extents.x, bounds.extents.z) * captureBoundsZoom;
+        mapCamera.nearClipPlane = 0.1f;
+        mapCamera.farClipPlane = height + bounds.size.y + 50f;
+        mapCamera.transform.SetPositionAndRotation(
+            new Vector3(center.x, center.y + height, center.z),
+            Quaternion.LookRotation(Vector3.down, Vector3.forward)
+        );
+    }
+
+    void ApplyTransformView(Transform viewTransform, Bounds bounds)
+    {
+        mapCamera.orthographic = false;
+        mapCamera.clearFlags = CameraClearFlags.SolidColor;
+        mapCamera.backgroundColor = perspectiveBackgroundColor;
+        mapCamera.fieldOfView = viewFieldOfView;
+        mapCamera.nearClipPlane = 0.1f;
+        mapCamera.farClipPlane = Mathf.Max(500f, Vector3.Distance(viewTransform.position, bounds.center) + bounds.size.magnitude + 100f);
+        mapCamera.transform.SetPositionAndRotation(viewTransform.position, viewTransform.rotation);
+    }
+
+    void CreateViewSelector()
+    {
+        if (selectorRoot != null)
+            return;
+
+        selectorRoot = new GameObject("Environment Map View Selector").transform;
+        selectorRoot.SetParent(transform.parent, false);
+
+        selectorButtonRoot = new GameObject("View Buttons").transform;
+        selectorButtonRoot.SetParent(selectorRoot, false);
+
+        GameObject background = GameObject.CreatePrimitive(PrimitiveType.Cube);
+        background.name = "View Selector Background";
+        background.transform.SetParent(selectorRoot, false);
+        background.GetComponent<Renderer>().material = CreateMaterial(new Color(0.9f, 0.92f, 0.94f, 1f));
+        Destroy(background.GetComponent<Collider>());
+        selectorBackground = background.transform;
+
+        CreateViewButton(MapView.SitePlan, "Plan View", 0);
+        CreateViewButton(MapView.ViewOne, "View 1", 1);
+        CreateViewButton(MapView.ViewTwo, "View 2", 2);
+        CreateViewButton(MapView.ViewThree, "View 3", 3);
+        UpdateViewLabels();
+    }
+
+    void CreateViewButton(MapView view, string label, int index)
+    {
+        GameObject button = GameObject.CreatePrimitive(PrimitiveType.Cube);
+        button.name = "Environment Map " + label + " Button";
+        button.transform.SetParent(selectorButtonRoot, false);
+        button.GetComponent<Renderer>().enabled = false;
+
+        Collider buttonCollider = button.GetComponent<Collider>();
+        viewButtons[buttonCollider] = view;
+
+        GameObject labelObject = new GameObject("Label");
+        labelObject.transform.SetParent(button.transform, false);
+        TextMeshPro text = labelObject.AddComponent<TextMeshPro>();
+        text.text = label;
+        text.alignment = TextAlignmentOptions.Center;
+        text.fontSize = 3.4f;
+        text.color = Color.black;
+        text.enableWordWrapping = false;
+        labelObject.transform.localPosition = new Vector3(0f, 0f, selectorVisibleSide * 0.62f);
+        labelObject.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
+        labelObject.transform.localScale = Vector3.one * 0.34f;
+        viewLabels[view] = text;
+
+        PositionViewButton(button.transform, index);
+    }
+
+    void UpdateViewSelector()
+    {
+        if (selectorRoot == null)
+            return;
+
+        selectorRoot.SetPositionAndRotation(transform.position, transform.rotation);
+        Vector3 panelScale = transform.localScale;
+        selectorRoot.localScale = new Vector3(panelScale.x, panelScale.y, 1f);
+
+        if (selectorBackground != null)
+        {
+            selectorBackground.localPosition = new Vector3(-0.86f, 0.095f, selectorVisibleSide * selectorSurfaceOffset * 1.35f);
+            selectorBackground.localRotation = Quaternion.identity;
+            selectorBackground.localScale = new Vector3(0.5f, 0.86f, 0.035f);
+        }
+
+        for (int i = 0; i < selectorButtonRoot.childCount; i++)
+            PositionViewButton(selectorButtonRoot.GetChild(i), i);
+    }
+
+    void PositionViewButton(Transform button, int index)
+    {
+        float y = 0.4f - index * 0.2f;
+        button.localPosition = new Vector3(-0.86f, y, selectorVisibleSide * selectorSurfaceOffset * 2f);
+        button.localRotation = Quaternion.identity;
+        button.localScale = new Vector3(0.46f, 0.17f, 0.055f);
+    }
+
+    void HandleViewSelection()
+    {
+        bool isPressed = IsViewSelectPressed();
+        if (!isPressed)
+        {
+            wasSelectPressedLastFrame = false;
+            return;
+        }
+
+        if (!TryGetViewButtonHit(out MapView selectedView))
+        {
+            wasSelectPressedLastFrame = isPressed;
+            return;
+        }
+
+        if (!wasSelectPressedLastFrame)
+        {
+            activeView = selectedView;
+            UpdateViewLabels();
+        }
+
+        wasSelectPressedLastFrame = isPressed;
+    }
+
+    bool TryGetViewButtonHit(out MapView selectedView)
+    {
+        selectedView = activeView;
+
+        if (rayOrigin == null)
+            return false;
+
+        Ray ray = new Ray(rayOrigin.position, rayOrigin.forward);
+        RaycastHit[] hits = Physics.RaycastAll(ray, maxRayDistance);
+        System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
+
+        for (int i = 0; i < hits.Length; i++)
+        {
+            if (hits[i].collider != null && viewButtons.TryGetValue(hits[i].collider, out selectedView))
+                return true;
+        }
+
+        return false;
+    }
+
+    bool IsViewSelectPressed()
+    {
+        if (selectViewAction.action != null && selectViewAction.action.IsPressed())
+            return true;
+
+        UnityEngine.XR.InputDevice device = InputDevices.GetDeviceAtXRNode(controllerNode);
+        return device.isValid &&
+            device.TryGetFeatureValue(UnityEngine.XR.CommonUsages.triggerButton, out bool triggerPressed) &&
+            triggerPressed;
+    }
+
+    void UpdateViewLabels()
+    {
+        foreach (KeyValuePair<MapView, TextMeshPro> pair in viewLabels)
+        {
+            string labelText = GetViewLabel(pair.Key);
+            pair.Value.text = pair.Key == activeView ? "> " + labelText : labelText;
+            pair.Value.fontStyle = pair.Key == activeView ? FontStyles.Bold : FontStyles.Normal;
+        }
+    }
+
+    string GetViewLabel(MapView view)
+    {
+        switch (view)
+        {
+            case MapView.ViewOne:
+                return "View 1";
+            case MapView.ViewTwo:
+                return "View 2";
+            case MapView.ViewThree:
+                return "View 3";
+            default:
+                return "Plan View";
+        }
+    }
+
+    bool TryGetSelectedViewTransform(out Transform viewTransform)
+    {
+        switch (activeView)
+        {
+            case MapView.ViewOne:
+                return TryGetNamedViewTransform(ref viewOneTransform, viewOneName, out viewTransform);
+            case MapView.ViewTwo:
+                return TryGetNamedViewTransform(ref viewTwoTransform, viewTwoName, out viewTransform);
+            case MapView.ViewThree:
+                return TryGetNamedViewTransform(ref viewThreeTransform, viewThreeName, out viewTransform);
+            default:
+                viewTransform = null;
+                return false;
+        }
+    }
+
+    bool TryGetNamedViewTransform(ref Transform viewTransform, string viewName, out Transform result)
+    {
+        if (viewTransform == null && !string.IsNullOrWhiteSpace(viewName))
+        {
+            GameObject viewObject = GameObject.Find(viewName);
+            if (viewObject != null)
+                viewTransform = viewObject.transform;
+        }
+
+        result = viewTransform;
+        return result != null;
     }
 
     bool TryGetMapCameraAnchor(out Transform anchor)
@@ -352,8 +607,35 @@ public class EnvironmentMapPanel : MonoBehaviour
             material.SetTexture("_MainTex", texture);
     }
 
+    static Material CreateMaterial(Color color)
+    {
+        Shader shader = Shader.Find("Universal Render Pipeline/Unlit");
+        if (shader == null)
+            shader = Shader.Find("Unlit/Color");
+        if (shader == null)
+            shader = Shader.Find("Standard");
+
+        Material material = new Material(shader);
+        material.color = color;
+        return material;
+    }
+
     void ReleaseResources()
     {
+        if (selectorRoot != null)
+        {
+            if (Application.isPlaying)
+                Destroy(selectorRoot.gameObject);
+            else
+                DestroyImmediate(selectorRoot.gameObject);
+
+            selectorRoot = null;
+            selectorButtonRoot = null;
+            selectorBackground = null;
+            viewButtons.Clear();
+            viewLabels.Clear();
+        }
+
         if (mapCamera != null)
         {
             if (Application.isPlaying)
