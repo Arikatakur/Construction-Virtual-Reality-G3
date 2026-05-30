@@ -21,6 +21,8 @@ public class ConstructionObjectPalette : MonoBehaviour
     [SerializeField] int previewTextureSize = 256;
 
     RectTransform contentRoot;
+    GameObject detailsPanel;
+    TextMeshProUGUI detailsText;
     Transform spawnParent;
     Transform previewRoot;
     ConstructionObjectNetworkRegistry networkRegistry;
@@ -111,6 +113,8 @@ public class ConstructionObjectPalette : MonoBehaviour
         if (panelRect != null)
             panelRect.gameObject.SetActive(gameObject.activeSelf);
 
+        CreateDetailsPanel();
+
         for (int i = 0; i < entries.Length; i++)
             CreateTile(entries[i], i);
     }
@@ -149,6 +153,8 @@ public class ConstructionObjectPalette : MonoBehaviour
         previewImage.color = Color.white;
         previewImage.raycastTarget = false;
 
+        CreateInfoButton(tile.transform, entry);
+
         GameObject labelObject = new GameObject("Label", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
         labelObject.transform.SetParent(tile.transform, false);
         RectTransform labelRect = labelObject.GetComponent<RectTransform>();
@@ -165,6 +171,101 @@ public class ConstructionObjectPalette : MonoBehaviour
         label.color = Color.white;
         label.textWrappingMode = TextWrappingModes.Normal;
         label.raycastTarget = false;
+    }
+
+    void CreateDetailsPanel()
+    {
+        detailsPanel = new GameObject("Object Details Panel", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        detailsPanel.transform.SetParent(transform, false);
+        detailsPanel.SetActive(false);
+
+        RectTransform panelRect = detailsPanel.GetComponent<RectTransform>();
+        panelRect.anchorMin = new Vector2(0.5f, 0f);
+        panelRect.anchorMax = new Vector2(0.5f, 0f);
+        panelRect.pivot = new Vector2(0.5f, 0.5f);
+        panelRect.anchoredPosition = new Vector2(0f, 214f);
+        panelRect.sizeDelta = new Vector2(360f, 190f);
+
+        Image panelImage = detailsPanel.GetComponent<Image>();
+        panelImage.color = new Color(0.02f, 0.025f, 0.03f, 0.96f);
+        panelImage.raycastTarget = true;
+
+        GameObject textObject = new GameObject("Details Text", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        textObject.transform.SetParent(detailsPanel.transform, false);
+
+        RectTransform textRect = textObject.GetComponent<RectTransform>();
+        textRect.anchorMin = Vector2.zero;
+        textRect.anchorMax = Vector2.one;
+        textRect.offsetMin = new Vector2(14f, 12f);
+        textRect.offsetMax = new Vector2(-14f, -12f);
+
+        detailsText = textObject.GetComponent<TextMeshProUGUI>();
+        detailsText.fontSize = 13f;
+        detailsText.alignment = TextAlignmentOptions.TopLeft;
+        detailsText.color = Color.white;
+        detailsText.textWrappingMode = TextWrappingModes.Normal;
+        detailsText.raycastTarget = false;
+    }
+
+    void CreateInfoButton(Transform parent, Entry entry)
+    {
+        GameObject buttonObject = new GameObject("Info Arrow", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Button));
+        buttonObject.transform.SetParent(parent, false);
+
+        RectTransform buttonRect = buttonObject.GetComponent<RectTransform>();
+        buttonRect.anchorMin = new Vector2(0.5f, 1f);
+        buttonRect.anchorMax = new Vector2(0.5f, 1f);
+        buttonRect.pivot = new Vector2(0.5f, 0.5f);
+        buttonRect.anchoredPosition = new Vector2(58f, -42f);
+        buttonRect.sizeDelta = new Vector2(22f, 22f);
+
+        Image image = buttonObject.GetComponent<Image>();
+        image.color = new Color(0.18f, 0.2f, 0.23f, 0.95f);
+        image.raycastTarget = true;
+
+        Button button = buttonObject.GetComponent<Button>();
+        button.onClick.AddListener(() => ShowDetails(entry));
+
+        GameObject arrowObject = new GameObject("Arrow", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        arrowObject.transform.SetParent(buttonObject.transform, false);
+
+        RectTransform arrowRect = arrowObject.GetComponent<RectTransform>();
+        arrowRect.anchorMin = Vector2.zero;
+        arrowRect.anchorMax = Vector2.one;
+        arrowRect.offsetMin = Vector2.zero;
+        arrowRect.offsetMax = Vector2.zero;
+
+        TextMeshProUGUI arrow = arrowObject.GetComponent<TextMeshProUGUI>();
+        arrow.text = ">";
+        arrow.fontSize = 15f;
+        arrow.alignment = TextAlignmentOptions.Center;
+        arrow.color = Color.white;
+        arrow.raycastTarget = false;
+    }
+
+    void ShowDetails(Entry entry)
+    {
+        if (detailsPanel == null || detailsText == null)
+            return;
+
+        string nextText = GetInfoText(entry);
+        bool sameOpenPanel = detailsPanel.activeSelf && detailsText.text == nextText;
+
+        detailsText.text = nextText;
+        detailsPanel.SetActive(!sameOpenPanel);
+    }
+
+    string GetInfoText(Entry entry)
+    {
+        return entry?.label switch
+        {
+            "Floor" => "Floor\nH: 0.3m  W: 4m\nUse: base slab\nSustainability: durable mass, low waste if reused.",
+            "Pillar" => "Pillar\nH: 4m  W: 0.6m\nUse: vertical support\nSustainability: efficient structure, long service life.",
+            "Wall" => "Wall\nH: 3m  W: 4m\nUse: divider/enclosure\nSustainability: good thermal mass, greener with recycled mix.",
+            "Rebar Wall" => "Rebar Wall\nH: 3m  W: 4m\nUse: reinforced wall\nSustainability: strong and long-lasting, higher material impact.",
+            "Pipe" => "Pipe\nH: 0.4m  W: 2m\nUse: utility routing\nSustainability: efficient services, best with recyclable material.",
+            _ => "Object\nH: varies  W: varies\nUse: construction\nSustainability: depends on material source and reuse."
+        };
     }
 
     Texture2D LoadThumbnail(Entry entry)
