@@ -8,6 +8,9 @@ public class NetworkMovableObject : NetworkBehaviour
         // Local fallback if multiplayer is not running
         if (NetworkManager.Singleton == null || !NetworkManager.Singleton.IsListening || !IsSpawned)
         {
+            if (ConstructionObjectNetworkRegistry.TryRequestSyncedMove(transform, targetPosition))
+                return;
+
             transform.position = targetPosition;
             return;
         }
