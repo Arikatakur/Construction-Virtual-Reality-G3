@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
+using Unity.Collections;
+using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR;
@@ -34,15 +36,31 @@ public class WhiteboardSurface : MonoBehaviour
     readonly Dictionary<Collider, WhiteboardTool> toolButtons = new Dictionary<Collider, WhiteboardTool>();
     readonly Dictionary<WhiteboardTool, TextMeshPro> toolLabels = new Dictionary<WhiteboardTool, TextMeshPro>();
     readonly List<LineRenderer> strokes = new List<LineRenderer>();
+    readonly Dictionary<int, LineRenderer> networkStrokes = new Dictionary<int, LineRenderer>();
+    readonly Dictionary<LineRenderer, int> strokeIds = new Dictionary<LineRenderer, int>();
+    readonly Dictionary<int, Vector3> lastStrokePoints = new Dictionary<int, Vector3>();
     readonly Color markerColor = new Color(1f, 0.86f, 0.05f, 1f);
+    const string ToolMessageName = "ConstructionVR.Whiteboard.Tool";
+    const string MarkerMessageName = "ConstructionVR.Whiteboard.Marker";
+    const string EraseMessageName = "ConstructionVR.Whiteboard.Erase";
+    const string LaserMessageName = "ConstructionVR.Whiteboard.Laser";
+    const string ScaleMessageName = "ConstructionVR.Whiteboard.Scale";
 
     Transform layoutRoot;
     Transform buttonRoot;
     Transform drawingRoot;
     Transform backgroundRoot;
     GameObject laserDot;
-    LineRenderer currentStroke;
+    int activeStrokeId = -1;
+    int nextStrokeId;
     bool wasPressedLastFrame;
+    bool localLaserActive;
+    bool laserVisible;
+    Vector3 lastRequestedLaserPoint;
+    Vector3 lastLaserPoint;
+    Vector3 lastSyncedScale;
+    bool networkHandlersRegistered;
+    NetworkManager registeredNetworkManager;
 
     void Reset()
     {
@@ -59,30 +77,35 @@ public class WhiteboardSurface : MonoBehaviour
     void OnEnable()
     {
         drawAction.action?.Enable();
+        TryRegisterNetworkHandlers();
     }
 
     void Start()
     {
         CreateLayout();
-        SetActiveTool(activeTool);
+        ApplyActiveTool(activeTool);
+        lastSyncedScale = transform.localScale;
     }
 
     void OnDisable()
     {
         drawAction.action?.Disable();
+        UnregisterNetworkHandlers();
         SetLaserVisible(false);
     }
 
     void Update()
     {
+        TryRegisterNetworkHandlers();
         UpdateLayout();
+        SyncScaleIfChanged();
 
         bool isPressed = IsDrawPressed();
 
         if (!TryGetRaycastHit(out RaycastHit hit))
         {
             EndStroke();
-            SetLaserVisible(false);
+            RequestLaser(Vector3.zero, false);
             wasPressedLastFrame = isPressed;
             return;
         }
@@ -97,7 +120,7 @@ public class WhiteboardSurface : MonoBehaviour
         if (!IsHitOnBoard(hit))
         {
             EndStroke();
-            SetLaserVisible(false);
+            RequestLaser(Vector3.zero, false);
             wasPressedLastFrame = isPressed;
             return;
         }
@@ -107,6 +130,7 @@ public class WhiteboardSurface : MonoBehaviour
         else
             EndStroke();
 
+        SyncScaleIfChanged();
         wasPressedLastFrame = isPressed;
     }
 
@@ -249,7 +273,7 @@ public class WhiteboardSurface : MonoBehaviour
         if (!TryGetToolButton(hitCollider, out WhiteboardTool tool))
             return false;
 
-        SetActiveTool(tool);
+        RequestActiveTool(tool);
         return true;
     }
 
@@ -282,32 +306,106 @@ public class WhiteboardSurface : MonoBehaviour
         switch (activeTool)
         {
             case WhiteboardTool.Marker:
-                AddPoint(localPoint, markerColor, markerWidth);
-                SetLaserVisible(false);
+                AddMarkerPoint(localPoint);
+                RequestLaser(Vector3.zero, false);
                 break;
             case WhiteboardTool.Laser:
                 EndStroke();
-                ShowLaser(localPoint);
+                RequestLaser(localPoint, true);
                 break;
             case WhiteboardTool.Eraser:
                 EndStroke();
-                EraseNear(localPoint);
-                SetLaserVisible(false);
+                RequestEraseNear(localPoint);
+                RequestLaser(Vector3.zero, false);
                 break;
         }
     }
 
-    void AddPoint(Vector3 localPoint, Color color, float width)
+    void AddMarkerPoint(Vector3 localPoint)
     {
-        if (currentStroke == null)
-            currentStroke = CreateStroke(color, width);
+        if (activeStrokeId < 0)
+            activeStrokeId = CreateStrokeId();
 
-        int count = currentStroke.positionCount;
-        if (count > 0 && Vector3.Distance(currentStroke.GetPosition(count - 1), localPoint) < minPointDistance)
+        if (lastStrokePoints.TryGetValue(activeStrokeId, out Vector3 lastPoint) &&
+            Vector3.Distance(lastPoint, localPoint) < minPointDistance)
             return;
 
-        currentStroke.positionCount = count + 1;
-        currentStroke.SetPosition(count, localPoint);
+        lastStrokePoints[activeStrokeId] = localPoint;
+        RequestMarkerPoint(activeStrokeId, localPoint);
+    }
+
+    int CreateStrokeId()
+    {
+        ulong clientId = NetworkManager.Singleton != null ? NetworkManager.Singleton.LocalClientId : 0;
+        unchecked
+        {
+            return ((int)clientId * 100000) + nextStrokeId++;
+        }
+    }
+
+    void RequestMarkerPoint(int strokeId, Vector3 localPoint)
+    {
+        ApplyMarkerPoint(strokeId, localPoint);
+        SendMarkerMessage(strokeId, localPoint);
+    }
+
+    void SendMarkerMessage(int strokeId, Vector3 localPoint)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(strokeId);
+        writer.WriteValueSafe(localPoint);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(MarkerMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(MarkerMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleMarkerMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out int strokeId);
+        reader.ReadValueSafe(out Vector3 localPoint);
+        ApplyMarkerPoint(strokeId, localPoint);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastMarkerMessage(strokeId, localPoint);
+    }
+
+    void BroadcastMarkerMessage(int strokeId, Vector3 localPoint)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(strokeId);
+        writer.WriteValueSafe(localPoint);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(MarkerMessageName, writer);
+    }
+
+    void ApplyMarkerPoint(int strokeId, Vector3 localPoint)
+    {
+        LineRenderer stroke = GetOrCreateStroke(strokeId, markerColor, markerWidth);
+        int count = stroke.positionCount;
+
+        if (count > 0 && Vector3.Distance(stroke.GetPosition(count - 1), localPoint) < minPointDistance)
+            return;
+
+        stroke.positionCount = count + 1;
+        stroke.SetPosition(count, localPoint);
+    }
+
+    LineRenderer GetOrCreateStroke(int strokeId, Color color, float width)
+    {
+        if (networkStrokes.TryGetValue(strokeId, out LineRenderer existingStroke) && existingStroke != null)
+            return existingStroke;
+
+        LineRenderer line = CreateStroke(color, width);
+        networkStrokes[strokeId] = line;
+        strokeIds[line] = strokeId;
+        return line;
     }
 
     LineRenderer CreateStroke(Color color, float width)
@@ -333,10 +431,52 @@ public class WhiteboardSurface : MonoBehaviour
 
     void EndStroke()
     {
-        currentStroke = null;
+        activeStrokeId = -1;
     }
 
-    void EraseNear(Vector3 localPoint)
+    void RequestEraseNear(Vector3 localPoint)
+    {
+        if (!TryGetStrokeNear(localPoint, out int strokeId))
+            return;
+
+        ApplyEraseStroke(strokeId);
+        SendEraseMessage(strokeId);
+    }
+
+    void SendEraseMessage(int strokeId)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe(strokeId);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(EraseMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(EraseMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleEraseMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out int strokeId);
+        ApplyEraseStroke(strokeId);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastEraseMessage(strokeId);
+    }
+
+    void BroadcastEraseMessage(int strokeId)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe(strokeId);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(EraseMessageName, writer);
+    }
+
+    bool TryGetStrokeNear(Vector3 localPoint, out int strokeId)
     {
         for (int i = strokes.Count - 1; i >= 0; i--)
         {
@@ -350,10 +490,24 @@ public class WhiteboardSurface : MonoBehaviour
             if (!StrokeHasPointNear(stroke, localPoint))
                 continue;
 
-            Destroy(stroke.gameObject);
-            strokes.RemoveAt(i);
-            return;
+            if (strokeIds.TryGetValue(stroke, out strokeId))
+                return true;
         }
+
+        strokeId = -1;
+        return false;
+    }
+
+    void ApplyEraseStroke(int strokeId)
+    {
+        if (!networkStrokes.TryGetValue(strokeId, out LineRenderer stroke) || stroke == null)
+            return;
+
+        strokes.Remove(stroke);
+        strokeIds.Remove(stroke);
+        networkStrokes.Remove(strokeId);
+        lastStrokePoints.Remove(strokeId);
+        Destroy(stroke.gameObject);
     }
 
     bool StrokeHasPointNear(LineRenderer stroke, Vector3 localPoint)
@@ -367,13 +521,71 @@ public class WhiteboardSurface : MonoBehaviour
         return false;
     }
 
-    void ShowLaser(Vector3 localPoint)
+    void RequestLaser(Vector3 localPoint, bool visible)
+    {
+        if (!visible && !localLaserActive)
+            return;
+
+        if (visible && localLaserActive && Vector3.Distance(lastRequestedLaserPoint, localPoint) < minPointDistance)
+            return;
+
+        lastRequestedLaserPoint = localPoint;
+        localLaserActive = visible;
+
+        ApplyLaser(localPoint, visible);
+        SendLaserMessage(localPoint, visible);
+    }
+
+    void SendLaserMessage(Vector3 localPoint, bool visible)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(localPoint);
+        writer.WriteValueSafe(visible);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(LaserMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(LaserMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleLaserMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out Vector3 localPoint);
+        reader.ReadValueSafe(out bool visible);
+        ApplyLaser(localPoint, visible);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastLaserMessage(localPoint, visible);
+    }
+
+    void BroadcastLaserMessage(Vector3 localPoint, bool visible)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(localPoint);
+        writer.WriteValueSafe(visible);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(LaserMessageName, writer);
+    }
+
+    void ApplyLaser(Vector3 localPoint, bool visible)
     {
         if (laserDot == null)
             return;
 
-        laserDot.transform.localPosition = localPoint;
-        SetLaserVisible(true);
+        laserVisible = visible;
+
+        if (visible)
+        {
+            laserDot.transform.localPosition = localPoint;
+            lastLaserPoint = localPoint;
+        }
+
+        SetLaserVisible(visible);
     }
 
     void SetLaserVisible(bool visible)
@@ -382,16 +594,149 @@ public class WhiteboardSurface : MonoBehaviour
             laserDot.SetActive(visible);
     }
 
-    void SetActiveTool(WhiteboardTool tool)
+    void RequestActiveTool(WhiteboardTool tool)
+    {
+        ApplyActiveTool(tool);
+        SendToolMessage(tool);
+    }
+
+    void SendToolMessage(WhiteboardTool tool)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe((int)tool);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(ToolMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(ToolMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleToolMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out int toolIndex);
+        WhiteboardTool tool = (WhiteboardTool)Mathf.Clamp(toolIndex, 0, 3);
+
+        ApplyActiveTool(tool);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastToolMessage(tool);
+    }
+
+    void BroadcastToolMessage(WhiteboardTool tool)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe((int)tool);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(ToolMessageName, writer);
+    }
+
+    void ApplyActiveTool(WhiteboardTool tool)
     {
         activeTool = tool;
 
         if (resizablePanel != null)
             resizablePanel.enabled = activeTool == WhiteboardTool.Resize;
 
+        localLaserActive = false;
+        laserVisible = false;
         EndStroke();
         SetLaserVisible(false);
         UpdateButtonHighlights();
+    }
+
+    void SyncScaleIfChanged()
+    {
+        Vector3 currentScale = transform.localScale;
+        if (Vector3.Distance(currentScale, lastSyncedScale) < 0.001f)
+            return;
+
+        lastSyncedScale = currentScale;
+
+        SendScaleMessage(currentScale);
+    }
+
+    void SendScaleMessage(Vector3 scale)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(scale);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(ScaleMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(ScaleMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleScaleMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out Vector3 scale);
+        ApplyScale(scale);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastScaleMessage(scale);
+    }
+
+    void BroadcastScaleMessage(Vector3 scale)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(32, Allocator.Temp);
+        writer.WriteValueSafe(scale);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(ScaleMessageName, writer);
+    }
+
+    void ApplyScale(Vector3 scale)
+    {
+        transform.localScale = scale;
+        lastSyncedScale = scale;
+    }
+
+    bool TryGetNetworkManager(out NetworkManager networkManager)
+    {
+        networkManager = NetworkManager.Singleton;
+        return networkManager != null &&
+            networkManager.IsListening &&
+            networkManager.CustomMessagingManager != null;
+    }
+
+    void TryRegisterNetworkHandlers()
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        if (networkHandlersRegistered && registeredNetworkManager == networkManager)
+            return;
+
+        UnregisterNetworkHandlers();
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(ToolMessageName, HandleToolMessage);
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(MarkerMessageName, HandleMarkerMessage);
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(EraseMessageName, HandleEraseMessage);
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(LaserMessageName, HandleLaserMessage);
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(ScaleMessageName, HandleScaleMessage);
+        registeredNetworkManager = networkManager;
+        networkHandlersRegistered = true;
+    }
+
+    void UnregisterNetworkHandlers()
+    {
+        if (!networkHandlersRegistered || registeredNetworkManager == null || registeredNetworkManager.CustomMessagingManager == null)
+            return;
+
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(ToolMessageName);
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(MarkerMessageName);
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(EraseMessageName);
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(LaserMessageName);
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(ScaleMessageName);
+        registeredNetworkManager = null;
+        networkHandlersRegistered = false;
     }
 
     void UpdateButtonHighlights()

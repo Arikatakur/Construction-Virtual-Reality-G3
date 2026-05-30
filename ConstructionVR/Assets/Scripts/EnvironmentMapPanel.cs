@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
+using Unity.Collections;
+using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR;
@@ -58,7 +60,10 @@ public class EnvironmentMapPanel : MonoBehaviour
     Transform selectorBackground;
     readonly Dictionary<Collider, MapView> viewButtons = new Dictionary<Collider, MapView>();
     readonly Dictionary<MapView, TextMeshPro> viewLabels = new Dictionary<MapView, TextMeshPro>();
+    const string ViewMessageName = "ConstructionVR.EnvironmentMapPanel.View";
     bool wasSelectPressedLastFrame;
+    bool networkHandlersRegistered;
+    NetworkManager registeredNetworkManager;
 
     void Awake()
     {
@@ -69,6 +74,7 @@ public class EnvironmentMapPanel : MonoBehaviour
     {
         selectViewAction.action?.Enable();
         Setup();
+        TryRegisterNetworkHandlers();
     }
 
     void LateUpdate()
@@ -76,6 +82,7 @@ public class EnvironmentMapPanel : MonoBehaviour
         if (mapCamera == null || mapTexture == null)
             return;
 
+        TryRegisterNetworkHandlers();
         UpdateCameraFrame();
         UpdateViewSelector();
         HandleViewSelection();
@@ -98,6 +105,7 @@ public class EnvironmentMapPanel : MonoBehaviour
     void OnDisable()
     {
         selectViewAction.action?.Disable();
+        UnregisterNetworkHandlers();
         ReleaseResources();
     }
 
@@ -335,11 +343,89 @@ public class EnvironmentMapPanel : MonoBehaviour
 
         if (!wasSelectPressedLastFrame)
         {
-            activeView = selectedView;
-            UpdateViewLabels();
+            RequestView(selectedView);
         }
 
         wasSelectPressedLastFrame = isPressed;
+    }
+
+    void RequestView(MapView view)
+    {
+        ApplyView(view);
+        SendViewMessage(view);
+    }
+
+    void SendViewMessage(MapView view)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe((int)view);
+
+        if (networkManager.IsServer)
+            networkManager.CustomMessagingManager.SendNamedMessageToAll(ViewMessageName, writer);
+        else
+            networkManager.CustomMessagingManager.SendNamedMessage(ViewMessageName, NetworkManager.ServerClientId, writer);
+    }
+
+    void HandleViewMessage(ulong senderClientId, FastBufferReader reader)
+    {
+        reader.ReadValueSafe(out int viewIndex);
+        MapView view = (MapView)Mathf.Clamp(viewIndex, 0, 3);
+
+        ApplyView(view);
+
+        if (TryGetNetworkManager(out NetworkManager networkManager) && networkManager.IsServer && senderClientId != NetworkManager.ServerClientId)
+            BroadcastViewMessage(view);
+    }
+
+    void BroadcastViewMessage(MapView view)
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        using FastBufferWriter writer = new FastBufferWriter(sizeof(int), Allocator.Temp);
+        writer.WriteValueSafe((int)view);
+        networkManager.CustomMessagingManager.SendNamedMessageToAll(ViewMessageName, writer);
+    }
+
+    void ApplyView(MapView view)
+    {
+        activeView = view;
+        UpdateViewLabels();
+    }
+
+    bool TryGetNetworkManager(out NetworkManager networkManager)
+    {
+        networkManager = NetworkManager.Singleton;
+        return networkManager != null &&
+            networkManager.IsListening &&
+            networkManager.CustomMessagingManager != null;
+    }
+
+    void TryRegisterNetworkHandlers()
+    {
+        if (!TryGetNetworkManager(out NetworkManager networkManager))
+            return;
+
+        if (networkHandlersRegistered && registeredNetworkManager == networkManager)
+            return;
+
+        UnregisterNetworkHandlers();
+        networkManager.CustomMessagingManager.RegisterNamedMessageHandler(ViewMessageName, HandleViewMessage);
+        registeredNetworkManager = networkManager;
+        networkHandlersRegistered = true;
+    }
+
+    void UnregisterNetworkHandlers()
+    {
+        if (!networkHandlersRegistered || registeredNetworkManager == null || registeredNetworkManager.CustomMessagingManager == null)
+            return;
+
+        registeredNetworkManager.CustomMessagingManager.UnregisterNamedMessageHandler(ViewMessageName);
+        registeredNetworkManager = null;
+        networkHandlersRegistered = false;
     }
 
     bool TryGetViewButtonHit(out MapView selectedView)
