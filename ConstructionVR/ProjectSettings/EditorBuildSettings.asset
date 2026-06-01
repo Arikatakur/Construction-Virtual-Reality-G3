@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 13f6f87036926f94ab0417ca1b31725c
+  - enabled: 1
+    path: Assets/Synty/PolygonConstruction/Scenes/Construction_House_Demo.unity
+    guid: 256b61e0e6c3df9449d424a870f74bed
   - enabled: 0
     path: Assets/Scenes/BasicScene.unity
     guid: bc761d9a86b33554f85fd11bb1f87ba3

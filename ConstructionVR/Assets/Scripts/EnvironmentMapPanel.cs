@@ -20,6 +20,7 @@ public class EnvironmentMapPanel : MonoBehaviour
     [SerializeField] Transform mapCameraAnchor;
     [SerializeField] string mapCameraAnchorName = "camera";
     [SerializeField] bool useMapCameraAnchor = true;
+    [SerializeField] bool mapCameraAnchorLooksDown = true;
     [SerializeField] Transform captureBoundsTransform;
     [SerializeField] string captureBoundsName = "Cube";
     [SerializeField] bool useCaptureBounds = true;
@@ -35,6 +36,7 @@ public class EnvironmentMapPanel : MonoBehaviour
     [SerializeField] Color backgroundColor = new Color(0.02f, 0.025f, 0.03f, 1f);
     [SerializeField] Color perspectiveBackgroundColor = new Color(0.45f, 0.58f, 0.68f, 1f);
     [SerializeField] LayerMask cullingMask = ~0;
+    [SerializeField] string networkChannel = "FullEnvironment";
 
     [Header("View Selection")]
     [SerializeField] MapView activeView = MapView.SitePlan;
@@ -60,10 +62,13 @@ public class EnvironmentMapPanel : MonoBehaviour
     Transform selectorBackground;
     readonly Dictionary<Collider, MapView> viewButtons = new Dictionary<Collider, MapView>();
     readonly Dictionary<MapView, TextMeshPro> viewLabels = new Dictionary<MapView, TextMeshPro>();
-    const string ViewMessageName = "ConstructionVR.EnvironmentMapPanel.View";
+    const string ViewMessagePrefix = "ConstructionVR.EnvironmentMapPanel.View.";
     bool wasSelectPressedLastFrame;
     bool networkHandlersRegistered;
     NetworkManager registeredNetworkManager;
+    bool hasRuntimeBounds;
+    Bounds runtimeBounds;
+    int suppressViewSelectionFrames;
 
     void Awake()
     {
@@ -171,6 +176,73 @@ public class EnvironmentMapPanel : MonoBehaviour
         UpdateCameraFrame();
     }
 
+    public void ConfigureForEnvironment(string rootName, string channel, bool useBoundsObject, string boundsName = "")
+    {
+        environmentRoot = null;
+        environmentRootName = rootName;
+        captureBoundsTransform = null;
+        captureBoundsName = boundsName;
+        useCaptureBounds = useBoundsObject && !string.IsNullOrWhiteSpace(boundsName);
+        useMapCameraAnchor = false;
+        mapCameraAnchor = null;
+        networkChannel = string.IsNullOrWhiteSpace(channel) ? rootName : channel;
+        hasRuntimeBounds = false;
+        activeView = MapView.SitePlan;
+        UpdateViewLabels();
+    }
+
+    public void ConfigureForEnvironment(Transform root, string channel, bool useBoundsObject, string boundsName = "")
+    {
+        environmentRoot = root;
+        environmentRootName = root != null ? root.name : string.Empty;
+        captureBoundsTransform = null;
+        captureBoundsName = boundsName;
+        useCaptureBounds = useBoundsObject && !string.IsNullOrWhiteSpace(boundsName);
+        useMapCameraAnchor = false;
+        mapCameraAnchor = null;
+        networkChannel = string.IsNullOrWhiteSpace(channel) ? environmentRootName : channel;
+        hasRuntimeBounds = false;
+        activeView = MapView.SitePlan;
+        UpdateViewLabels();
+    }
+
+    public void ConfigurePlanViewAnchor(Transform anchor, bool lookDown)
+    {
+        mapCameraAnchor = anchor;
+        mapCameraAnchorName = anchor != null ? anchor.name : string.Empty;
+        useMapCameraAnchor = anchor != null;
+        mapCameraAnchorLooksDown = lookDown;
+    }
+
+    public void ShowPlanViewNow(int suppressSelectionFrames = 2)
+    {
+        activeView = MapView.SitePlan;
+        suppressViewSelectionFrames = Mathf.Max(suppressViewSelectionFrames, suppressSelectionFrames);
+        UpdateViewLabels();
+        UpdateCameraFrame();
+    }
+
+    public void ConfigureRuntimeBounds(Bounds bounds)
+    {
+        runtimeBounds = bounds;
+        hasRuntimeBounds = true;
+    }
+
+    public void ClearRuntimeBounds()
+    {
+        hasRuntimeBounds = false;
+    }
+
+    public void ConfigureViewTransforms(Transform viewOne, Transform viewTwo, Transform viewThree)
+    {
+        viewOneTransform = viewOne;
+        viewTwoTransform = viewTwo;
+        viewThreeTransform = viewThree;
+        viewOneName = viewOne != null ? viewOne.name : string.Empty;
+        viewTwoName = viewTwo != null ? viewTwo.name : string.Empty;
+        viewThreeName = viewThree != null ? viewThree.name : string.Empty;
+    }
+
     void UpdateCameraFrame()
     {
         if (useCaptureBounds && TryGetCaptureBounds(out Bounds captureBounds))
@@ -185,15 +257,30 @@ public class EnvironmentMapPanel : MonoBehaviour
             return;
         }
 
+        if (activeView != MapView.SitePlan &&
+            TryGetSelectedViewTransform(out Transform selectedViewTransform) &&
+            TryGetViewBounds(out Bounds viewBounds))
+        {
+            ApplyTransformView(selectedViewTransform, viewBounds);
+            return;
+        }
+
         if (useMapCameraAnchor && TryGetMapCameraAnchor(out Transform anchor))
         {
+            if (!mapCameraAnchorLooksDown)
+            {
+                ApplyCameraAnchorView(anchor);
+                return;
+            }
+
+            mapCamera.orthographic = true;
+            mapCamera.clearFlags = CameraClearFlags.SolidColor;
+            mapCamera.backgroundColor = backgroundColor;
             mapCamera.orthographicSize = orthographicSize;
             mapCamera.nearClipPlane = 0.1f;
             mapCamera.farClipPlane = Mathf.Max(500f, anchor.position.y + 250f);
-            mapCamera.transform.SetPositionAndRotation(
-                anchor.position,
-                Quaternion.LookRotation(Vector3.down, Vector3.forward)
-            );
+            Quaternion rotation = mapCameraAnchorLooksDown ? Quaternion.LookRotation(Vector3.down, Vector3.forward) : anchor.rotation;
+            mapCamera.transform.SetPositionAndRotation(anchor.position, rotation);
             return;
         }
 
@@ -202,7 +289,7 @@ public class EnvironmentMapPanel : MonoBehaviour
         float height = cameraHeight;
         float farClip = cameraHeight + 200f;
 
-        if (autoFrameEnvironment && TryGetEnvironmentBounds(out Bounds bounds))
+        if (autoFrameEnvironment && TryGetViewBounds(out Bounds bounds))
         {
             center = new Vector3(bounds.center.x, 0f, bounds.center.z);
             size = Mathf.Max(bounds.extents.x, bounds.extents.z) * boundsPadding;
@@ -238,13 +325,28 @@ public class EnvironmentMapPanel : MonoBehaviour
 
     void ApplyTransformView(Transform viewTransform, Bounds bounds)
     {
+        Camera sourceCamera = viewTransform.GetComponent<Camera>();
+
         mapCamera.orthographic = false;
         mapCamera.clearFlags = CameraClearFlags.SolidColor;
         mapCamera.backgroundColor = perspectiveBackgroundColor;
-        mapCamera.fieldOfView = viewFieldOfView;
-        mapCamera.nearClipPlane = 0.1f;
-        mapCamera.farClipPlane = Mathf.Max(500f, Vector3.Distance(viewTransform.position, bounds.center) + bounds.size.magnitude + 100f);
+        mapCamera.fieldOfView = sourceCamera != null ? sourceCamera.fieldOfView : viewFieldOfView;
+        mapCamera.nearClipPlane = sourceCamera != null ? sourceCamera.nearClipPlane : 0.1f;
+        mapCamera.farClipPlane = sourceCamera != null ? sourceCamera.farClipPlane : Mathf.Max(500f, Vector3.Distance(viewTransform.position, bounds.center) + bounds.size.magnitude + 100f);
         mapCamera.transform.SetPositionAndRotation(viewTransform.position, viewTransform.rotation);
+    }
+
+    void ApplyCameraAnchorView(Transform anchor)
+    {
+        Camera sourceCamera = anchor.GetComponent<Camera>();
+
+        mapCamera.orthographic = false;
+        mapCamera.clearFlags = CameraClearFlags.SolidColor;
+        mapCamera.backgroundColor = perspectiveBackgroundColor;
+        mapCamera.fieldOfView = sourceCamera != null ? sourceCamera.fieldOfView : viewFieldOfView;
+        mapCamera.nearClipPlane = sourceCamera != null ? sourceCamera.nearClipPlane : 0.1f;
+        mapCamera.farClipPlane = sourceCamera != null ? sourceCamera.farClipPlane : Mathf.Max(500f, cameraHeight + 250f);
+        mapCamera.transform.SetPositionAndRotation(anchor.position, anchor.rotation);
     }
 
     void CreateViewSelector()
@@ -328,6 +430,13 @@ public class EnvironmentMapPanel : MonoBehaviour
 
     void HandleViewSelection()
     {
+        if (suppressViewSelectionFrames > 0)
+        {
+            suppressViewSelectionFrames--;
+            wasSelectPressedLastFrame = IsViewSelectPressed();
+            return;
+        }
+
         bool isPressed = IsViewSelectPressed();
         if (!isPressed)
         {
@@ -427,6 +536,8 @@ public class EnvironmentMapPanel : MonoBehaviour
         registeredNetworkManager = null;
         networkHandlersRegistered = false;
     }
+
+    string ViewMessageName => ViewMessagePrefix + (string.IsNullOrWhiteSpace(networkChannel) ? "Default" : networkChannel);
 
     bool TryGetViewButtonHit(out MapView selectedView)
     {
@@ -560,6 +671,17 @@ public class EnvironmentMapPanel : MonoBehaviour
         }
 
         return hasBounds;
+    }
+
+    bool TryGetViewBounds(out Bounds bounds)
+    {
+        if (hasRuntimeBounds)
+        {
+            bounds = runtimeBounds;
+            return true;
+        }
+
+        return TryGetEnvironmentBounds(out bounds);
     }
 
     bool TryGetCaptureBounds(out Bounds bounds)
