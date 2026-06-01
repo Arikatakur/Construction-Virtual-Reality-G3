@@ -67,3 +67,12 @@ Desktop.ini
 
 # Plastic SCM
 .plastic/
+
+# build output
+# Unity in-place IL2CPP build output ("Build And Run" without choosing a folder)
+build_BackUpThisFolder_ButDontShipItWithYourGame/
+**/build_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Unity incremental build temp
+.utmp/
+**/.utmp/
