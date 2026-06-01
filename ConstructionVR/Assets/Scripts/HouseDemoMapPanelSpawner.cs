@@ -129,7 +129,7 @@ public class HouseDemoMapPanelSpawner : MonoBehaviour
         GameObject button = GameObject.CreatePrimitive(PrimitiveType.Cube);
         button.name = name;
         button.transform.SetParent(parent, false);
-        button.GetComponent<Renderer>().material = CreateMaterial(isTitle ? new Color(0.93f, 0.95f, 0.98f, 1f) : new Color(0.08f, 0.09f, 0.12f, 1f));
+        button.GetComponent<Renderer>().material = CreateMaterial(isTitle ? new Color(1f, 0.82f, 0.18f, 1f) : new Color(0.16f, 0.18f, 0.22f, 1f));
 
         Collider buttonCollider = button.GetComponent<Collider>();
         siteButtons[buttonCollider] = site;
@@ -139,12 +139,16 @@ public class HouseDemoMapPanelSpawner : MonoBehaviour
         TextMeshPro text = labelObject.AddComponent<TextMeshPro>();
         text.text = GetSiteLabel(site);
         text.alignment = TextAlignmentOptions.Center;
-        text.fontSize = isTitle ? 3.2f : 2.8f;
+        text.fontSize = isTitle ? 1.8f : 3.4f;
+        text.fontStyle = FontStyles.Bold;
         text.color = isTitle ? Color.black : Color.white;
+        text.outlineColor = Color.black;
+        text.outlineWidth = isTitle ? 0.03f : 0.12f;
         text.textWrappingMode = TextWrappingModes.NoWrap;
-        labelObject.transform.localPosition = new Vector3(0f, 0f, titleVisibleSide * 0.62f);
+        labelObject.transform.localPosition = new Vector3(0f, 0f, titleVisibleSide * 1.15f);
         labelObject.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
-        labelObject.transform.localScale = Vector3.one * 0.32f;
+        float labelScale = isTitle ? 0.48f : GetDropdownLabelScale(site);
+        labelObject.transform.localScale = new Vector3(labelScale, 1f, labelScale);
 
         if (!isTitle)
             siteLabels[site] = text;
@@ -163,9 +167,9 @@ public class HouseDemoMapPanelSpawner : MonoBehaviour
 
         if (titleButton != null)
         {
-            titleButton.localPosition = new Vector3(0f, 0.66f, titleVisibleSide * titleSurfaceOffset * 2f);
+            titleButton.localPosition = new Vector3(0f, 0.67f, titleVisibleSide * titleSurfaceOffset * 2.1f);
             titleButton.localRotation = Quaternion.identity;
-            titleButton.localScale = new Vector3(0.78f, 0.14f, 0.055f);
+            titleButton.localScale = new Vector3(0.9f, 0.17f, 0.06f);
         }
 
         if (dropdownRoot != null)
@@ -176,9 +180,9 @@ public class HouseDemoMapPanelSpawner : MonoBehaviour
             for (int i = 0; i < dropdownRoot.childCount; i++)
             {
                 Transform child = dropdownRoot.GetChild(i);
-                child.localPosition = new Vector3(0f, 0.49f - i * 0.15f, titleVisibleSide * titleSurfaceOffset * 2.2f);
+                child.localPosition = new Vector3(0f, 0.48f - i * 0.17f, titleVisibleSide * titleSurfaceOffset * 2.25f);
                 child.localRotation = Quaternion.identity;
-                child.localScale = new Vector3(0.74f, 0.13f, 0.055f);
+                child.localScale = new Vector3(0.84f, 0.15f, 0.06f);
             }
         }
     }
@@ -374,18 +378,33 @@ public class HouseDemoMapPanelSpawner : MonoBehaviour
     void UpdateSelectorLabels()
     {
         if (titleText != null)
+        {
             titleText.text = GetSiteLabel(activeSite);
+            titleText.fontStyle = FontStyles.Bold;
+        }
 
         foreach (KeyValuePair<Site, TextMeshPro> pair in siteLabels)
         {
-            pair.Value.text = pair.Key == activeSite ? "> " + GetSiteLabel(pair.Key) : GetSiteLabel(pair.Key);
-            pair.Value.fontStyle = pair.Key == activeSite ? FontStyles.Bold : FontStyles.Normal;
+            bool selected = pair.Key == activeSite;
+            pair.Value.text = GetSiteLabel(pair.Key);
+            pair.Value.color = selected ? Color.black : Color.white;
+            pair.Value.outlineWidth = selected ? 0.03f : 0.12f;
+            pair.Value.fontStyle = FontStyles.Bold;
+
+            Renderer buttonRenderer = pair.Value.transform.parent != null ? pair.Value.transform.parent.GetComponent<Renderer>() : null;
+            if (buttonRenderer != null)
+                buttonRenderer.material.color = selected ? new Color(1f, 0.82f, 0.18f, 1f) : new Color(0.16f, 0.18f, 0.22f, 1f);
         }
     }
 
     string GetSiteLabel(Site site)
     {
         return site == Site.HouseDemo ? "House Demo" : "Construction Site";
+    }
+
+    float GetDropdownLabelScale(Site site)
+    {
+        return site == Site.HouseDemo ? 0.4f : 0.3f;
     }
 
     string FormatFound(Transform found)

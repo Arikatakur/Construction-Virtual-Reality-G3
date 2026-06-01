@@ -165,7 +165,7 @@ public class WhiteboardSurface : MonoBehaviour
         GameObject background = GameObject.CreatePrimitive(PrimitiveType.Cube);
         background.name = "Whiteboard Tool Background";
         background.transform.SetParent(layoutRoot, false);
-        background.GetComponent<Renderer>().material = CreateMaterial(new Color(0.92f, 0.92f, 0.9f, 1f));
+        background.GetComponent<Renderer>().material = CreateMaterial(new Color(0.05f, 0.055f, 0.065f, 1f));
         Destroy(background.GetComponent<Collider>());
         backgroundRoot = background.transform;
     }
@@ -176,7 +176,8 @@ public class WhiteboardSurface : MonoBehaviour
         button.name = "Whiteboard " + label + " Button";
         button.transform.SetParent(buttonRoot, false);
         Renderer buttonRenderer = button.GetComponent<Renderer>();
-        buttonRenderer.enabled = false;
+        buttonRenderer.enabled = true;
+        buttonRenderer.material = CreateMaterial(new Color(0.16f, 0.18f, 0.22f, 1f));
 
         Collider buttonCollider = button.GetComponent<Collider>();
         toolButtons[buttonCollider] = tool;
@@ -187,11 +188,14 @@ public class WhiteboardSurface : MonoBehaviour
         text.text = label;
         text.alignment = TextAlignmentOptions.Center;
         text.fontSize = 3.8f;
-        text.color = Color.black;
-        text.enableWordWrapping = false;
-        labelObject.transform.localPosition = new Vector3(0f, 0f, visibleSide * 0.62f);
+        text.fontStyle = FontStyles.Bold;
+        text.color = Color.white;
+        text.outlineColor = Color.black;
+        text.outlineWidth = 0.12f;
+        text.textWrappingMode = TextWrappingModes.NoWrap;
+        labelObject.transform.localPosition = new Vector3(0f, 0f, visibleSide * 1.15f);
         labelObject.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
-        labelObject.transform.localScale = Vector3.one * 0.4f;
+        labelObject.transform.localScale = new Vector3(0.72f, 1f, 0.72f);
         toolLabels[tool] = text;
 
         PositionButton(button.transform, index);
@@ -221,17 +225,17 @@ public class WhiteboardSurface : MonoBehaviour
 
     void PositionToolBackground()
     {
-        backgroundRoot.localPosition = new Vector3(0.85f, 0.095f, visibleSide * surfaceOffset * 1.35f);
+        backgroundRoot.localPosition = new Vector3(0.83f, 0.095f, visibleSide * surfaceOffset * 1.3f);
         backgroundRoot.localRotation = Quaternion.identity;
-        backgroundRoot.localScale = new Vector3(0.42f, 0.86f, 0.035f);
+        backgroundRoot.localScale = new Vector3(0.52f, 0.9f, 0.04f);
     }
 
     void PositionButton(Transform button, int index)
     {
         float y = 0.39f - index * 0.2f;
-        button.localPosition = new Vector3(0.85f, y, visibleSide * surfaceOffset * 2f);
+        button.localPosition = new Vector3(0.83f, y, visibleSide * surfaceOffset * 2.1f);
         button.localRotation = Quaternion.identity;
-        button.localScale = new Vector3(0.38f, 0.17f, 0.055f);
+        button.localScale = new Vector3(0.46f, 0.18f, 0.06f);
     }
 
     bool TryGetRaycastHit(out RaycastHit hit)
@@ -744,13 +748,19 @@ public class WhiteboardSurface : MonoBehaviour
         foreach (KeyValuePair<Collider, WhiteboardTool> pair in toolButtons)
         {
             Transform button = pair.Key.transform;
-            button.localScale = new Vector3(0.38f, 0.17f, 0.055f);
+            button.localScale = new Vector3(0.46f, 0.18f, 0.06f);
+            bool selected = pair.Value == activeTool;
+
+            if (button.TryGetComponent(out Renderer buttonRenderer))
+                buttonRenderer.material.color = selected ? new Color(1f, 0.82f, 0.18f, 1f) : new Color(0.16f, 0.18f, 0.22f, 1f);
 
             if (toolLabels.TryGetValue(pair.Value, out TextMeshPro label))
             {
                 string labelText = pair.Value.ToString();
-                label.text = pair.Value == activeTool ? "> " + labelText : labelText;
-                label.fontStyle = pair.Value == activeTool ? FontStyles.Bold : FontStyles.Normal;
+                label.text = labelText;
+                label.color = selected ? Color.black : Color.white;
+                label.outlineWidth = selected ? 0.03f : 0.12f;
+                label.fontStyle = FontStyles.Bold;
             }
         }
     }

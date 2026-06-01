@@ -363,7 +363,7 @@ public class EnvironmentMapPanel : MonoBehaviour
         GameObject background = GameObject.CreatePrimitive(PrimitiveType.Cube);
         background.name = "View Selector Background";
         background.transform.SetParent(selectorRoot, false);
-        background.GetComponent<Renderer>().material = CreateMaterial(new Color(0.9f, 0.92f, 0.94f, 1f));
+        background.GetComponent<Renderer>().material = CreateMaterial(new Color(0.05f, 0.055f, 0.065f, 1f));
         Destroy(background.GetComponent<Collider>());
         selectorBackground = background.transform;
 
@@ -379,7 +379,9 @@ public class EnvironmentMapPanel : MonoBehaviour
         GameObject button = GameObject.CreatePrimitive(PrimitiveType.Cube);
         button.name = "Environment Map " + label + " Button";
         button.transform.SetParent(selectorButtonRoot, false);
-        button.GetComponent<Renderer>().enabled = false;
+        Renderer buttonRenderer = button.GetComponent<Renderer>();
+        buttonRenderer.enabled = true;
+        buttonRenderer.material = CreateMaterial(new Color(0.16f, 0.18f, 0.22f, 1f));
 
         Collider buttonCollider = button.GetComponent<Collider>();
         viewButtons[buttonCollider] = view;
@@ -389,12 +391,15 @@ public class EnvironmentMapPanel : MonoBehaviour
         TextMeshPro text = labelObject.AddComponent<TextMeshPro>();
         text.text = label;
         text.alignment = TextAlignmentOptions.Center;
-        text.fontSize = 3.4f;
-        text.color = Color.black;
-        text.enableWordWrapping = false;
-        labelObject.transform.localPosition = new Vector3(0f, 0f, selectorVisibleSide * 0.62f);
+        text.fontSize = view == MapView.SitePlan ? 2.8f : 3.6f;
+        text.fontStyle = FontStyles.Bold;
+        text.color = Color.white;
+        text.outlineColor = Color.black;
+        text.outlineWidth = 0.12f;
+        text.textWrappingMode = TextWrappingModes.NoWrap;
+        labelObject.transform.localPosition = new Vector3(0f, 0f, selectorVisibleSide * 1.15f);
         labelObject.transform.localRotation = Quaternion.Euler(0f, 180f, 0f);
-        labelObject.transform.localScale = Vector3.one * 0.34f;
+        labelObject.transform.localScale = new Vector3(0.66f, 1f, 0.66f);
         viewLabels[view] = text;
 
         PositionViewButton(button.transform, index);
@@ -411,9 +416,9 @@ public class EnvironmentMapPanel : MonoBehaviour
 
         if (selectorBackground != null)
         {
-            selectorBackground.localPosition = new Vector3(-0.86f, 0.095f, selectorVisibleSide * selectorSurfaceOffset * 1.35f);
+            selectorBackground.localPosition = new Vector3(-0.84f, 0.095f, selectorVisibleSide * selectorSurfaceOffset * 1.3f);
             selectorBackground.localRotation = Quaternion.identity;
-            selectorBackground.localScale = new Vector3(0.5f, 0.86f, 0.035f);
+            selectorBackground.localScale = new Vector3(0.58f, 0.9f, 0.04f);
         }
 
         for (int i = 0; i < selectorButtonRoot.childCount; i++)
@@ -423,9 +428,9 @@ public class EnvironmentMapPanel : MonoBehaviour
     void PositionViewButton(Transform button, int index)
     {
         float y = 0.4f - index * 0.2f;
-        button.localPosition = new Vector3(-0.86f, y, selectorVisibleSide * selectorSurfaceOffset * 2f);
+        button.localPosition = new Vector3(-0.84f, y, selectorVisibleSide * selectorSurfaceOffset * 2.1f);
         button.localRotation = Quaternion.identity;
-        button.localScale = new Vector3(0.46f, 0.17f, 0.055f);
+        button.localScale = new Vector3(0.52f, 0.18f, 0.06f);
     }
 
     void HandleViewSelection()
@@ -574,9 +579,16 @@ public class EnvironmentMapPanel : MonoBehaviour
     {
         foreach (KeyValuePair<MapView, TextMeshPro> pair in viewLabels)
         {
+            bool selected = pair.Key == activeView;
             string labelText = GetViewLabel(pair.Key);
-            pair.Value.text = pair.Key == activeView ? "> " + labelText : labelText;
-            pair.Value.fontStyle = pair.Key == activeView ? FontStyles.Bold : FontStyles.Normal;
+            pair.Value.text = labelText;
+            pair.Value.color = selected ? Color.black : Color.white;
+            pair.Value.outlineWidth = selected ? 0.03f : 0.12f;
+            pair.Value.fontStyle = FontStyles.Bold;
+
+            Renderer buttonRenderer = pair.Value.transform.parent != null ? pair.Value.transform.parent.GetComponent<Renderer>() : null;
+            if (buttonRenderer != null)
+                buttonRenderer.material.color = selected ? new Color(1f, 0.82f, 0.18f, 1f) : new Color(0.16f, 0.18f, 0.22f, 1f);
         }
     }
 
