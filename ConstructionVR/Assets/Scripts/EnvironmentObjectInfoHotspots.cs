@@ -27,28 +27,28 @@ public class EnvironmentObjectInfoHotspots : MonoBehaviour
         {
             pathHint = "building/SM_Bld_Concrete_Floor_03 (7)",
             displayName = "Concrete Floor",
-            details = "Concrete Floor\nH: 0.3m  W: 4m\nUse: elevated slab/floor area\nSustainability: durable and long-lasting; greener with recycled aggregate or low-carbon cement.",
+            details = "Concrete Floor\nH: 0.3m  W: 4m\nUse: elevated slab/floor area\nMade with: cement, sand, gravel and steel reinforcement.\nSustainability: the cement in it is energy-intensive to make and releases CO2, so a fresh pour has a high carbon footprint. Its long, low-maintenance life spreads that cost over decades, and it gets greener with recycled aggregate or low-carbon cement.",
             worldOffset = new Vector3(-1.25f, 1.05f, -0.8f)
         },
         new HotspotInfo
         {
             pathHint = "props/SM_Prop_Concrete_Slab_Pile_01",
             displayName = "Slab Pile",
-            details = "Concrete Slab Pile\nH: 1m  W: 2m\nUse: stored precast slabs\nSustainability: reusable if handled carefully; material impact is high unless reused or made with lower-carbon mix.",
+            details = "Concrete Slab Pile\nH: 1m  W: 2m\nUse: stored precast slabs\nMade with: cement, sand, gravel and steel reinforcement.\nSustainability: cement production releases a lot of CO2, so new slabs have a high carbon footprint. They get greener when reused, made with recycled aggregate, or poured with low-carbon cement.",
             worldOffset = new Vector3(1.15f, 1f, 0.9f)
         },
         new HotspotInfo
         {
             pathHint = "building/SM_Bld_Concrete_Pillar_03 (1)",
             displayName = "Concrete Pillar",
-            details = "Concrete Pillar\nH: 4m  W: 0.6m\nUse: vertical load support\nSustainability: efficient structure with a long service life; greener when optimized for less material.",
+            details = "Concrete Pillar\nH: 4m  W: 0.6m\nUse: vertical load support\nMade with: cement, sand, gravel and steel reinforcement.\nSustainability: making the cement and steel inside it produces a lot of CO2, so it carries a high carbon footprint. Because it carries heavy loads for a very long service life, that impact is spread out, and it gets greener when slimmed down to use less material or cast with low-carbon cement.",
             worldOffset = new Vector3(1.05f, -1.65f, 1.3f)
         },
         new HotspotInfo
         {
             pathHint = "building/SM_Bld_Concrete_Floor_03 (4)",
             displayName = "Concrete Floor",
-            details = "Concrete Floor\nH: 0.3m  W: 4m\nUse: floor deck/platform\nSustainability: durable and low-maintenance; best environmental fit when reused or poured with low-carbon cement.",
+            details = "Concrete Floor\nH: 0.3m  W: 4m\nUse: floor deck/platform\nMade with: cement, sand, gravel and steel reinforcement.\nSustainability: the cement used to bind it gives off CO2 as it is produced, so a new deck starts with a high carbon footprint. It is durable and low-maintenance, so it lasts for decades, and it is greenest when reused or poured with recycled aggregate or low-carbon cement.",
             worldOffset = new Vector3(1.25f, 1.05f, -1f)
         }
     };
@@ -366,7 +366,7 @@ public class EnvironmentObjectInfoHotspots : MonoBehaviour
             canvas.worldCamera = Camera.main;
 
         RectTransform canvasRect = canvasObject.GetComponent<RectTransform>();
-        canvasRect.sizeDelta = new Vector2(320f, 150f);
+        canvasRect.sizeDelta = new Vector2(340f, 200f);
         canvasObject.transform.localScale = Vector3.one * 0.0026f;
 
         TryAddTrackedDeviceRaycaster(canvasObject);
@@ -403,6 +403,10 @@ public class EnvironmentObjectInfoHotspots : MonoBehaviour
         text.alignment = TextAlignmentOptions.TopLeft;
         text.color = Color.white;
         text.textWrappingMode = TextWrappingModes.Normal;
+        text.overflowMode = TextOverflowModes.Truncate;
+        text.enableAutoSizing = true;
+        text.fontSizeMin = 9f;
+        text.fontSizeMax = 18f;
         text.fontMaterial = CreateAlwaysVisibleMaterial(text.fontSharedMaterial);
         text.raycastTarget = false;
 
