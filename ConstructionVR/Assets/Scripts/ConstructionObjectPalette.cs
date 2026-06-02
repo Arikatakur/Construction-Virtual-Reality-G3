@@ -16,8 +16,8 @@ public class ConstructionObjectPalette : MonoBehaviour
     [SerializeField] Entry[] entries;
     [SerializeField] float spawnDistance = 2.5f;
     [SerializeField] string spawnParentName = "Props";
-    [SerializeField] Vector2 tileSize = new Vector2(145f, 112f);
-    [SerializeField] Vector2 previewSize = new Vector2(108f, 64f);
+    [SerializeField] Vector2 tileSize = new Vector2(88f, 96f);
+    [SerializeField] Vector2 previewSize = new Vector2(84f, 50f);
     [SerializeField] int previewTextureSize = 256;
 
     RectTransform contentRoot;
@@ -107,7 +107,7 @@ public class ConstructionObjectPalette : MonoBehaviour
         contentRoot.anchorMin = new Vector2(0.5f, 1f);
         contentRoot.anchorMax = new Vector2(0.5f, 1f);
         contentRoot.pivot = new Vector2(0.5f, 1f);
-        contentRoot.anchoredPosition = new Vector2(0f, -48f);
+        contentRoot.anchoredPosition = new Vector2(0f, -88f);
         contentRoot.sizeDelta = new Vector2(320f, 460f);
 
         if (panelRect != null)
@@ -121,7 +121,7 @@ public class ConstructionObjectPalette : MonoBehaviour
 
     void CreateTile(Entry entry, int index)
     {
-        GameObject tile = new GameObject($"{entry.label} Tile", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(ConstructionObjectPaletteTile));
+        GameObject tile = new GameObject($"{entry.label} Tile", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
         tile.transform.SetParent(contentRoot, false);
         RectTransform tileRect = tile.GetComponent<RectTransform>();
         int column = index % 2;
@@ -130,28 +130,28 @@ public class ConstructionObjectPalette : MonoBehaviour
         tileRect.anchorMax = new Vector2(0f, 1f);
         tileRect.pivot = new Vector2(0f, 1f);
         tileRect.sizeDelta = tileSize;
-        tileRect.anchoredPosition = new Vector2(column * (tileSize.x + 12f), -row * (tileSize.y + 12f));
+        tileRect.anchoredPosition = new Vector2(column * (tileSize.x + 44f), -row * (tileSize.y + 14f));
 
         Image background = tile.GetComponent<Image>();
         background.color = new Color(0.08f, 0.09f, 0.1f, 0.95f);
-        background.raycastTarget = true;
+        background.raycastTarget = false;
 
-        ConstructionObjectPaletteTile tileBehaviour = tile.GetComponent<ConstructionObjectPaletteTile>();
-        tileBehaviour.Initialize(this, entry, index);
-
-        GameObject preview = new GameObject("Prefab Preview", typeof(RectTransform), typeof(CanvasRenderer), typeof(RawImage));
+        GameObject preview = new GameObject("Prefab Preview", typeof(RectTransform), typeof(CanvasRenderer), typeof(RawImage), typeof(ConstructionObjectPaletteTile));
         preview.transform.SetParent(tile.transform, false);
         RectTransform previewRect = preview.GetComponent<RectTransform>();
         previewRect.anchorMin = new Vector2(0.5f, 1f);
         previewRect.anchorMax = new Vector2(0.5f, 1f);
-        previewRect.anchoredPosition = new Vector2(0f, -42f);
+        previewRect.anchoredPosition = new Vector2(0f, -36f);
         previewRect.sizeDelta = previewSize;
         previewRect.pivot = new Vector2(0.5f, 0.5f);
 
         RawImage previewImage = preview.GetComponent<RawImage>();
         previewImage.texture = LoadThumbnail(entry) ?? CreatePreviewTextureSafe(entry, index);
         previewImage.color = Color.white;
-        previewImage.raycastTarget = false;
+        previewImage.raycastTarget = true;
+
+        ConstructionObjectPaletteTile tileBehaviour = preview.GetComponent<ConstructionObjectPaletteTile>();
+        tileBehaviour.Initialize(this, entry, index);
 
         CreateInfoButton(tile.transform, entry);
 
@@ -160,8 +160,8 @@ public class ConstructionObjectPalette : MonoBehaviour
         RectTransform labelRect = labelObject.GetComponent<RectTransform>();
         labelRect.anchorMin = new Vector2(0f, 0f);
         labelRect.anchorMax = new Vector2(1f, 0f);
-        labelRect.anchoredPosition = new Vector2(0f, 28f);
-        labelRect.sizeDelta = new Vector2(-12f, 42f);
+        labelRect.anchoredPosition = new Vector2(0f, 24f);
+        labelRect.sizeDelta = new Vector2(-12f, 36f);
         labelRect.pivot = new Vector2(0.5f, 0.5f);
 
         TextMeshProUGUI label = labelObject.GetComponent<TextMeshProUGUI>();
@@ -205,6 +205,39 @@ public class ConstructionObjectPalette : MonoBehaviour
         detailsText.color = Color.white;
         detailsText.textWrappingMode = TextWrappingModes.Normal;
         detailsText.raycastTarget = false;
+
+        GameObject closeButtonObject = new GameObject("Close Details Button", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Button));
+        closeButtonObject.transform.SetParent(detailsPanel.transform, false);
+
+        RectTransform closeRect = closeButtonObject.GetComponent<RectTransform>();
+        closeRect.anchorMin = new Vector2(1f, 1f);
+        closeRect.anchorMax = new Vector2(1f, 1f);
+        closeRect.pivot = new Vector2(0.5f, 0.5f);
+        closeRect.anchoredPosition = new Vector2(-18f, -18f);
+        closeRect.sizeDelta = new Vector2(28f, 28f);
+
+        Image closeImage = closeButtonObject.GetComponent<Image>();
+        closeImage.color = new Color(0.18f, 0.2f, 0.23f, 0.95f);
+        closeImage.raycastTarget = true;
+
+        Button closeButton = closeButtonObject.GetComponent<Button>();
+        closeButton.onClick.AddListener(() => detailsPanel.SetActive(false));
+
+        GameObject closeTextObject = new GameObject("X", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        closeTextObject.transform.SetParent(closeButtonObject.transform, false);
+
+        RectTransform closeTextRect = closeTextObject.GetComponent<RectTransform>();
+        closeTextRect.anchorMin = Vector2.zero;
+        closeTextRect.anchorMax = Vector2.one;
+        closeTextRect.offsetMin = Vector2.zero;
+        closeTextRect.offsetMax = Vector2.zero;
+
+        TextMeshProUGUI closeText = closeTextObject.GetComponent<TextMeshProUGUI>();
+        closeText.text = "X";
+        closeText.fontSize = 16f;
+        closeText.alignment = TextAlignmentOptions.Center;
+        closeText.color = Color.white;
+        closeText.raycastTarget = false;
     }
 
     void CreateInfoButton(Transform parent, Entry entry)
@@ -216,11 +249,11 @@ public class ConstructionObjectPalette : MonoBehaviour
         buttonRect.anchorMin = new Vector2(0.5f, 1f);
         buttonRect.anchorMax = new Vector2(0.5f, 1f);
         buttonRect.pivot = new Vector2(0.5f, 0.5f);
-        buttonRect.anchoredPosition = new Vector2(58f, -42f);
-        buttonRect.sizeDelta = new Vector2(22f, 22f);
+        buttonRect.anchoredPosition = new Vector2(58f, -36f);
+        buttonRect.sizeDelta = new Vector2(30f, 30f);
 
         Image image = buttonObject.GetComponent<Image>();
-        image.color = new Color(0.18f, 0.2f, 0.23f, 0.95f);
+        image.color = new Color(1f, 0.78f, 0.08f, 0.95f);
         image.raycastTarget = true;
 
         Button button = buttonObject.GetComponent<Button>();
@@ -237,7 +270,7 @@ public class ConstructionObjectPalette : MonoBehaviour
 
         TextMeshProUGUI arrow = arrowObject.GetComponent<TextMeshProUGUI>();
         arrow.text = ">";
-        arrow.fontSize = 15f;
+        arrow.fontSize = 20f;
         arrow.alignment = TextAlignmentOptions.Center;
         arrow.color = Color.white;
         arrow.raycastTarget = false;
@@ -259,12 +292,12 @@ public class ConstructionObjectPalette : MonoBehaviour
     {
         return entry?.label switch
         {
-            "Floor" => "Floor\nH: 0.3m  W: 4m\nUse: base slab\nSustainability: durable mass, low waste if reused.",
-            "Pillar" => "Pillar\nH: 4m  W: 0.6m\nUse: vertical support\nSustainability: efficient structure, long service life.",
-            "Wall" => "Wall\nH: 3m  W: 4m\nUse: divider/enclosure\nSustainability: good thermal mass, greener with recycled mix.",
-            "Rebar Wall" => "Rebar Wall\nH: 3m  W: 4m\nUse: reinforced wall\nSustainability: strong and long-lasting, higher material impact.",
+            "Floor" => "Floor\nH: 0.3m  W: 4m\nUse: base slab\nSustainability: The cement gives off CO2 when produced, so a new slab has a high carbon footprint. it lasts for decades with little upkeep which spreads that impact, an dit gets greener with recycled aggregate or low-carbon cement.",
+            "Pillar" => "Pillar\nH: 4m  W: 0.6m\nUse: vertical support\nSustainability: making the cement and steel inside it releases a lot of CO2. Because it carries heavy loads for a long service life, that cost is spread out, and it is greener when slimmed down to use less material or cast with low-carbon cement.",
+            "Wall" => "Wall\nH: 3m  W: 4m\nUse: divider/enclosure\nSustainability: the cement is energy-intensive and emits CO2, but the wall's heavy mass stores heat and helps keep rooms warm, cutting energy use over time. It is greener when built with a recycled or low-carbon mix.",
+            "Rebar Wall" => "Rebar Wall\nH: 3m  W: 4m\nUse: reinforced wall\nSustainability: adding steel makes it much stronger and longer-lasting, but producing both cement and steel emits a lot of CO2, so its material impact is higher than a plain wall. It is greenest when the concrete is reused or the steel is recycled.",
             "Pipe" => "Pipe\nH: 0.4m  W: 2m\nUse: utility routing\nSustainability: efficient services, best with recyclable material.",
-            _ => "Object\nH: varies  W: varies\nUse: construction\nSustainability: depends on material source and reuse."
+            _ => "Object\nH: varies  W: varies\nUse: construction\nSustainability: it carries water and services efficiently, but plastic comes from fossil fuels and metals are energy-intensive to make. It is greener when made from recyclable material and recycled at end of life."
         };
     }
 
