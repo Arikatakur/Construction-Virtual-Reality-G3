@@ -9,10 +9,6 @@ public class VRRayObjectMover : MonoBehaviour
     [SerializeField] private float maxRayDistance = 100f;
     [SerializeField] private LayerMask movableLayers;
 
-    [Header("Allowed Parents")]
-    [SerializeField] private Transform propsParent;
-    [SerializeField] private Transform vehiclesParent;
-
     [Header("Input")]
     [SerializeField] private XRNode controllerNode = XRNode.RightHand;
     [SerializeField] private InputActionProperty grabAction;
@@ -145,11 +141,15 @@ public class VRRayObjectMover : MonoBehaviour
 
     private Transform FindMovableRoot(Transform hitTransform)
     {
+        // Only objects that carry a NetworkMovableObject are movable. This limits grabbing to the
+        // handful of networked objects (and any construction pieces spawned at runtime, which get
+        // the component too) — the rest of the static environment is not grabbable at all.
+        // The hit collider may be on a child mesh, so walk up to the nearest ancestor that has it.
         Transform current = hitTransform;
 
         while (current != null)
         {
-            if (current.parent == propsParent || current.parent == vehiclesParent)
+            if (current.GetComponent<NetworkMovableObject>() != null)
             {
                 return current;
             }
