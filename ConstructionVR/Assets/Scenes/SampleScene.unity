@@ -8194,8 +8194,6 @@ MonoBehaviour:
   movableLayers:
     serializedVersion: 2
     m_Bits: 257
-  propsParent: {fileID: 1062179866}
-  vehiclesParent: {fileID: 1645637487}
   controllerNode: 5
   grabAction:
     m_UseReference: 0
@@ -10174,12 +10172,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 18ddb545287c546e19cc77dc9fbb2189, type: 3}
---- !u!4 &1645637487 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6446672690925453665, guid: 705a938b526634db0ae8980c01475e20,
-    type: 3}
-  m_PrefabInstance: {fileID: 261863152}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1664273426
 GameObject:
   m_ObjectHideFlags: 0
